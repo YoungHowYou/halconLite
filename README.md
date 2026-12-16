@@ -10,10 +10,14 @@
 
 ## 合规与版权声明（重要）
 
-- **本仓库不包含任何 MVTec HALCON 官方二进制（DLL/EXE）、导入库（LIB）、SDK 头文件或官方文档。**
-- 仓库中的 `include/` 目录已被 Git 忽略。构建前请通过脚本或手动方式，从**您本机合法安装并持有授权的 HALCON 24.11** 中复制头文件（详见[快速开始](#1-补齐官方头文件)）。
-- 本项目仅用于接口兼容性研究、个人学习与算法验证，**不提供、不绕过任何商业授权或许可证机制**。
-- `HALCON`、`HDevelop`、`HDevEngine` 及相关标识均为 **MVTec Software GmbH** 的商标或注册商标，其权利归原厂商所有。使用官方 `hdevelop.exe` / `hrun.exe` 请遵守 MVTec 最终用户许可协议（EULA）。
+> **用途限制：本项目仅供个人学习与研究人员学习 HALCON 的算法原理、接口设计与软件架构之用，严禁任何商业用途！**
+> 任何将本项目全部或部分代码用于商业产品、工业产线检测、付费服务、对外销售或其他营利活动的行为，均不在授权范围内。
+
+- **非商业许可**：本项目自研代码采用 [PolyForm Noncommercial License 1.0.0](LICENSE) 发布，仅允许非商业的学习、研究、实验与个人项目使用。
+- **不含官方组件**：本仓库不包含任何 MVTec HALCON 官方二进制（DLL/EXE）、导入库（LIB）、SDK 头文件或官方文档。
+- **头文件自备**：仓库中的 `include/` 目录已被 Git 忽略。构建前请通过脚本或手动方式，从**您本机合法安装并持有授权的 HALCON 24.11** 中复制头文件（详见[快速开始](#1-补齐官方头文件)）。
+- **不绕过授权**：本项目不提供、不绕过任何商业授权或许可证机制，亦与 MVTec Software GmbH 无任何隶属或背书关系。
+- **商标归属**：`HALCON`、`HDevelop`、`HDevEngine` 及相关标识均为 **MVTec Software GmbH** 的商标或注册商标，其权利归原厂商所有。使用官方 `hdevelop.exe` / `hrun.exe` 请遵守 MVTec 最终用户许可协议（EULA）。
 
 ---
 
@@ -150,5 +154,8 @@ build\vs2019-x64\out\bin\Release\literun.exe tests\hdev\smoke.hdev
 
 ## License
 
-本项目自研源码采用 [MIT License](LICENSE) 发布，**不包含任何第三方商业软件组件**。
-其中 `json.hpp` 来自 [nlohmann/json](https://github.com/nlohmann/json)（MIT），可选依赖（OpenCV、OpenVINO、libpng 等）遵循其各自的开源许可证。
+本项目自研源码采用 **[PolyForm Noncommercial License 1.0.0](LICENSE)** 发布：
+- ✅ 允许：个人学习、算法研究、实验测试、业余项目、非营利教育机构使用，以及保留版权声明前提下的非商业修改与分发。
+- ❌ 禁止：**任何商业用途**（包括但不限于商业产品集成、工业现场部署、付费技术服务、销售等）。
+
+> 注：由于明确禁止商业使用，本许可属于“源码可见（Source-Available）非商业许可”，不属于 OSI 定义的开源许可证。第三方组件（如 `nlohmann/json` 采用 MIT，OpenCV、OpenVINO、libpng 等可选依赖）仍遵循其各自的开源许可证，不受本非商业条款限制。
