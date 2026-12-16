@@ -1,0 +1,1541 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/cinfo2.txt', 'output', fh)</l>
+<l>set_check ('~give_error')</l>
+<l>  get_chapter_info ('', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('1D Measuring', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '1D Measuring|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '1D Measuring|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('2D Metrology', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '2D Metrology|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '2D Metrology|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('2D Transformations', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '2D Transformations|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '2D Transformations|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('3D Box', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '3D Box|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '3D Box|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('3D Matching', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '3D Matching|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '3D Matching|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('3D Object Model', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '3D Object Model|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '3D Object Model|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('3D Reconstruction', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '3D Reconstruction|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '3D Reconstruction|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('3D Scene', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '3D Scene|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '3D Scene|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('3D Transformations', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, '3D Transformations|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, '3D Transformations|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Access', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Access|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Access|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Acquisition', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Acquisition|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Acquisition|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Anomaly Detection and Global Context Anomaly Detection', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Anomaly Detection and Global Context Anomaly Detection|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Anomaly Detection and Global Context Anomaly Detection|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Arithmetic', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Arithmetic|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Arithmetic|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Background Estimator', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Background Estimator|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Background Estimator|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Bar Code', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Bar Code|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Bar Code|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Bead Inspection', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Bead Inspection|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Bead Inspection|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Binocular', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Binocular|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Binocular|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Binocular Stereo', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Binocular Stereo|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Binocular Stereo|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Bit', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Bit|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Bit|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Bit Operations', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Bit Operations|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Bit Operations|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Calibration', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Calibration|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Calibration|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Calibration Object', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Calibration Object|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Calibration Object|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Camera Parameters', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Camera Parameters|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Camera Parameters|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Channel', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Channel|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Channel|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Classification', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Classification|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Classification|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Color', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Color|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Color|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Comparison', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Comparison|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Comparison|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Compute Devices', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Compute Devices|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Compute Devices|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Conversion', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Conversion|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Conversion|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Convolutional Neural Networks', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Convolutional Neural Networks|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Convolutional Neural Networks|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Correlation-Based', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Correlation-Based|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Correlation-Based|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Creation', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Creation|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Creation|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('DL Classification', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'DL Classification|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'DL Classification|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Data Code', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Data Code|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Data Code|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Data Containers', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Data Containers|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Data Containers|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Database', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Database|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Database|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Decomposition', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Decomposition|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Decomposition|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Deep 3D Matching', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Deep 3D Matching|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Deep 3D Matching|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Deep Counting', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Deep Counting|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Deep Counting|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Deep Learning', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Deep Learning|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Deep Learning|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Deep OCR', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Deep OCR|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Deep OCR|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Deformable', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Deformable|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Deformable|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Deformable Surface-Based', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Deformable Surface-Based|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Deformable Surface-Based|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Depth From Focus', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Depth From Focus|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Depth From Focus|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Descriptor-Based', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Descriptor-Based|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Descriptor-Based|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Domain', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Domain|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Domain|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Drawing', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Drawing|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Drawing|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Dual Quaternions', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Dual Quaternions|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Dual Quaternions|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Edges', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Edges|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Edges|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Eigenvalues', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Eigenvalues|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Eigenvalues|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Element Order', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Element Order|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Element Order|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Encrypted Item', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Encrypted Item|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Encrypted Item|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Enhancement', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Enhancement|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Enhancement|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Error Handling', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Error Handling|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Error Handling|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('FFT', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'FFT|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'FFT|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Features', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Features|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Features|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('File', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'File|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'File|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Filters', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Filters|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Filters|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Format', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Format|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Format|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Framework', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Framework|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Framework|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Function', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Function|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Function|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Gaussian Mixture Models', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Gaussian Mixture Models|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Gaussian Mixture Models|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Geometric Transformations', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Geometric Transformations|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Geometric Transformations|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Geometry', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Geometry|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Geometry|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Graphics', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Graphics|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Graphics|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Gray Values', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Gray Values|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Gray Values|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Grid Rectification', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Grid Rectification|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Grid Rectification|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Hand-Eye', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Hand-Eye|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Hand-Eye|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Hough', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Hough|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Hough|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('I/O Devices', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'I/O Devices|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'I/O Devices|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Identification', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Identification|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Identification|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Image', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Image|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Image|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Images', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Images|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Images|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Information', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Information|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Information|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Inpainting', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Inpainting|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Inpainting|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Inspection', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Inspection|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Inspection|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Interpolation', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Interpolation|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Interpolation|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Inverse Projection', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Inverse Projection|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Inverse Projection|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('K-Nearest Neighbors', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'K-Nearest Neighbors|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'K-Nearest Neighbors|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('LUT', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'LUT|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'LUT|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Legacy', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Legacy|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Legacy|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Lexica', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Lexica|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Lexica|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Lines', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Lines|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Lines|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Logical Operations', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Logical Operations|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Logical Operations|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Look-Up Table', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Look-Up Table|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Look-Up Table|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Manipulation', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Manipulation|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Manipulation|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Match', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Match|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Match|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Matching', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Matching|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Matching|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Matrix', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Matrix|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Matrix|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Maximally Stable Extremal Regions', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Maximally Stable Extremal Regions|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Maximally Stable Extremal Regions|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Memory Block', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Memory Block|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Memory Block|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Misc', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Misc|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Misc|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Model', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Model|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Model|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Monocular', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Monocular|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Monocular|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Morphology', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Morphology|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Morphology|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Mosaicking', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Mosaicking|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Mosaicking|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Mouse', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Mouse|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Mouse|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Multi-View', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Multi-View|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Multi-View|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Multi-View Stereo', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Multi-View Stereo|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Multi-View Stereo|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Multithreading', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Multithreading|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Multithreading|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Neural Nets', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Neural Nets|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Neural Nets|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Noise', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Noise|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Noise|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('OCR', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'OCR|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'OCR|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('OCV', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'OCV|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'OCV|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Object', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Object|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Object|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Object Detection and Instance Segmentation', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Object Detection and Instance Segmentation|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Object Detection and Instance Segmentation|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Operating System', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Operating System|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Operating System|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Optical Flow', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Optical Flow|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Optical Flow|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Output', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Output|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Output|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Parallelization', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Parallelization|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Parallelization|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Parameters', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Parameters|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Parameters|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Photometric Stereo', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Photometric Stereo|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Photometric Stereo|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Points', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Points|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Points|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Poses', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Poses|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Poses|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Projection', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Projection|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Projection|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Quaternions', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Quaternions|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Quaternions|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Rectification', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Rectification|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Rectification|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Region', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Region|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Region|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Region Growing', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Region Growing|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Region Growing|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Regions', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Regions|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Regions|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Scene Flow', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Scene Flow|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Scene Flow|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Segmentation', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Segmentation|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Segmentation|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Selection', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Selection|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Selection|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Self-Calibration', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Self-Calibration|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Self-Calibration|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Serial', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Serial|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Serial|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Serialized Item', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Serialized Item|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Serialized Item|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Sets', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Sets|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Sets|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Shape-Based', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Shape-Based|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Shape-Based|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Sheet of Light', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Sheet of Light|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Sheet of Light|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Smoothing', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Smoothing|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Smoothing|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Sockets', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Sockets|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Sockets|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('String Operations', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'String Operations|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'String Operations|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Structured Light', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Structured Light|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Structured Light|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Support Vector Machines', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Support Vector Machines|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Support Vector Machines|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Surface-Based', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Surface-Based|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Surface-Based|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('System', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'System|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'System|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Tests', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Tests|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Tests|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Text', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Text|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Text|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Texture Inspection', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Texture Inspection|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Texture Inspection|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Threshold', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Threshold|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Threshold|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Tools', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Tools|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Tools|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Topography', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Topography|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Topography|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Training Files', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Training Files|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Training Files|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Transformations', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Transformations|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Transformations|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Tuple', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Tuple|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Tuple|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Type', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Type|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Type|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Type Conversion', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Type Conversion|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Type Conversion|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Variation Model', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Variation Model|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Variation Model|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Wiener Filter', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Wiener Filter|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Wiener Filter|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('Window', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'Window|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'Window|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>  get_chapter_info ('XLD', CI)</l>
+<l>  if (|CI| &gt; 0)</l>
+<l>    for i := 0 to |CI|-1 by 1</l>
+<l>      fwrite_string (fh, 'XLD|' + CI[i])</l>
+<l>      fnew_line (fh)</l>
+<l>    endfor</l>
+<l>  else</l>
+<l>    fwrite_string (fh, 'XLD|')</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

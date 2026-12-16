@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" version="24.11">
+<procedure name="main">
+<body>
+<l>gen_image_const (I, 'byte', 32, 32)</l>
+<l>set_grayval (I, [20,20,20,20,20,20,20,20,20,20,20], [5,6,7,8,9,10,11,12,13,14,15], [200,200,200,200,200,200,200,200,200,200,200])</l>
+<l>expand_line (I, Rx, 10, 'gradient', 'row', 10)</l>
+<l>count_obj (Rx, N)</l>
+<l>open_file ('C:/Users/haoyu.yang/Desktop/source/halconLite/build/acceptance/standalone-test/ac_line_at_20_off.txt', 'output', fh)</l>
+<l>for i := 1 to N by 1</l>
+<l>  select_obj (Rx, Ri, i)</l>
+<l>  get_region_runs (Ri, RR, CB, CE)</l>
+<l>  fwrite_string (fh, RR + '|')</l>
+<l>  fwrite_string (fh, CB + '|')</l>
+<l>  fwrite_string (fh, CE + '|')</l>
+<l>  fnew_line (fh)</l>
+<l>endfor</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

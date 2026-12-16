@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="ext_caller">
+<interface>
+<ic>
+<par name="X" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Y" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<l>ext_deep (X, Inner, InnerN)</l>
+<l>Y := [X + 100, InnerN]</l>
+<l>return ()</l>
+</body>
+<docu id="ext_caller"><abstract lang="en_US">probe</abstract><short lang="en_US">probe</short><parameters><parameter id="X"/><parameter id="Y"/></parameters></docu>
+</procedure>
+</hdevelop>

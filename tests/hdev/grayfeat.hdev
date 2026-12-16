@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_image_const (Image, 'byte', 8, 6)</l>
+<l>Rows := [0,0,1,1,2,2,3,3,4,4,5,5]</l>
+<l>Cols := [2,5,1,6,0,7,3,4,2,5,1,6]</l>
+<l>Vals := [30,200,60,10,90,250,120,40,170,0,220,81]</l>
+<l>set_grayval (Image, Rows, Cols, Vals)</l>
+<l>gen_rectangle1 (Region, 0, 0, 5, 7)</l>
+<l>gen_rectangle1 (Region2, 1, 1, 4, 6)</l>
+<l>gray_histo (Region, Image, Abs, Rel)</l>
+<l>gray_histo (Region2, Image, Abs2, Rel2)</l>
+<l>min_max_gray (Region, Image, 0, Mn0, Mx0, Rg0)</l>
+<l>min_max_gray (Region, Image, 10, Mn10, Mx10, Rg10)</l>
+<l>min_max_gray (Region2, Image, 20, Mn2, Mx2, Rg2)</l>
+<l>area_center_gray (Region, Image, A1, R1, C1)</l>
+<l>area_center_gray (Region2, Image, A2, R2, C2)</l>
+<l>elliptic_axis_gray (Region, Image, Ra1, Rb1, Phi1)</l>
+<l>elliptic_axis_gray (Region2, Image, Ra2, Rb2, Phi2)</l>
+<l>moments_gray_plane (Region, Image, MR1, MC1, Al1, Be1, Me1)</l>
+<l>moments_gray_plane (Region2, Image, MR2, MC2, Al2, Be2, Me2)</l>
+<l>gray_features (Region, Image, ['area','row','column','min','max','median','mean','deviation','ra','rb','phi'], V1)</l>
+<l>gray_features (Region2, Image, ['area','mean','deviation'], V2)</l>
+<l>gray_histo_range (Region, Image, 0, 255, 8, Hist, BinSize)</l>
+<l>gray_histo_range (Region2, Image, 0, 200, 5, Hist2, BinSize2)</l>
+<l>select_gray (Region2, Image, Sel, ['mean'], 'and', 0, 50)</l>
+<l>select_gray (Region2, Image, Sel2, ['mean'], 'and', 51, 1000)</l>
+</body>
+</procedure>
+</hdevelop>

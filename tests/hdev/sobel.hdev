@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Im, 'zeiss1')</l>
+<l>sobel_amp (Im, E1, 'sum_abs', 3)</l>
+<l>sobel_amp (Im, E2, 'sum_sqrt', 3)</l>
+<l>sobel_amp (Im, E3, 'x', 3)</l>
+<l>sobel_amp (Im, E4, 'y', 3)</l>
+<l>get_grayval (E1, [100,200,300,400], [100,200,300,400], V1)</l>
+<l>get_grayval (E2, [100,200,300,400], [100,200,300,400], V2)</l>
+<l>get_grayval (E3, [100,200,300,400], [100,200,300,400], V3)</l>
+<l>get_grayval (E4, [100,200,300,400], [100,200,300,400], V4)</l>
+<l>get_image_type (E1, T1)</l>
+<l>get_image_type (E3, T3)</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

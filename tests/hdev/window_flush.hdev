@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_window (0, 0, 16, 12, 'root', 'buffer', '', W)</l>
+<l>set_part (W, 0, 0, 11, 15)</l>
+<l>gen_rectangle1 (R, 2, 3, 8, 9)</l>
+<l>disp_region (R, W)</l>
+<l>flush_buffer (W)</l>
+<l>dump_window_image (I, W)</l>
+<l>get_grayval (I, 5, 6, V1)</l>
+<l>flush_buffer (W)</l>
+<l>flush_buffer (W)</l>
+<l>dump_window_image (I2, W)</l>
+<l>get_grayval (I2, 5, 6, V2)</l>
+<l>close_window (W)</l>
+</body>
+</procedure>
+</hdevelop>

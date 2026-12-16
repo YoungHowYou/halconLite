@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Image, 'printer_chip/printer_chip_01')</l>
+<l>threshold (Image, Region, 128, 255)</l>
+<l>connection (Region, Connected)</l>
+<l>area_center (Connected, Area, Row, Column)</l>
+<l>Area[:5]</l>
+<l>Row[:5]</l>
+<l>Column[:5]</l>
+<l>select_shape (Connected, Sel, 'area', 'and', 100, 100000)</l>
+<l>count_obj (Sel, N)</l>
+<l>complement (Region, CRegion)</l>
+<l>area_center (CRegion, CArea, CRow, CColumn)</l>
+<l>area_center (CRegion, CArea2, CRow2, CColumn2)</l>
+<l>smallest_rectangle1 (Region, R1, C1, R2, C2)</l>
+</body>
+</procedure>
+</hdevelop>

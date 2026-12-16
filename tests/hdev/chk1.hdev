@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/chk.txt', 'output', fh)</l>
+<l>get_operator_info ('test_access', 'chapter', C)</l>
+<l>fwrite_string (fh, 'test_access num=' + (|C|$'d'))</l>
+<l>for i := 0 to |C|-1 by 1</l>
+<l>  fwrite_string (fh, ' [' + (i$'d') + ']=' + C[i])</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_operator_info ('align_metrology_model', 'chapter', C)</l>
+<l>fwrite_string (fh, 'align_metrology_model num=' + (|C|$'d'))</l>
+<l>for i := 0 to |C|-1 by 1</l>
+<l>  fwrite_string (fh, ' [' + (i$'d') + ']=' + C[i])</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_operator_info ('threshold', 'chapter', C)</l>
+<l>fwrite_string (fh, 'threshold num=' + (|C|$'d'))</l>
+<l>for i := 0 to |C|-1 by 1</l>
+<l>  fwrite_string (fh, ' [' + (i$'d') + ']=' + C[i])</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_operator_info ('disp_line', 'chapter', C)</l>
+<l>fwrite_string (fh, 'disp_line num=' + (|C|$'d'))</l>
+<l>for i := 0 to |C|-1 by 1</l>
+<l>  fwrite_string (fh, ' [' + (i$'d') + ']=' + C[i])</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>create_dict (O)</l>
+<l>T := []</l>
+<l>try</l>
+<l>M1 := max(T)</l>
+<l>set_dict_tuple (O, 'max', ['ok', M1])</l>
+<l>catch (E1)</l>
+<l>set_dict_tuple (O, 'max', ['err', E1])</l>
+<l>endtry</l>
+<l>try</l>
+<l>M2 := min(T)</l>
+<l>set_dict_tuple (O, 'min', ['ok', M2])</l>
+<l>catch (E2)</l>
+<l>set_dict_tuple (O, 'min', ['err', E2])</l>
+<l>endtry</l>
+<l>try</l>
+<l>M3 := sum(T)</l>
+<l>set_dict_tuple (O, 'sum', ['ok', M3])</l>
+<l>catch (E3)</l>
+<l>set_dict_tuple (O, 'sum', ['err', E3])</l>
+<l>endtry</l>
+<l>write_dict (O, './t_max.json', 'file_type', 'json')</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Image, 'printer_chip/printer_chip_01')</l>
+<l>for i := 1 to 100 by 1</l>
+<l>  threshold (Image, Region, 128, 255)</l>
+<l>  connection (Region, Connected)</l>
+<l>  count_obj (Connected, Num)</l>
+<l>  reduce_domain (Image, Region, ImageReduced)</l>
+<l>  get_image_size (ImageReduced, Width, Height)</l>
+<l>  area_center (Region, Area, Row, Column)</l>
+<l>endfor</l>
+<c></c>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

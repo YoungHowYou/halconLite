@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>* denormal -- the shipped runtime keeps denormal doubles: it does not run with</l>
+<l>* FTZ or DAZ in effect for tuple arithmetic, whatever MXCSR its main sets, so</l>
+<l>* 1.0e-308 * 0.1 is 1e-309 and not 0.</l>
+<l>* A build that turns on MXCSR bits 0x8040 answers 0 for every line here, which</l>
+<l>* was measured and is why the host leaves MXCSR alone.</l>
+<l>A := 1.0e-308</l>
+<l>B := A * 0.1</l>
+<l>C := 5.0e-324 * 2.0</l>
+</body>
+</procedure>
+</hdevelop>

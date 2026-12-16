@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/ci.txt', 'output', fh)</l>
+<l>get_chapter_info ('Segmentation')</l>
+<l>fwrite_string (fh, '1-arg info num=' + (|Info|$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>for i := 0 to |Info|-1 by 1</l>
+<l>  if (i &lt; 5)</l>
+<l>    fwrite_string (fh, '  [' + (i$'d') + ']=' + (Info[i]$'s'))</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

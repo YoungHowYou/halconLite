@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* P5 smoke: assignment, tuple arithmetic, operator call, if and for</c>
+<l>a := 1</l>
+<l>b := 2</l>
+<l>c := a + b</l>
+<l>Row := [10, 20, 30]</l>
+<l>tuple_length (Row, Len)</l>
+<l>Sum := 0</l>
+<l>for i := 1 to 3 by 1</l>
+<l>    Sum := Sum + i</l>
+<l>endfor</l>
+<l>Flag := 0</l>
+<l>if (Sum &gt; 5)</l>
+<l>    Flag := 1</l>
+<l>else</l>
+<l>    Flag := 2</l>
+<l>endif</l>
+<l>gen_image_const (Image, 'byte', 4, 3)</l>
+<l>threshold (Image, Region, 1, 100)</l>
+<l>get_image_size (Image, Width, Height)</l>
+<l>distance_pp (0, 0, 3, 4, Dist)</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

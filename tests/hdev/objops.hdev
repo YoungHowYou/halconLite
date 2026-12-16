@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* object handle operators: count_obj / gen_empty_obj / concat_obj / copy_obj</c>
+<l>gen_empty_obj (E)</l>
+<l>count_obj (E, N1)</l>
+<l>gen_rectangle1 (R, 1, 1, 5, 5)</l>
+<l>count_obj (R, N2)</l>
+<l>gen_image_const (I, 'byte', 4, 3)</l>
+<l>count_obj (I, N3)</l>
+<l>concat_obj (R, R, Two)</l>
+<l>count_obj (Two, N4)</l>
+<l>concat_obj (E, R, One)</l>
+<l>count_obj (One, N5)</l>
+<l>concat_obj (E, E, Zero)</l>
+<l>count_obj (Zero, N6)</l>
+<l>concat_obj (Two, R, Three)</l>
+<l>count_obj (Three, N7)</l>
+<l>copy_obj (Two, C1, 1, 2)</l>
+<l>count_obj (C1, N8)</l>
+<l>copy_obj (Three, C2, 2, 2)</l>
+<l>count_obj (C2, N9)</l>
+<l>copy_obj (Three, C3, 3, 1)</l>
+<l>count_obj (C3, N10)</l>
+<l>copy_obj (Three, C4, 1, 1)</l>
+<l>count_obj (C4, N11)</l>
+<l>clear_obj (Two)</l>
+<l>count_obj (One, N12)</l>
+<l>get_image_size (I, W, H)</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

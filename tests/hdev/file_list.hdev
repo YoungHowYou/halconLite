@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>* list_files answered absolute native paths with '\' separators that are</l>
+<l>* sorted bytewise, and IOListFiles @0xDD6AC0 appends a '\' to a directory.</l>
+<l>* tests/hdev/filelist holds the fixtures: a.txt, b.dat and sub\c.txt.</l>
+<l>list_files ('filelist', 'files', F1)</l>
+<l>list_files ('filelist', ['files', 'directories'], F2)</l>
+<l>list_files ('filelist', ['files', 'recursive'], F3)</l>
+<l>list_files ('filelist', ['files', 'max_files1'], F4)</l>
+<l>list_files ('filelist', ['files', 'max_depth1'], F5)</l>
+<l>list_files ('filelist', ['directories', 'recursive'], F6)</l>
+<l>try</l>
+<l>list_files ('filelist', 'bogus', F7)</l>
+<l>catch (El)</l>
+<l>ml := 'ERR'</l>
+<l>endtry</l>
+<l>try</l>
+<l>list_files ('hl_no_such_dir_zz', 'files', F8)</l>
+<l>catch (En)</l>
+<l>mn := 'ERR'</l>
+<l>endtry</l>
+</body>
+</procedure>
+</hdevelop>

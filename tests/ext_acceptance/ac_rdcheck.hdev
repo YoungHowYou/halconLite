@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_image_const (Img, 'byte', 100, 80)</l>
+<l>gen_rectangle1 (R1, 10, 20, 30, 50)</l>
+<l>reduce_domain (Img, R1, Rd1)</l>
+<l>get_domain (Rd1, D1)</l>
+<l>area_center (D1, A1, Rr1, Cc1)</l>
+<l>threshold (Rd1, T1, 0, 255)</l>
+<l>area_center (T1, A2, Rr2, Cc2)</l>
+<l>reduce_domain (Rd1, R1, Rd2)</l>
+<l>get_domain (Rd2, D2)</l>
+<l>area_center (D2, A3, Rr3, Cc3)</l>
+<l>gen_rectangle1 (R2, 200, 200, 300, 300)</l>
+<l>reduce_domain (Img, R2, Rd3)</l>
+<l>get_domain (Rd3, D3)</l>
+<l>area_center (D3, A4, Rr4, Cc4)</l>
+<l>read_image (Image, 'printer_chip/printer_chip_01')</l>
+<l>threshold (Image, Region, 128, 255)</l>
+<l>reduce_domain (Image, Region, ImageReduced)</l>
+<l>get_domain (ImageReduced, D5)</l>
+<l>area_center (D5, A5, Rr5, Cc5)</l>
+<l>min_max_gray (ImageReduced, ImageReduced, 0, Min, Max, Range)</l>
+<l>[A1, Rr1, Cc1, A2, Rr2, Cc2, A3, Rr3, Cc3, A4, Rr4, Cc4]</l>
+<l>[A5, Rr5, Cc5, Min, Max, Range]</l>
+</body>
+</procedure>
+</hdevelop>

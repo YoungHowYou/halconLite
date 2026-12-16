@@ -1,0 +1,2312 @@
+union_cotangential_contours_xld|XLD|Transformations
+polar_trans_contour_xld_inv|XLD|Geometric Transformations
+polar_trans_contour_xld|XLD|Geometric Transformations
+gen_nurbs_interp|XLD|Creation
+gen_contour_nurbs_xld|XLD|Creation
+union2_closed_polygons_xld|XLD|Sets
+union2_closed_contours_xld|XLD|Sets
+symm_difference_closed_polygons_xld|XLD|Sets
+symm_difference_closed_contours_xld|XLD|Sets
+difference_closed_polygons_xld|XLD|Sets
+difference_closed_contours_xld|XLD|Sets
+intersection_closed_polygons_xld|XLD|Sets
+intersection_closed_contours_xld|XLD|Sets
+union_cocircular_contours_xld|XLD|Transformations
+crop_contours_xld|XLD|Transformations
+gen_cross_contour_xld|XLD|Creation
+sort_contours_xld|XLD|Transformations
+merge_cont_line_scan_xld|XLD|Transformations
+read_polygon_xld_arc_info|File|XLD
+write_polygon_xld_arc_info|File|XLD
+read_contour_xld_arc_info|File|XLD
+write_contour_xld_arc_info|File|XLD
+read_world_file|File|Misc
+gen_parallel_contour_xld|XLD|Geometric Transformations
+gen_rectangle2_contour_xld|XLD|Creation
+dist_rectangle2_contour_points_xld|XLD|Features
+fit_rectangle2_contour_xld|XLD|Features
+segment_contour_attrib_xld|XLD|Transformations
+segment_contours_xld|XLD|Transformations
+fit_circle_contour_xld|XLD|Features
+fit_line_contour_xld|XLD|Features
+dist_ellipse_contour_points_xld|XLD|Features
+dist_ellipse_contour_xld|XLD|Features
+fit_ellipse_contour_xld|XLD|Features
+gen_circle_contour_xld|XLD|Creation
+gen_ellipse_contour_xld|XLD|Creation
+add_noise_white_contour_xld|XLD|Transformations
+combine_roads_xld|XLD|Transformations
+max_parallels_xld|XLD|Features
+mod_parallels_xld|XLD|Creation
+info_parallels_xld|XLD|Features
+get_parallels_xld|XLD|Access
+gen_parallels_xld|XLD|Creation
+get_lines_xld|XLD|Access
+get_polygon_xld|XLD|Access
+gen_polygons_xld|XLD|Creation
+split_contours_xld|XLD|Transformations
+projective_trans_contour_xld|XLD|Geometric Transformations
+affine_trans_polygon_xld|XLD|Geometric Transformations
+affine_trans_contour_xld|XLD|Geometric Transformations
+close_contours_xld|XLD|Transformations
+clip_end_points_contours_xld|XLD|Transformations
+clip_contours_xld|XLD|Transformations
+local_max_contours_xld|XLD|Features
+union_straight_contours_histo_xld|Legacy|XLD
+union_straight_contours_xld|XLD|Transformations
+union_collinear_contours_ext_xld|XLD|Transformations
+union_collinear_contours_xld|XLD|Transformations
+union_adjacent_contours_xld|XLD|Transformations
+select_contours_xld|XLD|Features
+get_regress_params_xld|XLD|Features
+regress_contours_xld|XLD|Transformations
+get_contour_angle_xld|XLD|Features
+smooth_contours_xld|XLD|Transformations
+contour_point_num_xld|XLD|Features
+query_contour_global_attribs_xld|XLD|Features
+get_contour_global_attrib_xld|XLD|Features
+query_contour_attribs_xld|XLD|Features
+get_contour_attrib_xld|XLD|Features
+get_contour_xld|XLD|Access
+gen_contour_region_xld|XLD|Creation
+gen_contour_polygon_rounded_xld|XLD|Creation
+gen_contour_polygon_xld|XLD|Creation
+gen_contours_skeleton_xld|XLD|Creation
+disp_xld|Graphics|Output
+wiener_filter_ni|Filters|Wiener Filter
+wiener_filter|Filters|Wiener Filter
+gen_psf_motion|Filters|Wiener Filter
+simulate_motion|Filters|Wiener Filter
+gen_psf_defocus|Filters|Wiener Filter
+simulate_defocus|Filters|Wiener Filter
+deserialize_variation_model|Inspection|Variation Model
+serialize_variation_model|Inspection|Variation Model
+read_variation_model|Inspection|Variation Model
+write_variation_model|Inspection|Variation Model
+get_thresh_images_variation_model|Inspection|Variation Model
+get_variation_model|Inspection|Variation Model
+compare_ext_variation_model|Inspection|Variation Model
+compare_variation_model|Inspection|Variation Model
+prepare_direct_variation_model|Inspection|Variation Model
+prepare_variation_model|Inspection|Variation Model
+train_variation_model|Inspection|Variation Model
+clear_all_variation_models|Legacy|Tools
+clear_variation_model|Inspection|Variation Model
+clear_train_data_variation_model|Inspection|Variation Model
+create_variation_model|Inspection|Variation Model
+tuple_union|Tuple|Sets
+tuple_intersection|Tuple|Sets
+tuple_difference|Tuple|Sets
+tuple_symmdiff|Tuple|Sets
+tuple_is_string_elem|Tuple|Type
+tuple_is_real_elem|Tuple|Type
+tuple_is_int_elem|Tuple|Type
+tuple_type_elem|Tuple|Type
+tuple_is_mixed|Tuple|Type
+tuple_is_string|Tuple|Type
+tuple_is_real|Tuple|Type
+tuple_is_int|Tuple|Type
+tuple_type|Tuple|Type
+tuple_histo_range|Tuple|Features
+tuple_regexp_select|Tuple|String Operations
+tuple_regexp_test|Tuple|String Operations
+tuple_regexp_replace|Tuple|String Operations
+tuple_regexp_match|Tuple|String Operations
+tuple_rand|Tuple|Creation
+tuple_length|Tuple|Features
+tuple_sgn|Tuple|Arithmetic
+tuple_max2|Tuple|Arithmetic
+tuple_min2|Tuple|Arithmetic
+tuple_max|Tuple|Features
+tuple_min|Tuple|Features
+tuple_cumul|Tuple|Arithmetic
+tuple_select_rank|Tuple|Selection
+tuple_median|Tuple|Features
+tuple_sum|Tuple|Features
+tuple_mean|Tuple|Features
+tuple_deviation|Tuple|Features
+tuple_uniq|Tuple|Selection
+tuple_find_last|Tuple|Selection
+tuple_find_first|Tuple|Selection
+tuple_find|Tuple|Selection
+tuple_sort_index|Tuple|Element Order
+tuple_sort|Tuple|Element Order
+tuple_inverse|Tuple|Element Order
+tuple_concat|Tuple|Creation
+tuple_select_range|Tuple|Selection
+tuple_last_n|Tuple|Selection
+tuple_first_n|Tuple|Selection
+tuple_insert|Tuple|Manipulation
+tuple_replace|Tuple|Manipulation
+tuple_remove|Tuple|Manipulation
+tuple_select_mask|Tuple|Selection
+tuple_select|Tuple|Selection
+tuple_str_bit_select|Tuple|Selection
+tuple_gen_sequence|Tuple|Creation
+tuple_gen_const|Tuple|Creation
+tuple_environment|Tuple|String Operations
+tuple_split|Tuple|String Operations
+tuple_substr|Tuple|String Operations
+tuple_str_last_n|Tuple|String Operations
+tuple_str_first_n|Tuple|String Operations
+tuple_strrchr|Tuple|String Operations
+tuple_strchr|Tuple|String Operations
+tuple_strrstr|Tuple|String Operations
+tuple_strstr|Tuple|String Operations
+tuple_strlen|Tuple|String Operations
+tuple_less_equal_elem|Tuple|Comparison
+tuple_less_elem|Tuple|Comparison
+tuple_greater_equal_elem|Tuple|Comparison
+tuple_greater_elem|Tuple|Comparison
+tuple_not_equal_elem|Tuple|Comparison
+tuple_equal_elem|Tuple|Comparison
+tuple_less_equal|Tuple|Comparison
+tuple_less|Tuple|Comparison
+tuple_greater_equal|Tuple|Comparison
+tuple_greater|Tuple|Comparison
+tuple_not_equal|Tuple|Comparison
+tuple_equal|Tuple|Comparison
+tuple_not|Tuple|Logical Operations
+tuple_xor|Tuple|Logical Operations
+tuple_or|Tuple|Logical Operations
+tuple_and|Tuple|Logical Operations
+tuple_bnot|Tuple|Bit Operations
+tuple_bxor|Tuple|Bit Operations
+tuple_bor|Tuple|Bit Operations
+tuple_band|Tuple|Bit Operations
+tuple_rsh|Tuple|Bit Operations
+tuple_lsh|Tuple|Bit Operations
+tuple_chrt|Tuple|Conversion
+tuple_ords|Tuple|Conversion
+tuple_chr|Tuple|Conversion
+tuple_ord|Tuple|Conversion
+tuple_string|Tuple|Conversion
+tuple_is_number|Tuple|Type
+tuple_number|Tuple|Conversion
+tuple_round|Tuple|Conversion
+tuple_int|Tuple|Conversion
+tuple_real|Tuple|Conversion
+tuple_ldexp|Tuple|Arithmetic
+tuple_fmod|Tuple|Arithmetic
+tuple_mod|Tuple|Arithmetic
+tuple_ceil|Tuple|Arithmetic
+tuple_floor|Tuple|Arithmetic
+tuple_pow|Tuple|Arithmetic
+tuple_log10|Tuple|Arithmetic
+tuple_log|Tuple|Arithmetic
+tuple_exp|Tuple|Arithmetic
+tuple_tanh|Tuple|Arithmetic
+tuple_cosh|Tuple|Arithmetic
+tuple_sinh|Tuple|Arithmetic
+tuple_rad|Tuple|Arithmetic
+tuple_deg|Tuple|Arithmetic
+tuple_atan2|Tuple|Arithmetic
+tuple_atan|Tuple|Arithmetic
+tuple_acos|Tuple|Arithmetic
+tuple_asin|Tuple|Arithmetic
+tuple_tan|Tuple|Arithmetic
+tuple_cos|Tuple|Arithmetic
+tuple_sin|Tuple|Arithmetic
+tuple_fabs|Tuple|Arithmetic
+tuple_sqrt|Tuple|Arithmetic
+tuple_abs|Tuple|Arithmetic
+tuple_neg|Tuple|Arithmetic
+tuple_div|Tuple|Arithmetic
+tuple_mult|Tuple|Arithmetic
+tuple_sub|Tuple|Arithmetic
+tuple_add|Tuple|Arithmetic
+deserialize_tuple|File|Tuple
+serialize_tuple|File|Tuple
+write_tuple|File|Tuple
+read_tuple|File|Tuple
+pose_average|Transformations|Poses
+quat_rotate_point_3d|Transformations|Quaternions
+quat_conjugate|Transformations|Quaternions
+quat_normalize|Transformations|Quaternions
+axis_angle_to_quat|Transformations|Quaternions
+quat_to_pose|Transformations|Poses
+pose_invert|Transformations|Poses
+pose_compose|Transformations|Poses
+quat_to_hom_mat3d|Transformations|Quaternions
+pose_to_quat|Transformations|Poses
+quat_interpolate|Transformations|Quaternions
+quat_compose|Transformations|Quaternions
+deserialize_hom_mat3d|Transformations|3D Transformations
+serialize_hom_mat3d|Transformations|3D Transformations
+deserialize_hom_mat2d|Transformations|2D Transformations
+serialize_hom_mat2d|Transformations|2D Transformations
+deserialize_quat|Transformations|Quaternions
+serialize_quat|Transformations|Quaternions
+projective_trans_hom_point_3d|Transformations|3D Transformations
+projective_trans_point_3d|Transformations|3D Transformations
+affine_trans_point_3d|Transformations|3D Transformations
+vector_to_hom_mat3d|Transformations|3D Transformations
+hom_mat3d_determinant|Transformations|3D Transformations
+hom_mat3d_transpose|Transformations|3D Transformations
+hom_mat3d_invert|Transformations|3D Transformations
+hom_mat3d_compose|Transformations|3D Transformations
+hom_mat3d_rotate_local|Transformations|3D Transformations
+hom_mat3d_rotate|Transformations|3D Transformations
+hom_mat3d_scale_local|Transformations|3D Transformations
+hom_mat3d_scale|Transformations|3D Transformations
+hom_mat3d_translate_local|Transformations|3D Transformations
+hom_mat3d_translate|Transformations|3D Transformations
+hom_mat3d_identity|Transformations|3D Transformations
+hom_mat3d_project|Transformations|2D Transformations
+bundle_adjust_mosaic|Tools|Mosaicking
+proj_match_points_distortion_ransac_guided|Tools|Mosaicking
+proj_match_points_distortion_ransac|Tools|Mosaicking
+proj_match_points_ransac_guided|Tools|Mosaicking
+proj_match_points_ransac|Tools|Mosaicking
+vector_to_proj_hom_mat2d_distortion|Transformations|2D Transformations
+hom_vector_to_proj_hom_mat2d|Transformations|2D Transformations
+vector_to_proj_hom_mat2d|Transformations|2D Transformations
+hom_mat2d_to_affine_par|Transformations|2D Transformations
+vector_angle_to_rigid|Transformations|2D Transformations
+point_line_to_hom_mat2d|Transformations|2D Transformations
+vector_to_rigid|Transformations|2D Transformations
+vector_to_similarity|Transformations|2D Transformations
+vector_to_aniso|Transformations|2D Transformations
+vector_to_hom_mat2d|Transformations|2D Transformations
+projective_trans_pixel|Transformations|2D Transformations
+projective_trans_point_2d|Transformations|2D Transformations
+affine_trans_pixel|Transformations|2D Transformations
+affine_trans_point_2d|Transformations|2D Transformations
+hom_mat2d_determinant|Transformations|2D Transformations
+hom_mat2d_transpose|Transformations|2D Transformations
+hom_mat2d_invert|Transformations|2D Transformations
+hom_mat2d_compose|Transformations|2D Transformations
+hom_mat2d_reflect_local|Transformations|2D Transformations
+hom_mat2d_reflect|Transformations|2D Transformations
+hom_mat2d_slant_local|Transformations|2D Transformations
+hom_mat2d_slant|Transformations|2D Transformations
+hom_mat2d_rotate_local|Transformations|2D Transformations
+hom_mat2d_rotate|Transformations|2D Transformations
+hom_mat2d_scale_local|Transformations|2D Transformations
+hom_mat2d_scale|Transformations|2D Transformations
+hom_mat2d_translate_local|Transformations|2D Transformations
+hom_mat2d_translate|Transformations|2D Transformations
+hom_mat2d_identity|Transformations|2D Transformations
+clear_all_scattered_data_interpolators|Legacy|Tools
+clear_scattered_data_interpolator|Tools|Interpolation
+interpolate_scattered_data|Tools|Interpolation
+create_scattered_data_interpolator|Tools|Interpolation
+interpolate_scattered_data_points_to_image|Tools|Interpolation
+interpolate_scattered_data_image|Tools|Interpolation
+get_system_time|System|Operating System
+get_compute_device_param|System|Compute Devices
+set_compute_device_param|System|Compute Devices
+release_all_compute_devices|System|Compute Devices
+release_compute_device|System|Compute Devices
+deactivate_all_compute_devices|System|Compute Devices
+deactivate_compute_device|System|Compute Devices
+activate_compute_device|System|Compute Devices
+init_compute_device|System|Compute Devices
+open_compute_device|System|Compute Devices
+get_compute_device_info|System|Compute Devices
+query_available_compute_devices|System|Compute Devices
+clear_serial|System|Serial
+write_serial|System|Serial
+read_serial|System|Serial
+get_serial_param|System|Serial
+set_serial_param|System|Serial
+close_all_serials|Legacy|Tools
+close_serial|System|Serial
+open_serial|System|Serial
+wait_seconds|System|Operating System
+system_call|System|Operating System
+set_system|System|Parameters
+set_check|System|Error Handling
+reset_obj_db|System|Database
+get_system|System|Parameters
+get_check|System|Error Handling
+get_error_text|System|Error Handling
+count_seconds|System|Operating System
+count_relation|System|Database
+receive_image|System|Sockets
+send_image|System|Sockets
+receive_region|System|Sockets
+send_region|System|Sockets
+receive_xld|System|Sockets
+send_xld|System|Sockets
+receive_tuple|System|Sockets
+send_tuple|System|Sockets
+receive_data|System|Sockets
+send_data|System|Sockets
+get_socket_param|System|Sockets
+set_socket_param|System|Sockets
+get_next_socket_data_type|System|Sockets
+get_socket_descriptor|System|Sockets
+close_all_sockets|Legacy|Tools
+close_socket|System|Sockets
+socket_accept_connect|System|Sockets
+open_socket_connect|System|Sockets
+open_socket_accept|System|Sockets
+get_extended_error_info|System|Error Handling
+get_modules|System|Database
+binocular_distance_ms|3D Reconstruction|Binocular Stereo
+binocular_disparity_ms|3D Reconstruction|Binocular Stereo
+binocular_distance_mg|3D Reconstruction|Binocular Stereo
+binocular_disparity_mg|3D Reconstruction|Binocular Stereo
+reconst3d_from_fundamental_matrix|3D Reconstruction|Binocular Stereo
+gen_binocular_proj_rectification|3D Reconstruction|Binocular Stereo
+vector_to_fundamental_matrix_distortion|3D Reconstruction|Binocular Stereo
+rel_pose_to_fundamental_matrix|3D Reconstruction|Binocular Stereo
+essential_to_fundamental_matrix|3D Reconstruction|Binocular Stereo
+vector_to_rel_pose|3D Reconstruction|Binocular Stereo
+vector_to_essential_matrix|3D Reconstruction|Binocular Stereo
+vector_to_fundamental_matrix|3D Reconstruction|Binocular Stereo
+match_fundamental_matrix_distortion_ransac|3D Reconstruction|Binocular Stereo
+match_rel_pose_ransac|3D Reconstruction|Binocular Stereo
+match_essential_matrix_ransac|3D Reconstruction|Binocular Stereo
+match_fundamental_matrix_ransac|3D Reconstruction|Binocular Stereo
+binocular_distance|3D Reconstruction|Binocular Stereo
+binocular_disparity|3D Reconstruction|Binocular Stereo
+intersect_lines_of_sight|3D Reconstruction|Binocular Stereo
+disparity_image_to_xyz|3D Reconstruction|Binocular Stereo
+disparity_to_point_3d|3D Reconstruction|Binocular Stereo
+disparity_to_distance|3D Reconstruction|Binocular Stereo
+distance_to_disparity|3D Reconstruction|Binocular Stereo
+gen_binocular_rectification_map|3D Reconstruction|Binocular Stereo
+binocular_calibration|Calibration|Binocular
+query_spy|System|Error Handling
+set_spy|System|Error Handling
+get_spy|System|Error Handling
+read_sheet_of_light_model|3D Reconstruction|Sheet of Light
+write_sheet_of_light_model|3D Reconstruction|Sheet of Light
+deserialize_sheet_of_light_model|3D Reconstruction|Sheet of Light
+serialize_sheet_of_light_model|3D Reconstruction|Sheet of Light
+create_sheet_of_light_calib_object|3D Reconstruction|Sheet of Light
+calibrate_sheet_of_light|3D Reconstruction|Sheet of Light
+get_sheet_of_light_result_object_model_3d|3D Reconstruction|Sheet of Light
+get_sheet_of_light_result|3D Reconstruction|Sheet of Light
+apply_sheet_of_light_calibration|3D Reconstruction|Sheet of Light
+set_profile_sheet_of_light|3D Reconstruction|Sheet of Light
+measure_profile_sheet_of_light|3D Reconstruction|Sheet of Light
+set_sheet_of_light_param|3D Reconstruction|Sheet of Light
+get_sheet_of_light_param|3D Reconstruction|Sheet of Light
+query_sheet_of_light_params|3D Reconstruction|Sheet of Light
+reset_sheet_of_light_model|3D Reconstruction|Sheet of Light
+clear_all_sheet_of_light_models|Legacy|Tools
+clear_sheet_of_light_model|3D Reconstruction|Sheet of Light
+create_sheet_of_light_model|3D Reconstruction|Sheet of Light
+shade_height_field|3D Reconstruction|Photometric Stereo
+estimate_al_am|3D Reconstruction|Photometric Stereo
+estimate_sl_al_zc|3D Reconstruction|Photometric Stereo
+estimate_sl_al_lr|3D Reconstruction|Photometric Stereo
+estimate_tilt_zc|3D Reconstruction|Photometric Stereo
+estimate_tilt_lr|3D Reconstruction|Photometric Stereo
+reconstruct_height_field_from_gradient|3D Reconstruction|Photometric Stereo
+photometric_stereo|3D Reconstruction|Photometric Stereo
+sfs_pentland|3D Reconstruction|Photometric Stereo
+sfs_orig_lr|3D Reconstruction|Photometric Stereo
+sfs_mod_lr|3D Reconstruction|Photometric Stereo
+receive_serialized_item|System|Sockets
+send_serialized_item|System|Sockets
+fwrite_serialized_item|System|Serialized Item
+fread_serialized_item|System|Serialized Item
+clear_all_serialized_items|Legacy|Tools
+clear_serialized_item|System|Serialized Item
+get_serialized_item_ptr|System|Serialized Item
+create_serialized_item_ptr|System|Serialized Item
+fit_primitives_object_model_3d|3D Object Model|Segmentation
+segment_object_model_3d|3D Object Model|Segmentation
+clear_all_text_results|Legacy|Tools
+clear_text_result|OCR|Segmentation
+get_text_object|OCR|Segmentation
+get_text_result|OCR|Segmentation
+find_text|OCR|Segmentation
+get_text_model_param|OCR|Segmentation
+set_text_model_param|OCR|Segmentation
+clear_all_text_models|Legacy|Tools
+clear_text_model|OCR|Segmentation
+create_text_model_reader|OCR|Segmentation
+create_text_model|Legacy|OCR
+select_characters|OCR|Segmentation
+segment_characters|OCR|Segmentation
+text_line_slant|OCR|Segmentation
+text_line_orientation|OCR|Segmentation
+classify_image_class_lut|Segmentation|Classification
+classify_image_class_knn|Segmentation|Classification
+add_samples_image_class_knn|Segmentation|Classification
+classify_image_class_gmm|Segmentation|Classification
+add_samples_image_class_gmm|Segmentation|Classification
+classify_image_class_svm|Segmentation|Classification
+add_samples_image_class_svm|Segmentation|Classification
+classify_image_class_mlp|Segmentation|Classification
+add_samples_image_class_mlp|Segmentation|Classification
+learn_ndim_norm|Segmentation|Classification
+learn_ndim_box|Legacy|Segmentation
+class_ndim_box|Legacy|Segmentation
+class_ndim_norm|Segmentation|Classification
+class_2dim_sup|Segmentation|Classification
+class_2dim_unsup|Segmentation|Classification
+check_difference|Segmentation|Threshold
+char_threshold|Segmentation|Threshold
+label_to_region|Regions|Creation
+nonmax_suppression_amp|Segmentation|Edges
+nonmax_suppression_dir|Segmentation|Edges
+hysteresis_threshold|Segmentation|Edges
+binary_threshold|Segmentation|Threshold
+local_threshold|Segmentation|Threshold
+var_threshold|Segmentation|Threshold
+dyn_threshold|Segmentation|Threshold
+threshold|Segmentation|Threshold
+threshold_sub_pix|Segmentation|Threshold
+regiongrowing_n|Segmentation|Region Growing
+regiongrowing|Segmentation|Region Growing
+regiongrowing_mean|Segmentation|Region Growing
+pouring|Segmentation|Topography
+watersheds_threshold|Segmentation|Topography
+watersheds|Segmentation|Topography
+zero_crossing|Segmentation|Threshold
+zero_crossing_sub_pix|Segmentation|Threshold
+dual_threshold|Segmentation|Threshold
+expand_line|Legacy|Segmentation
+local_min|Segmentation|Topography
+lowlands|Segmentation|Topography
+lowlands_center|Segmentation|Topography
+local_max|Segmentation|Topography
+plateaus|Segmentation|Topography
+plateaus_center|Segmentation|Topography
+histo_to_thresh|Segmentation|Threshold
+auto_threshold|Segmentation|Threshold
+bin_threshold|Legacy|Segmentation
+fast_threshold|Segmentation|Threshold
+polar_trans_region_inv|Regions|Geometric Transformations
+polar_trans_region|Regions|Geometric Transformations
+merge_regions_line_scan|Regions|Transformations
+partition_rectangle|Regions|Transformations
+partition_dynamic|Regions|Transformations
+region_to_label|Image|Creation
+region_to_bin|Image|Creation
+union2|Regions|Sets
+union1|Regions|Sets
+closest_point_transform|Regions|Transformations
+distance_transform|Regions|Transformations
+skeleton|Regions|Transformations
+projective_trans_region|Regions|Geometric Transformations
+affine_trans_region|Regions|Geometric Transformations
+mirror_region|Regions|Geometric Transformations
+zoom_region|Regions|Geometric Transformations
+move_region|Regions|Geometric Transformations
+junctions_skeleton|Regions|Transformations
+intersection|Regions|Sets
+interjacent|Legacy|Regions
+fill_up|Regions|Transformations
+fill_up_shape|Regions|Transformations
+expand_region|Regions|Transformations
+clip_region_rel|Regions|Transformations
+clip_region|Regions|Transformations
+rank_region|Regions|Transformations
+connection|Regions|Transformations
+symm_difference|Regions|Sets
+difference|Regions|Sets
+complement|Regions|Sets
+background_seg|Regions|Transformations
+hamming_change_region|Legacy|Regions
+remove_noise_region|Regions|Transformations
+shape_trans|Regions|Transformations
+expand_gray|Segmentation|Region Growing
+expand_gray_ref|Segmentation|Region Growing
+split_skeleton_lines|Regions|Transformations
+split_skeleton_region|Regions|Transformations
+gen_region_histo|Regions|Creation
+eliminate_runs|Regions|Transformations
+surface_normals_object_model_3d|3D Object Model|Transformations
+smooth_object_model_3d|3D Object Model|Transformations
+triangulate_object_model_3d|3D Object Model|Transformations
+clear_all_stereo_models|Legacy|Tools
+clear_stereo_model|3D Reconstruction|Multi-View Stereo
+reconstruct_points_stereo|3D Reconstruction|Multi-View Stereo
+reconstruct_surface_stereo|3D Reconstruction|Multi-View Stereo
+get_stereo_model_object|3D Reconstruction|Multi-View Stereo
+get_stereo_model_image_pairs|3D Reconstruction|Multi-View Stereo
+set_stereo_model_image_pairs|3D Reconstruction|Multi-View Stereo
+get_stereo_model_param|3D Reconstruction|Multi-View Stereo
+set_stereo_model_param|3D Reconstruction|Multi-View Stereo
+create_stereo_model|3D Reconstruction|Multi-View Stereo
+get_message_queue_param|System|Multithreading
+set_message_queue_param|System|Multithreading
+dequeue_message|System|Multithreading
+enqueue_message|System|Multithreading
+clear_message_queue|System|Multithreading
+create_message_queue|System|Multithreading
+get_message_param|System|Multithreading
+set_message_param|System|Multithreading
+get_message_obj|System|Multithreading
+set_message_obj|System|Multithreading
+get_message_tuple|System|Multithreading
+set_message_tuple|System|Multithreading
+clear_message|System|Multithreading
+create_message|System|Multithreading
+clear_all_conditions|Legacy|Tools
+clear_condition|System|Multithreading
+broadcast_condition|System|Multithreading
+signal_condition|System|Multithreading
+timed_wait_condition|System|Multithreading
+wait_condition|System|Multithreading
+create_condition|System|Multithreading
+clear_all_barriers|Legacy|Tools
+clear_barrier|System|Multithreading
+wait_barrier|System|Multithreading
+create_barrier|System|Multithreading
+clear_all_events|Legacy|Tools
+clear_event|System|Multithreading
+signal_event|System|Multithreading
+try_wait_event|System|Multithreading
+wait_event|System|Multithreading
+create_event|System|Multithreading
+clear_all_mutexes|Legacy|Tools
+clear_mutex|System|Multithreading
+unlock_mutex|System|Multithreading
+try_lock_mutex|System|Multithreading
+lock_mutex|System|Multithreading
+create_mutex|System|Multithreading
+get_threading_attrib|System|Multithreading
+set_aop_info|System|Parallelization
+get_aop_info|System|Parallelization
+query_aop_info|System|Parallelization
+optimize_aop|System|Parallelization
+write_aop_knowledge|System|Parallelization
+read_aop_knowledge|System|Parallelization
+test_access||
+obj_diff|Object|Manipulation
+set_grayval|Image|Manipulation
+paint_xld|Image|Manipulation
+paint_region|Image|Manipulation
+overpaint_region|Image|Manipulation
+gen_image_proto|Image|Creation
+paint_gray|Image|Manipulation
+overpaint_gray|Image|Manipulation
+integer_to_obj|Object|Manipulation
+obj_to_integer|Object|Manipulation
+copy_obj|Object|Manipulation
+concat_obj|Object|Manipulation
+clear_obj|Object|Manipulation
+copy_image|Image|Creation
+select_obj|Object|Manipulation
+compare_obj|Object|Information
+test_subset_region|Regions|Tests
+test_equal_region|Regions|Tests
+test_equal_obj|Object|Information
+count_obj|Object|Information
+get_channel_info|Object|Information
+get_obj_class|Object|Information
+gen_image_interleaved|Image|Creation
+gen_region_polygon_xld|Regions|Creation
+gen_region_contour_xld|Regions|Creation
+gen_region_polygon_filled|Regions|Creation
+gen_region_polygon|Regions|Creation
+gen_region_points|Regions|Creation
+gen_region_runs|Regions|Creation
+gen_rectangle2|Regions|Creation
+gen_rectangle1|Regions|Creation
+gen_random_region|Regions|Creation
+gen_image3|Image|Creation
+gen_image1|Image|Creation
+gen_image_const|Image|Creation
+gen_ellipse_sector|Regions|Creation
+gen_ellipse|Regions|Creation
+gen_circle_sector|Regions|Creation
+gen_circle|Regions|Creation
+gen_checker_region|Regions|Creation
+gen_grid_region|Regions|Creation
+gen_random_regions|Regions|Creation
+gen_region_hline|Regions|Creation
+gen_region_line|Regions|Creation
+gen_empty_obj|Object|Manipulation
+gen_empty_region|Regions|Creation
+gen_image_gray_ramp|Image|Creation
+gen_image3_extern|Image|Creation
+gen_image1_extern|Image|Creation
+gen_image1_rect|Image|Creation
+get_image_pointer1_rect|Image|Access
+get_image_pointer3|Image|Access
+get_image_pointer1|Image|Access
+get_image_type|Image|Access
+get_image_size|Image|Access
+get_image_time|Image|Access
+get_grayval_interpolated|Image|Access
+get_grayval|Image|Access
+get_region_thickness|Regions|Features
+get_region_polygon|Regions|Access
+get_region_points|Regions|Access
+get_region_contour|Regions|Access
+get_region_runs|Regions|Access
+get_region_chain|Legacy|Regions
+get_region_convex|Regions|Access
+do_ocv_simple|Inspection|OCV
+traind_ocv_proj|Inspection|OCV
+deserialize_ocv|Inspection|OCV
+serialize_ocv|Inspection|OCV
+read_ocv|Inspection|OCV
+write_ocv|Inspection|OCV
+close_all_ocvs|Legacy|Tools
+close_ocv|Inspection|OCV
+create_ocv_proj|Inspection|OCV
+do_ocr_word_knn|OCR|K-Nearest Neighbors
+deserialize_ocr_class_knn|OCR|K-Nearest Neighbors
+serialize_ocr_class_knn|OCR|K-Nearest Neighbors
+read_ocr_class_knn|OCR|K-Nearest Neighbors
+write_ocr_class_knn|OCR|K-Nearest Neighbors
+clear_all_ocr_class_knn|Legacy|Tools
+clear_ocr_class_knn|OCR|K-Nearest Neighbors
+create_ocr_class_knn|OCR|K-Nearest Neighbors
+trainf_ocr_class_knn|OCR|K-Nearest Neighbors
+get_features_ocr_class_knn|OCR|K-Nearest Neighbors
+get_params_ocr_class_knn|OCR|K-Nearest Neighbors
+do_ocr_multi_class_knn|OCR|K-Nearest Neighbors
+do_ocr_single_class_knn|OCR|K-Nearest Neighbors
+select_feature_set_trainf_knn|OCR|K-Nearest Neighbors
+select_feature_set_trainf_mlp_protected|OCR|Neural Nets
+select_feature_set_trainf_mlp|OCR|Neural Nets
+select_feature_set_trainf_svm_protected|OCR|Support Vector Machines
+select_feature_set_trainf_svm|OCR|Support Vector Machines
+clear_all_lexica|Legacy|Tools
+clear_lexicon|OCR|Lexica
+suggest_lexicon|OCR|Lexica
+lookup_lexicon|OCR|Lexica
+inspect_lexicon|OCR|Lexica
+import_lexicon|OCR|Lexica
+create_lexicon|OCR|Lexica
+clear_all_ocr_class_svm|Legacy|Tools
+clear_ocr_class_svm|OCR|Support Vector Machines
+deserialize_ocr_class_svm|OCR|Support Vector Machines
+serialize_ocr_class_svm|OCR|Support Vector Machines
+read_ocr_class_svm|OCR|Support Vector Machines
+write_ocr_class_svm|OCR|Support Vector Machines
+get_features_ocr_class_svm|OCR|Support Vector Machines
+do_ocr_word_svm|OCR|Support Vector Machines
+do_ocr_multi_class_svm|OCR|Support Vector Machines
+do_ocr_single_class_svm|OCR|Support Vector Machines
+reduce_ocr_class_svm|OCR|Support Vector Machines
+trainf_ocr_class_svm_protected|OCR|Support Vector Machines
+trainf_ocr_class_svm|OCR|Support Vector Machines
+get_prep_info_ocr_class_svm|OCR|Support Vector Machines
+get_support_vector_num_ocr_class_svm|OCR|Support Vector Machines
+get_support_vector_ocr_class_svm|OCR|Support Vector Machines
+get_params_ocr_class_svm|OCR|Support Vector Machines
+create_ocr_class_svm|OCR|Support Vector Machines
+clear_all_ocr_class_mlp|Legacy|Tools
+clear_ocr_class_mlp|OCR|Neural Nets
+deserialize_ocr_class_mlp|OCR|Neural Nets
+serialize_ocr_class_mlp|OCR|Neural Nets
+read_ocr_class_mlp|OCR|Neural Nets
+write_ocr_class_mlp|OCR|Neural Nets
+get_features_ocr_class_mlp|OCR|Neural Nets
+do_ocr_word_mlp|OCR|Neural Nets
+do_ocr_multi_class_mlp|OCR|Neural Nets
+do_ocr_single_class_mlp|OCR|Neural Nets
+trainf_ocr_class_mlp_protected|OCR|Neural Nets
+trainf_ocr_class_mlp|OCR|Neural Nets
+get_prep_info_ocr_class_mlp|OCR|Neural Nets
+get_rejection_params_ocr_class_mlp|OCR|Neural Nets
+set_rejection_params_ocr_class_mlp|OCR|Neural Nets
+get_regularization_params_ocr_class_mlp|OCR|Neural Nets
+set_regularization_params_ocr_class_mlp|OCR|Neural Nets
+get_params_ocr_class_mlp|OCR|Neural Nets
+create_ocr_class_mlp|OCR|Neural Nets
+serialize_ocr|Legacy|OCR
+deserialize_ocr|Legacy|OCR
+write_ocr|Legacy|OCR
+read_ocr|Legacy|OCR
+do_ocr_single|Legacy|OCR
+do_ocr_multi|Legacy|OCR
+info_ocr_class_box|Legacy|OCR
+create_ocr_class_box|Legacy|OCR
+traind_ocr_class_box|Legacy|OCR
+trainf_ocr_class_box|Legacy|OCR
+protect_ocr_trainf|OCR|Training Files
+write_ocr_trainf|OCR|Training Files
+ocr_change_char|Legacy|OCR
+close_ocr|Legacy|OCR
+sort_region|Regions|Transformations
+close_all_ocrs|Legacy|Tools
+testd_ocr_class_box|Legacy|OCR
+crop_domain_rel|Image|Format
+ocr_get_features|Legacy|OCR
+concat_ocr_trainf|OCR|Training Files
+write_ocr_trainf_image|OCR|Training Files
+append_ocr_trainf|OCR|Training Files
+read_ocr_trainf_names_protected|OCR|Training Files
+read_ocr_trainf_names|OCR|Training Files
+read_ocr_trainf_select|OCR|Training Files
+read_ocr_trainf|OCR|Training Files
+pruning|Morphology|Region
+boundary|Morphology|Region
+fitting|Legacy|Morphology
+gen_struct_elements|Legacy|Morphology
+transpose_region|Regions|Geometric Transformations
+thinning_seq|Legacy|Morphology
+thinning_golay|Legacy|Morphology
+thinning|Legacy|Morphology
+thickening_seq|Legacy|Morphology
+thickening_golay|Legacy|Morphology
+thickening|Legacy|Morphology
+hit_or_miss_seq|Legacy|Morphology
+hit_or_miss_golay|Legacy|Morphology
+hit_or_miss|Morphology|Region
+golay_elements|Legacy|Morphology
+morph_skiz|Legacy|Morphology
+morph_skeleton|Legacy|Morphology
+morph_hat|Legacy|Morphology
+bottom_hat|Morphology|Region
+top_hat|Morphology|Region
+minkowski_sub2|Morphology|Region
+minkowski_sub1|Morphology|Region
+minkowski_add2|Morphology|Region
+minkowski_add1|Morphology|Region
+closing_rectangle1|Morphology|Region
+closing_golay|Legacy|Morphology
+closing_circle|Morphology|Region
+closing|Morphology|Region
+opening_seg|Legacy|Morphology
+opening_golay|Legacy|Morphology
+opening_rectangle1|Morphology|Region
+opening_circle|Morphology|Region
+opening|Morphology|Region
+erosion_seq|Legacy|Morphology
+erosion_golay|Legacy|Morphology
+erosion_rectangle1|Morphology|Region
+erosion_circle|Morphology|Region
+erosion2|Morphology|Region
+erosion1|Morphology|Region
+dilation_seq|Legacy|Morphology
+dilation_golay|Legacy|Morphology
+dilation_rectangle1|Morphology|Region
+dilation_circle|Morphology|Region
+dilation2|Morphology|Region
+dilation1|Morphology|Region
+gray_bothat|Morphology|Gray Values
+gray_tophat|Morphology|Gray Values
+gray_closing|Morphology|Gray Values
+gray_opening|Morphology|Gray Values
+gray_dilation|Morphology|Gray Values
+gray_erosion|Morphology|Gray Values
+read_gray_se|Morphology|Gray Values
+gen_disc_se|Morphology|Gray Values
+get_metrology_object_model_contour|2D Metrology|
+get_metrology_object_result_contour|2D Metrology|
+align_metrology_model|2D Metrology|
+add_metrology_object_generic|2D Metrology|
+get_metrology_model_param|2D Metrology|
+set_metrology_model_param|2D Metrology|
+deserialize_metrology_model|2D Metrology|
+serialize_metrology_model|2D Metrology|
+transform_metrology_object|Legacy|2D Metrology
+write_metrology_model|2D Metrology|
+read_metrology_model|2D Metrology|
+copy_metrology_model|2D Metrology|
+copy_metrology_object|Legacy|2D Metrology
+get_metrology_object_num_instances|2D Metrology|
+get_metrology_object_result|2D Metrology|
+get_metrology_object_measures|2D Metrology|
+apply_metrology_model|2D Metrology|
+get_metrology_object_indices|2D Metrology|
+reset_metrology_object_fuzzy_param|2D Metrology|
+reset_metrology_object_param|2D Metrology|
+get_metrology_object_fuzzy_param|2D Metrology|
+get_metrology_object_param|2D Metrology|
+set_metrology_object_fuzzy_param|2D Metrology|
+set_metrology_object_param|2D Metrology|
+add_metrology_object_rectangle2_measure|2D Metrology|
+add_metrology_object_line_measure|2D Metrology|
+add_metrology_object_ellipse_measure|2D Metrology|
+add_metrology_object_circle_measure|2D Metrology|
+clear_all_metrology_models|Legacy|Tools
+clear_metrology_model|2D Metrology|
+clear_metrology_object|2D Metrology|
+set_metrology_model_image_size|2D Metrology|
+create_metrology_model|2D Metrology|
+serialize_measure|1D Measuring|
+deserialize_measure|1D Measuring|
+write_measure|1D Measuring|
+read_measure|1D Measuring|
+measure_thresh|1D Measuring|
+close_all_measures|Legacy|Tools
+close_measure|1D Measuring|
+measure_projection|1D Measuring|
+reset_fuzzy_measure|1D Measuring|
+set_fuzzy_measure_norm_pair|1D Measuring|
+set_fuzzy_measure|1D Measuring|
+fuzzy_measure_pairing|1D Measuring|
+fuzzy_measure_pairs|1D Measuring|
+fuzzy_measure_pos|1D Measuring|
+measure_pairs|1D Measuring|
+measure_pos|1D Measuring|
+translate_measure|1D Measuring|
+gen_measure_arc|1D Measuring|
+gen_measure_rectangle2|1D Measuring|
+deserialize_matrix|Matrix|File
+serialize_matrix|Matrix|File
+read_matrix|Matrix|File
+write_matrix|Matrix|File
+orthogonal_decompose_matrix|Matrix|Decomposition
+decompose_matrix|Matrix|Decomposition
+svd_matrix|Matrix|Decomposition
+generalized_eigenvalues_general_matrix|Matrix|Eigenvalues
+generalized_eigenvalues_symmetric_matrix|Matrix|Eigenvalues
+eigenvalues_general_matrix|Matrix|Eigenvalues
+eigenvalues_symmetric_matrix|Matrix|Eigenvalues
+solve_matrix|Matrix|Arithmetic
+determinant_matrix|Matrix|Features
+invert_matrix_mod|Matrix|Arithmetic
+invert_matrix|Matrix|Arithmetic
+transpose_matrix_mod|Matrix|Arithmetic
+transpose_matrix|Matrix|Arithmetic
+max_matrix|Matrix|Features
+min_matrix|Matrix|Features
+pow_matrix_mod|Matrix|Arithmetic
+pow_matrix|Matrix|Arithmetic
+pow_element_matrix_mod|Matrix|Arithmetic
+pow_element_matrix|Matrix|Arithmetic
+pow_scalar_element_matrix_mod|Matrix|Arithmetic
+pow_scalar_element_matrix|Matrix|Arithmetic
+sqrt_matrix_mod|Matrix|Arithmetic
+sqrt_matrix|Matrix|Arithmetic
+abs_matrix_mod|Matrix|Arithmetic
+abs_matrix|Matrix|Arithmetic
+norm_matrix|Matrix|Features
+mean_matrix|Matrix|Features
+sum_matrix|Matrix|Features
+div_element_matrix_mod|Matrix|Arithmetic
+div_element_matrix|Matrix|Arithmetic
+mult_element_matrix_mod|Matrix|Arithmetic
+mult_element_matrix|Matrix|Arithmetic
+scale_matrix_mod|Matrix|Arithmetic
+scale_matrix|Matrix|Arithmetic
+sub_matrix_mod|Matrix|Arithmetic
+sub_matrix|Matrix|Arithmetic
+add_matrix_mod|Matrix|Arithmetic
+add_matrix|Matrix|Arithmetic
+mult_matrix_mod|Matrix|Arithmetic
+mult_matrix|Matrix|Arithmetic
+get_size_matrix|Matrix|Features
+repeat_matrix|Matrix|Creation
+copy_matrix|Matrix|Creation
+set_diagonal_matrix|Matrix|Access
+get_diagonal_matrix|Matrix|Access
+set_sub_matrix|Matrix|Access
+get_sub_matrix|Matrix|Access
+set_full_matrix|Matrix|Access
+get_full_matrix|Matrix|Access
+set_value_matrix|Matrix|Access
+get_value_matrix|Matrix|Access
+clear_all_matrices|Legacy|Tools
+clear_matrix|Matrix|Creation
+create_matrix|Matrix|Creation
+clear_all_sample_identifiers|Legacy|Tools
+clear_sample_identifier|Legacy|Identification
+deserialize_sample_identifier|Legacy|Identification
+read_sample_identifier|Legacy|Identification
+serialize_sample_identifier|Legacy|Identification
+write_sample_identifier|Legacy|Identification
+apply_sample_identifier|Legacy|Identification
+get_sample_identifier_param|Legacy|Identification
+set_sample_identifier_param|Legacy|Identification
+get_sample_identifier_object_info|Legacy|Identification
+set_sample_identifier_object_info|Legacy|Identification
+remove_sample_identifier_training_data|Legacy|Identification
+remove_sample_identifier_preparation_data|Legacy|Identification
+train_sample_identifier|Legacy|Identification
+add_sample_identifier_training_data|Legacy|Identification
+prepare_sample_identifier|Legacy|Identification
+add_sample_identifier_preparation_data|Legacy|Identification
+create_sample_identifier|Legacy|Identification
+deserialize_shape_model|Matching|Shape-Based
+read_shape_model|Matching|Shape-Based
+serialize_shape_model|Matching|Shape-Based
+write_shape_model|Matching|Shape-Based
+clear_all_shape_models|Legacy|Tools
+clear_shape_model|Matching|Shape-Based
+get_shape_model_contours|Matching|Shape-Based
+determine_shape_model_params|Matching|Shape-Based
+get_shape_model_params|Matching|Shape-Based
+get_shape_model_origin|Matching|Shape-Based
+set_shape_model_origin|Matching|Shape-Based
+find_aniso_shape_models|Matching|Shape-Based
+find_scaled_shape_models|Matching|Shape-Based
+find_shape_models|Matching|Shape-Based
+find_aniso_shape_model|Matching|Shape-Based
+find_scaled_shape_model|Matching|Shape-Based
+find_shape_model|Matching|Shape-Based
+set_shape_model_metric|Matching|Shape-Based
+set_shape_model_param|Matching|Shape-Based
+create_aniso_shape_model_xld|Matching|Shape-Based
+create_scaled_shape_model_xld|Matching|Shape-Based
+create_shape_model_xld|Matching|Shape-Based
+create_aniso_shape_model|Matching|Shape-Based
+create_scaled_shape_model|Matching|Shape-Based
+create_shape_model|Matching|Shape-Based
+inspect_shape_model|Matching|Shape-Based
+clear_all_descriptor_models|Legacy|Tools
+clear_descriptor_model|Matching|Descriptor-Based
+deserialize_descriptor_model|Matching|Descriptor-Based
+serialize_descriptor_model|Matching|Descriptor-Based
+read_descriptor_model|Matching|Descriptor-Based
+write_descriptor_model|Matching|Descriptor-Based
+find_calib_descriptor_model|Matching|Descriptor-Based
+find_uncalib_descriptor_model|Matching|Descriptor-Based
+get_descriptor_model_points|Matching|Descriptor-Based
+get_descriptor_model_params|Matching|Descriptor-Based
+create_calib_descriptor_model|Matching|Descriptor-Based
+create_uncalib_descriptor_model|Matching|Descriptor-Based
+get_descriptor_model_results|Matching|Descriptor-Based
+get_descriptor_model_origin|Matching|Descriptor-Based
+set_descriptor_model_origin|Matching|Descriptor-Based
+get_deformable_model_origin|Matching|Deformable
+set_deformable_model_origin|Matching|Deformable
+set_deformable_model_param|Matching|Deformable
+get_deformable_model_params|Matching|Deformable
+get_deformable_model_contours|Matching|Deformable
+determine_deformable_model_params|Matching|Deformable
+deserialize_deformable_model|Matching|Deformable
+serialize_deformable_model|Matching|Deformable
+read_deformable_model|Matching|Deformable
+write_deformable_model|Matching|Deformable
+clear_all_deformable_models|Legacy|Tools
+clear_deformable_model|Matching|Deformable
+find_local_deformable_model|Matching|Deformable
+find_planar_calib_deformable_model|Matching|Deformable
+find_planar_uncalib_deformable_model|Matching|Deformable
+set_local_deformable_model_metric|Matching|Deformable
+set_planar_calib_deformable_model_metric|Matching|Deformable
+set_planar_uncalib_deformable_model_metric|Matching|Deformable
+create_local_deformable_model_xld|Matching|Deformable
+create_planar_calib_deformable_model_xld|Matching|Deformable
+create_planar_uncalib_deformable_model_xld|Matching|Deformable
+create_local_deformable_model|Matching|Deformable
+create_planar_calib_deformable_model|Matching|Deformable
+create_planar_uncalib_deformable_model|Matching|Deformable
+clear_all_ncc_models|Legacy|Tools
+clear_ncc_model|Matching|Correlation-Based
+deserialize_ncc_model|Matching|Correlation-Based
+serialize_ncc_model|Matching|Correlation-Based
+read_ncc_model|Matching|Correlation-Based
+write_ncc_model|Matching|Correlation-Based
+determine_ncc_model_params|Matching|Correlation-Based
+get_ncc_model_params|Matching|Correlation-Based
+get_ncc_model_origin|Matching|Correlation-Based
+set_ncc_model_origin|Matching|Correlation-Based
+find_ncc_model|Matching|Correlation-Based
+set_ncc_model_param|Matching|Correlation-Based
+create_ncc_model|Matching|Correlation-Based
+get_found_component_model|Legacy|Matching
+find_component_model|Legacy|Matching
+clear_all_component_models|Legacy|Matching
+clear_component_model|Legacy|Matching
+get_component_model_tree|Legacy|Matching
+get_component_model_params|Legacy|Matching
+deserialize_component_model|Legacy|Matching
+serialize_component_model|Legacy|Matching
+read_component_model|Legacy|Matching
+write_component_model|Legacy|Matching
+create_component_model|Legacy|Matching
+create_trained_component_model|Legacy|Matching
+clear_all_training_components|Legacy|Matching
+clear_training_components|Legacy|Matching
+get_component_relations|Legacy|Matching
+get_training_components|Legacy|Matching
+modify_component_relations|Legacy|Matching
+deserialize_training_components|Legacy|Matching
+serialize_training_components|Legacy|Matching
+read_training_components|Legacy|Matching
+write_training_components|Legacy|Matching
+cluster_model_components|Legacy|Matching
+inspect_clustered_components|Legacy|Matching
+train_model_components|Legacy|Matching
+gen_initial_components|Legacy|Matching
+get_deformable_surface_matching_result|3D Matching|Deformable Surface-Based
+clear_deformable_surface_matching_result|3D Matching|Deformable Surface-Based
+clear_deformable_surface_model|3D Matching|Deformable Surface-Based
+deserialize_deformable_surface_model|3D Matching|Deformable Surface-Based
+serialize_deformable_surface_model|3D Matching|Deformable Surface-Based
+read_deformable_surface_model|3D Matching|Deformable Surface-Based
+write_deformable_surface_model|3D Matching|Deformable Surface-Based
+refine_deformable_surface_model|3D Matching|Deformable Surface-Based
+find_deformable_surface_model|3D Matching|Deformable Surface-Based
+get_deformable_surface_model_param|3D Matching|Deformable Surface-Based
+add_deformable_surface_model_reference_point|3D Matching|Deformable Surface-Based
+add_deformable_surface_model_sample|3D Matching|Deformable Surface-Based
+create_deformable_surface_model|3D Matching|Deformable Surface-Based
+get_surface_matching_result|3D Matching|Surface-Based
+clear_all_surface_matching_results|Legacy|Tools
+clear_surface_matching_result|3D Matching|Surface-Based
+clear_all_surface_models|Legacy|Tools
+clear_surface_model|3D Matching|Surface-Based
+deserialize_surface_model|3D Matching|Surface-Based
+serialize_surface_model|3D Matching|Surface-Based
+read_surface_model|3D Matching|Surface-Based
+write_surface_model|3D Matching|Surface-Based
+refine_surface_model_pose|3D Matching|Surface-Based
+find_surface_model|3D Matching|Surface-Based
+get_surface_model_param|3D Matching|Surface-Based
+create_surface_model|3D Matching|Surface-Based
+create_cam_pose_look_at_point|3D Matching|Shape-Based
+convert_point_3d_spher_to_cart|Transformations|Misc
+convert_point_3d_cart_to_spher|Transformations|Misc
+clear_all_shape_model_3d|Legacy|Tools
+clear_shape_model_3d|3D Matching|Shape-Based
+deserialize_shape_model_3d|3D Matching|Shape-Based
+serialize_shape_model_3d|3D Matching|Shape-Based
+read_shape_model_3d|3D Matching|Shape-Based
+write_shape_model_3d|3D Matching|Shape-Based
+trans_pose_shape_model_3d|3D Matching|Shape-Based
+project_shape_model_3d|3D Matching|Shape-Based
+get_shape_model_3d_contours|3D Matching|Shape-Based
+get_shape_model_3d_params|3D Matching|Shape-Based
+find_shape_model_3d|3D Matching|Shape-Based
+create_shape_model_3d|3D Matching|Shape-Based
+simplify_object_model_3d|3D Object Model|Transformations
+distance_object_model_3d|3D Object Model|Features
+union_object_model_3d|3D Object Model|Creation
+set_object_model_3d_attrib_mod|3D Object Model|Creation
+set_object_model_3d_attrib|3D Object Model|Creation
+gen_empty_object_model_3d|3D Object Model|Creation
+sample_object_model_3d|3D Object Model|Transformations
+register_object_model_3d_global|3D Object Model|Transformations
+register_object_model_3d_pair|3D Object Model|Transformations
+gen_object_model_3d_from_points|3D Object Model|Creation
+gen_box_object_model_3d|3D Object Model|Creation
+gen_plane_object_model_3d|3D Object Model|Creation
+gen_sphere_object_model_3d_center|3D Object Model|Creation
+gen_sphere_object_model_3d|3D Object Model|Creation
+gen_cylinder_object_model_3d|3D Object Model|Creation
+smallest_bounding_box_object_model_3d|3D Object Model|Features
+smallest_sphere_object_model_3d|3D Object Model|Features
+intersect_plane_object_model_3d|3D Object Model|Transformations
+convex_hull_object_model_3d|3D Object Model|Transformations
+select_object_model_3d|3D Object Model|Features
+area_object_model_3d|3D Object Model|Features
+max_diameter_object_model_3d|3D Object Model|Features
+moments_object_model_3d|3D Object Model|Features
+volume_object_model_3d_relative_to_plane|3D Object Model|Features
+reduce_object_model_3d_by_view|3D Object Model|Segmentation
+connection_object_model_3d|3D Object Model|Transformations
+select_points_object_model_3d|3D Object Model|Segmentation
+get_disp_object_model_3d_info|Graphics|Window
+render_object_model_3d|3D Object Model|Transformations
+disp_object_model_3d|Graphics|Output
+copy_object_model_3d|3D Object Model|Creation
+prepare_object_model_3d|3D Object Model|Transformations
+object_model_3d_to_xyz|3D Object Model|Transformations
+xyz_to_object_model_3d|3D Object Model|Transformations
+get_object_model_3d_params|3D Object Model|Features
+project_object_model_3d|3D Object Model|Transformations
+rigid_trans_object_model_3d|3D Object Model|Transformations
+projective_trans_object_model_3d|3D Object Model|Transformations
+affine_trans_object_model_3d|3D Object Model|Transformations
+clear_all_object_model_3d|Legacy|Tools
+clear_object_model_3d|3D Object Model|Creation
+serialize_object_model_3d|3D Object Model|Creation
+deserialize_object_model_3d|3D Object Model|Creation
+write_object_model_3d|3D Object Model|Creation
+read_object_model_3d|3D Object Model|Creation
+read_kalman|Legacy|Tools
+update_kalman|Legacy|Tools
+filter_kalman|Legacy|Tools
+query_operator_info|System|Information
+query_param_info|System|Information
+get_operator_name|System|Information
+get_param_types|System|Information
+get_param_num|System|Information
+get_param_names|System|Information
+get_operator_info|System|Information
+get_param_info|System|Information
+search_operator|System|Information
+get_keywords|System|Information
+get_chapter_info|System|Information
+channels_to_image|Image|Channel
+image_to_channels|Image|Channel
+compose7|Image|Channel
+compose6|Image|Channel
+compose5|Image|Channel
+compose4|Image|Channel
+compose3|Image|Channel
+compose2|Image|Channel
+decompose7|Image|Channel
+decompose6|Image|Channel
+decompose5|Image|Channel
+decompose4|Image|Channel
+decompose3|Image|Channel
+decompose2|Image|Channel
+count_channels|Image|Channel
+append_channel|Image|Channel
+access_channel|Image|Channel
+tile_images_offset|Image|Format
+tile_images|Image|Format
+tile_channels|Image|Format
+crop_domain|Image|Format
+crop_rectangle1|Image|Format
+crop_part|Image|Format
+change_format|Image|Format
+change_domain|Image|Domain
+add_channels|Image|Domain
+rectangle1_domain|Image|Domain
+reduce_domain|Image|Domain
+full_domain|Image|Domain
+get_domain|Image|Domain
+hough_circles|Tools|Hough
+hough_circle_trans|Tools|Hough
+hough_lines_dir|Tools|Hough
+hough_line_trans_dir|Tools|Hough
+hough_lines|Tools|Hough
+hough_line_trans|Tools|Hough
+select_matching_lines|Tools|Hough
+find_rectification_grid|Tools|Grid Rectification
+create_rectification_grid|Tools|Grid Rectification
+connect_grid_points|Tools|Grid Rectification
+gen_grid_rectification_map|Tools|Grid Rectification
+gen_arbitrary_distortion_map|Tools|Grid Rectification
+get_window_background_image|Graphics|Object
+set_drawing_object_callback|Graphics|Object
+detach_background_from_window|Graphics|Object
+attach_background_to_window|Graphics|Object
+detach_drawing_object_from_window|Graphics|Object
+attach_drawing_object_to_window|Graphics|Object
+update_window_pose|Graphics|Window
+unproject_coordinates|Graphics|Window
+get_os_window_handle|Graphics|Window
+set_window_dc|Graphics|Window
+new_extern_window|Graphics|Window
+slide_image|Legacy|Graphics
+set_window_type|Graphics|Window
+set_window_extents|Graphics|Window
+get_window_attr|Graphics|Window
+set_window_attr|Graphics|Window
+query_window_type|Graphics|Window
+open_window|Graphics|Window
+open_textwindow|Legacy|Graphics
+move_rectangle|Legacy|Graphics
+get_window_type|Graphics|Window
+get_window_pointer3|Graphics|Window
+get_window_extents|Graphics|Window
+dump_window_image|Graphics|Window
+dump_window|Graphics|Window
+copy_rectangle|Graphics|Window
+close_window|Graphics|Window
+clear_window|Graphics|Window
+clear_rectangle|Legacy|Graphics
+write_string|Graphics|Text
+set_tshape|Legacy|Graphics
+set_tposition|Graphics|Text
+read_string|Graphics|Text
+read_char|Graphics|Text
+new_line|Graphics|Text
+get_tshape|Legacy|Graphics
+get_tposition|Graphics|Text
+get_font_extents|Graphics|Text
+get_string_extents|Graphics|Text
+query_font|Graphics|Text
+query_tshape|Legacy|Graphics
+set_font|Graphics|Text
+get_font|Graphics|Text
+get_display_scene_3d_info|Graphics|3D Scene
+set_scene_3d_to_world_pose|Graphics|3D Scene
+set_scene_3d_param|Graphics|3D Scene
+set_scene_3d_light_param|Graphics|3D Scene
+set_scene_3d_instance_pose|Graphics|3D Scene
+set_scene_3d_instance_param|Graphics|3D Scene
+set_scene_3d_camera_pose|Graphics|3D Scene
+render_scene_3d|Graphics|3D Scene
+remove_scene_3d_light|Graphics|3D Scene
+remove_scene_3d_instance|Graphics|3D Scene
+remove_scene_3d_camera|Graphics|3D Scene
+display_scene_3d|Graphics|3D Scene
+add_scene_3d_light|Graphics|3D Scene
+add_scene_3d_instance|Graphics|3D Scene
+add_scene_3d_camera|Graphics|3D Scene
+clear_scene_3d|Graphics|3D Scene
+create_scene_3d|Graphics|3D Scene
+get_window_param|Graphics|Parameters
+set_window_param|Graphics|Parameters
+set_shape|Graphics|Parameters
+set_rgb|Graphics|Parameters
+set_pixel|Legacy|Graphics
+set_part_style|Graphics|Parameters
+set_part|Graphics|Parameters
+set_paint|Graphics|Parameters
+set_line_width|Graphics|Parameters
+set_line_style|Graphics|Parameters
+set_line_approx|Legacy|Graphics
+set_insert|Legacy|Graphics
+set_hsi|Graphics|Parameters
+set_gray|Graphics|Parameters
+set_draw|Graphics|Parameters
+set_comprise|Legacy|Graphics
+set_colored|Graphics|Parameters
+set_color|Graphics|Parameters
+get_shape|Graphics|Parameters
+get_rgb|Graphics|Parameters
+get_pixel|Legacy|Graphics
+get_part_style|Graphics|Parameters
+get_part|Graphics|Parameters
+get_paint|Graphics|Parameters
+get_line_width|Graphics|Parameters
+get_line_style|Graphics|Parameters
+get_line_approx|Legacy|Graphics
+get_insert|Legacy|Graphics
+get_hsi|Graphics|Parameters
+get_draw|Graphics|Parameters
+get_comprise|Legacy|Graphics
+query_shape|Graphics|Parameters
+query_paint|Graphics|Parameters
+query_line_width|Graphics|Parameters
+query_insert|Legacy|Graphics
+query_gray|Graphics|Parameters
+query_colored|Graphics|Parameters
+query_all_colors|Graphics|Parameters
+query_color|Graphics|Parameters
+get_icon|Graphics|Parameters
+set_icon|Graphics|Parameters
+disp_region|Graphics|Output
+disp_rectangle2|Graphics|Output
+disp_rectangle1|Graphics|Output
+disp_polygon|Graphics|Output
+disp_line|Graphics|Output
+disp_cross|Graphics|Output
+disp_image|Graphics|Output
+disp_channel|Graphics|Output
+disp_color|Graphics|Output
+disp_ellipse|Graphics|Output
+disp_distribution|Legacy|Graphics
+disp_circle|Graphics|Output
+disp_arrow|Graphics|Output
+disp_arc|Graphics|Output
+disp_obj|Graphics|Output
+set_mshape|Graphics|Mouse
+get_mshape|Graphics|Mouse
+query_mshape|Graphics|Mouse
+get_mposition_sub_pix|Graphics|Mouse
+get_mposition|Graphics|Mouse
+get_mbutton_sub_pix|Graphics|Mouse
+get_mbutton|Graphics|Mouse
+write_lut|Legacy|Graphics
+disp_lut|Legacy|Graphics
+query_lut|Graphics|LUT
+get_lut_style|Legacy|Graphics
+set_lut_style|Legacy|Graphics
+get_lut|Graphics|LUT
+set_lut|Graphics|LUT
+get_fix|Legacy|Graphics
+set_fix|Legacy|Graphics
+get_fixed_lut|Legacy|Graphics
+set_fixed_lut|Legacy|Graphics
+create_drawing_object_text|Graphics|Object
+get_drawing_object_iconic|Graphics|Object
+clear_drawing_object|Graphics|Object
+set_drawing_object_params|Graphics|Object
+get_drawing_object_params|Graphics|Object
+set_drawing_object_xld|Graphics|Object
+create_drawing_object_xld|Graphics|Object
+create_drawing_object_circle_sector|Graphics|Object
+create_drawing_object_ellipse_sector|Graphics|Object
+create_drawing_object_line|Graphics|Object
+create_drawing_object_circle|Graphics|Object
+create_drawing_object_ellipse|Graphics|Object
+create_drawing_object_rectangle2|Graphics|Object
+create_drawing_object_rectangle1|Graphics|Object
+drag_region3|Graphics|Drawing
+drag_region2|Graphics|Drawing
+drag_region1|Graphics|Drawing
+draw_nurbs_interp_mod|Graphics|Drawing
+draw_nurbs_interp|Graphics|Drawing
+draw_nurbs_mod|Graphics|Drawing
+draw_nurbs|Graphics|Drawing
+draw_xld_mod|Graphics|Drawing
+draw_xld|Graphics|Drawing
+draw_rectangle2_mod|Graphics|Drawing
+draw_rectangle2|Graphics|Drawing
+draw_rectangle1_mod|Graphics|Drawing
+draw_rectangle1|Graphics|Drawing
+draw_point_mod|Graphics|Drawing
+draw_point|Graphics|Drawing
+draw_line_mod|Graphics|Drawing
+draw_line|Graphics|Drawing
+draw_ellipse_mod|Graphics|Drawing
+draw_ellipse|Graphics|Drawing
+draw_circle_mod|Graphics|Drawing
+draw_circle|Graphics|Drawing
+draw_region|Graphics|Drawing
+draw_polygon|Graphics|Drawing
+projection_pl|Tools|Geometry
+get_points_ellipse|Tools|Geometry
+intersection_ll|Legacy|Tools
+intersection_contours_xld|Tools|Geometry
+intersection_circle_contour_xld|Tools|Geometry
+intersection_circles|Tools|Geometry
+intersection_line_contour_xld|Tools|Geometry
+intersection_line_circle|Tools|Geometry
+intersection_lines|Tools|Geometry
+intersection_segment_contour_xld|Tools|Geometry
+intersection_segment_circle|Tools|Geometry
+intersection_segment_line|Tools|Geometry
+intersection_segments|Tools|Geometry
+clear_distance_transform_xld|Tools|Geometry
+apply_distance_transform_xld|Tools|Geometry
+read_distance_transform_xld|Tools|Geometry
+deserialize_distance_transform_xld|Tools|Geometry
+serialize_distance_transform_xld|Tools|Geometry
+write_distance_transform_xld|Tools|Geometry
+set_distance_transform_xld_param|Tools|Geometry
+get_distance_transform_xld_param|Tools|Geometry
+get_distance_transform_xld_contour|Tools|Geometry
+create_distance_transform_xld|Tools|Geometry
+distance_contours_xld|Tools|Geometry
+distance_cc_min|Tools|Geometry
+distance_cc|Tools|Geometry
+distance_sc|Tools|Geometry
+distance_lc|Tools|Geometry
+distance_pc|Tools|Geometry
+distance_sr|Tools|Geometry
+distance_lr|Tools|Geometry
+distance_pr|Tools|Geometry
+angle_lx|Tools|Geometry
+angle_ll|Tools|Geometry
+distance_sl|Tools|Geometry
+distance_ss|Tools|Geometry
+distance_ps|Tools|Geometry
+distance_pl|Tools|Geometry
+distance_pp|Tools|Geometry
+compose_funct_1d|Tools|Function
+invert_funct_1d|Tools|Function
+derivate_funct_1d|Tools|Function
+local_min_max_funct_1d|Tools|Function
+zero_crossings_funct_1d|Tools|Function
+scale_y_funct_1d|Tools|Function
+negate_funct_1d|Tools|Function
+abs_funct_1d|Tools|Function
+get_y_value_funct_1d|Tools|Function
+get_pair_funct_1d|Tools|Function
+num_points_funct_1d|Tools|Function
+y_range_funct_1d|Tools|Function
+x_range_funct_1d|Tools|Function
+funct_1d_to_pairs|Tools|Function
+sample_funct_1d|Tools|Function
+transform_funct_1d|Tools|Function
+match_funct_1d_trans|Tools|Function
+distance_funct_1d|Legacy|Tools
+smooth_funct_1d_gauss|Tools|Function
+integrate_funct_1d|Tools|Function
+read_funct_1d|Tools|Function
+write_funct_1d|Tools|Function
+create_funct_1d_array|Tools|Function
+create_funct_1d_pairs|Tools|Function
+smooth_funct_1d_mean|Tools|Function
+texture_laws|Filters|Texture Inspection
+deviation_image|Filters|Texture Inspection
+entropy_image|Filters|Texture Inspection
+isotropic_diffusion|Filters|Smoothing
+anisotropic_diffusion|Filters|Smoothing
+smooth_image|Filters|Smoothing
+sigma_image|Filters|Smoothing
+midrange_image|Filters|Smoothing
+trimmed_mean|Filters|Smoothing
+median_separate|Filters|Smoothing
+median_rect|Filters|Smoothing
+median_image|Filters|Smoothing
+median_weighted|Filters|Smoothing
+rank_rect|Filters|Smoothing
+rank_image|Filters|Smoothing
+dual_rank|Morphology|Gray Values
+mean_image|Filters|Smoothing
+info_smooth|Filters|Smoothing
+binomial_filter|Filters|Smoothing
+gauss_image|Legacy|Filters
+gauss_filter|Filters|Smoothing
+eliminate_min_max|Filters|Smoothing
+fill_interlace|Filters|Smoothing
+rank_n|Filters|Smoothing
+mean_n|Filters|Smoothing
+eliminate_sp|Filters|Smoothing
+mean_sp|Filters|Smoothing
+points_sojka|Filters|Points
+dots_image|Filters|Points
+local_min_sub_pix|Segmentation|Topography
+local_max_sub_pix|Segmentation|Topography
+saddle_points_sub_pix|Segmentation|Topography
+critical_points_sub_pix|Segmentation|Topography
+points_harris|Filters|Points
+points_harris_binomial|Filters|Points
+points_lepetit|Filters|Points
+points_foerstner|Filters|Points
+estimate_noise|Image|Features
+noise_distribution_mean|Filters|Noise
+add_noise_white|Filters|Noise
+add_noise_distribution|Filters|Noise
+gauss_distribution|Filters|Noise
+sp_distribution|Filters|Noise
+deviation_n|Filters|Misc
+inpainting_texture|Filters|Inpainting
+inpainting_ct|Filters|Inpainting
+inpainting_mcf|Filters|Inpainting
+inpainting_ced|Filters|Inpainting
+inpainting_aniso|Filters|Inpainting
+harmonic_interpolation|Filters|Inpainting
+expand_domain_gray|Filters|Misc
+topographic_sketch|Filters|Misc
+linear_trans_color|Filters|Color
+gen_principal_comp_trans|Filters|Color
+principal_comp|Filters|Color
+fuzzy_entropy|Image|Features
+fuzzy_perimeter|Image|Features
+gray_closing_shape|Morphology|Gray Values
+gray_opening_shape|Morphology|Gray Values
+gray_erosion_shape|Morphology|Gray Values
+gray_dilation_shape|Morphology|Gray Values
+gray_range_rect|Morphology|Gray Values
+gray_closing_rect|Morphology|Gray Values
+gray_opening_rect|Morphology|Gray Values
+gray_erosion_rect|Morphology|Gray Values
+gray_dilation_rect|Morphology|Gray Values
+gray_skeleton|Filters|Misc
+lut_trans|Filters|Misc
+convol_image|Filters|Misc
+convert_image_type|Image|Type Conversion
+real_to_vector_field|Image|Type Conversion
+vector_field_to_real|Image|Type Conversion
+real_to_complex|Image|Type Conversion
+complex_to_real|Image|Type Conversion
+region_to_mean|Image|Creation
+gray_inside|Filters|Misc
+symmetry|Filters|Misc
+select_grayvalues_from_channels|3D Reconstruction|Depth From Focus
+depth_from_focus|3D Reconstruction|Depth From Focus
+scene_flow_calib|Filters|Scene Flow
+scene_flow_uncalib|Filters|Scene Flow
+unwarp_image_vector_field|Filters|Optical Flow
+derivate_vector_field|Filters|Optical Flow
+vector_field_length|Filters|Optical Flow
+optical_flow_mg|Filters|Optical Flow
+exhaustive_match_mg|Filters|Match
+create_template_rot|Legacy|Matching
+create_template|Legacy|Matching
+serialize_template|Legacy|Matching
+deserialize_template|Legacy|Matching
+write_template|Legacy|Matching
+read_template|Legacy|Matching
+clear_all_templates|Legacy|Tools
+clear_template|Legacy|Matching
+set_offset_template|Legacy|Matching
+set_reference_template|Legacy|Matching
+adapt_template|Legacy|Matching
+fast_match_mg|Legacy|Matching
+best_match_pre_mg|Legacy|Matching
+best_match_mg|Legacy|Matching
+fast_match|Legacy|Matching
+best_match_rot_mg|Legacy|Matching
+best_match_rot|Legacy|Matching
+best_match|Legacy|Matching
+exhaustive_match|Filters|Match
+corner_response|Filters|Points
+gen_gauss_pyramid|Filters|Match
+monotony|Filters|Match
+bandpass_image|Filters|Lines
+lines_color|Filters|Lines
+lines_gauss|Filters|Lines
+lines_facet|Filters|Lines
+gen_filter_mask|Filters|FFT
+gen_mean_filter|Filters|FFT
+gen_gauss_filter|Filters|FFT
+gen_derivative_filter|Filters|FFT
+gen_std_bandpass|Filters|FFT
+gen_sin_bandpass|Filters|FFT
+gen_bandfilter|Filters|FFT
+gen_bandpass|Filters|FFT
+gen_lowpass|Filters|FFT
+gen_highpass|Filters|FFT
+power_ln|Filters|FFT
+power_real|Filters|FFT
+power_byte|Filters|FFT
+phase_deg|Filters|FFT
+phase_rad|Filters|FFT
+energy_gabor|Filters|FFT
+convol_gabor|Filters|FFT
+gen_gabor|Filters|FFT
+phase_correlation_fft|Filters|FFT
+correlation_fft|Filters|FFT
+convol_fft|Filters|FFT
+deserialize_fft_optimization_data|Filters|FFT
+serialize_fft_optimization_data|Filters|FFT
+read_fft_optimization_data|Filters|FFT
+write_fft_optimization_data|Filters|FFT
+optimize_rft_speed|Filters|FFT
+optimize_fft_speed|Filters|FFT
+rft_generic|Filters|FFT
+fft_image_inv|Filters|FFT
+fft_image|Filters|FFT
+fft_generic|Filters|FFT
+shock_filter|Filters|Enhancement
+mean_curvature_flow|Filters|Enhancement
+coherence_enhancing_diff|Filters|Enhancement
+equ_histo_image|Filters|Enhancement
+illuminate|Filters|Enhancement
+emphasize|Filters|Enhancement
+scale_image_max|Filters|Enhancement
+robinson_dir|Filters|Edges
+robinson_amp|Filters|Edges
+kirsch_dir|Filters|Edges
+kirsch_amp|Filters|Edges
+frei_dir|Filters|Edges
+frei_amp|Filters|Edges
+prewitt_dir|Filters|Edges
+prewitt_amp|Filters|Edges
+sobel_amp|Filters|Edges
+sobel_dir|Filters|Edges
+roberts|Filters|Edges
+laplace|Filters|Edges
+highpass_image|Filters|Edges
+info_edges|Filters|Edges
+edges_color_sub_pix|Filters|Edges
+edges_color|Filters|Edges
+edges_sub_pix|Filters|Edges
+edges_image|Filters|Edges
+derivate_gauss|Filters|Edges
+laplace_of_gauss|Filters|Edges
+diff_of_gauss|Filters|Edges
+close_edges_length|Filters|Edges
+close_edges|Filters|Edges
+detect_edge_segments|Segmentation|Edges
+clear_all_color_trans_luts|Legacy|Tools
+clear_color_trans_lut|Filters|Color
+apply_color_trans_lut|Filters|Color
+create_color_trans_lut|Filters|Color
+cfa_to_rgb|Filters|Color
+rgb1_to_gray|Filters|Color
+rgb3_to_gray|Filters|Color
+trans_from_rgb|Filters|Color
+trans_to_rgb|Filters|Color
+bit_mask|Filters|Bit
+bit_slice|Filters|Bit
+bit_rshift|Filters|Bit
+bit_lshift|Filters|Bit
+bit_not|Filters|Bit
+bit_xor|Filters|Bit
+bit_or|Filters|Bit
+bit_and|Filters|Bit
+gamma_image|Filters|Arithmetic
+pow_image|Filters|Arithmetic
+exp_image|Filters|Arithmetic
+log_image|Filters|Arithmetic
+atan2_image|Filters|Arithmetic
+atan_image|Filters|Arithmetic
+acos_image|Filters|Arithmetic
+asin_image|Filters|Arithmetic
+tan_image|Filters|Arithmetic
+cos_image|Filters|Arithmetic
+sin_image|Filters|Arithmetic
+abs_diff_image|Filters|Arithmetic
+sqrt_image|Filters|Arithmetic
+sub_image|Filters|Arithmetic
+scale_image|Filters|Arithmetic
+div_image|Filters|Arithmetic
+mult_image|Filters|Arithmetic
+add_image|Filters|Arithmetic
+abs_image|Filters|Arithmetic
+min_image|Filters|Arithmetic
+max_image|Filters|Arithmetic
+invert_image|Filters|Arithmetic
+adjust_mosaic_images|Tools|Mosaicking
+gen_cube_map_mosaic|Tools|Mosaicking
+gen_spherical_mosaic|Tools|Mosaicking
+gen_bundle_adjusted_mosaic|Tools|Mosaicking
+gen_projective_mosaic|Tools|Mosaicking
+projective_trans_image_size|Filters|Geometric Transformations
+projective_trans_image|Filters|Geometric Transformations
+affine_trans_image_size|Filters|Geometric Transformations
+affine_trans_image|Filters|Geometric Transformations
+zoom_image_factor|Filters|Geometric Transformations
+zoom_image_size|Filters|Geometric Transformations
+mirror_image|Filters|Geometric Transformations
+rotate_image|Filters|Geometric Transformations
+polar_trans_image_inv|Filters|Geometric Transformations
+polar_trans_image_ext|Filters|Geometric Transformations
+polar_trans_image|Legacy|Filters
+vector_field_to_hom_mat2d|Transformations|2D Transformations
+deserialize_xld|File|XLD
+serialize_xld|File|XLD
+read_polygon_xld_dxf|File|XLD
+write_polygon_xld_dxf|File|XLD
+read_contour_xld_dxf|File|XLD
+write_contour_xld_dxf|File|XLD
+copy_file|File|Misc
+set_current_dir|File|Misc
+get_current_dir|File|Misc
+remove_dir|File|Misc
+make_dir|File|Misc
+list_files|File|Misc
+delete_file|File|Misc
+file_exists|File|Misc
+read_object|File|Object
+write_object|File|Object
+deserialize_object|File|Object
+serialize_object|File|Object
+deserialize_image|File|Images
+serialize_image|File|Images
+deserialize_region|File|Region
+serialize_region|File|Region
+write_region|File|Region
+write_image|File|Images
+read_sequence|File|Images
+read_region|File|Region
+read_image|File|Images
+open_file|File|Access
+fwrite_string|File|Access
+fread_line|File|Access
+fread_string|File|Access
+fread_char|File|Access
+fnew_line|File|Access
+close_file|File|Access
+close_all_files|Legacy|Tools
+test_closed_xld|XLD|Features
+get_grayval_contour_xld|Image|Access
+moments_any_points_xld|XLD|Features
+eccentricity_points_xld|XLD|Features
+elliptic_axis_points_xld|XLD|Features
+orientation_points_xld|XLD|Features
+moments_points_xld|XLD|Features
+area_center_points_xld|XLD|Features
+test_self_intersection_xld|XLD|Features
+select_xld_point|XLD|Features
+test_xld_point|XLD|Features
+select_shape_xld|XLD|Features
+orientation_xld|XLD|Features
+eccentricity_xld|XLD|Features
+compactness_xld|XLD|Features
+diameter_xld|XLD|Features
+convexity_xld|XLD|Features
+circularity_xld|XLD|Features
+elliptic_axis_xld|XLD|Features
+smallest_rectangle2_xld|XLD|Features
+smallest_rectangle1_xld|XLD|Features
+smallest_circle_xld|XLD|Features
+shape_trans_xld|XLD|Transformations
+length_xld|XLD|Features
+moments_any_xld|XLD|Features
+moments_xld|XLD|Features
+area_center_xld|XLD|Features
+moments_region_central_invar|Regions|Features
+moments_region_central|Regions|Features
+moments_region_3rd_invar|Regions|Features
+moments_region_3rd|Regions|Features
+smallest_rectangle2|Regions|Features
+smallest_rectangle1|Regions|Features
+smallest_circle|Regions|Features
+select_shape_proto|Regions|Features
+region_features|Regions|Features
+select_shape|Regions|Features
+runlength_features|Regions|Features
+find_neighbors|Regions|Features
+moments_region_2nd_rel_invar|Regions|Features
+moments_region_2nd_invar|Regions|Features
+moments_region_2nd|Regions|Features
+distance_rr_min|Tools|Geometry
+distance_rr_min_dil|Tools|Geometry
+diameter_region|Regions|Features
+test_region_point|Regions|Tests
+get_region_index|Regions|Features
+select_region_point|Regions|Features
+select_shape_std|Regions|Features
+hamming_distance_norm|Regions|Features
+hamming_distance|Regions|Features
+eccentricity|Regions|Features
+euler_number|Regions|Features
+orientation_region|Regions|Features
+elliptic_axis|Regions|Features
+select_region_spatial|Regions|Features
+spatial_relation|Regions|Features
+convexity|Regions|Features
+contlength|Regions|Features
+connect_and_holes|Regions|Features
+rectangularity|Regions|Features
+compactness|Regions|Features
+circularity|Regions|Features
+area_holes|Regions|Features
+area_center|Regions|Features
+runlength_distribution|Regions|Features
+roundness|Regions|Features
+inner_rectangle1|Regions|Features
+inner_circle|Regions|Features
+select_lines_longest|Legacy|Tools
+partition_lines|Legacy|Tools
+select_lines|Legacy|Tools
+line_position|Tools|Lines
+line_orientation|Tools|Lines
+approx_chain_simple|Legacy|Tools
+approx_chain|Legacy|Tools
+fit_surface_first_order|Image|Features
+fit_surface_second_order|Image|Features
+gen_image_surface_second_order|Image|Creation
+gen_image_surface_first_order|Image|Creation
+shape_histo_point|Image|Features
+shape_histo_all|Image|Features
+gray_features|Image|Features
+select_gray|Image|Features
+min_max_gray|Image|Features
+intensity|Image|Features
+gray_histo_range|Image|Features
+histo_2dim|Image|Features
+gray_histo_abs|Image|Features
+gray_histo|Image|Features
+entropy_gray|Image|Features
+cooc_feature_matrix|Image|Features
+cooc_feature_image|Image|Features
+gen_cooc_matrix|Image|Features
+moments_gray_plane|Image|Features
+plane_deviation|Image|Features
+elliptic_axis_gray|Image|Features
+area_center_gray|Image|Features
+gray_projections|Image|Features
+get_data_code_2d_objects|Identification|Data Code
+get_data_code_2d_results|Identification|Data Code
+find_data_code_2d|Identification|Data Code
+set_data_code_2d_param|Identification|Data Code
+get_data_code_2d_param|Identification|Data Code
+query_data_code_2d_params|Identification|Data Code
+deserialize_data_code_2d_model|Identification|Data Code
+serialize_data_code_2d_model|Identification|Data Code
+read_data_code_2d_model|Identification|Data Code
+write_data_code_2d_model|Identification|Data Code
+clear_all_data_code_2d_models|Legacy|Tools
+clear_data_code_2d_model|Identification|Data Code
+create_data_code_2d_model|Identification|Data Code
+deserialize_class_train_data|Classification|Misc
+serialize_class_train_data|Classification|Misc
+read_class_train_data|Classification|Misc
+write_class_train_data|Classification|Misc
+select_sub_feature_class_train_data|Classification|Misc
+set_feature_lengths_class_train_data|Classification|Misc
+get_class_train_data_gmm|Classification|Gaussian Mixture Models
+add_class_train_data_gmm|Classification|Gaussian Mixture Models
+get_class_train_data_mlp|Classification|Neural Nets
+add_class_train_data_mlp|Classification|Neural Nets
+get_class_train_data_knn|Classification|K-Nearest Neighbors
+add_class_train_data_knn|Classification|K-Nearest Neighbors
+get_class_train_data_svm|Classification|Support Vector Machines
+add_class_train_data_svm|Classification|Support Vector Machines
+get_sample_num_class_train_data|Classification|Misc
+get_sample_class_train_data|Classification|Misc
+clear_all_class_train_data|Legacy|Tools
+clear_class_train_data|Classification|Misc
+add_sample_class_train_data|Classification|Misc
+create_class_train_data|Classification|Misc
+select_feature_set_mlp|Classification|Neural Nets
+select_feature_set_svm|Classification|Support Vector Machines
+select_feature_set_gmm|Classification|Gaussian Mixture Models
+select_feature_set_knn|Classification|K-Nearest Neighbors
+clear_all_class_knn|Legacy|Tools
+clear_class_knn|Classification|K-Nearest Neighbors
+get_sample_num_class_knn|Classification|K-Nearest Neighbors
+get_sample_class_knn|Classification|K-Nearest Neighbors
+deserialize_class_knn|Classification|K-Nearest Neighbors
+serialize_class_knn|Classification|K-Nearest Neighbors
+read_class_knn|Classification|K-Nearest Neighbors
+write_class_knn|Classification|K-Nearest Neighbors
+get_params_class_knn|Classification|K-Nearest Neighbors
+set_params_class_knn|Classification|K-Nearest Neighbors
+classify_class_knn|Classification|K-Nearest Neighbors
+train_class_knn|Classification|K-Nearest Neighbors
+add_sample_class_knn|Classification|K-Nearest Neighbors
+create_class_knn|Classification|K-Nearest Neighbors
+clear_all_class_lut|Legacy|Tools
+clear_class_lut|Classification|Look-Up Table
+create_class_lut_knn|Classification|Look-Up Table
+create_class_lut_gmm|Classification|Look-Up Table
+create_class_lut_svm|Classification|Look-Up Table
+create_class_lut_mlp|Classification|Look-Up Table
+clear_all_class_gmm|Legacy|Tools
+clear_class_gmm|Classification|Gaussian Mixture Models
+clear_samples_class_gmm|Classification|Gaussian Mixture Models
+deserialize_class_gmm|Classification|Gaussian Mixture Models
+serialize_class_gmm|Classification|Gaussian Mixture Models
+read_class_gmm|Classification|Gaussian Mixture Models
+write_class_gmm|Classification|Gaussian Mixture Models
+read_samples_class_gmm|Classification|Gaussian Mixture Models
+write_samples_class_gmm|Classification|Gaussian Mixture Models
+classify_class_gmm|Classification|Gaussian Mixture Models
+evaluate_class_gmm|Classification|Gaussian Mixture Models
+train_class_gmm|Classification|Gaussian Mixture Models
+get_prep_info_class_gmm|Classification|Gaussian Mixture Models
+get_sample_num_class_gmm|Classification|Gaussian Mixture Models
+get_sample_class_gmm|Classification|Gaussian Mixture Models
+add_sample_class_gmm|Classification|Gaussian Mixture Models
+get_params_class_gmm|Classification|Gaussian Mixture Models
+create_class_gmm|Classification|Gaussian Mixture Models
+clear_all_class_svm|Legacy|Tools
+clear_class_svm|Classification|Support Vector Machines
+clear_samples_class_svm|Classification|Support Vector Machines
+deserialize_class_svm|Classification|Support Vector Machines
+serialize_class_svm|Classification|Support Vector Machines
+read_class_svm|Classification|Support Vector Machines
+write_class_svm|Classification|Support Vector Machines
+read_samples_class_svm|Classification|Support Vector Machines
+write_samples_class_svm|Classification|Support Vector Machines
+evaluate_class_svm|Classification|Support Vector Machines
+classify_class_svm|Classification|Support Vector Machines
+reduce_class_svm|Classification|Support Vector Machines
+train_class_svm|Classification|Support Vector Machines
+get_prep_info_class_svm|Classification|Support Vector Machines
+get_support_vector_num_class_svm|Classification|Support Vector Machines
+get_support_vector_class_svm|Classification|Support Vector Machines
+get_sample_num_class_svm|Classification|Support Vector Machines
+get_sample_class_svm|Classification|Support Vector Machines
+add_sample_class_svm|Classification|Support Vector Machines
+get_params_class_svm|Classification|Support Vector Machines
+create_class_svm|Classification|Support Vector Machines
+clear_all_class_mlp|Legacy|Tools
+clear_class_mlp|Classification|Neural Nets
+clear_samples_class_mlp|Classification|Neural Nets
+deserialize_class_mlp|Classification|Neural Nets
+serialize_class_mlp|Classification|Neural Nets
+read_class_mlp|Classification|Neural Nets
+write_class_mlp|Classification|Neural Nets
+read_samples_class_mlp|Classification|Neural Nets
+write_samples_class_mlp|Classification|Neural Nets
+classify_class_mlp|Classification|Neural Nets
+evaluate_class_mlp|Classification|Neural Nets
+train_class_mlp|Classification|Neural Nets
+get_prep_info_class_mlp|Classification|Neural Nets
+get_sample_num_class_mlp|Classification|Neural Nets
+get_sample_class_mlp|Classification|Neural Nets
+get_rejection_params_class_mlp|Classification|Neural Nets
+set_rejection_params_class_mlp|Classification|Neural Nets
+add_sample_class_mlp|Classification|Neural Nets
+get_regularization_params_class_mlp|Classification|Neural Nets
+set_regularization_params_class_mlp|Classification|Neural Nets
+get_params_class_mlp|Classification|Neural Nets
+create_class_mlp|Classification|Neural Nets
+deserialize_class_box|Legacy|Classification
+serialize_class_box|Legacy|Classification
+write_class_box|Legacy|Classification
+set_class_box_param|Legacy|Classification
+read_sampset|Legacy|Classification
+read_class_box|Legacy|Classification
+learn_sampset_box|Legacy|Classification
+learn_class_box|Legacy|Classification
+get_class_box_param|Legacy|Classification
+clear_sampset|Legacy|Classification
+close_class_box|Legacy|Classification
+create_class_box|Legacy|Classification
+descript_class_box|Legacy|Classification
+test_sampset_box|Legacy|Classification
+enquire_reject_class_box|Legacy|Classification
+enquire_class_box|Legacy|Classification
+close_all_class_box|Legacy|Tools
+convert_map_type|Filters|Geometric Transformations
+vector_to_pose|Transformations|Poses
+proj_hom_mat2d_to_pose|Transformations|Poses
+radial_distortion_self_calibration|Calibration|Self-Calibration
+cam_par_to_cam_mat|Calibration|Camera Parameters
+cam_mat_to_cam_par|Calibration|Camera Parameters
+stationary_camera_self_calibration|Calibration|Self-Calibration
+get_rectangle_pose|Transformations|Poses
+get_circle_pose|Transformations|Poses
+radiometric_self_calibration|Calibration|Self-Calibration
+map_image|Filters|Geometric Transformations
+gen_radial_distortion_map|Calibration|Rectification
+gen_image_to_world_plane_map|Calibration|Rectification
+image_to_world_plane|Calibration|Rectification
+contour_to_world_plane_xld|Calibration|Rectification
+image_points_to_world_plane|Calibration|Rectification
+set_origin_pose|Transformations|Poses
+hand_eye_calibration|Calibration|Hand-Eye
+get_pose_type|Transformations|Poses
+convert_pose_type|Transformations|Poses
+create_pose|Transformations|Poses
+change_radial_distortion_contours_xld|Calibration|Rectification
+change_radial_distortion_points|Calibration|Rectification
+change_radial_distortion_image|Calibration|Rectification
+change_radial_distortion_cam_par|Calibration|Rectification
+gen_caltab|Calibration|Calibration Object
+create_caltab|Calibration|Calibration Object
+caltab_points|Calibration|Calibration Object
+get_line_of_sight|Calibration|Inverse Projection
+project_hom_point_hom_mat3d|Calibration|Projection
+project_point_hom_mat3d|Calibration|Projection
+project_3d_point|Calibration|Projection
+cam_par_pose_to_hom_mat3d|Calibration|Projection
+hom_mat3d_to_pose|Transformations|3D Transformations
+pose_to_hom_mat3d|Transformations|3D Transformations
+deserialize_cam_par|Calibration|Camera Parameters
+serialize_cam_par|Calibration|Camera Parameters
+deserialize_pose|Transformations|Poses
+serialize_pose|Transformations|Poses
+read_pose|Transformations|Poses
+write_pose|Transformations|Poses
+read_cam_par|Calibration|Camera Parameters
+write_cam_par|Calibration|Camera Parameters
+sim_caltab|Calibration|Calibration Object
+disp_caltab|Calibration|Calibration Object
+camera_calibration|Calibration|Monocular
+find_marks_and_pose|Calibration|Calibration Object
+find_caltab|Calibration|Calibration Object
+clear_all_camera_setup_models|Legacy|Tools
+clear_camera_setup_model|Calibration|Multi-View
+serialize_camera_setup_model|Calibration|Multi-View
+deserialize_camera_setup_model|Calibration|Multi-View
+write_camera_setup_model|Calibration|Multi-View
+read_camera_setup_model|Calibration|Multi-View
+get_camera_setup_param|Calibration|Multi-View
+set_camera_setup_param|Calibration|Multi-View
+set_camera_setup_cam_param|Calibration|Multi-View
+create_camera_setup_model|Calibration|Multi-View
+clear_all_calib_data|Legacy|Tools
+clear_calib_data|Calibration|Multi-View
+deserialize_calib_data|Calibration|Multi-View
+serialize_calib_data|Calibration|Multi-View
+read_calib_data|Calibration|Multi-View
+write_calib_data|Calibration|Multi-View
+calibrate_hand_eye|Calibration|Hand-Eye
+calibrate_cameras|Calibration|Multi-View
+remove_calib_data|Calibration|Multi-View
+set_calib_data|Calibration|Multi-View
+find_calib_object|Calibration|Calibration Object
+remove_calib_data_observ|Calibration|Multi-View
+get_calib_data_observ_contours|Calibration|Multi-View
+get_calib_data_observ_pose|Calibration|Hand-Eye
+set_calib_data_observ_pose|Calibration|Hand-Eye
+get_calib_data_observ_points|Calibration|Multi-View
+set_calib_data_observ_points|Calibration|Multi-View
+query_calib_data_observ_indices|Calibration|Multi-View
+get_calib_data|Calibration|Multi-View
+set_calib_data_calib_object|Calibration|Multi-View
+set_calib_data_cam_param|Calibration|Multi-View
+create_calib_data|Calibration|Multi-View
+get_bead_inspection_param|Inspection|Bead Inspection
+set_bead_inspection_param|Inspection|Bead Inspection
+apply_bead_inspection_model|Inspection|Bead Inspection
+clear_bead_inspection_model|Inspection|Bead Inspection
+create_bead_inspection_model|Inspection|Bead Inspection
+deserialize_bar_code_model|Identification|Bar Code
+serialize_bar_code_model|Identification|Bar Code
+read_bar_code_model|Identification|Bar Code
+write_bar_code_model|Identification|Bar Code
+get_bar_code_object|Identification|Bar Code
+get_bar_code_result|Identification|Bar Code
+decode_bar_code_rectangle2|Identification|Bar Code
+find_bar_code|Identification|Bar Code
+query_bar_code_params|Identification|Bar Code
+get_bar_code_param_specific|Identification|Bar Code
+get_bar_code_param|Identification|Bar Code
+set_bar_code_param_specific|Identification|Bar Code
+set_bar_code_param|Identification|Bar Code
+clear_all_bar_code_models|Legacy|Tools
+clear_bar_code_model|Identification|Bar Code
+create_bar_code_model|Identification|Bar Code
+close_bg_esti|Tools|Background Estimator
+give_bg_esti|Tools|Background Estimator
+update_bg_esti|Tools|Background Estimator
+run_bg_esti|Tools|Background Estimator
+get_bg_esti_params|Tools|Background Estimator
+set_bg_esti_params|Tools|Background Estimator
+create_bg_esti|Tools|Background Estimator
+close_all_bg_esti|Legacy|Tools
+control_io_channel|System|I/O Devices
+write_io_channel|System|I/O Devices
+read_io_channel|System|I/O Devices
+set_io_channel_param|System|I/O Devices
+get_io_channel_param|System|I/O Devices
+close_io_channel|System|I/O Devices
+open_io_channel|System|I/O Devices
+query_io_device|System|I/O Devices
+control_io_device|System|I/O Devices
+set_io_device_param|System|I/O Devices
+get_io_device_param|System|I/O Devices
+close_io_device|System|I/O Devices
+open_io_device|System|I/O Devices
+control_io_interface|System|I/O Devices
+query_io_interface|System|I/O Devices
+get_framegrabber_param|Image|Acquisition
+set_framegrabber_param|Image|Acquisition
+get_framegrabber_callback|Image|Acquisition
+set_framegrabber_callback|Image|Acquisition
+grab_data_async|Image|Acquisition
+grab_data|Image|Acquisition
+grab_image_async|Image|Acquisition
+grab_image_start|Image|Acquisition
+grab_image|Image|Acquisition
+info_framegrabber|Image|Acquisition
+close_all_framegrabbers|Legacy|Tools
+close_framegrabber|Image|Acquisition
+open_framegrabber|Image|Acquisition
+get_framegrabber_lut|Image|Acquisition
+set_framegrabber_lut|Image|Acquisition
+add_scene_3d_label|Graphics|3D Scene
+remove_scene_3d_label|Graphics|3D Scene
+set_scene_3d_label_param|Graphics|3D Scene
+add_texture_inspection_model_image|Inspection|Texture Inspection
+apply_texture_inspection_model|Inspection|Texture Inspection
+bilateral_filter|Filters|Smoothing
+clear_ocr_class_cnn|OCR|Convolutional Neural Networks
+clear_texture_inspection_model|Inspection|Texture Inspection
+clear_texture_inspection_result|Inspection|Texture Inspection
+convert_coordinates_image_to_window|Graphics|Parameters
+convert_coordinates_window_to_image|Graphics|Parameters
+create_texture_inspection_model|Inspection|Texture Inspection
+deserialize_dual_quat|Transformations|Dual Quaternions
+deserialize_ocr_class_cnn|OCR|Convolutional Neural Networks
+deserialize_texture_inspection_model|Inspection|Texture Inspection
+disp_text|Graphics|Text
+do_ocr_multi_class_cnn|OCR|Convolutional Neural Networks
+do_ocr_single_class_cnn|OCR|Convolutional Neural Networks
+do_ocr_word_cnn|OCR|Convolutional Neural Networks
+dual_quat_compose|Transformations|Dual Quaternions
+dual_quat_conjugate|Transformations|Dual Quaternions
+dual_quat_interpolate|Transformations|Dual Quaternions
+dual_quat_normalize|Transformations|Dual Quaternions
+dual_quat_to_hom_mat3d|Transformations|Dual Quaternions
+dual_quat_to_pose|Transformations|Poses
+dual_quat_to_screw|Transformations|Dual Quaternions
+dual_quat_trans_line_3d|Transformations|Dual Quaternions
+edges_object_model_3d|3D Object Model|Transformations
+find_ncc_models|Matching|Correlation-Based
+find_surface_model_image|3D Matching|Surface-Based
+flush_buffer|Graphics|Window
+get_ncc_model_region|Matching|Correlation-Based
+get_params_ocr_class_cnn|OCR|Convolutional Neural Networks
+get_rgba|Graphics|Parameters
+get_stereo_model_object_model_3d|3D Reconstruction|Multi-View Stereo
+get_texture_inspection_model_image|Inspection|Texture Inspection
+get_texture_inspection_model_param|Inspection|Texture Inspection
+get_texture_inspection_result_object|Inspection|Texture Inspection
+guided_filter|Filters|Smoothing
+interleave_channels|Image|Creation
+pose_to_dual_quat|Transformations|Poses
+query_params_ocr_class_cnn|OCR|Convolutional Neural Networks
+read_ocr_class_cnn|OCR|Convolutional Neural Networks
+read_texture_inspection_model|Inspection|Texture Inspection
+refine_surface_model_pose_image|3D Matching|Surface-Based
+remove_texture_inspection_model_image|Inspection|Texture Inspection
+screw_to_dual_quat|Transformations|Dual Quaternions
+segment_image_mser|Segmentation|Maximally Stable Extremal Regions
+send_mouse_double_click_event|Graphics|Mouse
+send_mouse_down_event|Graphics|Mouse
+send_mouse_drag_event|Graphics|Mouse
+send_mouse_up_event|Graphics|Mouse
+serialize_dual_quat|Transformations|Dual Quaternions
+serialize_ocr_class_cnn|OCR|Convolutional Neural Networks
+serialize_texture_inspection_model|Inspection|Texture Inspection
+set_content_update_callback|Graphics|Object
+set_rgba|Graphics|Parameters
+set_surface_model_param|3D Matching|Surface-Based
+set_texture_inspection_model_param|Inspection|Texture Inspection
+train_texture_inspection_model|Inspection|Texture Inspection
+write_texture_inspection_model|Inspection|Texture Inspection
+uncalibrated_photometric_stereo|3D Reconstruction|Photometric Stereo
+apply_dl_classifier|Legacy|DL Classification
+clear_dl_classifier|Legacy|DL Classification
+clear_dl_classifier_result|Legacy|DL Classification
+clear_dl_classifier_train_result|Legacy|DL Classification
+clear_structured_light_model|Inspection|Structured Light
+create_structured_light_model|Inspection|Structured Light
+decode_structured_light_pattern|Inspection|Structured Light
+deserialize_dl_classifier|Legacy|DL Classification
+deserialize_structured_light_model|Inspection|Structured Light
+distance_cc_min_points|Tools|Geometry
+fuse_object_model_3d|3D Object Model|Transformations
+gen_structured_light_pattern|Inspection|Structured Light
+get_dl_classifier_param|Legacy|DL Classification
+get_dl_classifier_result|Legacy|DL Classification
+get_dl_classifier_train_result|Legacy|DL Classification
+get_structured_light_model_param|Inspection|Structured Light
+get_structured_light_object|Inspection|Structured Light
+height_width_ratio|Regions|Features
+height_width_ratio_xld|XLD|Features
+insert_obj|Object|Manipulation
+read_dl_classifier|Legacy|DL Classification
+read_structured_light_model|Inspection|Structured Light
+remove_obj|Object|Manipulation
+replace_obj|Object|Manipulation
+serialize_dl_classifier|Legacy|DL Classification
+serialize_structured_light_model|Inspection|Structured Light
+set_dl_classifier_param|Legacy|DL Classification
+set_operator_timeout|System|Parameters
+set_structured_light_model_param|Inspection|Structured Light
+train_dl_classifier_batch|Legacy|DL Classification
+write_dl_classifier|Legacy|DL Classification
+write_structured_light_model|Inspection|Structured Light
+clear_handle|Tuple|Creation
+deserialize_handle|File|Tuple
+handle_to_integer|Tuple|Conversion
+integer_to_handle|Tuple|Conversion
+serialize_handle|File|Tuple
+tuple_is_handle|Tuple|Type
+tuple_is_handle_elem|Tuple|Type
+tuple_is_serializable|File|Tuple
+tuple_is_serializable_elem|File|Tuple
+tuple_is_valid_handle|Tuple|Type
+tuple_sem_type|Tuple|Type
+tuple_sem_type_elem|Tuple|Type
+apply_dl_model|Deep Learning|Model
+clear_dl_model|Deep Learning|Model
+copy_dict|Tuple|Data Containers
+create_dict|Tuple|Data Containers
+create_dl_model_detection|Deep Learning|Object Detection and Instance Segmentation
+deserialize_dl_model|Deep Learning|Model
+get_current_hthread_id|System|Multithreading
+get_dict_object|Tuple|Data Containers
+get_dict_param|Tuple|Data Containers
+get_dict_tuple|Tuple|Data Containers
+get_dl_model_param|Deep Learning|Model
+get_handle_object|Tuple|Features
+get_handle_param|Tuple|Features
+get_handle_tuple|Tuple|Features
+get_system_info|System|Parameters
+interrupt_operator|System|Multithreading
+read_dict|Tuple|Data Containers
+read_dl_model|Deep Learning|Model
+read_message|System|Multithreading
+remove_dict_key|Tuple|Data Containers
+send_key_press_event||
+send_key_release_event||
+serialize_dl_model|Deep Learning|Model
+set_dict_object|Tuple|Data Containers
+set_dict_tuple|Tuple|Data Containers
+set_dl_model_param|Deep Learning|Model
+train_dl_model_batch|Deep Learning|Model
+write_dict|Tuple|Data Containers
+write_dl_model|Deep Learning|Model
+write_message|System|Multithreading
+area_intersection_rectangle2|Tools|Geometry
+get_contour_style|Graphics|Parameters
+get_shape_model_clutter|Matching|Shape-Based
+set_contour_style|Graphics|Parameters
+set_shape_model_clutter|Matching|Shape-Based
+find_box_3d|3D Matching|3D Box
+fread_bytes|File|Access
+fwrite_bytes|File|Access
+gen_dl_model_heatmap|Deep Learning|Model
+read_image_metadata|File|Images
+rectangularity_xld|XLD|Features
+remove_object_model_3d_attrib|3D Object Model|Creation
+remove_object_model_3d_attrib_mod|3D Object Model|Creation
+train_dl_model_anomaly_dataset|Deep Learning|Anomaly Detection and Global Context Anomaly Detection
+watersheds_marker|Segmentation|Topography
+write_image_metadata|File|Images
+tuple_acosh|Tuple|Arithmetic
+tuple_asinh|Tuple|Arithmetic
+tuple_atanh|Tuple|Arithmetic
+tuple_cbrt|Tuple|Arithmetic
+tuple_erf|Tuple|Arithmetic
+tuple_erfc|Tuple|Arithmetic
+tuple_exp10|Tuple|Arithmetic
+tuple_exp2|Tuple|Arithmetic
+tuple_hypot|Tuple|Arithmetic
+tuple_lgamma|Tuple|Arithmetic
+tuple_log2|Tuple|Arithmetic
+tuple_tgamma|Tuple|Arithmetic
+adapt_shape_model_high_noise|Matching|Shape-Based
+add_dl_pruning_batch|Deep Learning|Model
+apply_deep_ocr|OCR|Deep OCR
+create_deep_ocr|OCR|Deep OCR
+create_dl_pruning|Deep Learning|Model
+crop_rectangle2|Image|Format
+gen_dl_pruned_model|Deep Learning|Model
+get_deep_ocr_param|OCR|Deep OCR
+get_dl_device_param|Deep Learning|
+get_dl_pruning_param|Deep Learning|Model
+query_available_dl_devices|Deep Learning|
+read_deep_ocr|OCR|Deep OCR
+set_deep_ocr_param|OCR|Deep OCR
+set_dl_pruning_param|Deep Learning|Model
+write_deep_ocr|OCR|Deep OCR
+optimize_dl_model_for_inference|Deep Learning|
+set_dl_device_param|Deep Learning|
+create_dl_layer_activation|Deep Learning|Framework
+create_dl_layer_batch_normalization|Deep Learning|Framework
+create_dl_layer_class_id_conversion|Deep Learning|Framework
+create_dl_layer_concat|Deep Learning|Framework
+create_dl_layer_convolution|Deep Learning|Framework
+create_dl_layer_dense|Deep Learning|Framework
+create_dl_layer_depth_max|Deep Learning|Framework
+create_dl_layer_dropout|Deep Learning|Framework
+create_dl_layer_elementwise|Deep Learning|Framework
+create_dl_layer_input|Deep Learning|Framework
+create_dl_layer_loss_cross_entropy|Deep Learning|Framework
+create_dl_layer_loss_ctc|Deep Learning|Framework
+create_dl_layer_loss_distance|Deep Learning|Framework
+create_dl_layer_loss_focal|Deep Learning|Framework
+create_dl_layer_loss_huber|Deep Learning|Framework
+create_dl_layer_lrn|Deep Learning|Framework
+create_dl_layer_pooling|Deep Learning|Framework
+create_dl_layer_reshape|Deep Learning|Framework
+create_dl_layer_softmax|Deep Learning|Framework
+create_dl_layer_transposed_convolution|Deep Learning|Framework
+create_dl_layer_zoom_factor|Deep Learning|Framework
+create_dl_layer_zoom_size|Deep Learning|Framework
+create_dl_layer_zoom_to_layer_size|Deep Learning|Framework
+create_dl_model|Deep Learning|Framework
+create_generic_shape_model|Matching|Shape-Based
+find_generic_shape_model|Matching|Shape-Based
+get_dl_layer_param|Deep Learning|Framework
+get_dl_model_layer|Deep Learning|Framework
+get_dl_model_layer_activations|Deep Learning|Framework
+get_dl_model_layer_gradients|Deep Learning|Framework
+get_dl_model_layer_param|Deep Learning|Framework
+get_dl_model_layer_weights|Deep Learning|Framework
+get_generic_shape_model_param|Matching|Shape-Based
+get_generic_shape_model_result|Matching|Shape-Based
+get_generic_shape_model_result_object|Matching|Shape-Based
+load_dl_model_weights|Deep Learning|Framework
+set_dl_model_layer_param|Deep Learning|Framework
+set_dl_model_layer_weights|Deep Learning|Framework
+set_generic_shape_model_object|Matching|Shape-Based
+set_generic_shape_model_param|Matching|Shape-Based
+train_generic_shape_model|Matching|Shape-Based
+dict_to_json|Tuple|Data Containers
+distance_point_line|Tools|Geometry
+distance_point_pluecker_line|Tools|Geometry
+get_generic_shape_model_object|Matching|Shape-Based
+json_to_dict|Tuple|Data Containers
+pluecker_line_to_point_direction|Tools|Geometry
+pluecker_line_to_points|Tools|Geometry
+point_direction_to_pluecker_line|Tools|Geometry
+point_pluecker_line_to_hom_mat3d|Transformations|3D Transformations
+points_to_pluecker_line|Tools|Geometry
+set_dict_tuple_at|Tuple|Data Containers
+create_dl_layer_permutation|Deep Learning|Framework
+dual_quat_trans_point_3d|Transformations|Dual Quaternions
+equ_histo_image_rect|Filters|Enhancement
+get_measure_param|1D Measuring|
+mean_image_shape|Filters|Smoothing
+tuple_join|Tuple|String Operations
+compare_memory_block|System|Memory Block
+create_dl_layer_depth_to_space|Deep Learning|Framework
+create_dl_layer_identity|Deep Learning|Framework
+create_memory_block_extern|System|Memory Block
+create_memory_block_extern_copy|System|Memory Block
+decrypt_serialized_item|System|Serialized Item
+encrypt_serialized_item|System|Serialized Item
+get_memory_block_ptr|System|Memory Block
+image_to_memory_block|File|Images
+memory_block_to_image|File|Images
+read_encrypted_item|System|Encrypted Item
+read_memory_block|System|Memory Block
+tuple_constant|Tuple|Creation
+tuple_is_nan_elem|Tuple|Type
+write_encrypted_item|System|Encrypted Item
+write_memory_block|System|Memory Block
+add_image_border|Image|Format
+apply_deep_counting_model|Matching|Deep Counting
+create_deep_counting_model|Matching|Deep Counting
+create_dl_layer_matmul|Deep Learning|Framework
+get_deep_counting_model_param|Matching|Deep Counting
+prepare_deep_counting_model|Matching|Deep Counting
+read_deep_counting_model|Matching|Deep Counting
+set_deep_counting_model_param|Matching|Deep Counting
+write_deep_counting_model|Matching|Deep Counting
+create_dl_layer_reduce|Deep Learning|Framework
+reconstruct_surface_structured_light|Inspection|Structured Light
+intersection_region_contour_xld|XLD|Sets
+tuple_repeat|Tuple|Creation
+tuple_repeat_elem|Tuple|Creation
+tuple_str_replace|Tuple|String Operations
+apply_deep_matching_3d|3D Matching|Deep 3D Matching
+fit_dl_out_of_distribution|Deep Learning|Classification
+get_deep_matching_3d_param|3D Matching|Deep 3D Matching
+read_deep_matching_3d|3D Matching|Deep 3D Matching
+set_deep_matching_3d_param|3D Matching|Deep 3D Matching
+test_region_points|Regions|Tests
+tuple_str_distance|Tuple|String Operations
+write_deep_matching_3d|3D Matching|Deep 3D Matching

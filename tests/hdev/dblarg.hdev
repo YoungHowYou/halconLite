@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_rectangle1 (R, 10, 20, 40, 60)</l>
+<l>clip_region (R, K, 15.5, 25, 35, 55)</l>
+<l>smallest_rectangle1 (K, A1, A2, A3, A4)</l>
+<l>move_region (R, M, 5.5, -7)</l>
+<l>smallest_rectangle1 (M, B1, B2, B3, B4)</l>
+</body>
+</procedure>
+</hdevelop>

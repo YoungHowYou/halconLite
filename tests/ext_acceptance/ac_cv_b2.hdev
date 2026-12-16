@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>set_check ('~give_error')</l>
+<l>read_image (Image, 'printer_chip/printer_chip_01')</l>
+<l>crop_part (Image, Part, 0, 0, 200, 150)</l>
+<l>convert_image_type (Part, Real, 'real')</l>
+<l>hom_mat2d_identity (HM)</l>
+<l>hom_mat2d_rotate (HM, 0.3, 75, 100, HMR)</l>
+<l>cv_resize (Part, R1, 100, 75, 0, 0, 'linear')</l>
+<l>cv_affine_trans_image (Part, R2, HMR, 'bilinear', 'false')</l>
+<l>cv_reshape (Part, R3, 100)</l>
+<l>get_image_size (R1, R1W, R1H)</l>
+<l>get_image_size (R2, R2W, R2H)</l>
+<l>get_image_size (R3, R3W, R3H)</l>
+<l>cv_calc_hist (Part, Hist, 256, 0, 255)</l>
+<l>get_grayval (Hist, [0,0,0], [0,128,255], HV)</l>
+<l>cv_match_template (Part, Part, MT, 0)</l>
+<l>min_max_gray (MT, MT, 0, MTMn, MTMx, MTR)</l>
+<l>gen_image_const (Smp, 'real', 30, 10)</l>
+<l>set_grayval (Smp, [0,0,0,0,0,0,0,0,0,0,1,1,1,1,1,1,1,1,1,1,2,2,2,2,2,2,2,2,2,2], [0,1,2,3,4,5,6,7,8,9,0,1,2,3,4,5,6,7,8,9,0,1,2,3,4,5,6,7,8,9], [1,1,1,1,1,1,1,1,1,1, 5,5,5,5,5,5,5,5,5,5, 9,9,9,9,9,9,9,9,9,9])</l>
+<l>cv_kmeans (Smp, Lbl, Ctr, 3, 3, 0.001, 100, 'random')</l>
+<l>min_max_gray (Lbl, Lbl, 0, LbMn, LbMx, LbR)</l>
+<l>min_max_gray (Ctr, Ctr, 0, CtMn, CtMx, CtR)</l>
+<l>crop_part (Real, Sq, 0, 0, 100, 100)</l>
+<l>cv_solve (Sq, Sq, SX, 0)</l>
+<l>get_grayval (SX, [20,20,20], [30,31,32], SXr)</l>
+<l>cv_estimate_affine_2d (0, 3.0, [10.0,20.0,30.0,40.0], [5.0,15.0,25.0,35.0], [12.0,21.0,32.0,41.0], [7.0,16.0,28.0,36.0], 200, 0.99, 10, H2, OK2, IC2)</l>
+<l>SRes := [R1W,R1H,R2W,R2H,R3W,R3H,HV,MTMn,MTMx,LbMn,LbMx,CtMn,CtMx,SXr,H2,OK2,IC2]</l>
+</body>
+</procedure>
+</hdevelop>

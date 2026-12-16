@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* 逐算子计时：memstress 循环体里的每个算子单独计时</c>
+<l>dev_update_off ()</l>
+<l>ImgPath := 'C:/Users/haoyu.yang/Desktop/source/MMSegmentation_young/test_data/images/0358ba237a9b4f4081862f4f2f49de68.png'</l>
+<l>read_image (Image, ImgPath)</l>
+<l>read_image (Chip, 'printer_chip/printer_chip_01')</l>
+<l>crop_part (Chip, Part, 10, 20, 60, 40)</l>
+<l>convert_image_type (Part, Real, 'real')</l>
+<l>gen_image_const (A, 'real', 4, 4)</l>
+<l>set_grayval (A, [0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3], [0,1,2,3,0,1,2,3,0,1,2,3,0,1,2,3], [10,2,3,1, 2,12,1,4, 3,1,11,2, 1,4,2,9])</l>
+<l>gen_image_const (B, 'real', 2, 4)</l>
+<l>set_grayval (B, [0,0,1,1,2,2,3,3], [0,1,0,1,0,1,0,1], [1,2, 3,4, 5,6, 7,8])</l>
+<l>gen_image_const (Xg, 'real', 10, 1)</l>
+<l>set_grayval (Xg, [0,0,0,0,0,0,0,0,0,0], [0,1,2,3,4,5,6,7,8,9], [0,1,2,3,4,5,6,7,8,9])</l>
+<l>gen_image_const (Yg, 'real', 10, 1)</l>
+<l>set_grayval (Yg, [0,0,0,0,0,0,0,0,0,0], [0,1,2,3,4,5,6,7,8,9], [0,1,4,9,16,25,36,49,64,81])</l>
+<l>gen_image_const (XIg, 'real', 7, 1)</l>
+<l>set_grayval (XIg, [0,0,0,0,0,0,0], [0,1,2,3,4,5,6], [0.5, 2.5, 8.5, -1, 10, 4.0, 4.5])</l>
+<l>XD := [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0]</l>
+<l>YD := [3*exp(2*0.1)+1, 3*exp(2*0.2)+1, 3*exp(2*0.3)+1, 3*exp(2*0.4)+1, 3*exp(2*0.5)+1, 3*exp(2*0.6)+1, 3*exp(2*0.7)+1, 3*exp(2*0.8)+1, 3*exp(2*0.9)+1, 3*exp(2*1.0)+1]</l>
+<l>N := 30</l>
+<c>* -- std_sort --</c>
+<l>count_seconds (T0)</l>
+<l>for I := 1 to N by 1</l>
+<l>    std_sort (Real, SortedA, 0)</l>
+<l>endfor</l>
+<l>count_seconds (T1)</l>
+<c>* -- arma_interp1 --</c>
+<l>for I := 1 to N by 1</l>
+<l>    arma_interp1 (Xg, Yg, XIg, YIlin, 'linear')</l>
+<l>endfor</l>
+<l>count_seconds (T2)</l>
+<c>* -- eigen_ldlt --</c>
+<l>for I := 1 to N by 1</l>
+<l>    eigen_ldlt (A, B, Xldlt)</l>
+<l>endfor</l>
+<l>count_seconds (T3)</l>
+<c>* -- cv_lm_create+fit+clear --</c>
+<l>for I := 1 to N by 1</l>
+<l>    cv_lm_create (['a*exp(b*x)+c'], ['a','b','c'], ['x'], LmH)</l>
+<l>    cv_lm_fit (LmH, XD, YD, [], [1,1,1], 50, 0, Lp, Lrss, Lit, Lst, Lmsg)</l>
+<l>    cv_fit_clear (LmH)</l>
+<l>endfor</l>
+<l>count_seconds (T4)</l>
+<c>* -- cv_threshold (544 大图) --</c>
+<l>for I := 1 to N by 1</l>
+<l>    cv_threshold (Image, BW, 128, 255, 'binary', TUsed)</l>
+<l>endfor</l>
+<l>count_seconds (T5)</l>
+<c>* -- cv_median_blur (544) --</c>
+<l>for I := 1 to N by 1</l>
+<l>    cv_median_blur (Image, Med, 5)</l>
+<l>endfor</l>
+<l>count_seconds (T6)</l>
+<c>* -- CLAHE_image (544) --</c>
+<l>for I := 1 to N by 1</l>
+<l>    CLAHE_image (Image, Cla, 8, 8, 2.0)</l>
+<l>endfor</l>
+<l>count_seconds (T7)</l>
+<c>* -- cv_orb_detect (544 + dict) --</c>
+<l>create_dict (OD)</l>
+<l>set_dict_object (Image, OD, 'InputImage')</l>
+<l>count_seconds (T8)</l>
+<l>for I := 1 to N by 1</l>
+<l>    cv_orb_detect (OD)</l>
+<l>endfor</l>
+<l>count_seconds (T9)</l>
+<l>clear_dict (OD)</l>
+<l>R := 'sort=' + ((T1-T0)/N) + ' arma=' + ((T2-T1)/N) + ' ldlt=' + ((T3-T2)/N) + ' lm=' + ((T4-T3)/N) + ' thr=' + ((T5-T4)/N) + ' med=' + ((T6-T5)/N) + ' clahe=' + ((T7-T6)/N) + ' orb=' + ((T9-T8)/N)</l>
+</body>
+</procedure>
+</hdevelop>

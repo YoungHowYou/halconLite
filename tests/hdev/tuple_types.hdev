@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* tuple域的元素类型保真：结果容器类型由发货的 HPrepOut 第三参数决定，</c>
+<c>* 字符串元素在集合/排序/重复/拼接(concat)里必须原样保留。见 docs/HANDOVER.md §14。</c>
+<l>tuple_add (['ab','c'], ['ab','c'], R)</l>
+<l>tuple_type (R, TS1)</l>
+<l>S1 := R</l>
+<l>tuple_add ([1,-2], ['ab','c'], R)</l>
+<l>tuple_type (R, TS2)</l>
+<l>S2 := R</l>
+<l>tuple_max2 (['ab','c'], ['ab','d'], R)</l>
+<l>tuple_type (R, TS3)</l>
+<l>S3 := R</l>
+<l>tuple_min2 (['ab','c'], ['ab','d'], R)</l>
+<l>tuple_type (R, TS4)</l>
+<l>S4 := R</l>
+<l>tuple_difference (['ab','c','d'], ['c'], R)</l>
+<l>tuple_type (R, TS5)</l>
+<l>S5 := R</l>
+<l>tuple_union (['ab','c'], ['zz','ab'], R)</l>
+<l>tuple_type (R, TS6)</l>
+<l>S6 := R</l>
+<l>tuple_intersection (['ab','c','d'], ['c','d'], R)</l>
+<l>tuple_type (R, TS7)</l>
+<l>S7 := R</l>
+<l>tuple_symmdiff (['ab','c'], ['c','d'], R)</l>
+<l>tuple_type (R, TS8)</l>
+<l>S8 := R</l>
+<l>tuple_inverse (['ab','c'], R)</l>
+<l>tuple_type (R, TS9)</l>
+<l>S9 := R</l>
+<l>tuple_sort (['cd','ab'], R)</l>
+<l>tuple_type (R, TS10)</l>
+<l>S10 := R</l>
+<l>tuple_uniq ([1,-2,3,1], R)</l>
+<l>tuple_type (R, TS11)</l>
+<l>S11 := R</l>
+<l>tuple_repeat ([1,-2], 2, R)</l>
+<l>tuple_type (R, TS12)</l>
+<l>S12 := R</l>
+<l>tuple_repeat_elem ([1,-2], 2, R)</l>
+<l>tuple_type (R, TS13)</l>
+<l>S13 := R</l>
+<l>tuple_select (['ab','c','d'], [2,0], R)</l>
+<l>tuple_type (R, TS14)</l>
+<l>S14 := R</l>
+<l>tuple_number (['11','-2'], R)</l>
+<l>tuple_type (R, TS15)</l>
+<l>S15 := R</l>
+<l>tuple_number ([1,-2,3], R)</l>
+<l>tuple_type (R, TS16)</l>
+<l>S16 := R</l>
+<l>tuple_number (['ab','c'], R)</l>
+<l>tuple_type (R, TS17)</l>
+<l>S17 := R</l>
+<l>tuple_concat ('ab', 'ab', R)</l>
+<l>tuple_type (R, TS18)</l>
+<l>S18 := R</l>
+<l>tuple_concat ([1,-2,3], [1,-2,3], R)</l>
+<l>tuple_type (R, TS19)</l>
+<l>S19 := R</l>
+<l>tuple_sort ([3,1,2], R)</l>
+<l>tuple_type (R, TS20)</l>
+<l>S20 := R</l>
+</body>
+</procedure>
+</hdevelop>

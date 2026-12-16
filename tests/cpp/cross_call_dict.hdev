@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="mkdict">
+<interface>
+<oc>
+<par name="D" base_type="ctrl" dimension="0"/>
+<par name="E" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<l>create_dict (D)</l>
+<l>create_dict (E)</l>
+<l>set_dict_tuple (D, 'tag', 'cpu')</l>
+<l>set_dict_tuple (E, 'tag', 'gpu')</l>
+</body>
+<docu id="mkdict">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="usepar">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="1"/>
+</io>
+<ic>
+<par name="D" base_type="ctrl" dimension="0"/>
+<par name="E" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Info" base_type="ctrl" dimension="1"/>
+</oc>
+</interface>
+<body>
+<l>select_obj (Image, TOP1, 1)</l>
+<l>select_obj (Image, TOP2, 2)</l>
+<l>select_obj (Image, TOP3, 3)</l>
+<l>compose3 (TOP3, TOP2, TOP1, TOP)</l>
+<l>select_obj (Image, Bottom1, 4)</l>
+<l>select_obj (Image, Bottom2, 5)</l>
+<l>select_obj (Image, Bottom3, 6)</l>
+<l>compose3 (Bottom3, Bottom2, Bottom1, Bottom)</l>
+<l>set_dict_object (TOP, D, 'InputImage')</l>
+<l>set_dict_object (Bottom, E, 'InputImage')</l>
+<l>par_start&lt;ThreadID1&gt; : count_channels (TOP, ChTop)</l>
+<l>par_start&lt;ThreadID2&gt; : count_channels (Bottom, ChBottom)</l>
+<l>par_join ([ThreadID1,ThreadID2])</l>
+<l>get_dict_object (BackTop, D, 'InputImage')</l>
+<l>get_dict_object (BackBottom, E, 'InputImage')</l>
+<l>count_channels (BackTop, ChTop2)</l>
+<l>count_channels (BackBottom, ChBottom2)</l>
+<l>get_image_pointer1 (BackBottom, Pointer, Type, Width, Height)</l>
+<l>count_obj (Image, NBefore)</l>
+<l>mutate (Image, Image)</l>
+<l>count_obj (Image, NAfter)</l>
+<l>Info := [ChTop, ChBottom, ChTop2, ChBottom2, NBefore, NAfter]</l>
+</body>
+<docu id="usepar">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="passthru">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="1"/>
+</io>
+<oo>
+<par name="Out" base_type="iconic" dimension="1"/>
+</oo>
+</interface>
+<body>
+<l>Out := Image</l>
+</body>
+<docu id="passthru">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="mutate">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+</io>
+</interface>
+<body>
+<l>try</l>
+<l>gray_features (Image, Image, 'mean', Gray)</l>
+<l>catch (Exception)</l>
+<l>select_obj (Image, Image, 1)</l>
+<l>endtry</l>
+</body>
+<docu id="mutate">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

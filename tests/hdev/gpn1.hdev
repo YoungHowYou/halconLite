@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/gpn.txt', 'output', fh)</l>
+<l>try</l>
+<l>  get_param_num ('threshold', CName, NIO, NOO, NIC, NOC, Kind)</l>
+<l>  fwrite_string (fh, 'OK cname=' + (|CName|$'d') + ' kind=' + (|Kind|$'d') + ' io=' + (NIO$'d') + ' ic=' + (NIC$'d'))</l>
+<l>catch (Exception)</l>
+<l>  fwrite_string (fh, 'EXC ' + Exception.Message)</l>
+<l>endtry</l>
+<l>fnew_line (fh)</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

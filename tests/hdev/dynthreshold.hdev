@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Im, 'zeiss1')</l>
+<l>mean_image (Im, Smooth, 9, 9)</l>
+<l>dyn_threshold (Im, Smooth, RegLight, 10, 'light')</l>
+<l>dyn_threshold (Im, Smooth, RegDark, 10, 'dark')</l>
+<l>dyn_threshold (Im, Smooth, RegEq, 10, 'equal')</l>
+<l>dyn_threshold (Im, Smooth, RegNotEq, 10, 'not_equal')</l>
+<l>count_obj (RegLight, NLight)</l>
+<l>count_obj (RegDark, NDark)</l>
+<l>count_obj (RegEq, NEq)</l>
+<l>count_obj (RegNotEq, NNotEq)</l>
+<l>area_center (RegLight, AL, RL, CL)</l>
+<l>area_center (RegDark, AD, RD, CD)</l>
+<l>area_center (RegEq, AE, RE, CE)</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

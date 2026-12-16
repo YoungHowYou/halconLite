@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* 窗口状态层：与发货 hrun 逐变量比对（baseline/window_params.txt 的规则）</c>
+<l>open_window (0, 0, 400, -1, 'root', 'buffer', '', W1)</l>
+<l>get_window_extents (W1, R1, C1, Wd1, Ht1)</l>
+<l>open_window (0, 0, 400, 300, 'root', 'buffer', '', W2)</l>
+<l>get_window_extents (W2, R2, C2, Wd2, Ht2)</l>
+<l>open_window (10, 20, -1, 300, 'root', 'visible', '', W3)</l>
+<l>get_window_extents (W3, R3, C3, Wd3, Ht3)</l>
+<l>get_part (W2, Pa, Pb, Pc, Pd)</l>
+<l>set_part (W2, 5, 7, 100, 200)</l>
+<l>get_part (W2, Pa2, Pb2, Pc2, Pd2)</l>
+<l>get_font (W2, F1)</l>
+<l>get_font_extents (W2, MW, MH, MA, MD)</l>
+<l>get_string_extents (W2, 'Hello World', SA, SD, SW, SH)</l>
+<l>get_string_extents (W2, 'A', SA2, SD2, SW2, SH2)</l>
+<l>get_window_param (W2, 'flush', P1)</l>
+<l>get_window_param (W2, 'background_color', P2)</l>
+<l>get_window_param (W2, 'region_quality', P3)</l>
+<l>get_window_param (W2, 'angle_of_view', P4)</l>
+<l>get_window_param (W2, 'axis_captions', P5)</l>
+<l>get_window_param (W2, 'graphics_stack_max_element_num', P6)</l>
+<l>get_window_param (W2, 'interactive_plot', P7)</l>
+<l>set_window_param (W2, 'flush', 'false')</l>
+<l>get_window_param (W2, 'flush', P8)</l>
+<l>set_color (W2, 'red')</l>
+<l>set_draw (W2, 'fill')</l>
+<l>set_line_width (W2, 3)</l>
+<l>set_tposition (W2, 10, 20)</l>
+<l>write_string (W2, 'abc')</l>
+<l>clear_window (W2)</l>
+<l>get_window_type (W2, WT)</l>
+<l>query_window_type (QT)</l>
+<l>close_window (W2)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Img, 'clip')</l>
+<l>threshold (Img, Th, 0, 110)</l>
+<l>connection (Th, Conn)</l>
+<l>count_obj (Conn, NC)</l>
+<l>gen_contour_region_xld (Conn, TB, 'border_holes')</l>
+<l>count_obj (TB, NTB)</l>
+<l>gen_contour_region_xld (Conn, TB2, 'border')</l>
+<l>count_obj (TB2, NTB2)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,191 @@
+/*****************************************************************************
+ * Halcon_OpenVino.def
+ *****************************************************************************
+ *
+ * Project:      HALCON Extension Package "Halcon_SoftwarePackage"
+ * Description:  OpenVINO 推理算子（原 Halcon_YouloBe 包并入 + ResUNet34 语义分割）
+ *               目标检测/实例分割的算法本体在 yolo_core 目录（HALCON-free 静态库，
+ *               yolo::Model / yolo_capi），语义分割的算法本体在 seg_core 目录
+ *               （seg::Model / seg_capi），本包 supply 层只做「dict ⇄ capi」搬运。
+ *
+ * 字典参数统一用 **HALCON 原生 dict**（HDevelop 的 create_dict / set_dict_tuple /
+ * set_dict_object 那套，与 halconLite 扩展包接口一致）。本包自建的 hdict_* 句柄
+ * （Halcon_Dict.def）仍然保留，但不参与这些算子的接口。
+ *
+ *****************************************************************************
+ */
+
+/*********************************  semseg_load_model  ***********************/
+semseg_load_model<- CHsemseg_load_model[::HDict:Handle]
+
+short.english
+  加载 ResUNet34 语义分割模型（.xml/.bin，SoftMax 已烘焙进图的多类分割 IR）。字典键 '工程路径'（模型 .xml 路径）与 '使用设备'（'CPU'/'GPU'/'NPU'）必填；'Halo'（窗口四边合计的不可信宽度，每侧内缩 halo/2；默认 32）、'Stride'（滑窗步长，默认 512；上限 = 模型输入宽 - Halo，超过该上限会被夹紧，否则相邻窗口的有效区之间会留缝，缝里没有窗口贡献、标签会掉成背景）、'阈值'（选填，默认 0.6，单个数值广播给所有类）选填。加载成功后写回同一字典：'宽'/'高'（模型输入尺寸）、'类别数'、'类别名'（tuple）、'类号'（tuple，label 图里的像素值 1..N）、'阈值'（展开成逐类 tuple，与 '类别名' 按下标一一对应）。Halo/Stride/默认阈值加载后固化进句柄，推理期不可改；类别名优先读模型同目录 metadata.yaml 的 class_names，缺失退化为 "1".."N"。;
+
+short.german
+  Laedt ein ResUNet34 Semantic-Segmentation-Modell (.xml/.bin).;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+chapter.german
+  BenutzerErweiterungen;
+
+keywords.english
+  OpenVINO, semantic segmentation, ResUNet34, deep learning, load model, inference;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  HDict:              input_control;
+  description.english: HALCON 原生 dict 句柄（create_dict 创建）：读 '工程路径' / '使用设备' / 'Halo' / 'Stride' / '阈值'，写回 '宽' / '高' / '类别数' / '类别名' / '类号' / '阈值'。;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+
+parameter
+  Handle:             output_control;
+  description.english: 模型句柄，供 semseg_predict 使用。;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+
+
+/*********************************  semseg_predict  *************************/
+semseg_predict<- CHsemseg_predict[::Handle,HDict:]
+
+short.english
+  ResUNet34 语义分割推理。读字典里的 'InputImage'（byte 灰度或 3 通道图，收到什么顺序就按什么处理，通道语义由调用方保证）与选填 '阈值'（单个数值广播 / tuple 逐类，覆盖 semseg_load_model 时固化的默认值，未覆盖到的类沿用加载值），写回 'LabelImage'（uint2 标签图，与原图同尺寸，0=背景，像素值=类号，与 '类号' 键一一对应）。图像两边都小于等于模型输入尺寸时不启用滑窗：等于直接送，小于四周补黑（原始域 0）后输出裁回原尺寸；大图按固化步长滑窗，每窗只取中心去掉一圈 Halo 的有效区，重叠处概率累加平均后 argmax，赢家是前景类且其平均概率达到该类阈值才保留，否则归背景。单线程。;
+
+short.german
+  ResUNet34 Semantic-Segmentation (OpenVINO).;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+chapter.german
+  BenutzerErweiterungen;
+
+keywords.english
+  OpenVINO, semantic segmentation, ResUNet34, deep learning, inference;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  Handle:             input_control;
+  description.english: semseg_load_model 产出的模型句柄。;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+
+parameter
+  HDict:              input_control;
+  description.english: HALCON 原生 dict 句柄（create_dict 创建）：读 'InputImage' / '阈值'，写回 'LabelImage'。;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+
+
+/*********************************  OpenvinoLoadModel  ***********************/
+OpenvinoLoadModel<- CHopenvino_load_model[::HDict:Handle]
+
+short.english
+  加载 OpenVINO 模型（.xml/.bin），支持 CPU / GPU / NPU 设备。字典键 '工程路径'（模型 .xml 路径）与 '使用设备'（'CPU'/'GPU'/'NPU'）必填，加载成功后把模型输入尺寸写回同一字典的 '宽' / '高'（单位：像素）。;
+
+short.german
+  Laedt ein OpenVINO-Modell (.xml/.bin) auf das angegebene Geraet.;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+chapter.german
+  BenutzerErweiterungen;
+
+keywords.english
+  OpenVINO, YOLO, deep learning, load model, inference;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  HDict:              input_control;
+  description.english: HALCON 原生 dict 句柄（create_dict 创建）：读 '工程路径' / '使用设备'，写回 '宽' / '高'。;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+
+parameter
+  Handle:             output_control;
+  description.english: 模型句柄，供 yolo_seg_detect 使用。;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+
+
+/*********************************  yolo_seg_detect  *************************/
+yolo_seg_detect<- CHyolo_seg_detect[::Handle,HDict:]
+
+short.english
+  YOLO26 实例分割检测。读字典里的 'InputImage' 与选填的 'ConfThreshold' 'MaskThreshold' 'NMSThreshold' '宽' '高' 'Overlap' '步长' '步长X' '步长Y'，写回 'NumDetections' 'ClassIDs' 'Confidences' 'ClassLabelImage' 'BoundingBoxes'。不做图像缩放：小于窗口尺寸的图左上对齐补 0 到窗口尺寸，大于窗口的图按重叠度滑窗（默认重叠 0.2，640 窗口即步长 512，可用 'Overlap' 或 '步长' 覆盖）。去重：窗口内 raw 输出用 IoU-NMS，跨窗口用 IoS（相交面积除以较小框面积，同类才比较），可合掉被窗口边界切开的同一目标。自动识别两种导出格式（end2end=True 的 [1,300,D] NMS-free 输出与 end2end=False 的 [1,D,8400] 原始输出），掩膜以与原图等大的标签图（uint2，0=背景，像素值=类别ID+1）给出。;
+
+short.german
+  YOLO26 Instanzsegmentierung (OpenVINO).;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+chapter.german
+  BenutzerErweiterungen;
+
+keywords.english
+  YOLO, segmentation, detection, OpenVINO, deep learning, instance segmentation;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  Handle:             input_control;
+  description.english: OpenvinoLoadModel 产出的模型句柄。;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+
+parameter
+  HDict:              input_control;
+  description.english: 字典句柄：输入图像/阈值/滑窗，输出检测结果（见算子说明）。;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;

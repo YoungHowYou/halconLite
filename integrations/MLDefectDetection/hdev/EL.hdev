@@ -1,0 +1,876 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c></c>
+<c>**********************************</c>
+<l>read_image (Bottom1, './images/bottom1.png')</l>
+<l>read_image (Bottom2, './images/bottom2.png')</l>
+<l>read_image (Bottom3, './images/bottom3.png')</l>
+<l>read_image (Top1, './images/top1.png')</l>
+<l>read_image (Top2, './images/top2.png')</l>
+<l>read_image (Top3, './images/top3.png')</l>
+<c></c>
+<c></c>
+<l>concat_obj (Bottom1, Bottom2, ObjectsConcat)</l>
+<l>concat_obj (ObjectsConcat, Bottom3, Bottom)</l>
+<c></c>
+<c></c>
+<l>concat_obj (Top1, Top2, ObjectsConcat)</l>
+<l>concat_obj (ObjectsConcat, Top3, Top)</l>
+<l>concat_obj (Top, Bottom, ObjectsConcat)</l>
+<c></c>
+<l>create_dict (ParmDict)</l>
+<l>Detection_init (ParmDict, ResourceDictHandle, ParmDict, Exception)</l>
+<l>count_seconds (Seconds)</l>
+<l>Detection_process (ObjectsConcat, SaveImage, DispImage, int(Seconds), ParmDict, ResourceDictHandle, AllQuality, RegionDict, Exception)</l>
+<c>      </c>
+<c></c>
+<c></c>
+<c></c>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="LoadParam">
+<interface>
+<ic>
+<par name="Parmsetting" base_type="ctrl" dimension="0"/>
+<par name="level" base_type="ctrl" dimension="0"/>
+<par name="n" base_type="ctrl" dimension="0"/>
+<par name="DefaultValue" base_type="ctrl" dimension="0"/>
+<par name="Competence" base_type="ctrl" dimension="0"/>
+<par name="Type" base_type="ctrl" dimension="0"/>
+<par name="Limit" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Value" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c></c>
+<c></c>
+<l>if (n&lt;|level|)</l>
+<l>    get_dict_param (Parmsetting, 'key_exists', level[n], IsModelDictExists)</l>
+<l>    if (IsModelDictExists=0)</l>
+<l>        create_dict (model)</l>
+<l>        set_dict_tuple (Parmsetting, level[n], model)</l>
+<l>        LoadParams (model, level, n+1, DefaultValue, Competence, Type, Limit, Value)</l>
+<l>    else</l>
+<l>        get_dict_tuple (Parmsetting, level[n], model)</l>
+<l>        LoadParams (model, level, n+1, DefaultValue, Competence, Type, Limit, Value)</l>
+<l>    endif</l>
+<l>else</l>
+<l>    get_dict_param (Parmsetting, 'key_exists', 'Value', IsModelDictExists)</l>
+<c>    </c>
+<l>    if (IsModelDictExists=0)</l>
+<c>        </c>
+<l>        set_dict_tuple (Parmsetting, 'Competence', Competence)</l>
+<l>        set_dict_tuple (Parmsetting, 'Type', Type)</l>
+<l>        set_dict_tuple (Parmsetting, 'Limit', Limit)</l>
+<c>        *判断布尔类型********************************************************************</c>
+<l>        if(Type='bool' )</l>
+<l>            if( DefaultValue='FALSE' or DefaultValue='TRUE')</l>
+<c>        </c>
+<l>            else</l>
+<l>                DefaultValue:='TRUE'</l>
+<l>            endif</l>
+<l>        endif</l>
+<c>        *********************************************************************</c>
+<l>        set_dict_tuple (Parmsetting, 'Value', DefaultValue)</l>
+<l>        get_dict_tuple (Parmsetting, 'Value', Value)</l>
+<l>    else</l>
+<l>        get_dict_tuple (Parmsetting, 'Value', Value)</l>
+<l>    endif</l>
+<c>    *判断数组类型********************************************************************</c>
+<l>    if(Type='int[]' or Type='float[]'or  Type= 'string[]')</l>
+<c>        </c>
+<l>        tuple_type (Value, ValueType)</l>
+<l>        if(ValueType=4)</l>
+<l>            tuple_split (Value, '[,]', Value)</l>
+<l>            if(Type='int[]' or Type='float[]')</l>
+<l>                tuple_number (Value, Value)</l>
+<l>            endif</l>
+<l>        elseif(ValueType=16)</l>
+<l>            get_dict_param (Value, 'keys', [], GenParamValue)</l>
+<l>            Values:=[]</l>
+<l>            for Index := 0 to |GenParamValue|-1 by 1</l>
+<l>                get_dict_tuple (Value, GenParamValue[Index], Tuple)</l>
+<l>                Values:=[Values,Tuple]</l>
+<l>            endfor</l>
+<l>           Value:=Values</l>
+<l>        endif</l>
+<c></c>
+<l>    endif</l>
+<c>    *********************************************************************</c>
+<c></c>
+<c>    </c>
+<l>endif</l>
+</body>
+<docu id="LoadParam">
+<abstract lang="zh_CN">我们的参数采取jason的形式去存储，拥有三个层级[Model][node][KeyName],这三样对应到软件界面即“标签页”、“树状图”、“lable”
+其KeyName对应的属性有
+["Value"]          输出的参数值
+["type"]           该参数的数据类型
+["Competence"]     管理权限
+["Limit"]           参数限制
+以下是一个示例表现其用法我们以[初始化设置][网口设置][IP地址]
+{
+"初始化设置" : 
+{
+"网口设置" : 
+{
+      "IP地址": {
+        "Competence": 2,
+        "Value": "192.168.1.1",
+        "type": "string",
+        "Limit": [-2500000,25000000]
+ 
+      },
+      "端口号": {
+        "Competence": 1,
+        "Value": 2000,
+        "type": "int",
+        "Limit": [ -2500000, 25000000 ]
+      }
+}
+}
+}</abstract>
+<parameters>
+<parameter id="Competence">
+<default_type>integer</default_type>
+<default_value>1</default_value>
+<description lang="zh_CN">管理权限，这个权限有三级，”操作员”（1），”工程师”（2），”厂商”（3）,拥有不同密码，密码在config文件下明码修改，输入对应密码后显示对应参数。</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>integer</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+<value_list>
+<item>1</item>
+<item>2</item>
+<item>3</item>
+</value_list>
+<value_max>3</value_max>
+<value_min>1</value_min>
+</parameter>
+<parameter id="DefaultValue">
+<description lang="zh_CN">没有参数时输出的默认值</description>
+<sem_type>any</sem_type>
+</parameter>
+<parameter id="Limit">
+<description lang="zh_CN">参数限制，在参数类型是数字类时做大小限制的限制，是一个数组，第 一位最小值，第二位是最大值，参数类型是枚举时该参数为被枚举所有元 素</description>
+<multivalue>optional</multivalue>
+<sem_type>any</sem_type>
+</parameter>
+<parameter id="Parmsetting"/>
+<parameter id="Type">
+<default_type>string</default_type>
+<default_value>int</default_value>
+<description lang="zh_CN">当你解析好界面上的参数["Value"]以什么数据类型 输出，详见附录“数据类型与控件对应”</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>string</sem_type>
+<type_list>
+<item>string</item>
+</type_list>
+<value_list>
+<item>'int'</item>
+<item>'float'</item>
+<item>'bool'</item>
+<item>'int[]'</item>
+<item>'float[]'</item>
+<item>'string'</item>
+<item>'string[]'</item>
+<item>'string_enum'</item>
+<item>'int_enum'</item>
+<item>'float_enum'</item>
+<item>'path'</item>
+</value_list>
+</parameter>
+<parameter id="Value">
+<description lang="zh_CN">输出的参数值</description>
+<sem_type>any</sem_type>
+</parameter>
+<parameter id="level">
+<default_type>string</default_type>
+<description lang="zh_CN">一级目录，显示为标签页</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>string</sem_type>
+<type_list>
+<item>string</item>
+</type_list>
+</parameter>
+<parameter id="n"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="LoadParams">
+<interface>
+<ic>
+<par name="Parmsetting" base_type="ctrl" dimension="0"/>
+<par name="level" base_type="ctrl" dimension="0"/>
+<par name="n" base_type="ctrl" dimension="0"/>
+<par name="DefaultValue" base_type="ctrl" dimension="0"/>
+<par name="Competence" base_type="ctrl" dimension="0"/>
+<par name="Type" base_type="ctrl" dimension="0"/>
+<par name="Limit" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Value" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c></c>
+<c></c>
+<l>if (n&lt;|level|)</l>
+<l>    get_dict_param (Parmsetting, 'key_exists', level[n], IsModelDictExists)</l>
+<l>    if (IsModelDictExists=0)</l>
+<l>        create_dict (model)</l>
+<l>        set_dict_tuple (Parmsetting, level[n], model)</l>
+<l>        LoadParams (model, level, n+1, DefaultValue, Competence, Type, Limit, Value)</l>
+<l>    else</l>
+<l>        get_dict_tuple (Parmsetting, level[n], model)</l>
+<l>        LoadParams (model, level, n+1, DefaultValue, Competence, Type, Limit, Value)</l>
+<l>    endif</l>
+<l>else</l>
+<l>    get_dict_param (Parmsetting, 'key_exists', 'Value', IsModelDictExists)</l>
+<c>    </c>
+<l>    if (IsModelDictExists=0)</l>
+<c>        </c>
+<l>        set_dict_tuple (Parmsetting, 'Competence', Competence)</l>
+<l>        set_dict_tuple (Parmsetting, 'Type', Type)</l>
+<l>        set_dict_tuple (Parmsetting, 'Limit', Limit)</l>
+<c>        *判断布尔类型********************************************************************</c>
+<l>        if(Type='bool' )</l>
+<l>            if( DefaultValue='FALSE' or DefaultValue='TRUE')</l>
+<c>        </c>
+<l>            else</l>
+<l>                DefaultValue:='TRUE'</l>
+<l>            endif</l>
+<l>        endif</l>
+<c>        *********************************************************************</c>
+<l>        set_dict_tuple (Parmsetting, 'Value', DefaultValue)</l>
+<l>        get_dict_tuple (Parmsetting, 'Value', Value)</l>
+<l>    else</l>
+<l>        get_dict_tuple (Parmsetting, 'Value', Value)</l>
+<l>    endif</l>
+<c>    *判断数组类型********************************************************************</c>
+<l>    if(Type='int[]' or Type='float[]'or  Type= 'string[]')</l>
+<c>        </c>
+<l>        tuple_type (Value, ValueType)</l>
+<l>        if(ValueType=4)</l>
+<l>            tuple_split (Value, '[,]', Value)</l>
+<l>            if(Type='int[]' or Type='float[]')</l>
+<l>                tuple_number (Value, Value)</l>
+<l>            endif</l>
+<l>        elseif(ValueType=16)</l>
+<l>            get_dict_param (Value, 'keys', [], GenParamValue)</l>
+<l>            Values:=[]</l>
+<l>            for Index := 0 to |GenParamValue|-1 by 1</l>
+<l>                get_dict_tuple (Value, GenParamValue[Index], Tuple)</l>
+<l>                Values:=[Values,Tuple]</l>
+<l>            endfor</l>
+<l>           Value:=Values</l>
+<l>        endif</l>
+<c></c>
+<l>    endif</l>
+<c>    *********************************************************************</c>
+<c></c>
+<c>    </c>
+<l>endif</l>
+<c></c>
+<l>return ()</l>
+</body>
+<docu id="LoadParams">
+<parameters>
+<parameter id="Competence">
+<default_type>integer</default_type>
+<default_value>1</default_value>
+<description lang="zh_CN">管理权限，这个权限有三级，”操作员”（1），”工程师”（2），”厂商”（3）,拥有不同密码，密码在config文件下明码修改，输入对应密码后显示对应参数。</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>integer</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+<value_list>
+<item>1</item>
+<item>2</item>
+<item>3</item>
+</value_list>
+<value_max>3</value_max>
+<value_min>1</value_min>
+</parameter>
+<parameter id="DefaultValue">
+<description lang="zh_CN">没有参数时输出的默认值</description>
+<sem_type>any</sem_type>
+</parameter>
+<parameter id="Limit">
+<description lang="zh_CN">参数限制，在参数类型是数字类时做大小限制的限制，是一个数组，第 一位最小值，第二位是最大值，参数类型是枚举时该参数为被枚举所有元 素</description>
+<multivalue>optional</multivalue>
+<sem_type>any</sem_type>
+</parameter>
+<parameter id="Parmsetting">
+<mixed_type>false</mixed_type>
+<sem_type>dict</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+</parameter>
+<parameter id="Type">
+<default_type>string</default_type>
+<default_value>int</default_value>
+<description lang="zh_CN">当你解析好界面上的参数["Value"]以什么数据类型 输出，详见附录“数据类型与控件对应”</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>string</sem_type>
+<type_list>
+<item>string</item>
+</type_list>
+<value_list>
+<item>'int'</item>
+<item>'float'</item>
+<item>'bool'</item>
+<item>'int[]'</item>
+<item>'float[]'</item>
+<item>'string'</item>
+<item>'string[]'</item>
+<item>'string_enum'</item>
+<item>'int_enum'</item>
+<item>'float_enum'</item>
+<item>'path'</item>
+<item>'directory'</item>
+</value_list>
+</parameter>
+<parameter id="Value"/>
+<parameter id="level">
+<default_type>string</default_type>
+<default_value>['Check parameters','Internal crack','Area filter']</default_value>
+<description lang="zh_CN">多级目录，数组表示只能用字符串数组</description>
+<mixed_type>false</mixed_type>
+<multivalue>optional</multivalue>
+<sem_type>string</sem_type>
+<type_list>
+<item>string</item>
+</type_list>
+</parameter>
+<parameter id="n">
+<default_type>integer</default_type>
+<default_value>0</default_value>
+<description lang="zh_CN">递归参数，不可变只能0</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>integer</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+<value_list>
+<item>0</item>
+</value_list>
+</parameter>
+</parameters>
+</docu>
+</procedure>
+<procedure name="EnQueueLog">
+<interface>
+<ic>
+<par name="Catlog" base_type="ctrl" dimension="0"/>
+<par name="Meta" base_type="ctrl" dimension="0"/>
+<par name="Tags" base_type="ctrl" dimension="0"/>
+<par name="Values" base_type="ctrl" dimension="0"/>
+</ic>
+</interface>
+<body>
+<l>global def tuple G_RunEngine</l>
+<l>get_dict_tuple (G_RunEngine, 'G_Log_Queue', G_Log_Queue)//日志队列</l>
+<l>* get_dict_tuple (G_RunEngine, 'G_Log_QueueEvent', G_Log_QueueEvent)//日志队列</l>
+<c></c>
+<l>try</l>
+<l>get_system_time(MSecond, Second, Minute, Hour, Day, YDay, Month, Year)</l>
+<l>Time:=1000000000*YDay+10000000*Hour+100000*Minute+1000*Second+MSecond</l>
+<l>create_message(MessageLog)</l>
+<l>set_message_tuple(MessageLog,'Catlog',Catlog+'.txt')</l>
+<l>set_message_tuple(MessageLog,'Time',Time)</l>
+<l>set_message_tuple(MessageLog,'Meta',Meta)</l>
+<l>set_message_tuple(MessageLog,'Tags',Tags)</l>
+<l>set_message_tuple(MessageLog,'Values',Values)</l>
+<l>enqueue_message(G_Log_Queue,MessageLog,[],[])</l>
+<l>clear_message(MessageLog)</l>
+<l>* signal_event (G_Log_QueueEvent)</l>
+<l>catch (Exception)</l>
+<l>endtry</l>
+<l>return ()</l>
+</body>
+<docu id="EnQueueLog">
+<abstract lang="zh_CN">日志记录函数</abstract>
+<parameters>
+<parameter id="Catlog">
+<default_type>string</default_type>
+<default_value>'check'</default_value>
+<description lang="zh_CN">日志文件名</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>string</sem_type>
+<type_list>
+<item>string</item>
+</type_list>
+<values>
+<item>'log'</item>
+<item>'Engine'</item>
+</values>
+</parameter>
+<parameter id="Meta">
+<default_type>string</default_type>
+<default_value>info</default_value>
+<description lang="zh_CN">日志等级：info / debug / warn / error</description>
+<sem_type>string</sem_type>
+<type_list>
+<item>string</item>
+</type_list>
+<values>
+<item>'info'</item>
+<item>'debug'</item>
+<item>'warn'</item>
+<item>'error'</item>
+</values>
+</parameter>
+<parameter id="Tags">
+<description lang="zh_CN">项目名，记录的这条日志的项目名称</description>
+</parameter>
+<parameter id="Values">
+<description lang="zh_CN">值，这条日志的对应的项目的值</description>
+</parameter>
+</parameters>
+</docu>
+</procedure>
+<procedure name="LogException">
+<interface>
+<ic>
+<par name="Exception" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Ex" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<l>        try</l>
+<l>            Ex:=Exception[2]+' '+Exception[7] + ' '+Exception[5]+' '+Exception[4]//导出c#时请使用下面的代码</l>
+<l>        catch (Exception)</l>
+<c>            * 异常元组长度不足时退回简单描述，保证日志函数自身不抛错</c>
+<l>            Ex:=''+Exception</l>
+<l>        endtry</l>
+<l>        try</l>
+<l>            EnQueueLog ('Engine', 'error', '异常', Ex)</l>
+<l>        catch (Exception)</l>
+<l>        endtry</l>
+<c>        *hv_Ex = new HTuple();</c>
+<c>        *hv_Ex.Dispose();</c>
+<c>        *using (HDevDisposeHelper dh = new HDevDisposeHelper())</c>
+<c>        *{</c>
+<c>        *    hv_Ex = hv_Exception.OArr[1].ToString();</c>
+<c>        *}</c>
+<l>return ()</l>
+</body>
+<docu id="LogException">
+<parameters>
+<parameter id="Ex"/>
+<parameter id="Exception"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="Detection_init">
+<interface>
+<ic>
+<par name="ParmDict" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="ResourceDictHandle" base_type="ctrl" dimension="0"/>
+<par name="JSONData" base_type="ctrl" dimension="0"/>
+<par name="Ex" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c></c>
+<l>try  </l>
+<l>   create_dict (ResourceDictHandle)</l>
+<l>*    ModelPath := './config/AlgConfig/semseg_576_int8.xml'</l>
+<c>       </c>
+<l>   LoadParam(ParmDict, ['Model', 'Path'],0, './config/AlgConfig/semseg_576_int8.xml', 3, 'string', [], ModelPath)</l>
+<c></c>
+<l>   create_dict (HDCPU)</l>
+<l>   set_dict_tuple (HDCPU, '工程路径', ModelPath)</l>
+<l>   set_dict_tuple (HDCPU, '使用设备', 'CPU')</l>
+<l>   semseg_load_model (HDCPU, ModelHandle)</l>
+<l>   get_dict_tuple (HDCPU, '宽', Width)</l>
+<l>   get_dict_tuple (HDCPU, '高', Height)</l>
+<l>   get_dict_tuple (HDCPU, '类别数', NumClasses)</l>
+<c> </c>
+<l>   create_dict (HDGPU)</l>
+<l>   set_dict_tuple (HDGPU, '工程路径', ModelPath)</l>
+<l>   set_dict_tuple (HDGPU, '使用设备', 'GPU')</l>
+<l>   semseg_load_model (HDGPU, ModelHandle)</l>
+<l>   get_dict_tuple (HDGPU, '宽', Width)</l>
+<l>   get_dict_tuple (HDGPU, '高', Height)</l>
+<l>   get_dict_tuple (HDGPU, '类别数', NumClasses)</l>
+<c>   </c>
+<c>   </c>
+<l>   open_window (0, 0, 1616, 1213, 0, 'buffer', '', WindowHandle)</l>
+<l>   set_dict_tuple (ResourceDictHandle, 'WindowHandle', WindowHandle)</l>
+<l>   set_draw (WindowHandle, 'margin')</l>
+<l>   set_dict_tuple (ResourceDictHandle, 'ModelHandle', ModelHandle)</l>
+<l>   set_dict_tuple (ResourceDictHandle, 'HDCPU', HDCPU)</l>
+<l>   set_dict_tuple (ResourceDictHandle, 'HDGPU', HDGPU)</l>
+<c></c>
+<l>catch (Exception)</l>
+<l>    LogException (Exception, Ex)</l>
+<c></c>
+<l>endtry</l>
+<l>return ()</l>
+</body>
+<docu id="Detection_init">
+<parameters>
+<parameter id="Ex"/>
+<parameter id="JSONData"/>
+<parameter id="ParmDict"/>
+<parameter id="ResourceDictHandle"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="Detection_process">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+</io>
+<oo>
+<par name="SaveImage" base_type="iconic" dimension="0"/>
+<par name="DispImage" base_type="iconic" dimension="0"/>
+</oo>
+<ic>
+<par name="IDTime" base_type="ctrl" dimension="0"/>
+<par name="ParmDict" base_type="ctrl" dimension="0"/>
+<par name="ResourceDictHandle" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="AllQuality" base_type="ctrl" dimension="0"/>
+<par name="RegionDict" base_type="ctrl" dimension="0"/>
+<par name="Ex" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c></c>
+<l>try</l>
+<c></c>
+<l>    Ex:=[]</l>
+<c></c>
+<l>    select_obj (Image,TOP1, 1)//输入的是一个图像数组</l>
+<l>    gen_image_proto (TOP1, ImageCleared, 0)</l>
+<c></c>
+<l>    select_obj (Image, TOP2, 2)//输入的是一个图像数组</l>
+<l>    select_obj (Image, TOP3, 3)//输入的是一个图像数组</l>
+<l>    compose3 (ImageCleared, TOP2, TOP1, TOP)</l>
+<l>    select_obj (Image,Bottom1, 4)//输入的是一个图像数组</l>
+<l>    select_obj (Image, Bottom2, 5)//输入的是一个图像数组</l>
+<l>    select_obj (Image, Bottom3, 6)//输入的是一个图像数组</l>
+<l>    compose3 (ImageCleared, Bottom2, Bottom1, Bottom)</l>
+<c>    </c>
+<c>    </c>
+<l>    get_dict_tuple (ResourceDictHandle, 'WindowHandle', WindowHandle)</l>
+<c>   </c>
+<c></c>
+<l>    get_dict_tuple (ResourceDictHandle, 'ModelHandle', ModelHandle)</l>
+<l>    get_dict_tuple (ResourceDictHandle, 'HDCPU', CPUHD)</l>
+<l>    get_dict_tuple (ResourceDictHandle, 'HDGPU', GPUHD)</l>
+<c></c>
+<l>    create_dict (AllQuality)</l>
+<c>    **********准备检测************</c>
+<c> </c>
+<l>    LoadParam (ParmDict, ['AI', 'CLASS'], 0,\
+               'OK|Boat_Mark|Carrier_Mark|',\
+               1, 'string', [], CLASSnAME)</l>
+<c></c>
+<l>   set_dict_object (TOP, CPUHD, 'InputImage')</l>
+<c></c>
+<l>   set_dict_object (Bottom, GPUHD, 'InputImage')</l>
+<c>   </c>
+<l>   par_start&lt;ThreadID1&gt; : semseg_predict (ModelHandle, CPUHD)</l>
+<l>   par_start&lt;ThreadID2&gt; : semseg_predict (ModelHandle, GPUHD)</l>
+<l>   par_join ([ThreadID1,ThreadID2])</l>
+<l>   get_dict_object (BLabelImage, GPUHD, 'LabelImage')</l>
+<l>   get_dict_object (FLabelImage, CPUHD, 'LabelImage')</l>
+<c></c>
+<l>   create_dict (RegionDict)</l>
+<l>   create_dict (RegionDict)</l>
+<c></c>
+<l>    blob (TOP1, FLabelImage, FDispImage, RegionDict, CLASSnAME, WindowHandle, ParmDict, 'front')</l>
+<l>    blob (Bottom1, BLabelImage, BDispImage, RegionDict, CLASSnAME, WindowHandle, ParmDict, 'back')</l>
+<l>    concat_obj (FDispImage, BDispImage, ObjectsConcat)</l>
+<l>    tile_images (ObjectsConcat, DispImage, 1, 'horizontal')</l>
+<l>    analyse_Shape_Class_Dll (Image, ParmDict, AllQuality, IDTime, RegionDict, '')</l>
+<l>    SaveImage:=Image</l>
+<l>*     DispImage:=SaveImage</l>
+<c></c>
+<l>catch (Exception)</l>
+<l>    LogException (Exception, Ex)</l>
+<c></c>
+<l>endtry</l>
+<c></c>
+<l>return ()</l>
+</body>
+<docu id="Detection_process">
+<parameters>
+<parameter id="AllQuality"/>
+<parameter id="DispImage"/>
+<parameter id="Ex"/>
+<parameter id="IDTime"/>
+<parameter id="Image"/>
+<parameter id="ParmDict"/>
+<parameter id="RegionDict"/>
+<parameter id="ResourceDictHandle"/>
+<parameter id="SaveImage"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="analyse_Shape_Class_Dll">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+</io>
+<ic>
+<par name="G_ParmDict" base_type="ctrl" dimension="0"/>
+<par name="AllQualitys" base_type="ctrl" dimension="0"/>
+<par name="IDTime" base_type="ctrl" dimension="0"/>
+<par name="RegionDictHandle" base_type="ctrl" dimension="0"/>
+<par name="Grade" base_type="ctrl" dimension="0"/>
+</ic>
+</interface>
+<body>
+<l>try</l>
+<c>    </c>
+<l>    gray_features (Image, Image, 'mean', Gray)</l>
+<c></c>
+<l>get_dict_param (RegionDictHandle, 'keys', [], XidiName)</l>
+<l>for xidiIndex := 0 to |XidiName|-1 by 1</l>
+<l>    get_dict_object(Region,RegionDictHandle, XidiName[xidiIndex])</l>
+<c></c>
+<l>*     union1 (Region, RegionUnion)</l>
+<l>    region_features (Region, 'area', AreaValue)</l>
+<l>    LoadParam (G_ParmDict, ['Check parameters', XidiName[xidiIndex]+Grade, 'Maximum allowed area'],0, 1000, 1, 'int', [0,25000000], MaxAreaVal)</l>
+<l>    LoadParam (G_ParmDict, ['Check parameters', XidiName[xidiIndex]+Grade, 'Allowed total area'],0, 1000, 1, 'int', [0,25000000], SumAreaVal)</l>
+<l>    LoadParam (G_ParmDict, ['Check parameters', XidiName[xidiIndex]+Grade, 'Allowed number'],0, 1000, 1, 'int', [0,25000000], NumVal)</l>
+<l>    LoadParam (G_ParmDict, ['Check parameters', XidiName[xidiIndex]+Grade, 'Maximum allowed length'],0, 1000, 1, 'int', [0,25000000], outer_radiusVal)</l>
+<l>    region_features (Region, 'outer_radius', outer_radiusValue)</l>
+<l>    OKorNG := 1</l>
+<l>    try</l>
+<l>        if (max(AreaValue)&gt;MaxAreaVal               or \
+            sum(AreaValue)&gt;SumAreaVal               or \
+            max(outer_radiusValue)&gt;outer_radiusVal or \
+            |AreaValue|-1&gt;NumVal)</l>
+<c></c>
+<l>            OKorNG := 0</l>
+<l>        endif</l>
+<l>    catch (Exception)</l>
+<l>        AreaValue := 0</l>
+<l>        outer_radiusValue:=0</l>
+<l>    endtry</l>
+<l>    Set_Quality_Dll (Image, Region, IDTime, OKorNG, ['Num','Max area','total area','Max Length','Gray Value'], \
+                [|AreaValue|-1,max(AreaValue),sum(AreaValue),max(outer_radiusValue),Gray], \
+                Quality)</l>
+<l>    set_dict_tuple (AllQualitys, XidiName[xidiIndex]+Grade, Quality)</l>
+<l>endfor</l>
+<l>catch (Exception)</l>
+<l>endtry</l>
+<l>return ()</l>
+</body>
+<docu id="analyse_Shape_Class_Dll">
+<parameters>
+<parameter id="AllQualitys"/>
+<parameter id="G_ParmDict"/>
+<parameter id="Grade"/>
+<parameter id="IDTime"/>
+<parameter id="Image"/>
+<parameter id="RegionDictHandle"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="Set_Quality_Dll">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+<par name="SelectedRegions" base_type="iconic" dimension="0"/>
+</io>
+<ic>
+<par name="TimeID" base_type="ctrl" dimension="0"/>
+<par name="OKorNG" base_type="ctrl" dimension="0"/>
+<par name="Names" base_type="ctrl" dimension="0"/>
+<par name="Vals" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Quality" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c></c>
+<l>create_dict (Quality)</l>
+<l>set_dict_tuple (Quality, 'Quality', OKorNG)</l>
+<l>create_dict (AllRegionDict)</l>
+<l>try</l>
+<l>    region_features (SelectedRegions, 'area', area)</l>
+<l>    if(area!=0)</l>
+<l>        connection (SelectedRegions, ConnectedRegions)</l>
+<c>        * 按外接圆半径从大到小排序，Region1 就是最大缺陷，Run 里直接取 Region1 切图</c>
+<l>        region_features (ConnectedRegions, 'outer_radius', AllR)</l>
+<l>        tuple_sort_index (AllR, RIndices)</l>
+<l>        tuple_inverse (RIndices, RIndicesDesc)</l>
+<l>        count_obj (ConnectedRegions, Number)</l>
+<l>        if(Number&gt;5)</l>
+<l>            Number:=5</l>
+<l>        endif</l>
+<l>        for n:=1 to Number by 1</l>
+<l>            create_dict (RegionDict)</l>
+<l>            select_obj (ConnectedRegions, ObjectSelected, RIndicesDesc[n-1]+1)</l>
+<l>            region_features (ObjectSelected, ['row','column','outer_radius'], Value)</l>
+<l>            set_dict_tuple (RegionDict, 'Y', Value[0])</l>
+<l>            set_dict_tuple (RegionDict, 'X', Value[1])</l>
+<l>            set_dict_tuple (RegionDict, 'R', Value[2])</l>
+<l>            set_dict_tuple (AllRegionDict, 'Region'+n, RegionDict)</l>
+<l>        endfor</l>
+<l>    else</l>
+<c>        </c>
+<c>       </c>
+<l>    endif</l>
+<l>catch (Exception)</l>
+<c>    </c>
+<l>endtry</l>
+<c></c>
+<l>for Index := 0 to |Names|-1 by 1</l>
+<l>    set_dict_tuple (Quality, Names[Index], Vals[Index])</l>
+<l>endfor</l>
+<l>set_dict_tuple (Quality, 'AllRegion', AllRegionDict)//供 Run 按位置切 NG 小图</l>
+<c></c>
+<l>return ()</l>
+</body>
+<docu id="Set_Quality_Dll">
+<parameters>
+<parameter id="Image">
+<description lang="zh_CN">检测的图像</description>
+<multichannel>optional</multichannel>
+<multivalue>false</multivalue>
+<sem_type>image</sem_type>
+<type_list>
+<item>byte</item>
+<item>int1</item>
+<item>int2</item>
+<item>uint2</item>
+<item>int4</item>
+<item>int8</item>
+<item>real</item>
+<item>cyclic</item>
+<item>direction</item>
+<item>complex</item>
+<item>vector_field</item>
+</type_list>
+</parameter>
+<parameter id="Names">
+<default_type>string</default_type>
+<description lang="zh_CN">缺陷属性名</description>
+<mixed_type>false</mixed_type>
+<multivalue>optional</multivalue>
+<sem_type>string</sem_type>
+<type_list>
+<item>string</item>
+</type_list>
+</parameter>
+<parameter id="OKorNG">
+<default_type>integer</default_type>
+<description lang="zh_CN">1为good,2为NG，要分级的话以此类推</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>integer</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+<value_max>0</value_max>
+</parameter>
+<parameter id="Quality"/>
+<parameter id="SelectedRegions">
+<description lang="zh_CN">检测出的缺陷</description>
+<multivalue>false</multivalue>
+<sem_type>region</sem_type>
+</parameter>
+<parameter id="TimeID">
+<default_type>integer</default_type>
+<description lang="zh_CN">数据库的ID</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>integer</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+</parameter>
+<parameter id="Vals">
+<description lang="zh_CN">缺陷属性值</description>
+<sem_type>any</sem_type>
+</parameter>
+</parameters>
+</docu>
+</procedure>
+<procedure name="blob">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+<par name="LabelImage" base_type="iconic" dimension="0"/>
+</io>
+<oo>
+<par name="DispImage" base_type="iconic" dimension="0"/>
+</oo>
+<ic>
+<par name="RegionDict" base_type="ctrl" dimension="0"/>
+<par name="CLASSnAME" base_type="ctrl" dimension="0"/>
+<par name="WindowHandle" base_type="ctrl" dimension="0"/>
+<par name="ParmDict" base_type="ctrl" dimension="0"/>
+<par name="Grade" base_type="ctrl" dimension="0"/>
+</ic>
+</interface>
+<body>
+<l>colour:= ['black','white','red','green','blue','dim gray','gray','light gray','cyan',\
+          'magenta','yellow','medium slate blue','coral','slate blue','spring green',\
+          'orange red','dark olive green','pink','cadet blue','goldenrod','orange','gold',\
+          'forest green','cornflower blue','navy','turquoise','dark slate blue','light blue',\
+          'indian red','violet red','light steel blue','medium blue','khaki','violet','firebrick',\
+           'midnight blue']</l>
+<l>    tuple_split (CLASSnAME, '|', CLASSnAME)</l>
+<l>    get_image_size (Image, Width, Height)</l>
+<l>    set_part (WindowHandle, 0, 0, Height-1, Width-1)</l>
+<l>    disp_obj (Image, WindowHandle)</l>
+<l>    for Index := 0 to |CLASSnAME|-1 by 1</l>
+<l>        threshold (LabelImage, Region, Index, Index)</l>
+<l>        connection (Region, ConnectedRegions)</l>
+<l>        LoadParam (ParmDict, [ 'Display', CLASSnAME[Index], 'Color'], 0, 'red', 3, 'string_enum', colour, colourVal)</l>
+<l>        set_color (WindowHandle, colourVal)</l>
+<l>        LoadParam (ParmDict, [ 'Check parameters', CLASSnAME[Index], 'Area filter'], 0, 1000, 3, 'int', [0,25000000], AreaVal)</l>
+<l>        select_shape (ConnectedRegions, SelectedRegions, 'area', 'and', AreaVal, 25000000)</l>
+<l>        disp_obj (SelectedRegions, WindowHandle)</l>
+<l>        set_dict_object (SelectedRegions, RegionDict, CLASSnAME[Index]+Grade)</l>
+<l>    endfor</l>
+<l>    dump_window_image (DispImage, WindowHandle)</l>
+<l>return ()</l>
+</body>
+<docu id="blob">
+<parameters>
+<parameter id="CLASSnAME"/>
+<parameter id="DispImage"/>
+<parameter id="Grade"/>
+<parameter id="Image"/>
+<parameter id="LabelImage"/>
+<parameter id="ParmDict"/>
+<parameter id="RegionDict"/>
+<parameter id="WindowHandle"/>
+</parameters>
+</docu>
+</procedure>
+</hdevelop>

@@ -1,0 +1,40 @@
+/* halcon.rc -- version resource for the halcon.dll substitute.
+
+   The resource is functional, not decorative: HDevelop reads the file version
+   of the halcon.dll it loaded (GetFileVersionInfo) and compares it against the
+   version recorded in help/operators_<lang>.num, so a dll without a version
+   resource makes it refuse to start with "wrong help file version".
+
+   The numbers below are the ones the shipped 24.11.1.0 image carries, which is
+   what the shipped help files were built against. */
+
+#include <winver.h>
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION    24,11,1,0
+ PRODUCTVERSION 24,11,1,0
+ FILEFLAGSMASK  0x3fL
+ FILEFLAGS      0x0L
+ FILEOS         VOS_NT_WINDOWS32
+ FILETYPE       VFT_DLL
+ FILESUBTYPE    0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904b0"
+        BEGIN
+            VALUE "CompanyName",      "HalconLite\0"
+            VALUE "FileDescription",  "HALCON Image Processing Library\0"
+            VALUE "FileVersion",      "24.11.1.0\0"
+            VALUE "InternalName",     "halcon\0"
+            VALUE "OriginalFilename", "halcon.dll\0"
+            VALUE "ProductName",      "HALCON Progress-Steady Edition\0"
+            VALUE "ProductVersion",   "24.11.1.0\0"
+            VALUE "Comments",         "HALCONARCH=x64-win64\0"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x409, 1200
+    END
+END

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/gip.txt', 'output', fh)</l>
+<l>gen_image_const (Img, 'byte', 8, 6)</l>
+<l>get_image_pointer1 (Img, Pointer, Type, Width, Height)</l>
+<l>fwrite_string (fh, 'type=' + Type + ' w=' + (Width$'d') + ' h=' + (Height$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>tuple_type (Pointer, TP)</l>
+<l>fwrite_string (fh, 'pointer num=' + (|Pointer|$'d') + ' type=' + (TP[0]$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>if (TP[0] == 1)</l>
+<l>  fwrite_string (fh, 'pointer val=' + (Pointer[0]$'d'))</l>
+<l>elseif (TP[0] == 4)</l>
+<l>  fwrite_string (fh, 'pointer val=' + (Pointer[0]$'s'))</l>
+<l>else</l>
+<l>  fwrite_string (fh, 'pointer other')</l>
+<l>endif</l>
+<l>fnew_line (fh)</l>
+<l>read_image (RI, 'clip')</l>
+<l>get_image_pointer1 (RI, P2, T2, W2, H2)</l>
+<l>fwrite_string (fh, 'clip type=' + T2 + ' w=' + (W2$'d') + ' h=' + (H2$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>create_dict (O)</l>
+<l>gen_image_const (I, 'byte', 20, 20)</l>
+<l>threshold (I, R, 200, 255)</l>
+<l>count_obj (R, NR)</l>
+<l>set_dict_tuple (O, 'zero_area_n', NR)</l>
+<l>try</l>
+<l>region_features (R, ['row','column','outer_radius'], V)</l>
+<l>set_dict_tuple (O, 'zero_area', ['ok', |V|, V])</l>
+<l>catch (E)</l>
+<l>set_dict_tuple (O, 'zero_area', ['err', E])</l>
+<l>endtry</l>
+<l>gen_empty_obj (E2)</l>
+<l>try</l>
+<l>region_features (E2, ['row','column','outer_radius'], V2)</l>
+<l>set_dict_tuple (O, 'empty_obj', ['ok', |V2|, V2])</l>
+<l>catch (E3)</l>
+<l>set_dict_tuple (O, 'empty_obj', ['err', E3])</l>
+<l>endtry</l>
+<l>write_dict (O, './t_rf2.json', 'file_type', 'json')</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

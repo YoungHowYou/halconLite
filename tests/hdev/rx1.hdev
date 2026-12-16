@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/rx2.txt', 'output', fh)</l>
+<l>NL := chr(10)</l>
+<l>BS := chr(92)</l>
+<l>Pat := BS + BS + BS + 's*' + BS + 'n'</l>
+<l>fwrite_string (fh, 'pat=' + Pat)</l>
+<l>fnew_line (fh)</l>
+<l>tuple_regexp_test ('abc', Pat, N0)</l>
+<l>fwrite_string (fh, 'plain=' + (N0$'d') + ' nums=' + (|N0|$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>D1 := 'a' + BS + NL + ' b'</l>
+<l>tuple_regexp_test (D1, Pat, N1)</l>
+<l>fwrite_string (fh, 'bs+nl=' + (N1$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>D2 := 'a' + BS + ' ' + NL + ' b'</l>
+<l>tuple_regexp_test (D2, Pat, N2)</l>
+<l>fwrite_string (fh, 'bs+sp+nl=' + (N2$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>D3 := 'a' + BS + NL + 'b' + BS + NL + 'c'</l>
+<l>tuple_regexp_test (D3, Pat, N3)</l>
+<l>fwrite_string (fh, 'two=' + (N3$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>tuple_regexp_test (['abc','a' + BS + NL + 'b','x'], Pat, N4)</l>
+<l>fwrite_string (fh, 'multi num=' + (|N4|$'d') + ' v=' + (N4[0]$'d') + ',' + (N4[1]$'d') + ',' + (N4[2]$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>tuple_regexp_test ('a' + BS + BS + NL + 'b', Pat, N5)</l>
+<l>fwrite_string (fh, 'doublebs=' + (N5$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

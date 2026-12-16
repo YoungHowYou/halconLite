@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_region_points (R1, [1,2,5,5], [3,3,7,8])</l>
+<l>area_center (R1, A1, B1, C1)</l>
+<l>gen_region_points (R2, [10], [20])</l>
+<l>area_center (R2, A2, B2, C2)</l>
+<l>gen_region_points (R3, [], [])</l>
+<l>area_center (R3, A3, B3, C3)</l>
+<l>gen_region_points (R4, 5, 7)</l>
+<l>area_center (R4, A4, B4, C4)</l>
+<l>gen_region_line (L1, 1, 2, 10, 20)</l>
+<l>area_center (L1, D1, E1, F1)</l>
+<l>get_region_runs (L1, LR, LB, LE)</l>
+<l>gen_region_line (L2, 5, 5, 5, 5)</l>
+<l>area_center (L2, D2, E2, F2)</l>
+<l>gen_region_line (L3, 5, 30, 5, 10)</l>
+<l>area_center (L3, D3, E3, F3)</l>
+<l>gen_region_line (L4, 10, 10, 5, 10)</l>
+<l>area_center (L4, D4, E4, F4)</l>
+<l>gen_region_line (L5, 100, 3, 40, 3)</l>
+<l>area_center (L5, D5, E5, F5)</l>
+<l>gen_region_polygon_filled (P1, [10,30,30], [10,20,5])</l>
+<l>area_center (P1, G1, H1, I1)</l>
+<l>get_region_runs (P1, PR, PB, PE)</l>
+<l>gen_region_polygon_filled (P2, [10,10,30,30], [10,40,40,10])</l>
+<l>area_center (P2, G2, H2, I2)</l>
+<l>gen_region_polygon_filled (P3, [0,0,4,4], [0,4,4,0])</l>
+<l>get_region_runs (P3, QR, QB, QE)</l>
+<l>gen_region_polygon_filled (P4, [20,60,60,20], [30,30,90,90])</l>
+<l>area_center (P4, G4, H4, I4)</l>
+<l>smallest_rectangle1 (P4, J1, J2, J3, J4)</l>
+<l>gen_region_line (L6, 10, 20, 1, 2)</l>
+<l>get_region_runs (L6, R6, B6, E6)</l>
+<l>gen_region_line (L7, 10, 2, 1, 20)</l>
+<l>get_region_runs (L7, R7, B7, E7)</l>
+<l>gen_region_line (L8, 1, 20, 10, 2)</l>
+<l>get_region_runs (L8, R8, B8, E8)</l>
+<l>gen_region_line (L9, 40, 50, 20, 51)</l>
+<l>get_region_runs (L9, R9, B9, E9)</l>
+</body>
+</procedure>
+</hdevelop>

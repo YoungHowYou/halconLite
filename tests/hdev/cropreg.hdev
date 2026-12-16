@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Im, 'zeiss1')</l>
+<l>crop_rectangle1 (Im, P1, 10, 20, 40, 60)</l>
+<l>get_image_size (P1, P1W, P1H)</l>
+<l>get_grayval (P1, 0, 0, G1)</l>
+<l>get_grayval (Im, 10, 20, G0)</l>
+<l>crop_rectangle1 (Im, P2, 0, 0, 556, 678)</l>
+<l>get_image_size (P2, P2W, P2H)</l>
+<l>crop_part (Im, P4, 10, 20, 31, 41)</l>
+<l>get_image_size (P4, P4W, P4H)</l>
+<l>get_grayval (P4, 0, 0, G4)</l>
+<l>crop_part (Im, P7, 10, 20, 41, 31)</l>
+<l>get_image_size (P7, P7W, P7H)</l>
+<l>gen_rectangle1 (R, 10, 20, 40, 60)</l>
+<l>move_region (R, M1, 5, -7)</l>
+<l>area_center (M1, AM, RM, KM)</l>
+<l>smallest_rectangle1 (M1, B1, B2, B3, B4)</l>
+<l>move_region (R, M2, -8, 0)</l>
+<l>smallest_rectangle1 (M2, D1, D2, D3, D4)</l>
+<l>area_center (M2, AM2, RM2, KM2)</l>
+<l>move_region (R, M3, 0.5, 1.4)</l>
+<l>smallest_rectangle1 (M3, E1, E2, E3, E4)</l>
+<l>area_center (M3, AM3, RM3, KM3)</l>
+<l>gen_rectangle1 (R2, 0, 0, 20, 20)</l>
+<l>move_region (R2, M4, -5, -5)</l>
+<l>smallest_rectangle1 (M4, F1, F2, F3, F4)</l>
+<l>area_center (M4, AM4, RM4, KM4)</l>
+</body>
+</procedure>
+</hdevelop>

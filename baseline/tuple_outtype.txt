@@ -1,0 +1,149 @@
+# tuple operator output type, recovered from the HPrepOut call (rva 0x756580)
+# opid	name	rva	kind	detail
+96	tuple_union	0x30cf840	input	dword ptr [rsp + 0x90]
+97	tuple_intersection	0x30dad00	other	r14d
+98	tuple_difference	0x30e7ac0	other	r15d
+99	tuple_symmdiff	0x30faf80	input	dword ptr [rsp + 0x90]
+100	tuple_is_string_elem	0x3113f80	const	1
+101	tuple_is_real_elem	0x3113800	const	1
+102	tuple_is_int_elem	0x3113080	const	1
+103	tuple_type_elem	0x3112380	const	1
+104	tuple_is_mixed	0x3112280	const	1
+105	tuple_is_string	0x3112080	const	1
+106	tuple_is_real	0x3111f80	const	1
+107	tuple_is_int	0x3111e80	const	1
+108	tuple_type	0x3111a40	const	1
+109	tuple_histo_range	0x30a14c0	no_prep	
+110	tuple_regexp_select	0x3023c80	no_prep	
+111	tuple_regexp_test	0x3023ac0	const	1
+112	tuple_regexp_replace	0x3023880	const	4
+113	tuple_regexp_match	0x3023540	const	4
+114	tuple_rand	0x3097100	const	2
+115	tuple_length	0x309ed80	const	1
+116	tuple_sgn	0x3063080	const	1
+117	tuple_max2	0x3061f80	table	in dword ptr [rsp + 0x5c] ; or eax, dword ptr [rsp + 0x58]
+118	tuple_min2	0x305c9c0	table	in dword ptr [rsp + 0x5c] ; or eax, dword ptr [rsp + 0x58]
+119	tuple_max	0x309ec80	input	dword ptr [rsp + 0x48]
+120	tuple_min	0x309e180	input	dword ptr [rsp + 0x48]
+121	tuple_cumul	0x30624c0	input	dword ptr [rax + 0x18]
+122	tuple_select_rank	0x30c8880	no_prep	
+123	tuple_median	0x309ee00	no_prep	
+124	tuple_sum	0x309d0c0	no_prep	
+125	tuple_mean	0x309d680	const	2
+126	tuple_deviation	0x309c800	const	2
+127	tuple_uniq	0x30c7b40	input	dword ptr [rdi + 0x18]
+128	tuple_find_last	0x30a7080	const	1
+129	tuple_find_first	0x30a6480	const	1
+130	tuple_find	0x30a39c0	const	1
+131	tuple_sort_index	0x309c0c0	const	1
+132	tuple_sort	0x309a200	input	dword ptr [rax + 0x18]
+133	tuple_inverse	0x30987c0	input	dword ptr [rax + 0x18]
+134	tuple_concat	0x3095a00	no_prep	
+135	tuple_select_range	0x30c6e40	input	dword ptr [rsp + 0x68]
+136	tuple_last_n	0x30c6340	input	dword ptr [rsp + 0x58]
+137	tuple_first_n	0x30c5880	input	dword ptr [rsp + 0x58]
+138	tuple_insert	0x30c1f00	no_prep	
+139	tuple_replace	0x30b5440	no_prep	
+140	tuple_remove	0x30add80	input	dword ptr [r15 + 0x2c]
+141	tuple_select_mask	0x30c4e80	input	dword ptr [r15 + 0x2c]
+142	tuple_select	0x30c3300	input	dword ptr [rax + 0x28]
+143	tuple_str_bit_select	0x30c2a80	input	dword ptr [rax + 0x28]
+144	tuple_gen_sequence	0x3093780	no_prep	
+145	tuple_gen_const	0x3092840	input	dword ptr [rsp + 0x68]
+146	tuple_environment	0x310f4c0	const	4
+147	tuple_split	0x310bd40	no_prep	
+148	tuple_substr	0x3108d80	const	4
+149	tuple_str_last_n	0x3107e80	const	4
+150	tuple_str_first_n	0x3105d40	const	4
+151	tuple_strrchr	0x3103440	const	1
+152	tuple_strchr	0x3101640	const	1
+153	tuple_strrstr	0x30ff840	const	1
+154	tuple_strstr	0x30fe5c0	const	1
+155	tuple_strlen	0x30fd400	const	1
+156	tuple_less_equal_elem	0x308ca80	const	1
+157	tuple_less_elem	0x3087bc0	const	1
+158	tuple_greater_equal_elem	0x3082b00	const	1
+159	tuple_greater_elem	0x307dc40	const	1
+160	tuple_not_equal_elem	0x3078b80	const	1
+161	tuple_equal_elem	0x3072940	const	1
+162	tuple_less_equal	0x306ca00	const	1
+163	tuple_less	0x306c800	const	1
+164	tuple_greater_equal	0x306c5c0	const	1
+165	tuple_greater	0x306c3c0	const	1
+166	tuple_not_equal	0x3069840	const	1
+167	tuple_equal	0x3069680	const	1
+168	tuple_not	0x30ab440	const	1
+169	tuple_xor	0x30aaec0	const	1
+170	tuple_or	0x30aa300	const	1
+171	tuple_and	0x30a9200	const	1
+172	tuple_bnot	0x3067a80	const	1
+173	tuple_bxor	0x3067580	const	1
+174	tuple_bor	0x3066700	const	1
+175	tuple_band	0x3065880	const	1
+176	tuple_rsh	0x3064a00	const	1
+177	tuple_lsh	0x3063c80	const	1
+178	tuple_chrt	0x3092080	const	8
+179	tuple_ords	0x3091cc0	no_prep	
+180	tuple_chr	0x3090dc0	const	4
+181	tuple_ord	0x3090980	const	1
+182	tuple_string	0x3090240	no_prep	
+183	tuple_is_number	0x3111840	const	1
+184	tuple_number	0x308e640	const	8
+185	tuple_round	0x308d880	const	1
+186	tuple_int	0x308d580	const	1
+187	tuple_real	0x308d080	const	2
+188	tuple_ldexp	0x3057440	const	2
+189	tuple_fmod	0x3055a80	const	2
+190	tuple_mod	0x303d980	table	in dword ptr [rsp + 0x5c] ; or eax, dword ptr [rsp + 0x58]
+191	tuple_ceil	0x3054200	const	2
+192	tuple_floor	0x3053980	const	2
+193	tuple_pow	0x3051440	table	in dword ptr [rsp + 0x5c] ; or eax, 2 ; or eax, dword ptr [r10 + 0x28]
+194	tuple_log10	0x304ee40	const	2
+195	tuple_log	0x304eac0	const	2
+196	tuple_exp	0x304d300	const	2
+197	tuple_tanh	0x304b880	const	2
+198	tuple_cosh	0x304af00	const	2
+199	tuple_sinh	0x304a580	const	2
+200	tuple_rad	0x3049c00	table	in dword ptr [rsp + 0x48] ; or eax, 2
+201	tuple_deg	0x3048ec0	table	in dword ptr [rsp + 0x48] ; or eax, 2
+202	tuple_atan2	0x30480c0	table	in dword ptr [rsp + 0x5c] ; or eax, 2 ; or eax, dword ptr [r10 + 0x28]
+203	tuple_atan	0x3046c00	table	in dword ptr [rsp + 0x48] ; or eax, 2
+204	tuple_acos	0x3046280	table	in dword ptr [rsp + 0x48] ; or eax, 2
+205	tuple_asin	0x3045e80	table	in dword ptr [rsp + 0x48] ; or eax, 2
+206	tuple_tan	0x3045a80	table	in dword ptr [rsp + 0x48] ; or eax, 2
+207	tuple_cos	0x3045100	table	in dword ptr [rsp + 0x48] ; or eax, 2
+208	tuple_sin	0x3044780	table	in dword ptr [rsp + 0x48] ; or eax, 2
+209	tuple_fabs	0x3043e00	table	in dword ptr [rsp + 0x48] ; or eax, 2
+210	tuple_sqrt	0x303ecc0	table	in dword ptr [rsp + 0x48] ; or eax, 2
+211	tuple_abs	0x303ea00	input	dword ptr [rax + 0x18]
+212	tuple_neg	0x303e240	input	dword ptr [rax + 0x18]
+213	tuple_div	0x303cf00	table	in dword ptr [rsp + 0x5c] ; or eax, dword ptr [rsp + 0x58]
+214	tuple_mult	0x303aa00	table	in dword ptr [rsp + 0x5c] ; or eax, dword ptr [rsp + 0x58]
+215	tuple_sub	0x30374c0	table	in dword ptr [rsp + 0x5c] ; or eax, dword ptr [rsp + 0x58]
+216	tuple_add	0x3033d40	table	in dword ptr [rsp + 0x5c] ; or eax, dword ptr [rsp + 0x58]
+2133	tuple_is_handle	0x3112180	const	1
+2134	tuple_is_handle_elem	0x3114700	const	1
+2135	tuple_is_serializable	0x30a2b40	const	1
+2136	tuple_is_serializable_elem	0x30a2d00	const	1
+2137	tuple_is_valid_handle	0x831200	const	1
+2138	tuple_sem_type	0x3111b00	no_prep	
+2139	tuple_sem_type_elem	0x3112a80	const	4
+2186	tuple_acosh	0x304c580	const	2
+2187	tuple_asinh	0x304c200	const	2
+2188	tuple_atanh	0x304c980	const	2
+2189	tuple_cbrt	0x303f640	const	2
+2190	tuple_erf	0x3052780	const	2
+2191	tuple_erfc	0x3053100	const	2
+2192	tuple_exp10	0x304ddc0	const	2
+2193	tuple_exp2	0x304e740	const	2
+2194	tuple_hypot	0x30439c0	const	2
+2195	tuple_lgamma	0x3051e00	const	2
+2196	tuple_log2	0x304f1c0	const	2
+2197	tuple_tgamma	0x3051980	const	2
+2272	tuple_join	0x310edc0	no_prep	
+2285	tuple_constant	0x3094dc0	const	1
+2286	tuple_is_nan_elem	0x3111940	const	1
+2301	tuple_repeat	0x3095c40	no_prep	
+2302	tuple_repeat_elem	0x3095f00	no_prep	
+2303	tuple_str_replace	0x310f5c0	const	4
+2310	tuple_str_distance	0x3110180	const	1

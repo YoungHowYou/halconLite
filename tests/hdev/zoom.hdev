@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_image_const (Image, 'byte', 6, 5)</l>
+<l>Rows := []</l>
+<l>Cols := []</l>
+<l>Vals := []</l>
+<l>for r := 0 to 4 by 1</l>
+<l>    for c := 0 to 5 by 1</l>
+<l>        Rows := [Rows, r]</l>
+<l>        Cols := [Cols, c]</l>
+<l>        Vals := [Vals, 10 * r + c]</l>
+<l>    endfor</l>
+<l>endfor</l>
+<l>set_grayval (Image, Rows, Cols, Vals)</l>
+<l>zoom_image_factor (Image, Z3, 0.5, 0.5, 'nearest_neighbor')</l>
+<l>get_image_size (Z3, W3, H3)</l>
+<l>get_grayval (Z3, [0,0,0,1,1,1,2,2,2], [0,1,2,0,1,2,0,1,2], G3)</l>
+<l>zoom_image_factor (Image, Z2, 2, 2, 'nearest_neighbor')</l>
+<l>get_image_size (Z2, W2, H2)</l>
+<l>get_grayval (Z2, [0,1,2,3,4,5,6,7,8,9], [0,0,0,0,0,0,0,0,0,0], GC2)</l>
+<l>zoom_image_factor (Image, ZB, 2, 2, 'bilinear')</l>
+<l>get_grayval (ZB, [0,2,4,6,8], [0,2,4,6,8], GB)</l>
+<l>zoom_image_factor (Image, ZB2, 0.5, 0.5, 'bilinear')</l>
+<l>get_grayval (ZB2, [0,1,2], [0,1,2], GB2)</l>
+<l>zoom_image_factor (Image, ZO, 1.5, 1.5, 'bilinear')</l>
+<l>get_image_size (ZO, WO, HO)</l>
+<l>get_grayval (ZO, [0,1,2,3], [0,1,2,3], GO)</l>
+</body>
+</procedure>
+</hdevelop>

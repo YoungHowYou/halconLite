@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* dict / message object entries, verified through count_obj</c>
+<l>create_dict (D)</l>
+<l>gen_rectangle1 (R1, 10, 10, 50, 50)</l>
+<l>set_dict_object (R1, D, 'o1')</l>
+<l>get_dict_param (D, 'key_data_type', 'o1', T1)</l>
+<l>get_dict_param (D, 'key_exists', 'o1', E1)</l>
+<l>get_dict_object (A, D, 'o1')</l>
+<l>count_obj (A, NA)</l>
+<l>gen_rectangle1 (R2, 0, 0, 9, 9)</l>
+<l>concat_obj (R1, R2, Two)</l>
+<l>set_dict_object (Two, D, 'two')</l>
+<l>get_dict_object (B, D, 'two')</l>
+<l>count_obj (B, NB)</l>
+<l>clear_obj (R1)</l>
+<l>clear_obj (R2)</l>
+<l>clear_obj (Two)</l>
+<l>get_dict_object (A2, D, 'o1')</l>
+<l>count_obj (A2, NA2)</l>
+<l>get_dict_object (B2, D, 'two')</l>
+<l>count_obj (B2, NB2)</l>
+<l>set_dict_tuple (D, 'n', 5)</l>
+<l>get_dict_param (D, 'key_data_type', 'n', T2)</l>
+<l>set_dict_object (A, D, 'n')</l>
+<l>get_dict_param (D, 'key_data_type', 'n', T3)</l>
+<l>set_dict_object (A, D, 7)</l>
+<l>get_dict_param (D, 'key_data_type', 7, T4)</l>
+<l>get_dict_param (D, 'key_exists', 7, E2)</l>
+<l>set_dict_tuple (D, 'o1', [1, 2])</l>
+<l>get_dict_param (D, 'key_data_type', 'o1', T5)</l>
+<l>get_dict_tuple (D, 'o1', G)</l>
+<l>create_message (M)</l>
+<l>set_message_obj (A, M, 'mo')</l>
+<l>get_message_param (M, 'key_data_type', 'mo', MT)</l>
+<l>get_message_param (M, 'message_keys', [], MK)</l>
+<l>get_message_obj (O, M, 'mo')</l>
+<l>count_obj (O, NO)</l>
+<l>set_message_tuple (M, 'tn', 3)</l>
+<l>get_message_tuple (M, 'tn', TV)</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

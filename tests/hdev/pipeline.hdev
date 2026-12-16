@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* the canonical HALCON pipeline: connection -> select_shape -> area_center</c>
+<c>* built on gen_region_runs so no paint_region / union2 is needed</c>
+<l>gen_region_runs (Two, [2,10,11,12,13,14,15,16,17,18,19], [2,20,20,20,20,20,20,20,20,20,20], [6,30,30,30,30,30,30,30,30,30,30])</l>
+<l>connection (Two, CR)</l>
+<l>count_obj (CR, N)</l>
+<l>area_center (CR, A, Rw, Cl)</l>
+<l>select_shape (CR, Big, 'area', 'and', 30, 9999)</l>
+<l>count_obj (Big, NB)</l>
+<l>area_center (Big, AB, RB, CB)</l>
+<l>select_shape (CR, Small, 'area', 'and', 1, 29)</l>
+<l>count_obj (Small, NS)</l>
+<l>area_center (Small, AS, RS, CS)</l>
+<l>select_shape (CR, ByRow, 'row', 'and', 5, 15)</l>
+<l>count_obj (ByRow, NR)</l>
+<l>area_center (ByRow, AR, RR, CRw)</l>
+<l>select_shape (CR, ByCol, 'column', 'and', 25, 40)</l>
+<l>area_center (ByCol, AC, RC, CC)</l>
+<l>select_shape (CR, ByWidth, 'width', 'and', 5, 20)</l>
+<l>area_center (ByWidth, AW, RWw, CW)</l>
+<l>select_shape (CR, ByHeight, 'height', 'and', 5, 20)</l>
+<l>area_center (ByHeight, AH, RH, CH)</l>
+<l>select_shape (CR, ByRatio, 'ratio', 'and', 0.9, 1.1)</l>
+<l>area_center (ByRatio, ARt, RRt, CRt)</l>
+<l>select_shape (CR, Two2, ['area','column'], 'and', [30,20], [9999,40])</l>
+<l>count_obj (Two2, N2)</l>
+<l>area_center (Two2, A2, R2o, C2o)</l>
+<l>select_shape (CR, Both, ['area','row'], 'or', [30,5], [9999,8])</l>
+<l>count_obj (Both, N3)</l>
+<l>area_center (Both, A3, R3, C3)</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

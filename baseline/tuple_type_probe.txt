@@ -1,0 +1,141 @@
+# result tuple_type per input shape, measured with the shipped hrun (HDevelop semantics)
+# shapes: long [1,-2,3] / double [1.5,-2.25] / string ['ab','c'] / mixed ['ab',1]
+# name	arity	long	double	string	mixed
+tuple_abs	1	1	2	err 1201	err 1201
+tuple_acos	1	err 1301	err 1301	err 1201	err 1201
+tuple_acosh	1	err 1301	err 1301	err 1201	err 1201
+tuple_add	2	1	2	4	8
+tuple_and	2	1	err 1201	err 1201	err 1201
+tuple_asin	1	err 1301	err 1301	err 1201	err 1201
+tuple_asinh	1	2	2	err 1201	err 1201
+tuple_atan	1	2	2	err 1201	err 1201
+tuple_atan2	2	2	2	err 1201	err 1201
+tuple_atanh	1	err 1301	err 1301	err 1201	err 1201
+tuple_band	2	1	err 1201	err 1201	err 1201
+tuple_bnot	1	1	err 1201	err 1201	err 1201
+tuple_bor	2	1	err 1201	err 1201	err 1201
+tuple_bxor	2	1	err 1201	err 1201	err 1201
+tuple_cbrt	1	2	2	err 1201	err 1201
+tuple_ceil	1	2	2	err 1201	err 1201
+tuple_chr	1	err 1301	err 1201	err 1201	err 1201
+tuple_chrt	1	err 1301	err 1201	err 1201	err 1201
+tuple_concat	2	1	2	4	8
+tuple_constant	1	err 1201	err 1201	err 1401	err 1201
+tuple_cos	1	2	2	err 1201	err 1201
+tuple_cosh	1	2	2	err 1201	err 1201
+tuple_cumul	1	1	2	err 1201	err 1201
+tuple_deg	1	2	2	err 1201	err 1201
+tuple_deviation	1	2	2	err 1201	err 1201
+tuple_difference	2	31	31	31	31
+tuple_div	2	1	2	err 1201	err 1201
+tuple_environment	1	err 1201	err 1201	4	err 1201
+tuple_equal	2	1	1	1	1
+tuple_equal_elem	2	1	1	1	1
+tuple_erf	1	2	2	err 1201	err 1201
+tuple_erfc	1	2	2	err 1201	err 1201
+tuple_exp	1	2	2	err 1201	err 1201
+tuple_exp10	1	2	2	err 1201	err 1201
+tuple_exp2	1	2	2	err 1201	err 1201
+tuple_fabs	1	2	2	err 1201	err 1201
+tuple_find	2	1	1	1	1
+tuple_find_first	2	1	1	1	1
+tuple_find_last	2	1	1	1	1
+tuple_first_n	2	err 1402	err 1302	err 1202	err 1202
+tuple_floor	1	2	2	err 1201	err 1201
+tuple_fmod	2	2	2	err 1201	err 1201
+tuple_gen_const	2	err 1401	err 1401	err 1401	err 1401
+tuple_greater	2	1	1	1	1
+tuple_greater_elem	2	1	1	1	1
+tuple_greater_equal	2	1	1	1	1
+tuple_greater_equal_elem	2	1	1	1	1
+tuple_hypot	2	2	2	err 1201	err 1201
+tuple_int	1	1	1	err 1201	err 1201
+tuple_intersection	2	1	2	4	8
+tuple_inverse	1	1	2	4	8
+tuple_is_handle	1	1	1	1	1
+tuple_is_handle_elem	1	1	1	1	1
+tuple_is_int	1	1	1	1	1
+tuple_is_int_elem	1	1	1	1	1
+tuple_is_mixed	1	1	1	1	1
+tuple_is_nan_elem	1	1	1	1	1
+tuple_is_number	1	1	1	1	1
+tuple_is_real	1	1	1	1	1
+tuple_is_real_elem	1	1	1	1	1
+tuple_is_serializable	1	1	1	1	1
+tuple_is_serializable_elem	1	1	1	1	1
+tuple_is_string	1	1	1	1	1
+tuple_is_string_elem	1	1	1	1	1
+tuple_is_valid_handle	1	err 1201	err 1201	err 1201	err 1201
+tuple_join	2	err 1201	err 1201	4	err 1201
+tuple_last_n	2	err 1402	err 1302	err 1202	err 1202
+tuple_ldexp	2	2	2	err 1201	err 1201
+tuple_length	1	1	1	1	1
+tuple_less	2	1	1	1	1
+tuple_less_elem	2	1	1	1	1
+tuple_less_equal	2	1	1	1	1
+tuple_less_equal_elem	2	1	1	1	1
+tuple_lgamma	1	err 1301	2	err 1201	err 1201
+tuple_log	1	err 1301	err 1301	err 1201	err 1201
+tuple_log10	1	err 1301	err 1301	err 1201	err 1201
+tuple_log2	1	err 1301	err 1301	err 1201	err 1201
+tuple_lsh	2	1	err 1201	err 1201	err 1201
+tuple_max	1	1	2	4	err 1201
+tuple_max2	2	1	2	4	8
+tuple_mean	1	2	2	err 1201	err 1201
+tuple_median	1	1	2	err 1201	err 1201
+tuple_min	1	1	2	4	err 1201
+tuple_min2	2	1	2	4	8
+tuple_mod	2	1	err 1201	err 1201	err 1201
+tuple_mult	2	1	2	err 1201	err 1201
+tuple_neg	1	1	2	err 1201	err 1201
+tuple_not	1	1	err 1201	err 1201	err 1201
+tuple_not_equal	2	1	1	1	1
+tuple_not_equal_elem	2	1	1	1	1
+tuple_number	1	1	2	8	8
+tuple_or	2	1	err 1201	err 1201	err 1201
+tuple_ord	1	err 1201	err 1201	err 1301	err 1301
+tuple_ords	1	1	err 1201	1	1
+tuple_pow	2	2	err 1302	err 1201	err 1201
+tuple_rad	1	2	2	err 1201	err 1201
+tuple_rand	1	err 1401	err 1401	err 1401	err 1401
+tuple_real	1	2	2	err 1201	err 1201
+tuple_regexp_match	2	err 1201	err 1201	err 1302	err 1201
+tuple_regexp_select	2	err 1201	err 1201	err 1302	err 1201
+tuple_regexp_test	2	err 1201	err 1201	err 1302	err 1201
+tuple_remove	2	1	err 1202	err 1202	err 1202
+tuple_repeat	2	err 1402	err 1402	err 1402	err 1402
+tuple_repeat_elem	2	err 1402	err 1402	err 1402	err 1402
+tuple_round	1	1	1	err 1201	err 1201
+tuple_rsh	2	1	err 1201	err 1201	err 1201
+tuple_select	2	err 1302	err 1302	err 1202	err 1202
+tuple_select_mask	2	1	err 1202	err 1202	err 1202
+tuple_select_rank	2	err 1402	err 1402	err 1402	err 1402
+tuple_sem_type	1	4	4	4	4
+tuple_sem_type_elem	1	4	4	4	4
+tuple_sgn	1	1	1	err 1201	err 1201
+tuple_sin	1	2	2	err 1201	err 1201
+tuple_sinh	1	2	2	err 1201	err 1201
+tuple_sort	1	1	2	4	err 1201
+tuple_sort_index	1	1	1	1	err 1201
+tuple_split	2	err 1201	err 1201	31	err 1201
+tuple_sqrt	1	err 1301	err 1301	err 1201	err 1201
+tuple_str_bit_select	2	err 1402	err 1302	err 1202	err 1202
+tuple_str_first_n	2	err 1201	err 1201	err 1202	err 1202
+tuple_str_last_n	2	err 1201	err 1201	err 1202	err 1202
+tuple_strchr	2	err 1201	err 1201	1	err 1201
+tuple_string	2	err 1402	err 1402	err 1402	err 1402
+tuple_strlen	1	err 1201	err 1201	1	err 1201
+tuple_strrchr	2	err 1201	err 1201	1	err 1201
+tuple_strrstr	2	err 1201	err 1201	1	err 1201
+tuple_strstr	2	err 1201	err 1201	1	err 1201
+tuple_sub	2	1	2	err 1201	err 1201
+tuple_sum	1	1	2	4	err 1201
+tuple_symmdiff	2	31	31	31	31
+tuple_tan	1	2	2	err 1201	err 1201
+tuple_tanh	1	2	2	err 1201	err 1201
+tuple_tgamma	1	err 1301	2	err 1201	err 1201
+tuple_type	1	1	1	1	1
+tuple_type_elem	1	1	1	1	1
+tuple_union	2	1	2	4	8
+tuple_uniq	1	1	2	4	8
+tuple_xor	2	1	err 1201	err 1201	err 1201

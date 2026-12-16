@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_image_const (Bg, 'byte', 200, 200)</l>
+<l>gen_rectangle1 (R1, 20, 20, 80, 80)</l>
+<l>gen_rectangle1 (R2, 100, 100, 180, 180)</l>
+<l>dev_open_window (0, 0, 200, 200, 'black', WindowHandle)</l>
+<l>dev_set_color ('red')</l>
+<l>dev_display (R1)</l>
+<l>dev_set_color ('green')</l>
+<l>dev_display (R2)</l>
+<l>dump_window_image (DumpImage, WindowHandle)</l>
+<l>write_image (DumpImage, 'png', 0, 'C:/Users/haoyu.yang/Desktop/source/halconLite/build/out/colors.png')</l>
+<l>write_image (DumpImage, 'bmp', 0, 'C:/Users/haoyu.yang/Desktop/source/halconLite/build/out/colors.bmp')</l>
+<l>dev_close_window ()</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

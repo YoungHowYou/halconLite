@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_image_const (Img, 'byte', 120, 90)</l>
+<l>gen_rectangle1 (R1, 5, 10, 40, 60)</l>
+<l>gen_rectangle1 (R2, 50, 70, 80, 110)</l>
+<l>union2 (R1, R2, RU)</l>
+<l>reduce_domain (Img, RU, Rd)</l>
+<l>threshold (Rd, T, [20, 200], [100, 255])</l>
+<l>area_center (T, A, R, C)</l>
+<l>complement (R1, CR)</l>
+<l>reduce_domain (Img, CR, RdC)</l>
+<l>threshold (RdC, TC, 0, 255)</l>
+<l>area_center (TC, AC, RC, CC)</l>
+<l>reduce_domain (Rd, R1, Rd2)</l>
+<l>threshold (Rd2, T2, 20, 100)</l>
+<l>area_center (T2, A2, R2v, C2v)</l>
+<l>[A, R, C]</l>
+<l>[AC, RC, CC]</l>
+<l>[A2, R2v, C2v]</l>
+</body>
+</procedure>
+</hdevelop>

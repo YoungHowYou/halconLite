@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_rectangle1 (R1, 10, 20, 40, 60)</l>
+<l>gen_contour_region_xld (R1, B1, 'border')</l>
+<l>get_contour_xld (B1, BR1, BC1)</l>
+<l>tuple_length (BR1, L1)</l>
+<l>gen_contour_region_xld (R1, H1, 'border_holes')</l>
+<l>get_contour_xld (H1, HR1, HC1)</l>
+<l>gen_contour_region_xld (R1, C1, 'center')</l>
+<l>get_contour_xld (C1, CR1, CC1)</l>
+<l>tuple_length (CR1, L3)</l>
+<l>gen_rectangle1 (R2, 0, 0, 2, 3)</l>
+<l>gen_contour_region_xld (R2, B2, 'border')</l>
+<l>get_contour_xld (B2, BR2, BC2)</l>
+<l>gen_rectangle1 (Out, 0, 0, 20, 20)</l>
+<l>gen_rectangle1 (In, 5, 5, 15, 15)</l>
+<l>difference (Out, In, Holed)</l>
+<l>gen_contour_region_xld (Holed, HB, 'border')</l>
+<l>count_obj (HB, NHB)</l>
+<l>gen_contour_region_xld (Holed, HH, 'border_holes')</l>
+<l>count_obj (HH, NHH)</l>
+<l>select_obj (HH, HH0, 1)</l>
+<l>get_contour_xld (HH0, HHR0, HHC0)</l>
+<l>select_obj (HH, HH1, 2)</l>
+<l>get_contour_xld (HH1, HHR1, HHC1)</l>
+<l>gen_contour_region_xld (Holed, HC, 'center')</l>
+<l>count_obj (HC, NHC)</l>
+<l>gen_rectangle1 (Q1, 10, 20, 12, 30)</l>
+<l>gen_rectangle1 (Q2, 50, 60, 52, 70)</l>
+<l>concat_obj (Q1, Q2, Qs)</l>
+<l>gen_contour_region_xld (Qs, QB, 'border')</l>
+<l>count_obj (QB, NQB)</l>
+<l>gen_contour_region_xld (Qs, QC, 'center')</l>
+<l>count_obj (QC, NQC)</l>
+<l>gen_circle (Cir, 30, 30, 5)</l>
+<l>gen_contour_region_xld (Cir, CB, 'border')</l>
+<l>get_contour_xld (CB, CBR, CBC)</l>
+<l>tuple_length (CBR, NCB)</l>
+<l>gen_contour_region_xld (Cir, CC, 'center')</l>
+<l>get_contour_xld (CC, CCR, CCC)</l>
+<l>tuple_length (CCR, NCC)</l>
+<l>read_image (Img, 'clip')</l>
+<l>threshold (Img, Th, 0, 110)</l>
+<l>connection (Th, Conn)</l>
+<l>gen_contour_region_xld (Conn, TB, 'border_holes')</l>
+<l>count_obj (TB, NTB)</l>
+<l>select_obj (TB, TB0, 1)</l>
+<l>get_contour_xld (TB0, TBR, TBC)</l>
+<l>tuple_length (TBR, NTB0)</l>
+</body>
+</procedure>
+</hdevelop>

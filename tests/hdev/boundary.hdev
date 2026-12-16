@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_rectangle1 (R1, 2, 3, 7, 9)</l>
+<l>boundary (R1, B1i, 'inner')</l>
+<l>boundary (R1, B1o, 'outer')</l>
+<l>get_region_runs (B1i, R1i, C1is, C1ie)</l>
+<l>get_region_runs (B1o, R1o, C1os, C1oe)</l>
+<l>gen_region_points (R2, [10,10,11,12], [10,11,12,10])</l>
+<l>boundary (R2, B2i, 'inner')</l>
+<l>boundary (R2, B2o, 'outer')</l>
+<l>get_region_runs (B2i, R2i, C2is, C2ie)</l>
+<l>get_region_runs (B2o, R2o, C2os, C2oe)</l>
+<l>gen_rectangle1 (R3, 0, 0, 0, 0)</l>
+<l>boundary (R3, B3i, 'inner')</l>
+<l>boundary (R3, B3o, 'outer')</l>
+<l>get_region_runs (B3i, R3i, C3is, C3ie)</l>
+<l>get_region_runs (B3o, R3o, C3os, C3oe)</l>
+<l>gen_circle (R4, 20.0, 20.0, 5.0)</l>
+<l>boundary (R4, B4i, 'inner')</l>
+<l>boundary (R4, B4o, 'outer')</l>
+<l>get_region_runs (B4i, R4i, C4is, C4ie)</l>
+<l>get_region_runs (B4o, R4o, C4os, C4oe)</l>
+<l>gen_rectangle1 (R5, 30, 30, 33, 33)</l>
+<l>gen_rectangle1 (R6, 40, 40, 42, 45)</l>
+<l>union2 (R5, R6, R7)</l>
+<l>boundary (R7, B7i, 'inner')</l>
+<l>boundary (R7, B7o, 'outer')</l>
+<l>get_region_runs (B7i, R7i, C7is, C7ie)</l>
+<l>get_region_runs (B7o, R7o, C7os, C7oe)</l>
+<l>gen_rectangle1 (R8, 50, 50, 50, 53)</l>
+<l>boundary (R8, B8i, 'inner')</l>
+<l>get_region_runs (B8i, R8i, C8is, C8ie)</l>
+<l>gen_region_points (R9, [60,61,61], [60,60,61])</l>
+<l>boundary (R9, B9i, 'inner')</l>
+<l>boundary (R9, B9o, 'outer')</l>
+<l>get_region_runs (B9i, R9i, C9is, C9ie)</l>
+<l>get_region_runs (B9o, R9o, C9os, C9oe)</l>
+</body>
+</procedure>
+</hdevelop>

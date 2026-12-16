@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>hom_mat3d_identity (G)</l>
+<l>hom_mat3d_translate (G, 5, 6, 7, G2)</l>
+<l>hom_mat3d_transpose (G2, GT)</l>
+<l>hom_mat3d_determinant (G2, D1)</l>
+<l>hom_mat3d_transpose (G, GT0)</l>
+<l>hom_mat3d_determinant (G, D0)</l>
+<l>hom_mat3d_scale_local (G, 2, 3, 4, GS)</l>
+<l>hom_mat3d_transpose (GS, GSt)</l>
+<l>hom_mat3d_determinant (GS, Ds)</l>
+<l>hom_mat3d_rotate (G, 0.4, 'x', 0.5, 0.6, 0.7, GR)</l>
+<l>hom_mat3d_transpose (GR, GRt)</l>
+<l>hom_mat3d_determinant (GR, Dr)</l>
+</body>
+</procedure>
+</hdevelop>

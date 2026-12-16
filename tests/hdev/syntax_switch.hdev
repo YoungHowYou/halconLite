@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+* switch / case / default / endswitch.  An integer selector falls through the
+* cases that have no break; any other selector makes the shipped engine run
+* every block in source order with break inert.  All measured on bin/hrun.exe.
+<l>a_trace := ''</l>
+<l>switch (2)</l>
+<l>case 1:</l>
+<l>    a_trace := a_trace + 'a'</l>
+<l>    break</l>
+<l>case 2:</l>
+<l>    a_trace := a_trace + 'b'</l>
+<l>case 3:</l>
+<l>    a_trace := a_trace + 'c'</l>
+<l>    break</l>
+<l>default:</l>
+<l>    a_trace := a_trace + 'd'</l>
+<l>    break</l>
+<l>endswitch</l>
+<l>b_trace := ''</l>
+<l>switch (9)</l>
+<l>case 1:</l>
+<l>    b_trace := b_trace + 'a'</l>
+<l>    break</l>
+<l>default:</l>
+<l>    b_trace := b_trace + 'z'</l>
+<l>    break</l>
+<l>endswitch</l>
+<l>c_trace := ''</l>
+<l>switch (7)</l>
+<l>case 1:</l>
+<l>    c_trace := 'one'</l>
+<l>endswitch</l>
+<l>d_a := 0</l>
+<l>d_b := 0</l>
+<l>d_c := 0</l>
+<l>switch ('x')</l>
+<l>case 'x':</l>
+<l>    d_a := 1</l>
+<l>    break</l>
+<l>case 'y':</l>
+<l>    d_b := 1</l>
+<l>    break</l>
+<l>default:</l>
+<l>    d_c := 1</l>
+<l>    break</l>
+<l>endswitch</l>
+<l>e_total := 0</l>
+<l>for I := 1 to 5 by 1</l>
+<l>    switch (I)</l>
+<l>case 3:</l>
+<l>        e_total := e_total + 100</l>
+<l>        break</l>
+<l>case 4:</l>
+<l>        e_total := e_total + 10</l>
+<l>case 5:</l>
+<l>        e_total := e_total + 1</l>
+<l>        break</l>
+<l>default:</l>
+<l>        e_total := e_total + 0</l>
+<l>        break</l>
+<l>endswitch</l>
+<l>endfor</l>
+</body>
+<docu id="main"><parameters/></docu>
+</procedure>
+</hdevelop>

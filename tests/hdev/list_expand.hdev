@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* a bare variable inside a list literal expands into its elements,</c>
+<c>* and a mixed element keeps its own type. Expected values come from the</c>
+<c>* shipped bin/hrun.exe.</c>
+<l>Inner := ['DEEP',5]</l>
+<l>Outer := ['a',Inner]</l>
+<l>Two := [Inner,Inner]</l>
+<l>Mix := [Inner,'x']</l>
+<l>Deep := [Inner,[1,2]]</l>
+<l>Empty := []</l>
+<l>WithEmpty := ['a',Empty]</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+* A dictionary key may be an arbitrary expression: D.[Expr]. The shipped engine
+* evaluates it and hands the result to get_dict_tuple unchanged, so the key type
+* rules of that operator still apply, and a key tuple is walked one element at a
+* time.
+<l>create_dict (D)</l>
+<l>set_dict_tuple (D, 'a', 1)</l>
+<l>set_dict_tuple (D, 'b', 2)</l>
+<l>K := 'a'</l>
+<l>v_dyn := D.[K]</l>
+<l>v_lit := D.['a']</l>
+<l>v_static := D.a</l>
+
+* the key expression is evaluated, not spliced: 'x' + 'y' names the entry "xy"
+<l>set_dict_tuple (D, 'xy', 33)</l>
+<l>K1 := 'x'</l>
+<l>K2 := 'y'</l>
+<l>v_concat := D.[K1 + K2]</l>
+
+* keys keep their type: an integer key is not the string spelling of itself
+<l>set_dict_tuple (D, 7, 70)</l>
+<l>n := 7</l>
+<l>v_int := D.[n]</l>
+
+* a key tuple is read element by element and the results are joined; a single
+* surviving value degenerates to a scalar, an empty key tuple reads nothing
+<l>KS := ['b', 'a', 'b']</l>
+<l>v_multi := D.[KS]</l>
+<l>v_one := D.[['a']]</l>
+<l>KE := []</l>
+<l>v_empty := D.[KE]</l>
+
+* the read result still takes indices and further dotted steps
+<l>set_dict_tuple (D, 'q', [10, 20])</l>
+<l>v_idx := D.['q'][1]</l>
+<l>create_dict (E)</l>
+<l>set_dict_tuple (E, 'x', 5)</l>
+<l>set_dict_tuple (D, 'n', E)</l>
+<l>nested_dyn := D.['n'].['x']</l>
+<l>nested_mix := D.['n'].x</l>
+<l>nested_stat := D.n.x</l>
+
+* writing through an expression key
+<l>w := 'zz'</l>
+<l>D.[w] := 9</l>
+<l>v_written := D.[w]</l>
+<l>D.['deep'] := 1</l>
+<l>v_deep := D.deep</l>
+
+* a multi key distributes the value element-wise, a single value broadcasts,
+* and an empty key writes nothing at all
+<l>MP := ['p', 'q']</l>
+<l>D.[MP] := 5</l>
+<l>v_broadcast := D.[MP]</l>
+<l>D.[MP] := [6, 7]</l>
+<l>v_pair := D.[MP]</l>
+<l>D.[[]] := 999</l>
+<l>v_after_empty := D.['a']</l>
+
+* a dotted write reaches through a dictionary that already exists
+<l>D.['n'].['y'] := 8</l>
+<l>v_nested_written := D.['n'].['y']</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

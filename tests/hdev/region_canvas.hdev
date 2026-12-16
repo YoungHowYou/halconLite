@@ -1,0 +1,46 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+* The region canvas.  Regions live inside an image sized rectangle: the canvas
+* starts at 512x512 and only grows to the largest image width and height created
+* so far.  Coordinates outside it are dropped, never wrapped.  Recovered from
+* HRLClipImsize @0x2c37b00 (global variables 0x27 / 0x26).
+<l>gen_rectangle1 (big_before, 0, 0, 600, 600)</l>
+<l>area_center (big_before, a_before, r_before, c_before)</l>
+<l>gen_rectangle1 (outside, 600, 600, 600, 600)</l>
+<l>area_center (outside, a_outside, r_outside, c_outside)</l>
+<l>gen_rectangle1 (negative, -5, -5, 3, 3)</l>
+<l>area_center (negative, a_neg, r_neg, c_neg)</l>
+<l>gen_region_runs (runs_high, [600], [0], [10])</l>
+<l>area_center (runs_high, a_runs, r_runs, c_runs)</l>
+<l>gen_image_const (tall, 'byte', 100, 700)</l>
+<l>get_image_size (tall, tall_w, tall_h)</l>
+<l>gen_rectangle1 (after_tall, 0, 0, 600, 600)</l>
+<l>area_center (after_tall, a_tall, r_tall, c_tall)</l>
+<l>gen_image_const (wide, 'byte', 900, 40)</l>
+<l>gen_rectangle1 (after_wide, 0, 0, 600, 600)</l>
+<l>area_center (after_wide, a_wide, r_wide, c_wide)</l>
+<l>gen_rectangle1 (dot, 511, 255, 511, 255)</l>
+<l>dilation_circle (dot, dot_d, 5)</l>
+<l>area_center (dot_d, a_edge, r_edge, c_edge)</l>
+* an empty operand keeps every operator publishing a result
+<l>gen_empty_region (empty)</l>
+<l>gen_rectangle1 (box, 1, 1, 3, 3)</l>
+<l>intersection (empty, box, i1)</l>
+<l>area_center (i1, a_i1, r_i1, c_i1)</l>
+<l>difference (empty, box, d1)</l>
+<l>area_center (d1, a_d1, r_d1, c_d1)</l>
+<l>difference (box, empty, d2)</l>
+<l>area_center (d2, a_d2, r_d2, c_d2)</l>
+<l>union2 (empty, box, u1)</l>
+<l>area_center (u1, a_u1, r_u1, c_u1)</l>
+<l>closing_circle (empty, c1, 3.5)</l>
+<l>area_center (c1, a_c1, r_c1, c_c1)</l>
+<l>opening_rectangle1 (empty, o1, 5, 5)</l>
+<l>area_center (o1, a_o1, r_o1, c_o1)</l>
+</body>
+<docu id="main"><parameters/></docu>
+</procedure>
+</hdevelop>

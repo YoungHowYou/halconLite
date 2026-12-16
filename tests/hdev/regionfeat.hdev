@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_rectangle1 (R1, 10, 10, 20, 30)</l>
+<l>gen_rectangle1 (R2, 0, 0, 10, 3)</l>
+<l>gen_circle (R3, 30.0, 40.0, 7.0)</l>
+<l>gen_region_points (R4, [5,5,6,7,8], [5,6,7,6,5])</l>
+<l>gen_region_runs (R5, [12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28], [29,27,25,23,21,19,17,15,13,11,9,8,9,9,10,10,11], [29,30,30,31,31,32,31,29,27,25,23,21,19,17,15,13,11])</l>
+<l>gen_rectangle1 (R6, 50, 50, 50, 50)</l>
+<l>elliptic_axis (R1, Ra1, Rb1, P1)</l>
+<l>elliptic_axis (R2, Ra2, Rb2, P2)</l>
+<l>elliptic_axis (R3, Ra3, Rb3, P3)</l>
+<l>elliptic_axis (R4, Ra4, Rb4, P4)</l>
+<l>elliptic_axis (R5, Ra5, Rb5, P5)</l>
+<l>elliptic_axis (R6, Ra6, Rb6, P6)</l>
+<l>moments_region_2nd (R1, M11a, M20a, M02a)</l>
+<l>moments_region_2nd (R3, M11c, M20c, M02c)</l>
+<l>moments_region_2nd (R5, M11e, M20e, M02e)</l>
+</body>
+</procedure>
+</hdevelop>

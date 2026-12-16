@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>dev_open_window (0, 0, 512, 512, 'black', WinHandle)</l>
+<l>dev_set_color ('red')</l>
+<l>dev_set_draw ('margin')</l>
+<l>dev_set_line_width (3)</l>
+<l>gen_rectangle1 (Rect, 10, 20, 60, 80)</l>
+<l>dev_display (Rect)</l>
+<l>dev_set_part (0, 0, 255, 255)</l>
+<l>dev_clear_window ()</l>
+<l>dev_get_window (Win2)</l>
+<l>dev_set_window (WinHandle)</l>
+<l>dev_close_window ()</l>
+<l>after := 1</l>
+</body>
+</procedure>
+</hdevelop>

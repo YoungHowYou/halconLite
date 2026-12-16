@@ -1,0 +1,75 @@
+# ---- 构建输出 -------------------------------------------------------------
+# 由 CMake presets 生成，可随时重建。
+/build/
+
+# ---- vcpkg 本地安装 -------------------------------------------------------
+# 体积较大，由 vcpkg.json 的 manifest 重新解析安装。
+/vcpkg_installed/
+
+# ---- 原版软件与发行版导入库 -----------------------------------------------
+# x64-win64/ 是学习逆向和 REA 分析的原版软件目录。
+# 不跟踪、不移动、不部署、不增删或修改其中文件。
+/x64-win64/
+
+# bin 是指向 x64-win64 的本地目录联接，仅供既有只读工具兼容使用。
+# lib/ 是发行版导入库，同样不作为源码提交。
+/bin/
+/lib/
+
+# 基线完整性校验：
+#   python tools/hash_shipped.py --verify
+
+# ---- 编辑器 / Python ------------------------------------------------------
+__pycache__/
+*.pyc
+.vs/
+*.user
+*.suo
+CMakeUserPresets.json
+
+# 避免编译器把 .obj / 探针可执行文件写到目录后误入提交。
+*.obj
+*.exe
+
+# ---- MVTec 官方 SDK 头文件与发行包附带文件 -------------------------------
+# 公开仓库不分发 MVTec HALCON 头文件；由使用者运行 tools/sync_headers.ps1
+# 从本机合法安装的 HALCON 拷贝到 include/。
+/include/
+/third_party_copyrights.html
+/third_party_licenses.txt
+/extension_package/build/
+
+# ---- 逆向工程取证与反编译档案 ---------------------------------------------
+# 仅保留在本地研究环境，不进入公开仓库。
+/docs/decomp/
+/tests/rea/
+/baseline/evidence/
+/baseline/shipped-integrity.sha256
+
+# HCen 探针在源码目录内构建。
+tests/hcen/*.exe
+tests/hcen/*.obj
+
+# hrun 线程顺序测试的临时输出。
+tests/hdev/_thread_order/order.txt
+
+# halloc.c 向量化异常处理器的诊断输出。
+/build/segv.log
+
+# ---- 扩展包本地构建产物 -----------------------------------------------------
+# extension_package/build/ 含 hcomp 生成文件，不入库；VisionExt 自研源码保留。
+/extension_package/build/
+
+# QR acceptance venue: scripts tracked, multi-GB test images stay local
+二维码/*.bmp
+二维码/_probe/
+
+# ---- ���������о��뿪����־�������빫����֧�� ----------------------------
+/docs/PROGRESS.md
+/docs/HANDOVER.md
+/docs/HDEVELOP-HLI-CONTRACT.md
+/docs/HDEVELOP-REPLICATION-RESEARCH.md
+
+
+/index
+

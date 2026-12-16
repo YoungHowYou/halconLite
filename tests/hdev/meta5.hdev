@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/meta4.txt', 'output', fh)</l>
+<l>try</l>
+<l>  get_param_info ('disp_line', 'WindowHandle', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'disp_line|WindowHandle|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('disp_line', 'Row1', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'disp_line|Row1|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('disp_line', 'Column1', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'disp_line|Column1|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('disp_line', 'Color', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'disp_line|Color|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('disp_line', 'Pixel', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'disp_line|Pixel|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('disp_line', 'Length1', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'disp_line|Length1|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('threshold', 'Image', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'threshold|Image|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('threshold', 'Region', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'threshold|Region|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('threshold', 'MinGray', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'threshold|MinGray|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('threshold', 'MaxGray', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'threshold|MaxGray|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Row', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|Row|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Column', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|Column|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Width', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|Width|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Height', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|Height|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Background', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|Background|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'WindowHandle', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|WindowHandle|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'WindowType', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|WindowType|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('read_image', 'FileName', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'read_image|FileName|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('read_image', 'Image', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'read_image|Image|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('gen_rectangle1', 'Row1', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'gen_rectangle1|Row1|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('gen_rectangle1', 'Rectangle', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'gen_rectangle1|Rectangle|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('dev_set_draw', 'Mode', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'dev_set_draw|Mode|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('tuple_regexp_test', 'Data', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'tuple_regexp_test|Data|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('tuple_regexp_test', 'Expression', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'tuple_regexp_test|Expression|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('tuple_regexp_test', 'Match', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'tuple_regexp_test|Match|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('count_obj', 'Objects', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'count_obj|Objects|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('count_obj', 'Number', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'count_obj|Number|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('set_system', 'SystemType', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'set_system|SystemType|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('set_system', 'Value', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'set_system|Value|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>catch (Exception)</l>
+<l>  fwrite_string (fh, 'FAILED at ' + Exception.Message)</l>
+<l>fnew_line (fh)</l>
+<l>endtry</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

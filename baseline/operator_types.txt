@@ -1,0 +1,2314 @@
+# operator parameter types as reported by get_param_types (1111)
+# opid	name	in_type_names	out_type_names
+0	union_cotangential_contours_xld	real|real|real|real|real|real|string	
+1	polar_trans_contour_xld_inv	real|real|real|real|real|real|integer|integer|integer|integer	
+2	polar_trans_contour_xld	real|real|real|real|real|real|integer|integer	
+3	gen_nurbs_interp	real tuple|real tuple|real tuple|integer	real tuple|real tuple|real tuple
+4	gen_contour_nurbs_xld	real tuple|real tuple|string tuple|string tuple|integer|real|real	
+5	union2_closed_polygons_xld		
+6	union2_closed_contours_xld		
+7	symm_difference_closed_polygons_xld		
+8	symm_difference_closed_contours_xld		
+9	difference_closed_polygons_xld		
+10	difference_closed_contours_xld		
+11	intersection_closed_polygons_xld		
+12	intersection_closed_contours_xld		
+13	union_cocircular_contours_xld	real|real|real|real|real|real|string|integer	
+14	crop_contours_xld	real|real|real|real|string	
+15	gen_cross_contour_xld	real tuple|real tuple|real|real	
+16	sort_contours_xld	string|string|string	
+17	merge_cont_line_scan_xld	integer|real|string|integer	
+18	read_polygon_xld_arc_info	string	
+19	write_polygon_xld_arc_info	string	
+20	read_contour_xld_arc_info	string	
+21	write_contour_xld_arc_info	string	
+22	read_world_file	string	real tuple
+23	gen_parallel_contour_xld	string|real	
+24	gen_rectangle2_contour_xld	real tuple|real tuple|real tuple|real tuple|real tuple	
+25	dist_rectangle2_contour_points_xld	integer|real|real|real|real|real	real tuple
+26	fit_rectangle2_contour_xld	string|integer|real|integer|integer|real	real tuple|real tuple|real tuple|real tuple|real tuple|string tuple
+27	segment_contour_attrib_xld	string tuple|string|real tuple|real tuple	
+28	segment_contours_xld	string|integer|real|real	
+29	fit_circle_contour_xld	string|integer|real|integer|integer|real	real tuple|real tuple|real tuple|real tuple|real tuple|string tuple
+30	fit_line_contour_xld	string|integer|integer|integer|real	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+31	dist_ellipse_contour_points_xld	string|integer|real|real|real|real|real	real tuple
+32	dist_ellipse_contour_xld	string|integer|integer|real|real|real|real|real	real tuple|real tuple|real tuple|real tuple
+33	fit_ellipse_contour_xld	string|integer|real|integer|integer|integer|real	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string tuple
+34	gen_circle_contour_xld	real tuple|real tuple|real tuple|real tuple|real tuple|string tuple|real	
+35	gen_ellipse_contour_xld	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string tuple|real	
+36	add_noise_white_contour_xld	integer|real	
+37	combine_roads_xld	real|real|real|real	
+38	max_parallels_xld		
+39	mod_parallels_xld	real|integer|integer|real	
+40	info_parallels_xld		real|real|integer|integer|real|real
+41	get_parallels_xld		real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+42	gen_parallels_xld	real|real|real|string	
+43	get_lines_xld		real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+44	get_polygon_xld		real tuple|real tuple|real tuple|real tuple
+45	gen_polygons_xld	string|real	
+46	split_contours_xld	string|integer|integer	
+47	projective_trans_contour_xld	real tuple	
+48	affine_trans_polygon_xld	real tuple	
+49	affine_trans_contour_xld	real tuple	
+50	close_contours_xld		
+51	clip_end_points_contours_xld	string|real	
+52	clip_contours_xld	integer|integer|integer|integer	
+53	local_max_contours_xld	integer|integer|integer	
+54	union_straight_contours_histo_xld	integer|integer|integer|integer|integer|integer|integer	integer tuple
+55	union_straight_contours_xld	real|real|real|string|string	
+56	union_collinear_contours_ext_xld	real|real|real|real|real|real|real|real|real|real|real|real|string	
+57	union_collinear_contours_xld	real|real|real|real|string	
+58	union_adjacent_contours_xld	real|real|string	
+59	select_contours_xld	string|real|real|real|real	
+60	get_regress_params_xld		integer tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+61	regress_contours_xld	string|integer	
+62	get_contour_angle_xld	string|string|integer	real tuple
+63	smooth_contours_xld	integer	
+64	contour_point_num_xld		integer tuple
+65	query_contour_global_attribs_xld		string tuple
+66	get_contour_global_attrib_xld	string tuple	real tuple
+67	query_contour_attribs_xld		string tuple
+68	get_contour_attrib_xld	string	real tuple
+69	get_contour_xld		real tuple|real tuple
+70	gen_contour_region_xld	string	
+71	gen_contour_polygon_rounded_xld	real tuple|real tuple|real tuple|real	
+72	gen_contour_polygon_xld	real tuple|real tuple	
+73	gen_contours_skeleton_xld	integer|string	
+74	disp_xld	unknown	
+75	wiener_filter_ni	integer|integer	
+76	wiener_filter		
+77	gen_psf_motion	integer|integer|real|integer|integer	
+78	simulate_motion	real|integer|integer	
+79	gen_psf_defocus	integer|integer|real	
+80	simulate_defocus	real	
+81	deserialize_variation_model	unknown	unknown
+82	serialize_variation_model	unknown	unknown
+83	read_variation_model	string	unknown
+84	write_variation_model	unknown|string	
+85	get_thresh_images_variation_model	unknown	
+86	get_variation_model	unknown	
+87	compare_ext_variation_model	unknown|string	
+88	compare_variation_model	unknown	
+89	prepare_direct_variation_model	unknown|real tuple|real tuple	
+90	prepare_variation_model	unknown|real tuple|real tuple	
+91	train_variation_model	unknown	
+92	clear_all_variation_models		
+93	clear_variation_model	unknown	
+94	clear_train_data_variation_model	unknown	
+95	create_variation_model	integer|integer|string|string	unknown
+96	tuple_union	integer tuple|integer tuple	integer tuple
+97	tuple_intersection	integer tuple|integer tuple	integer tuple
+98	tuple_difference	integer tuple|integer tuple	integer tuple
+99	tuple_symmdiff	integer tuple|integer tuple	integer tuple
+100	tuple_is_string_elem	string tuple	integer tuple
+101	tuple_is_real_elem	real tuple	integer tuple
+102	tuple_is_int_elem	integer tuple	integer tuple
+103	tuple_type_elem	real tuple	integer tuple
+104	tuple_is_mixed	string tuple	integer
+105	tuple_is_string	string tuple	integer
+106	tuple_is_real	real tuple	integer
+107	tuple_is_int	integer tuple	integer
+108	tuple_type	real tuple	integer
+109	tuple_histo_range	real tuple|real|real|integer	integer tuple|real
+110	tuple_regexp_select	string tuple|string tuple	string tuple
+111	tuple_regexp_test	string tuple|string tuple	integer
+112	tuple_regexp_replace	string tuple|string tuple|string	string tuple
+113	tuple_regexp_match	string tuple|string tuple	string tuple
+114	tuple_rand	integer	real tuple
+115	tuple_length	integer tuple	integer
+116	tuple_sgn	real tuple	integer tuple
+117	tuple_max2	real tuple|real tuple	real tuple
+118	tuple_min2	real tuple|real tuple	real tuple
+119	tuple_max	integer tuple	real tuple
+120	tuple_min	integer tuple	real tuple
+121	tuple_cumul	integer tuple	real tuple
+122	tuple_select_rank	integer tuple|integer	integer
+123	tuple_median	integer tuple	integer
+124	tuple_sum	integer tuple	real tuple
+125	tuple_mean	integer tuple	real
+126	tuple_deviation	integer tuple	real tuple
+127	tuple_uniq	integer tuple	integer tuple
+128	tuple_find_last	integer tuple|integer tuple	integer
+129	tuple_find_first	integer tuple|integer tuple	integer
+130	tuple_find	integer tuple|integer tuple	integer tuple
+131	tuple_sort_index	integer tuple	integer tuple
+132	tuple_sort	integer tuple	integer tuple
+133	tuple_inverse	integer tuple	integer tuple
+134	tuple_concat	integer tuple|integer tuple	integer tuple
+135	tuple_select_range	integer tuple|integer tuple|integer tuple	integer tuple
+136	tuple_last_n	integer tuple|integer	integer tuple
+137	tuple_first_n	integer tuple|integer	integer tuple
+138	tuple_insert	integer tuple|integer|integer tuple	integer tuple
+139	tuple_replace	integer tuple|integer tuple|integer tuple	integer tuple
+140	tuple_remove	integer tuple|integer tuple	integer tuple
+141	tuple_select_mask	integer tuple|integer tuple	integer tuple
+142	tuple_select	integer tuple|integer tuple	integer tuple
+143	tuple_str_bit_select	string tuple|integer	string tuple
+144	tuple_gen_sequence	integer|integer|integer	integer tuple
+145	tuple_gen_const	integer|integer	integer tuple
+146	tuple_environment	string tuple	string tuple
+147	tuple_split	string tuple|string tuple	string tuple
+148	tuple_substr	string tuple|integer tuple|integer tuple	string tuple
+149	tuple_str_last_n	string tuple|integer tuple	string tuple
+150	tuple_str_first_n	string tuple|integer tuple	string tuple
+151	tuple_strrchr	string tuple|string tuple	integer tuple
+152	tuple_strchr	string tuple|string tuple	integer tuple
+153	tuple_strrstr	string tuple|string tuple	integer tuple
+154	tuple_strstr	string tuple|string tuple	integer tuple
+155	tuple_strlen	string tuple	integer tuple
+156	tuple_less_equal_elem	integer tuple|integer tuple	integer tuple
+157	tuple_less_elem	integer tuple|integer tuple	integer tuple
+158	tuple_greater_equal_elem	integer tuple|integer tuple	integer tuple
+159	tuple_greater_elem	integer tuple|integer tuple	integer tuple
+160	tuple_not_equal_elem	integer tuple|integer tuple	integer tuple
+161	tuple_equal_elem	integer tuple|integer tuple	integer tuple
+162	tuple_less_equal	integer tuple|integer tuple	integer
+163	tuple_less	integer tuple|integer tuple	integer
+164	tuple_greater_equal	integer tuple|integer tuple	integer
+165	tuple_greater	integer tuple|integer tuple	integer
+166	tuple_not_equal	integer tuple|integer tuple	integer
+167	tuple_equal	integer tuple|integer tuple	integer
+168	tuple_not	integer tuple	integer tuple
+169	tuple_xor	integer tuple|integer tuple	integer tuple
+170	tuple_or	integer tuple|integer tuple	integer tuple
+171	tuple_and	integer tuple|integer tuple	integer tuple
+172	tuple_bnot	integer tuple	integer tuple
+173	tuple_bxor	integer tuple|integer tuple	integer tuple
+174	tuple_bor	integer tuple|integer tuple	integer tuple
+175	tuple_band	integer tuple|integer tuple	integer tuple
+176	tuple_rsh	integer tuple|integer tuple	integer tuple
+177	tuple_lsh	integer tuple|integer tuple	integer tuple
+178	tuple_chrt	integer tuple	string tuple
+179	tuple_ords	string tuple	integer tuple
+180	tuple_chr	integer tuple	string tuple
+181	tuple_ord	string tuple	integer tuple
+182	tuple_string	real tuple|string	string tuple
+183	tuple_is_number	real tuple	integer tuple
+184	tuple_number	string tuple	real tuple
+185	tuple_round	real tuple	integer tuple
+186	tuple_int	real tuple	integer tuple
+187	tuple_real	real tuple	real tuple
+188	tuple_ldexp	real tuple|real tuple	real tuple
+189	tuple_fmod	real tuple|real tuple	real tuple
+190	tuple_mod	integer tuple|integer tuple	integer tuple
+191	tuple_ceil	real tuple	real tuple
+192	tuple_floor	real tuple	real tuple
+193	tuple_pow	real tuple|real tuple	real tuple
+194	tuple_log10	real tuple	real tuple
+195	tuple_log	real tuple	real tuple
+196	tuple_exp	real tuple	real tuple
+197	tuple_tanh	real tuple	real tuple
+198	tuple_cosh	real tuple	real tuple
+199	tuple_sinh	real tuple	real tuple
+200	tuple_rad	real tuple	real tuple
+201	tuple_deg	real tuple	real tuple
+202	tuple_atan2	real tuple|real tuple	real tuple
+203	tuple_atan	real tuple	real tuple
+204	tuple_acos	real tuple	real tuple
+205	tuple_asin	real tuple	real tuple
+206	tuple_tan	real tuple	real tuple
+207	tuple_cos	real tuple	real tuple
+208	tuple_sin	real tuple	real tuple
+209	tuple_fabs	real tuple	real tuple
+210	tuple_sqrt	real tuple	real tuple
+211	tuple_abs	real tuple	real tuple
+212	tuple_neg	real tuple	real tuple
+213	tuple_div	real tuple|real tuple	real tuple
+214	tuple_mult	real tuple|real tuple	real tuple
+215	tuple_sub	real tuple|real tuple	real tuple
+216	tuple_add	real tuple|real tuple	real tuple
+217	deserialize_tuple	unknown	real tuple
+218	serialize_tuple	real tuple	unknown
+219	write_tuple	real tuple|string	
+220	read_tuple	string	real tuple
+221	pose_average	integer tuple|real tuple|string|real|real	real tuple|real tuple
+222	quat_rotate_point_3d	real tuple|real|real|real	real|real|real
+223	quat_conjugate	real tuple	real tuple
+224	quat_normalize	real tuple	real tuple
+225	axis_angle_to_quat	real|real|real|real	real tuple
+226	quat_to_pose	real tuple	real tuple
+227	pose_invert	real tuple	real tuple
+228	pose_compose	real tuple|real tuple	real tuple
+229	quat_to_hom_mat3d	real tuple	real tuple
+230	pose_to_quat	real tuple	real tuple
+231	quat_interpolate	real tuple|real tuple|real tuple	real tuple
+232	quat_compose	real tuple|real tuple	real tuple
+233	deserialize_hom_mat3d	unknown	real tuple
+234	serialize_hom_mat3d	real tuple	unknown
+235	deserialize_hom_mat2d	unknown	real tuple
+236	serialize_hom_mat2d	real tuple	unknown
+237	deserialize_quat	unknown	real tuple
+238	serialize_quat	real tuple	unknown
+239	projective_trans_hom_point_3d	real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple
+240	projective_trans_point_3d	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple
+241	affine_trans_point_3d	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple
+242	vector_to_hom_mat3d	string|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple
+243	hom_mat3d_determinant	real tuple	real
+244	hom_mat3d_transpose	real tuple	real tuple
+245	hom_mat3d_invert	real tuple	real tuple
+246	hom_mat3d_compose	real tuple|real tuple	real tuple
+247	hom_mat3d_rotate_local	real tuple|real|string tuple	real tuple
+248	hom_mat3d_rotate	real tuple|real|string tuple|real|real|real	real tuple
+249	hom_mat3d_scale_local	real tuple|real|real|real	real tuple
+250	hom_mat3d_scale	real tuple|real|real|real|real|real|real	real tuple
+251	hom_mat3d_translate_local	real tuple|real|real|real	real tuple
+252	hom_mat3d_translate	real tuple|real|real|real	real tuple
+253	hom_mat3d_identity		real tuple
+254	hom_mat3d_project	real tuple|real|real|real	real tuple
+255	bundle_adjust_mosaic	integer|integer|integer tuple|integer tuple|real tuple|real tuple|real tuple|real tuple|real tuple|integer tuple|string	real tuple|real tuple|real tuple|real tuple
+256	proj_match_points_distortion_ransac_guided	real tuple|real tuple|real tuple|real tuple|string|integer|real tuple|real|real|integer|string|real|integer	real tuple|real|real|integer tuple|integer tuple
+257	proj_match_points_distortion_ransac	real tuple|real tuple|real tuple|real tuple|string|integer|integer|integer|integer|integer|real tuple|integer|string|real|integer	real tuple|real|real|integer tuple|integer tuple
+258	proj_match_points_ransac_guided	real tuple|real tuple|real tuple|real tuple|string|integer|real tuple|real|integer|string|real|integer	real tuple|integer tuple|integer tuple
+259	proj_match_points_ransac	real tuple|real tuple|real tuple|real tuple|string|integer|integer|integer|integer|integer|real tuple|integer|string|real|integer	real tuple|integer tuple|integer tuple
+260	vector_to_proj_hom_mat2d_distortion	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|integer|integer|string	real tuple|real|real
+261	hom_vector_to_proj_hom_mat2d	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string	real tuple
+262	vector_to_proj_hom_mat2d	real tuple|real tuple|real tuple|real tuple|string|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+263	hom_mat2d_to_affine_par	real tuple	real|real|real|real|real|real
+264	vector_angle_to_rigid	real|real|real|real|real|real	real tuple
+265	point_line_to_hom_mat2d	string|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple
+266	vector_to_rigid	real tuple|real tuple|real tuple|real tuple	real tuple
+267	vector_to_similarity	real tuple|real tuple|real tuple|real tuple	real tuple
+268	vector_to_aniso	real tuple|real tuple|real tuple|real tuple	real tuple
+269	vector_to_hom_mat2d	real tuple|real tuple|real tuple|real tuple	real tuple
+270	projective_trans_pixel	real tuple|real tuple|real tuple	real tuple|real tuple
+271	projective_trans_point_2d	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple
+272	affine_trans_pixel	real tuple|real tuple|real tuple	real tuple|real tuple
+273	affine_trans_point_2d	real tuple|real tuple|real tuple	real tuple|real tuple
+274	hom_mat2d_determinant	real tuple	real
+275	hom_mat2d_transpose	real tuple	real tuple
+276	hom_mat2d_invert	real tuple	real tuple
+277	hom_mat2d_compose	real tuple|real tuple	real tuple
+278	hom_mat2d_reflect_local	real tuple|real|real	real tuple
+279	hom_mat2d_reflect	real tuple|real|real|real|real	real tuple
+280	hom_mat2d_slant_local	real tuple|real|string	real tuple
+281	hom_mat2d_slant	real tuple|real|string|real|real	real tuple
+282	hom_mat2d_rotate_local	real tuple|real	real tuple
+283	hom_mat2d_rotate	real tuple|real|real|real	real tuple
+284	hom_mat2d_scale_local	real tuple|real|real	real tuple
+285	hom_mat2d_scale	real tuple|real|real|real|real	real tuple
+286	hom_mat2d_translate_local	real tuple|real|real	real tuple
+287	hom_mat2d_translate	real tuple|real|real	real tuple
+288	hom_mat2d_identity		real tuple
+289	clear_all_scattered_data_interpolators		
+290	clear_scattered_data_interpolator	unknown	
+291	interpolate_scattered_data	unknown|real tuple|real tuple	real tuple
+292	create_scattered_data_interpolator	string|real tuple|real tuple|real tuple|string tuple|real tuple	unknown
+293	interpolate_scattered_data_points_to_image	string|real tuple|real tuple|real tuple|integer|integer|string tuple|real tuple	
+294	interpolate_scattered_data_image	string|string tuple|string tuple	
+295	get_system_time		integer|integer|integer|integer|integer|integer|integer|integer
+296	get_compute_device_param	unknown|string	string tuple
+297	set_compute_device_param	unknown|string|string tuple	
+298	release_all_compute_devices		
+299	release_compute_device	unknown	
+300	deactivate_all_compute_devices		
+301	deactivate_compute_device	unknown	
+302	activate_compute_device	unknown	
+303	init_compute_device	unknown|string tuple	
+304	open_compute_device	integer	unknown
+305	get_compute_device_info	integer|string	string tuple
+306	query_available_compute_devices		integer tuple
+307	clear_serial	unknown|string	
+308	write_serial	unknown|integer tuple	
+309	read_serial	unknown|integer	integer tuple
+310	get_serial_param	unknown	integer|integer|string|string|integer|integer|integer
+311	set_serial_param	unknown|integer|integer|string|string|integer|integer|integer	
+312	close_all_serials		
+313	close_serial	unknown	
+314	open_serial	string	unknown
+315	wait_seconds	real	
+316	system_call	string	
+317	set_system	string tuple|string tuple	
+318	set_check	string tuple	
+319	reset_obj_db	integer|integer|integer	
+320	get_system	string tuple	integer tuple
+321	get_check		string tuple
+322	get_error_text	integer	string
+323	count_seconds		real
+324	count_relation	string	integer
+325	receive_image	unknown	
+326	send_image	unknown	
+327	receive_region	unknown	
+328	send_region	unknown	
+329	receive_xld	unknown	
+330	send_xld	unknown	
+331	receive_tuple	unknown	string
+332	send_tuple	unknown|string	
+333	receive_data	unknown|string tuple	string|string
+334	send_data	unknown|string|string tuple|string tuple	
+335	get_socket_param	unknown|string tuple	string
+336	set_socket_param	unknown|string tuple|string tuple	
+337	get_next_socket_data_type	unknown	string
+338	get_socket_descriptor	unknown	integer
+339	close_all_sockets		
+340	close_socket	unknown	
+341	socket_accept_connect	unknown|string	unknown
+342	open_socket_connect	string|integer|string tuple|string tuple	unknown
+343	open_socket_accept	integer|string tuple|string tuple	unknown
+344	get_extended_error_info		string|integer|string
+345	get_modules		string tuple|integer
+346	binocular_distance_ms	real tuple|real tuple|real tuple|integer|integer|integer|integer|string tuple|string tuple	
+347	binocular_disparity_ms	integer|integer|integer|integer|string tuple|string tuple	
+348	binocular_distance_mg	real tuple|real tuple|real tuple|real|real|real|real|string|string tuple|string tuple	
+349	binocular_disparity_mg	real|real|real|real|string|string tuple|string tuple	
+350	reconst3d_from_fundamental_matrix	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple|real tuple
+351	gen_binocular_proj_rectification	real tuple|real tuple|integer|integer|integer|integer|integer|string	real tuple|real tuple|real tuple
+352	vector_to_fundamental_matrix_distortion	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|integer|integer|string	real tuple|real|real|real tuple|real tuple|real tuple|real tuple
+353	rel_pose_to_fundamental_matrix	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+354	essential_to_fundamental_matrix	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+355	vector_to_rel_pose	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+356	vector_to_essential_matrix	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+357	vector_to_fundamental_matrix	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string	real tuple|real tuple|real|real tuple|real tuple|real tuple|real tuple|real tuple
+358	match_fundamental_matrix_distortion_ransac	real tuple|real tuple|real tuple|real tuple|string|integer|integer|integer|integer|integer|real tuple|integer|string|real|integer	real tuple|real|real|integer tuple|integer tuple
+359	match_rel_pose_ransac	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string|integer|integer|integer|integer|integer|real tuple|integer|string|real|integer	real tuple|real tuple|real tuple|integer tuple|integer tuple
+360	match_essential_matrix_ransac	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string|integer|integer|integer|integer|integer|real tuple|integer|string|real|integer	real tuple|real tuple|real tuple|integer tuple|integer tuple
+361	match_fundamental_matrix_ransac	real tuple|real tuple|real tuple|real tuple|string|integer|integer|integer|integer|integer|real tuple|integer|string|real|integer	real tuple|real tuple|real|integer tuple|integer tuple
+362	binocular_distance	real tuple|real tuple|real tuple|string|integer|integer|real|integer|integer|integer|real|string tuple|string tuple	
+363	binocular_disparity	string|integer|integer|real|integer|integer|integer|real|string tuple|string	
+364	intersect_lines_of_sight	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple
+365	disparity_image_to_xyz	real tuple|real tuple|real tuple	
+366	disparity_to_point_3d	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple
+367	disparity_to_distance	real tuple|real tuple|real tuple|real tuple	real tuple
+368	distance_to_disparity	real tuple|real tuple|real tuple|real tuple	real tuple
+369	gen_binocular_rectification_map	real tuple|real tuple|real tuple|real|string|string	real tuple|real tuple|real tuple|real tuple|real tuple
+370	binocular_calibration	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string tuple	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+371	query_spy		string tuple|string tuple
+372	set_spy	string|string	
+373	get_spy	string	string
+374	read_sheet_of_light_model	string	unknown
+375	write_sheet_of_light_model	unknown|string	
+376	deserialize_sheet_of_light_model	unknown	unknown
+377	serialize_sheet_of_light_model	unknown	unknown
+378	create_sheet_of_light_calib_object	real|real|real|real|string	
+379	calibrate_sheet_of_light	unknown	real
+380	get_sheet_of_light_result_object_model_3d	unknown	unknown
+381	get_sheet_of_light_result	unknown|string tuple	
+382	apply_sheet_of_light_calibration	unknown	
+383	set_profile_sheet_of_light	unknown|integer tuple	
+384	measure_profile_sheet_of_light	unknown|integer tuple	
+385	set_sheet_of_light_param	unknown|string|string tuple	
+386	get_sheet_of_light_param	unknown|string	string tuple
+387	query_sheet_of_light_params	unknown|string	string tuple
+388	reset_sheet_of_light_model	unknown	
+389	clear_all_sheet_of_light_models		
+390	clear_sheet_of_light_model	unknown	
+391	create_sheet_of_light_model	string tuple|integer tuple	unknown
+392	shade_height_field	real|real|real|real|string	
+393	estimate_al_am		real tuple|real tuple
+394	estimate_sl_al_zc		real tuple|real tuple
+395	estimate_sl_al_lr		real tuple|real tuple
+396	estimate_tilt_zc		real tuple
+397	estimate_tilt_lr		real tuple
+398	reconstruct_height_field_from_gradient	string|string tuple|integer tuple	
+399	photometric_stereo	real tuple|real tuple|string tuple|string|string tuple|integer tuple	
+400	sfs_pentland	real|real|real|real	
+401	sfs_orig_lr	real|real|real|real	
+402	sfs_mod_lr	real|real|real|real	
+403	receive_serialized_item	unknown	unknown
+404	send_serialized_item	unknown|unknown	
+405	fwrite_serialized_item	unknown|unknown	
+406	fread_serialized_item	unknown	unknown
+407	clear_all_serialized_items		
+408	clear_serialized_item	unknown	
+409	get_serialized_item_ptr	unknown	integer|integer
+410	create_serialized_item_ptr	integer|integer|string	unknown
+411	fit_primitives_object_model_3d	unknown|string tuple|string tuple	unknown
+412	segment_object_model_3d	unknown|string tuple|string tuple	unknown
+413	clear_all_text_results		
+414	clear_text_result	unknown	
+415	get_text_object	unknown|string tuple	
+416	get_text_result	unknown|string tuple	integer tuple
+417	find_text	unknown	unknown
+418	get_text_model_param	unknown|string	integer tuple
+419	set_text_model_param	unknown|string tuple|integer tuple	
+420	clear_all_text_models		
+421	clear_text_model	unknown	
+422	create_text_model_reader	string|string	unknown
+423	create_text_model		unknown
+424	select_characters	string|string|integer tuple|integer tuple|string|string|string|string|string|string|integer|string	
+425	segment_characters	string|string|string|string|integer tuple|integer tuple|integer|integer	integer tuple
+426	text_line_slant	integer|real|real	real tuple
+427	text_line_orientation	integer|real|real	real tuple
+428	classify_image_class_lut	unknown	
+429	classify_image_class_knn	unknown|real	
+430	add_samples_image_class_knn	unknown	
+431	classify_image_class_gmm	unknown|real	
+432	add_samples_image_class_gmm	unknown|real	
+433	classify_image_class_svm	unknown	
+434	add_samples_image_class_svm	unknown	
+435	classify_image_class_mlp	unknown|real	
+436	add_samples_image_class_mlp	unknown	
+437	learn_ndim_norm	string|real|real	real tuple|real tuple|real
+438	learn_ndim_box	unknown	
+439	class_ndim_box	unknown	
+440	class_ndim_norm	string|string|real tuple|real tuple	
+441	class_2dim_sup		
+442	class_2dim_unsup	integer|integer	
+443	check_difference	string|integer|integer|integer|integer|integer	
+444	char_threshold	real|real	integer tuple
+445	label_to_region		
+446	nonmax_suppression_amp	string	
+447	nonmax_suppression_dir	string	
+448	hysteresis_threshold	integer|integer|integer	
+449	binary_threshold	string|string	integer tuple
+450	local_threshold	string|string|string tuple|integer tuple	
+451	var_threshold	integer|integer|real|real|string	
+452	dyn_threshold	real|string	
+453	threshold	real tuple|real tuple	
+454	threshold_sub_pix	real	
+455	regiongrowing_n	string|real|real|integer	
+456	regiongrowing	integer|integer|real|integer	
+457	regiongrowing_mean	integer tuple|integer tuple|real|integer	
+458	pouring	string|integer|integer	
+459	watersheds_threshold	integer	
+460	watersheds		
+461	zero_crossing		
+462	zero_crossing_sub_pix		
+463	dual_threshold	integer|real|real	
+464	expand_line	integer|string|string|real	
+465	local_min		
+466	lowlands		
+467	lowlands_center		
+468	local_max		
+469	plateaus		
+470	plateaus_center		
+471	histo_to_thresh	integer tuple|real	integer tuple|integer tuple
+472	auto_threshold	real	
+473	bin_threshold		
+474	fast_threshold	real|real|integer	
+475	polar_trans_region_inv	real|real|real|real|real|real|integer|integer|integer|integer|string	
+476	polar_trans_region	real|real|real|real|real|real|integer|integer|string	
+477	merge_regions_line_scan	integer|string|integer	
+478	partition_rectangle	real|real	
+479	partition_dynamic	real|real	
+480	region_to_label	string|integer|integer	
+481	region_to_bin	integer|integer|integer|integer	
+482	union2		
+483	union1		
+484	closest_point_transform	string|string|string|integer|integer	
+485	distance_transform	string|string|integer|integer	
+486	skeleton		
+487	projective_trans_region	real tuple|string	
+488	affine_trans_region	real tuple|string	
+489	mirror_region	string|integer	
+490	zoom_region	real|real	
+491	move_region	integer|integer	
+492	junctions_skeleton		
+493	intersection		
+494	interjacent	string	
+495	fill_up		
+496	fill_up_shape	string|real|real	
+497	expand_region	integer|string	
+498	clip_region_rel	integer|integer|integer|integer	
+499	clip_region	integer|integer|integer|integer	
+500	rank_region	integer|integer|integer	
+501	connection		
+502	symm_difference		
+503	difference		
+504	complement		
+505	background_seg		
+506	hamming_change_region	integer|integer|integer	
+507	remove_noise_region	string	
+508	shape_trans	string	
+509	expand_gray	string|string|integer tuple	
+510	expand_gray_ref	string|string|integer tuple|integer tuple	
+511	split_skeleton_lines	integer	integer tuple|integer tuple|integer tuple|integer tuple
+512	split_skeleton_region	integer	
+513	gen_region_histo	integer tuple|integer|integer|integer	
+514	eliminate_runs	integer|integer	
+515	surface_normals_object_model_3d	unknown|string|string tuple|real tuple	unknown
+516	smooth_object_model_3d	unknown|string|string tuple|real tuple	unknown
+517	triangulate_object_model_3d	unknown|string|string tuple|real tuple	unknown|integer tuple
+518	clear_all_stereo_models		
+519	clear_stereo_model	unknown	
+520	reconstruct_points_stereo	unknown|real tuple|real tuple|real tuple|integer|integer	real tuple|real tuple|real tuple|real tuple|integer tuple
+521	reconstruct_surface_stereo	unknown	unknown
+522	get_stereo_model_object	unknown|integer tuple|string	
+523	get_stereo_model_image_pairs	unknown	integer tuple|integer tuple
+524	set_stereo_model_image_pairs	unknown|integer tuple|integer tuple	
+525	get_stereo_model_param	unknown|string tuple	real tuple
+526	set_stereo_model_param	unknown|string tuple|real tuple	
+527	create_stereo_model	unknown|string|string tuple|real tuple	unknown
+528	get_message_queue_param	unknown|string tuple	string tuple
+529	set_message_queue_param	unknown|string tuple|string tuple	
+530	dequeue_message	unknown|string tuple|string tuple	unknown
+531	enqueue_message	unknown|unknown|string tuple|string tuple	
+532	clear_message_queue	unknown	
+533	create_message_queue		unknown
+534	get_message_param	unknown|string|string tuple	string tuple
+535	set_message_param	unknown|string|string tuple|string tuple	
+536	get_message_obj	unknown|string	
+537	set_message_obj	unknown|string	
+538	get_message_tuple	unknown|string	string tuple
+539	set_message_tuple	unknown|string|string tuple	
+540	clear_message	unknown	
+541	create_message		unknown
+542	clear_all_conditions		
+543	clear_condition	unknown	
+544	broadcast_condition	unknown	
+545	signal_condition	unknown	
+546	timed_wait_condition	unknown|unknown|integer	
+547	wait_condition	unknown|unknown	
+548	create_condition	string tuple|string tuple	unknown
+549	clear_all_barriers		
+550	clear_barrier	unknown	
+551	wait_barrier	unknown	
+552	create_barrier	string tuple|string tuple|integer	unknown
+553	clear_all_events		
+554	clear_event	unknown	
+555	signal_event	unknown	
+556	try_wait_event	unknown	integer
+557	wait_event	unknown	
+558	create_event	string tuple|string tuple	unknown
+559	clear_all_mutexes		
+560	clear_mutex	unknown	
+561	unlock_mutex	unknown	
+562	try_lock_mutex	unknown	integer
+563	lock_mutex	unknown	
+564	create_mutex	string tuple|string tuple	unknown
+565	get_threading_attrib	integer	string tuple|string tuple|string tuple
+566	set_aop_info	string tuple|string tuple|string tuple|string|integer tuple	
+567	get_aop_info	string|string tuple|string tuple|string	string tuple
+568	query_aop_info	string|string tuple|string tuple	string tuple|string tuple
+569	optimize_aop	string tuple|string tuple|string|string tuple|string tuple	
+570	write_aop_knowledge	string|string tuple|string tuple	
+571	read_aop_knowledge	string|string tuple|string tuple	string tuple|string tuple
+572	test_access	integer|integer|integer	
+573	obj_diff		
+574	set_grayval	integer tuple|integer tuple|real tuple	
+575	paint_xld	real tuple	
+576	paint_region	real tuple|string	
+577	overpaint_region	real tuple|string	
+578	gen_image_proto	real	
+579	paint_gray		
+580	overpaint_gray		
+581	integer_to_obj	integer tuple	
+582	obj_to_integer	integer|integer	integer tuple
+583	copy_obj	integer|integer	
+584	concat_obj		
+585	clear_obj		
+586	copy_image		
+587	select_obj	integer tuple	
+588	compare_obj	real	integer
+589	test_subset_region		integer tuple
+590	test_equal_region		integer
+591	test_equal_obj		integer
+592	count_obj		integer
+593	get_channel_info	string|integer tuple	string tuple
+594	get_obj_class		string tuple
+595	gen_image_interleaved	integer|string|integer|integer|integer|string|integer|integer|integer|integer|integer|integer	
+596	gen_region_polygon_xld	string	
+597	gen_region_contour_xld	string	
+598	gen_region_polygon_filled	integer tuple|integer tuple	
+599	gen_region_polygon	integer tuple|integer tuple	
+600	gen_region_points	integer tuple|integer tuple	
+601	gen_region_runs	integer tuple|integer tuple|integer tuple	
+602	gen_rectangle2	real tuple|real tuple|real tuple|real tuple|real tuple	
+603	gen_rectangle1	real tuple|real tuple|real tuple|real tuple	
+604	gen_random_region	integer|integer	
+605	gen_image3	string|integer|integer|integer|integer|integer	
+606	gen_image1	string|integer|integer|integer	
+607	gen_image_const	string|integer|integer	
+608	gen_ellipse_sector	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	
+609	gen_ellipse	real tuple|real tuple|real tuple|real tuple|real tuple	
+610	gen_circle_sector	real tuple|real tuple|real tuple|real tuple|real tuple	
+611	gen_circle	real tuple|real tuple|real tuple	
+612	gen_checker_region	integer|integer|integer|integer	
+613	gen_grid_region	integer|integer|string|integer|integer	
+614	gen_random_regions	string|real|real|real|real|real|real|integer|integer|integer	
+615	gen_region_hline	real tuple|real tuple	
+616	gen_region_line	integer tuple|integer tuple|integer tuple|integer tuple	
+617	gen_empty_obj		
+618	gen_empty_region		
+619	gen_image_gray_ramp	real|real|real|integer|integer|integer|integer	
+620	gen_image3_extern	string|integer|integer|integer|integer|integer|integer	
+621	gen_image1_extern	string|integer|integer|integer|integer	
+622	gen_image1_rect	integer|integer|integer|integer|integer|integer|string|integer	
+623	get_image_pointer1_rect		integer|integer|integer|integer|integer|integer
+624	get_image_pointer3		integer tuple|integer tuple|integer tuple|string tuple|integer tuple|integer tuple
+625	get_image_pointer1		integer tuple|string tuple|integer tuple|integer tuple
+626	get_image_type		string tuple
+627	get_image_size		integer tuple|integer tuple
+628	get_image_time		integer|integer|integer|integer|integer|integer|integer|integer
+629	get_grayval_interpolated	real tuple|real tuple|string	real tuple
+630	get_grayval	integer tuple|integer tuple	real tuple
+631	get_region_thickness		integer tuple|integer tuple
+632	get_region_polygon	real	integer tuple|integer tuple
+633	get_region_points		integer tuple|integer tuple
+634	get_region_contour		integer tuple|integer tuple
+635	get_region_runs		integer tuple|integer tuple|integer tuple
+636	get_region_chain		integer|integer|integer tuple
+637	get_region_convex		integer tuple|integer tuple
+638	do_ocv_simple	unknown|string tuple|string|string|string|string|real	real tuple
+639	traind_ocv_proj	unknown|string tuple|string	
+640	deserialize_ocv	unknown	unknown
+641	serialize_ocv	unknown	unknown
+642	read_ocv	string	unknown
+643	write_ocv	unknown|string	
+644	close_all_ocvs		
+645	close_ocv	unknown	
+646	create_ocv_proj	string tuple	unknown
+647	do_ocr_word_knn	unknown|string|integer|integer	string tuple|real tuple|string|real
+648	deserialize_ocr_class_knn	unknown	unknown
+649	serialize_ocr_class_knn	unknown	unknown
+650	read_ocr_class_knn	string	unknown
+651	write_ocr_class_knn	unknown|string	
+652	clear_all_ocr_class_knn		
+653	clear_ocr_class_knn	unknown	
+654	create_ocr_class_knn	integer|integer|string|string tuple|string tuple|string tuple|integer tuple	unknown
+655	trainf_ocr_class_knn	unknown|string tuple|string tuple|integer tuple	
+656	get_features_ocr_class_knn	unknown|string	real tuple
+657	get_params_ocr_class_knn	unknown	integer|integer|string|string tuple|string tuple|string|integer
+658	do_ocr_multi_class_knn	unknown	string tuple|real tuple
+659	do_ocr_single_class_knn	unknown|integer tuple|integer tuple	string tuple|real tuple
+660	select_feature_set_trainf_knn	string tuple|string tuple|string|integer|integer|string tuple|real tuple	unknown|string tuple|real tuple
+661	select_feature_set_trainf_mlp_protected	string tuple|string tuple|string tuple|string|integer|integer|string tuple|real tuple	unknown|string tuple|real tuple
+662	select_feature_set_trainf_mlp	string tuple|string tuple|string|integer|integer|string tuple|real tuple	unknown|string tuple|real tuple
+663	select_feature_set_trainf_svm_protected	string tuple|string tuple|string tuple|string|integer|integer|string tuple|real tuple	unknown|string tuple|real tuple
+664	select_feature_set_trainf_svm	string tuple|string tuple|string|integer|integer|string tuple|real tuple	unknown|string tuple|real tuple
+665	clear_all_lexica		
+666	clear_lexicon	unknown	
+667	suggest_lexicon	unknown|string	string|integer
+668	lookup_lexicon	unknown|string	integer
+669	inspect_lexicon	unknown	string tuple
+670	import_lexicon	string|string	unknown
+671	create_lexicon	string|string tuple	unknown
+672	clear_all_ocr_class_svm		
+673	clear_ocr_class_svm	unknown	
+674	deserialize_ocr_class_svm	unknown	unknown
+675	serialize_ocr_class_svm	unknown	unknown
+676	read_ocr_class_svm	string	unknown
+677	write_ocr_class_svm	unknown|string	
+678	get_features_ocr_class_svm	unknown|string	real tuple
+679	do_ocr_word_svm	unknown|string|integer|integer	string tuple|string|real
+680	do_ocr_multi_class_svm	unknown	string tuple
+681	do_ocr_single_class_svm	unknown|integer tuple	string tuple
+682	reduce_ocr_class_svm	unknown|string|integer|real	unknown
+683	trainf_ocr_class_svm_protected	unknown|string tuple|string tuple|real|string	
+684	trainf_ocr_class_svm	unknown|string tuple|real|string	
+685	get_prep_info_ocr_class_svm	unknown|string tuple|string	real tuple|real tuple
+686	get_support_vector_num_ocr_class_svm	unknown	integer|integer tuple
+687	get_support_vector_ocr_class_svm	unknown|integer tuple	real
+688	get_params_ocr_class_svm	unknown	integer|integer|string|string tuple|string tuple|string|real|real|string|string|integer
+689	create_ocr_class_svm	integer|integer|string|string tuple|string tuple|string|real|real|string|string|integer	unknown
+690	clear_all_ocr_class_mlp		
+691	clear_ocr_class_mlp	unknown	
+692	deserialize_ocr_class_mlp	unknown	unknown
+693	serialize_ocr_class_mlp	unknown	unknown
+694	read_ocr_class_mlp	string	unknown
+695	write_ocr_class_mlp	unknown|string	
+696	get_features_ocr_class_mlp	unknown|string	real tuple
+697	do_ocr_word_mlp	unknown|string|integer|integer	string tuple|real tuple|string|real
+698	do_ocr_multi_class_mlp	unknown	string tuple|real tuple
+699	do_ocr_single_class_mlp	unknown|integer tuple	string tuple|real tuple
+700	trainf_ocr_class_mlp_protected	unknown|string tuple|string tuple|integer|real|real	real|real tuple
+701	trainf_ocr_class_mlp	unknown|string tuple|integer|real|real	real|real tuple
+702	get_prep_info_ocr_class_mlp	unknown|string tuple|string	real tuple|real tuple
+703	get_rejection_params_ocr_class_mlp	unknown|string tuple	string tuple
+704	set_rejection_params_ocr_class_mlp	unknown|string tuple|string tuple	
+705	get_regularization_params_ocr_class_mlp	unknown|string	real tuple
+706	set_regularization_params_ocr_class_mlp	unknown|string|real tuple	
+707	get_params_ocr_class_mlp	unknown	integer|integer|string|string tuple|string tuple|integer|string|integer
+708	create_ocr_class_mlp	integer|integer|string|string tuple|string tuple|integer|string|integer|integer	unknown
+709	serialize_ocr	unknown	unknown
+710	deserialize_ocr	unknown	unknown
+711	write_ocr	unknown|string	
+712	read_ocr	string	unknown
+713	do_ocr_single	unknown	string tuple|real tuple
+714	do_ocr_multi	unknown	string tuple|real tuple
+715	info_ocr_class_box	unknown	integer|integer|integer|integer|integer|string tuple|string tuple
+716	create_ocr_class_box	integer|integer|integer|string tuple|string tuple	unknown
+717	traind_ocr_class_box	unknown|string tuple	real
+718	trainf_ocr_class_box	unknown|string tuple	real
+719	protect_ocr_trainf	string|string tuple|string	
+720	write_ocr_trainf	string tuple|string	
+721	ocr_change_char	unknown|string tuple	
+722	close_ocr	unknown	
+723	sort_region	string tuple|string|string	
+724	close_all_ocrs		
+725	testd_ocr_class_box	unknown|string tuple	real tuple
+726	crop_domain_rel	integer|integer|integer|integer	
+727	ocr_get_features	unknown	real tuple
+728	concat_ocr_trainf	string tuple|string	
+729	write_ocr_trainf_image	string tuple|string	
+730	append_ocr_trainf	string tuple|string	
+731	read_ocr_trainf_names_protected	string tuple|string tuple	string tuple|integer tuple
+732	read_ocr_trainf_names	string tuple	string tuple|integer tuple
+733	read_ocr_trainf_select	string tuple|string tuple	string tuple
+734	read_ocr_trainf	string tuple	string tuple
+735	pruning	integer	
+736	boundary	string	
+737	fitting		
+738	gen_struct_elements	string|integer|integer	
+739	transpose_region	integer|integer	
+740	thinning_seq	string|integer	
+741	thinning_golay	string|integer	
+742	thinning	integer|integer|integer	
+743	thickening_seq	string|integer	
+744	thickening_golay	string|integer	
+745	thickening	integer|integer|integer	
+746	hit_or_miss_seq	string	
+747	hit_or_miss_golay	string|integer	
+748	hit_or_miss	integer|integer	
+749	golay_elements	string|integer|integer|integer	
+750	morph_skiz	integer|integer	
+751	morph_skeleton		
+752	morph_hat		
+753	bottom_hat		
+754	top_hat		
+755	minkowski_sub2	integer|integer|integer	
+756	minkowski_sub1	integer	
+757	minkowski_add2	integer|integer|integer	
+758	minkowski_add1	integer	
+759	closing_rectangle1	integer|integer	
+760	closing_golay	string|integer	
+761	closing_circle	real	
+762	closing		
+763	opening_seg		
+764	opening_golay	string|integer	
+765	opening_rectangle1	integer|integer	
+766	opening_circle	real	
+767	opening		
+768	erosion_seq	string|integer	
+769	erosion_golay	string|integer|integer	
+770	erosion_rectangle1	integer|integer	
+771	erosion_circle	real	
+772	erosion2	integer|integer|integer	
+773	erosion1	integer	
+774	dilation_seq	string|integer	
+775	dilation_golay	string|integer|integer	
+776	dilation_rectangle1	integer|integer	
+777	dilation_circle	real	
+778	dilation2	integer|integer|integer	
+779	dilation1	integer	
+780	gray_bothat		
+781	gray_tophat		
+782	gray_closing		
+783	gray_opening		
+784	gray_dilation		
+785	gray_erosion		
+786	read_gray_se	string	
+787	gen_disc_se	string|integer|integer|real	
+788	get_metrology_object_model_contour	unknown|integer tuple|real	
+789	get_metrology_object_result_contour	unknown|integer tuple|string tuple|real	
+790	align_metrology_model	unknown|real|real|real	
+791	add_metrology_object_generic	unknown|string tuple|real tuple|real|real|real|real|string tuple|real tuple	integer
+792	get_metrology_model_param	unknown|string	string tuple
+793	set_metrology_model_param	unknown|string|string tuple	
+794	deserialize_metrology_model	unknown	unknown
+795	serialize_metrology_model	unknown	unknown
+796	transform_metrology_object	unknown|string tuple|real tuple|real tuple|real tuple|string tuple	
+797	write_metrology_model	unknown|string	
+798	read_metrology_model	string	unknown
+799	copy_metrology_model	unknown|string tuple	integer
+800	copy_metrology_object	unknown|string tuple	integer tuple
+801	get_metrology_object_num_instances	unknown|integer tuple	real tuple
+802	get_metrology_object_result	unknown|integer tuple|string tuple|string tuple|string tuple	real tuple
+803	get_metrology_object_measures	unknown|string tuple|string	real tuple|real tuple
+804	apply_metrology_model	unknown	
+805	get_metrology_object_indices	unknown	integer tuple
+806	reset_metrology_object_fuzzy_param	unknown|string tuple	
+807	reset_metrology_object_param	unknown|string tuple	
+808	get_metrology_object_fuzzy_param	unknown|string tuple|string tuple	real tuple
+809	get_metrology_object_param	unknown|string tuple|string tuple	string tuple
+810	set_metrology_object_fuzzy_param	unknown|string tuple|string tuple|real tuple	
+811	set_metrology_object_param	unknown|string tuple|string tuple|string tuple	
+812	add_metrology_object_rectangle2_measure	unknown|real tuple|real tuple|real tuple|real tuple|real tuple|real|real|real|real|string tuple|real tuple	integer
+813	add_metrology_object_line_measure	unknown|real tuple|real tuple|real tuple|real tuple|real|real|real|real|string tuple|real tuple	integer
+814	add_metrology_object_ellipse_measure	unknown|real tuple|real tuple|real tuple|real tuple|real tuple|real|real|real|real|string tuple|real tuple	integer
+815	add_metrology_object_circle_measure	unknown|real tuple|real tuple|real tuple|real|real|real|real|string tuple|real tuple	integer
+816	clear_all_metrology_models		
+817	clear_metrology_model	unknown	
+818	clear_metrology_object	unknown|string tuple	
+819	set_metrology_model_image_size	unknown|integer|integer	
+820	create_metrology_model		unknown
+821	serialize_measure	unknown	unknown
+822	deserialize_measure	unknown	unknown
+823	write_measure	unknown|string	
+824	read_measure	string	unknown
+825	measure_thresh	unknown|real|real|string	real tuple|real tuple|real tuple
+826	close_all_measures		
+827	close_measure	unknown	
+828	measure_projection	unknown	real tuple
+829	reset_fuzzy_measure	unknown|string	
+830	set_fuzzy_measure_norm_pair	unknown|real|string|real tuple	
+831	set_fuzzy_measure	unknown|string|real tuple	
+832	fuzzy_measure_pairing	unknown|real|real|real|string|string|integer	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+833	fuzzy_measure_pairs	unknown|real|real|real|string	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+834	fuzzy_measure_pos	unknown|real|real|real|string	real tuple|real tuple|real tuple|real tuple|real tuple
+835	measure_pairs	unknown|real|real|string|string	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+836	measure_pos	unknown|real|real|string|string	real tuple|real tuple|real tuple|real tuple
+837	translate_measure	unknown|real|real	
+838	gen_measure_arc	real|real|real|real|real|real|integer|integer|string	unknown
+839	gen_measure_rectangle2	real|real|real|real|real|integer|integer|string	unknown
+840	deserialize_matrix	unknown	unknown
+841	serialize_matrix	unknown	unknown
+842	read_matrix	string	unknown
+843	write_matrix	unknown|string|string	
+844	orthogonal_decompose_matrix	unknown|string|string|string	unknown|unknown
+845	decompose_matrix	unknown|string	unknown|unknown
+846	svd_matrix	unknown|string|string	unknown|unknown|unknown
+847	generalized_eigenvalues_general_matrix	unknown|unknown|string	unknown|unknown|unknown|unknown
+848	generalized_eigenvalues_symmetric_matrix	unknown|unknown|string	unknown|unknown
+849	eigenvalues_general_matrix	unknown|string	unknown|unknown|unknown|unknown
+850	eigenvalues_symmetric_matrix	unknown|string	unknown|unknown
+851	solve_matrix	unknown|string|real|unknown	unknown
+852	determinant_matrix	unknown|string	real
+853	invert_matrix_mod	unknown|string|real	
+854	invert_matrix	unknown|string|real	unknown
+855	transpose_matrix_mod	unknown	
+856	transpose_matrix	unknown	unknown
+857	max_matrix	unknown|string	unknown
+858	min_matrix	unknown|string	unknown
+859	pow_matrix_mod	unknown|string|real	
+860	pow_matrix	unknown|string|real	unknown
+861	pow_element_matrix_mod	unknown|unknown	
+862	pow_element_matrix	unknown|unknown	unknown
+863	pow_scalar_element_matrix_mod	unknown|real	
+864	pow_scalar_element_matrix	unknown|real	unknown
+865	sqrt_matrix_mod	unknown	
+866	sqrt_matrix	unknown	unknown
+867	abs_matrix_mod	unknown	
+868	abs_matrix	unknown	unknown
+869	norm_matrix	unknown|string	real
+870	mean_matrix	unknown|string	unknown
+871	sum_matrix	unknown|string	unknown
+872	div_element_matrix_mod	unknown|unknown	
+873	div_element_matrix	unknown|unknown	unknown
+874	mult_element_matrix_mod	unknown|unknown	
+875	mult_element_matrix	unknown|unknown	unknown
+876	scale_matrix_mod	unknown|real	
+877	scale_matrix	unknown|real	unknown
+878	sub_matrix_mod	unknown|unknown	
+879	sub_matrix	unknown|unknown	unknown
+880	add_matrix_mod	unknown|unknown	
+881	add_matrix	unknown|unknown	unknown
+882	mult_matrix_mod	unknown|unknown|string	
+883	mult_matrix	unknown|unknown|string	unknown
+884	get_size_matrix	unknown	integer|integer
+885	repeat_matrix	unknown|integer|integer	unknown
+886	copy_matrix	unknown	unknown
+887	set_diagonal_matrix	unknown|unknown|integer	
+888	get_diagonal_matrix	unknown|integer	unknown
+889	set_sub_matrix	unknown|unknown|integer|integer	
+890	get_sub_matrix	unknown|integer|integer|integer|integer	unknown
+891	set_full_matrix	unknown|real tuple	
+892	get_full_matrix	unknown	real tuple
+893	set_value_matrix	unknown|integer tuple|integer tuple|real tuple	
+894	get_value_matrix	unknown|integer tuple|integer tuple	real tuple
+895	clear_all_matrices		
+896	clear_matrix	unknown	
+897	create_matrix	integer|integer|real tuple	unknown
+898	clear_all_sample_identifiers		
+899	clear_sample_identifier	unknown	
+900	deserialize_sample_identifier	unknown	unknown
+901	read_sample_identifier	string	unknown
+902	serialize_sample_identifier	unknown	unknown
+903	write_sample_identifier	unknown|string	
+904	apply_sample_identifier	unknown|integer|real|string tuple|real tuple	integer tuple|real tuple
+905	get_sample_identifier_param	unknown|string	real
+906	set_sample_identifier_param	unknown|string|real	
+907	get_sample_identifier_object_info	unknown|integer tuple|string tuple	integer tuple
+908	set_sample_identifier_object_info	unknown|integer tuple|string|string tuple	
+909	remove_sample_identifier_training_data	unknown|integer|integer	
+910	remove_sample_identifier_preparation_data	unknown|integer|integer	
+911	train_sample_identifier	unknown|string tuple|real tuple	
+912	add_sample_identifier_training_data	unknown|integer|string tuple|real tuple	integer
+913	prepare_sample_identifier	unknown|string|string tuple|string tuple	
+914	add_sample_identifier_preparation_data	unknown|integer|string tuple|real tuple	integer
+915	create_sample_identifier	string tuple|string tuple	unknown
+916	deserialize_shape_model	unknown	unknown
+917	read_shape_model	string	unknown
+918	serialize_shape_model	unknown	unknown
+919	write_shape_model	unknown|string	
+920	clear_all_shape_models		
+921	clear_shape_model	unknown	
+922	get_shape_model_contours	unknown|integer	
+923	determine_shape_model_params	integer|real|real|real tuple|real tuple|string|string|integer tuple|integer|string tuple	string tuple|real tuple
+924	get_shape_model_params	unknown	integer tuple|real|real|real|real tuple|real tuple|real tuple|string|integer
+925	get_shape_model_origin	unknown	real|real
+926	set_shape_model_origin	unknown|real|real	
+927	find_aniso_shape_models	unknown|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|integer tuple|real tuple|string tuple|integer tuple|real tuple	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|integer tuple
+928	find_scaled_shape_models	unknown|real tuple|real tuple|real tuple|real tuple|real tuple|integer tuple|real tuple|string tuple|integer tuple|real tuple	real tuple|real tuple|real tuple|real tuple|real tuple|integer tuple
+929	find_shape_models	unknown|real tuple|real tuple|real tuple|integer tuple|real tuple|string tuple|integer tuple|real tuple	real tuple|real tuple|real tuple|real tuple|integer tuple
+930	find_aniso_shape_model	unknown|real|real|real|real|real|real|real tuple|integer|real|string tuple|integer tuple|real	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+931	find_scaled_shape_model	unknown|real|real|real|real|real tuple|integer|real|string tuple|integer tuple|real	real tuple|real tuple|real tuple|real tuple|real tuple
+932	find_shape_model	unknown|real|real|real tuple|integer|real|string tuple|integer tuple|real	real tuple|real tuple|real tuple|real tuple
+933	set_shape_model_metric	unknown|real tuple|string	
+934	set_shape_model_param	unknown|string tuple|real tuple	
+935	create_aniso_shape_model_xld	integer|real|real|real|real|real|real|real|real|real|string tuple|string|integer	unknown
+936	create_scaled_shape_model_xld	integer|real|real|real|real|real|real|string tuple|string|integer	unknown
+937	create_shape_model_xld	integer|real|real|real|string tuple|string|integer	unknown
+938	create_aniso_shape_model	integer|real|real|real|real|real|real|real|real|real|string tuple|string|integer tuple|integer	unknown
+939	create_scaled_shape_model	integer|real|real|real|real|real|real|string tuple|string|integer tuple|integer	unknown
+940	create_shape_model	integer|real|real|real|string tuple|string|integer tuple|integer	unknown
+941	inspect_shape_model	integer|integer tuple	
+942	clear_all_descriptor_models		
+943	clear_descriptor_model	unknown	
+944	deserialize_descriptor_model	unknown	unknown
+945	serialize_descriptor_model	unknown	unknown
+946	read_descriptor_model	string	unknown
+947	write_descriptor_model	unknown|string	
+948	find_calib_descriptor_model	unknown|string tuple|integer tuple|string tuple|real tuple|real tuple|integer|real tuple|string tuple	real tuple|real tuple
+949	find_uncalib_descriptor_model	unknown|string tuple|integer tuple|string tuple|real tuple|real tuple|integer|string tuple	real tuple|real tuple
+950	get_descriptor_model_points	unknown|string|integer	real tuple|real tuple
+951	get_descriptor_model_params	unknown	string|string tuple|integer tuple|string tuple|integer tuple
+952	create_calib_descriptor_model	real tuple|real tuple|string|string tuple|integer tuple|string tuple|integer tuple|integer	unknown
+953	create_uncalib_descriptor_model	string|string tuple|integer tuple|string tuple|integer tuple|integer	unknown
+954	get_descriptor_model_results	unknown|integer|string	string tuple
+955	get_descriptor_model_origin	unknown	real|real
+956	set_descriptor_model_origin	unknown|real|real	
+957	get_deformable_model_origin	unknown	real|real
+958	set_deformable_model_origin	unknown|real|real	
+959	set_deformable_model_param	unknown|string tuple|real tuple	
+960	get_deformable_model_params	unknown|string tuple	string tuple
+961	get_deformable_model_contours	unknown|integer	
+962	determine_deformable_model_params	integer|real|real|real tuple|real tuple|string|string|integer tuple|integer|string tuple|real tuple|string tuple	string tuple|real tuple
+963	deserialize_deformable_model	unknown	unknown
+964	serialize_deformable_model	unknown	unknown
+965	read_deformable_model	string	unknown
+966	write_deformable_model	unknown|string	
+967	clear_all_deformable_models		
+968	clear_deformable_model	unknown	
+969	find_local_deformable_model	unknown|real|real|real|real|real|real|real|integer|real|integer|real|string tuple|string tuple|integer tuple	real tuple|real tuple|real tuple
+970	find_planar_calib_deformable_model	unknown|real|real|real|real|real|real|real|integer|real|integer tuple|real|string tuple|integer tuple	real tuple|real tuple|real tuple
+971	find_planar_uncalib_deformable_model	unknown|real|real|real|real|real|real|real|integer|real|integer tuple|real|string tuple|integer tuple	real tuple|real tuple
+972	set_local_deformable_model_metric	unknown|string	
+973	set_planar_calib_deformable_model_metric	unknown|real tuple|string	
+974	set_planar_uncalib_deformable_model_metric	unknown|real tuple|string	
+975	create_local_deformable_model_xld	integer|real tuple|real tuple|real|real|real tuple|real|real|real tuple|real|string tuple|string|integer|string tuple|integer tuple	unknown
+976	create_planar_calib_deformable_model_xld	real tuple|real tuple|integer|real tuple|real tuple|real|real|real tuple|real|real|real tuple|real|string tuple|string|integer|string tuple|integer tuple	unknown
+977	create_planar_uncalib_deformable_model_xld	integer|real tuple|real tuple|real|real|real tuple|real|real|real tuple|real|string tuple|string|integer|string tuple|integer tuple	unknown
+978	create_local_deformable_model	integer|real tuple|real tuple|real|real|real tuple|real|real|real tuple|real|string tuple|string|integer tuple|integer|string tuple|integer tuple	unknown
+979	create_planar_calib_deformable_model	real tuple|real tuple|integer|real tuple|real tuple|real|real|real tuple|real|real|real tuple|real|string tuple|string|integer tuple|integer|string tuple|integer tuple	unknown
+980	create_planar_uncalib_deformable_model	integer|real tuple|real tuple|real|real|real tuple|real|real|real tuple|real|string tuple|string|integer tuple|integer|string tuple|integer tuple	unknown
+981	clear_all_ncc_models		
+982	clear_ncc_model	unknown	
+983	deserialize_ncc_model	unknown	unknown
+984	serialize_ncc_model	unknown	unknown
+985	read_ncc_model	string	unknown
+986	write_ncc_model	unknown|string	
+987	determine_ncc_model_params	integer|real|real|string|string tuple	string tuple|real tuple
+988	get_ncc_model_params	unknown	integer|real|real|real|string
+989	get_ncc_model_origin	unknown	real|real
+990	set_ncc_model_origin	unknown|real|real	
+991	find_ncc_model	unknown|real|real|real|integer|real|string|integer tuple	real tuple|real tuple|real tuple|real tuple
+992	set_ncc_model_param	unknown|string tuple|real tuple	
+993	create_ncc_model	integer|real|real|real|string	unknown
+994	get_found_component_model	unknown|integer tuple|integer tuple|real tuple|real tuple|real tuple|real tuple|integer tuple|integer|string	real tuple|real tuple|real tuple|real tuple
+995	find_component_model	unknown|integer tuple|real tuple|real tuple|real|integer|real|string|string|string|real tuple|string tuple|integer tuple|real tuple	integer tuple|integer tuple|real tuple|real tuple|real tuple|real tuple|real tuple|integer tuple
+996	clear_all_component_models		
+997	clear_component_model	unknown	
+998	get_component_model_tree	unknown|integer tuple|string	integer tuple|integer tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+999	get_component_model_params	unknown	real tuple|integer tuple|unknown
+1000	deserialize_component_model	unknown	unknown
+1001	serialize_component_model	unknown	unknown
+1002	read_component_model	string	unknown
+1003	write_component_model	unknown|string	
+1004	create_component_model	integer tuple|integer tuple|real tuple|real|real|integer tuple|integer tuple|integer tuple|integer tuple|real tuple|integer tuple|real tuple|string|string tuple|string tuple	unknown|integer tuple
+1005	create_trained_component_model	unknown|real|real|integer tuple|real tuple|integer tuple|real tuple|string|string tuple|string tuple	unknown|integer tuple
+1006	clear_all_training_components		
+1007	clear_training_components	unknown	
+1008	get_component_relations	unknown|integer|string	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+1009	get_training_components	unknown|string|string|string	real tuple|real tuple|real tuple|real tuple
+1010	modify_component_relations	unknown|string tuple|string tuple|real tuple|real tuple	
+1011	deserialize_training_components	unknown	unknown
+1012	serialize_training_components	unknown	unknown
+1013	read_training_components	string	unknown
+1014	write_training_components	unknown|string	
+1015	cluster_model_components	unknown|string|real|real	
+1016	inspect_clustered_components	unknown|string|real|real	
+1017	train_model_components	integer tuple|integer tuple|integer tuple|real tuple|integer tuple|integer tuple|real tuple|string|string|real|real	unknown
+1018	gen_initial_components	integer tuple|integer tuple|integer tuple|string|string tuple|real tuple	
+1019	get_deformable_surface_matching_result	unknown|string tuple|integer tuple	integer tuple
+1020	clear_deformable_surface_matching_result	unknown	
+1021	clear_deformable_surface_model	unknown	
+1022	deserialize_deformable_surface_model	unknown	unknown
+1023	serialize_deformable_surface_model	unknown	unknown
+1024	read_deformable_surface_model	string	unknown
+1025	write_deformable_surface_model	unknown|string	
+1026	refine_deformable_surface_model	unknown|unknown|real|unknown|string tuple|string tuple	real tuple|unknown
+1027	find_deformable_surface_model	unknown|unknown|real|real|string tuple|string tuple	real tuple|unknown
+1028	get_deformable_surface_model_param	unknown|string tuple	real tuple
+1029	add_deformable_surface_model_reference_point	unknown|real tuple|real tuple|real tuple	integer tuple
+1030	add_deformable_surface_model_sample	unknown|unknown	
+1031	create_deformable_surface_model	unknown|real|string tuple|string tuple	unknown
+1032	get_surface_matching_result	unknown|string tuple|integer	integer tuple
+1033	clear_all_surface_matching_results		
+1034	clear_surface_matching_result	unknown	
+1035	clear_all_surface_models		
+1036	clear_surface_model	unknown	
+1037	deserialize_surface_model	unknown	unknown
+1038	serialize_surface_model	unknown	unknown
+1039	read_surface_model	string	unknown
+1040	write_surface_model	unknown|string	
+1041	refine_surface_model_pose	unknown|unknown|real tuple|real tuple|string|string tuple|string tuple	real tuple|real tuple|unknown
+1042	find_surface_model	unknown|unknown|real|real|real tuple|string|string tuple|string tuple	real tuple|real tuple|unknown
+1043	get_surface_model_param	unknown|string tuple	real tuple
+1044	create_surface_model	unknown|real|string tuple|string tuple	unknown
+1045	create_cam_pose_look_at_point	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string tuple|real tuple	real tuple
+1046	convert_point_3d_spher_to_cart	real tuple|real tuple|real tuple|string|string	real tuple|real tuple|real tuple
+1047	convert_point_3d_cart_to_spher	real tuple|real tuple|real tuple|string|string	real tuple|real tuple|real tuple
+1048	clear_all_shape_model_3d		
+1049	clear_shape_model_3d	unknown	
+1050	deserialize_shape_model_3d	unknown	unknown
+1051	serialize_shape_model_3d	unknown	unknown
+1052	read_shape_model_3d	string	unknown
+1053	write_shape_model_3d	unknown|string	
+1054	trans_pose_shape_model_3d	unknown|real tuple|string	real tuple
+1055	project_shape_model_3d	unknown|real tuple|real tuple|string|real	
+1056	get_shape_model_3d_contours	unknown|integer|integer	real tuple
+1057	get_shape_model_3d_params	unknown|string tuple	string tuple
+1058	find_shape_model_3d	unknown|real|real|integer tuple|string tuple|integer tuple	real tuple|real tuple|real tuple
+1059	create_shape_model_3d	unknown|real tuple|real|real|real|string|real|real|real|real|real|real|real|real|integer|string tuple|integer tuple	unknown
+1060	simplify_object_model_3d	unknown|string|real|string tuple|string tuple	unknown
+1061	distance_object_model_3d	unknown|unknown|real tuple|real|string tuple|string tuple	
+1062	union_object_model_3d	unknown|string	unknown
+1063	set_object_model_3d_attrib_mod	unknown|string tuple|string|real tuple	
+1064	set_object_model_3d_attrib	unknown|string tuple|string|real tuple	unknown
+1065	gen_empty_object_model_3d		unknown
+1066	sample_object_model_3d	unknown|string|real tuple|string tuple|real tuple	unknown
+1067	register_object_model_3d_global	unknown|real tuple|string tuple|integer tuple|string tuple|real tuple	real tuple|real tuple
+1068	register_object_model_3d_pair	unknown|unknown|string|string tuple|real tuple	real tuple|real tuple
+1069	gen_object_model_3d_from_points	real tuple|real tuple|real tuple	unknown
+1070	gen_box_object_model_3d	real tuple|real tuple|real tuple|real tuple	unknown
+1071	gen_plane_object_model_3d	real tuple|real tuple|real tuple	unknown
+1072	gen_sphere_object_model_3d_center	real tuple|real tuple|real tuple|real tuple	unknown
+1073	gen_sphere_object_model_3d	real tuple|real tuple	unknown
+1074	gen_cylinder_object_model_3d	real tuple|real tuple|real tuple|real tuple	unknown
+1075	smallest_bounding_box_object_model_3d	unknown|string	real tuple|real tuple|real tuple|real tuple
+1076	smallest_sphere_object_model_3d	unknown	real tuple|real tuple
+1077	intersect_plane_object_model_3d	unknown|real tuple	unknown
+1078	convex_hull_object_model_3d	unknown	unknown
+1079	select_object_model_3d	unknown|string tuple|string|real tuple|real tuple	unknown
+1080	area_object_model_3d	unknown	real tuple
+1081	max_diameter_object_model_3d	unknown	real tuple
+1082	moments_object_model_3d	unknown|string tuple	real tuple
+1083	volume_object_model_3d_relative_to_plane	unknown|real tuple|string tuple|string tuple	real tuple
+1084	reduce_object_model_3d_by_view	unknown|real tuple|real tuple	unknown
+1085	connection_object_model_3d	unknown|string tuple|real tuple	unknown
+1086	select_points_object_model_3d	unknown|string tuple|real tuple|real tuple	unknown
+1087	get_disp_object_model_3d_info	unknown|real tuple|real tuple|string tuple	integer tuple
+1088	render_object_model_3d	unknown|real tuple|real tuple|string tuple|string tuple	
+1089	disp_object_model_3d	unknown|unknown|real tuple|real tuple|string tuple|string tuple	
+1090	copy_object_model_3d	unknown|string tuple	unknown
+1091	prepare_object_model_3d	unknown|string|string|string tuple|string tuple	
+1092	object_model_3d_to_xyz	unknown|string|real tuple|real tuple	
+1093	xyz_to_object_model_3d		unknown
+1094	get_object_model_3d_params	unknown|string tuple	string tuple
+1095	project_object_model_3d	unknown|real tuple|real tuple|string tuple|string tuple	
+1096	rigid_trans_object_model_3d	unknown|real tuple	unknown
+1097	projective_trans_object_model_3d	unknown|real tuple	unknown
+1098	affine_trans_object_model_3d	unknown|real tuple	unknown
+1099	clear_all_object_model_3d		
+1100	clear_object_model_3d	unknown	
+1101	serialize_object_model_3d	unknown	unknown
+1102	deserialize_object_model_3d	unknown	unknown
+1103	write_object_model_3d	unknown|string|string|string tuple|string tuple	
+1104	read_object_model_3d	string|string|string tuple|string tuple	unknown|string tuple
+1105	read_kalman	string	integer tuple|real tuple|real tuple|real tuple
+1106	update_kalman	string|integer tuple|real tuple|real tuple	integer tuple|real tuple|real tuple
+1107	filter_kalman	integer tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1108	query_operator_info		string tuple
+1109	query_param_info		string tuple
+1110	get_operator_name	string	string tuple
+1111	get_param_types	string	string tuple|string tuple
+1112	get_param_num	string	string|integer|integer|integer|integer|string
+1113	get_param_names	string	string tuple|string tuple|string tuple|string tuple
+1114	get_operator_info	string|string	string tuple
+1115	get_param_info	string|string|string	string tuple
+1116	search_operator	string	string tuple
+1117	get_keywords	string	string tuple
+1118	get_chapter_info	string tuple	string tuple
+1119	channels_to_image		
+1120	image_to_channels		
+1121	compose7		
+1122	compose6		
+1123	compose5		
+1124	compose4		
+1125	compose3		
+1126	compose2		
+1127	decompose7		
+1128	decompose6		
+1129	decompose5		
+1130	decompose4		
+1131	decompose3		
+1132	decompose2		
+1133	count_channels		integer tuple
+1134	append_channel		
+1135	access_channel	integer	
+1136	tile_images_offset	integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer|integer	
+1137	tile_images	integer|string	
+1138	tile_channels	integer|string	
+1139	crop_domain		
+1140	crop_rectangle1	integer tuple|integer tuple|integer tuple|integer tuple	
+1141	crop_part	integer tuple|integer tuple|integer tuple|integer tuple	
+1142	change_format	integer|integer	
+1143	change_domain		
+1144	add_channels		
+1145	rectangle1_domain	integer|integer|integer|integer	
+1146	reduce_domain		
+1147	full_domain		
+1148	get_domain		
+1149	hough_circles	integer tuple|integer tuple|integer tuple	
+1150	hough_circle_trans	integer tuple	
+1151	hough_lines_dir	integer|integer|string|integer|integer|integer|integer|string	real tuple|real tuple
+1152	hough_line_trans_dir	integer|integer	
+1153	hough_lines	integer|integer|integer|integer	real tuple|real tuple
+1154	hough_line_trans	integer	
+1155	select_matching_lines	real tuple|real tuple|integer|integer	real tuple|real tuple
+1156	find_rectification_grid	real|real	
+1157	create_rectification_grid	real|integer|string	
+1158	connect_grid_points	real tuple|real tuple|integer tuple|real	
+1159	gen_grid_rectification_map	integer|string|real tuple|real tuple|string	
+1160	gen_arbitrary_distortion_map	integer|real tuple|real tuple|integer|integer|integer|string	
+1161	get_window_background_image	unknown	
+1162	set_drawing_object_callback	unknown|string tuple|integer tuple	
+1163	detach_background_from_window	unknown	
+1164	attach_background_to_window	unknown	
+1165	detach_drawing_object_from_window	unknown|unknown	
+1166	attach_drawing_object_to_window	unknown|unknown	
+1167	update_window_pose	unknown|real|real|real|real|string	
+1168	unproject_coordinates	unknown|real|real	integer|integer|integer
+1169	get_os_window_handle	unknown	integer|integer
+1170	set_window_dc	unknown|integer	
+1171	new_extern_window	integer|integer|integer|integer|integer	unknown
+1172	slide_image	unknown|unknown|unknown	
+1173	set_window_type	string	
+1174	set_window_extents	unknown|integer|integer|integer|integer	
+1175	get_window_attr	string	string
+1176	set_window_attr	string|string	
+1177	query_window_type		string tuple
+1178	open_window	integer|integer|integer|integer|integer|string|string	unknown
+1179	open_textwindow	integer|integer|integer|integer|integer|string|string|integer|string|string	unknown
+1180	move_rectangle	unknown|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple	
+1181	get_window_type	unknown	string
+1182	get_window_pointer3	unknown	integer|integer|integer|integer|integer
+1183	get_window_extents	unknown	integer|integer|integer|integer
+1184	dump_window_image	unknown	
+1185	dump_window	unknown|string tuple|string	
+1186	copy_rectangle	unknown|unknown|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple	
+1187	close_window	unknown	
+1188	clear_window	unknown	
+1189	clear_rectangle	unknown|integer tuple|integer tuple|integer tuple|integer tuple	
+1190	write_string	unknown|string tuple	
+1191	set_tshape	unknown|string	
+1192	set_tposition	unknown|integer|integer	
+1193	read_string	unknown|string|integer	string
+1194	read_char	unknown	string|string
+1195	new_line	unknown	
+1196	get_tshape	unknown	string
+1197	get_tposition	unknown	integer|integer
+1198	get_font_extents	unknown	integer|integer|integer|integer
+1199	get_string_extents	unknown|string tuple	integer|integer|integer|integer
+1200	query_font	unknown	string tuple
+1201	query_tshape	unknown	string tuple
+1202	set_font	unknown|string	
+1203	get_font	unknown	string
+1204	get_display_scene_3d_info	unknown|unknown|real tuple|real tuple|string tuple	integer tuple
+1205	set_scene_3d_to_world_pose	unknown|real tuple	
+1206	set_scene_3d_param	unknown|string|string	
+1207	set_scene_3d_light_param	unknown|integer|string tuple|string tuple	
+1208	set_scene_3d_instance_pose	unknown|integer tuple|real tuple	
+1209	set_scene_3d_instance_param	unknown|integer tuple|string tuple|string tuple	
+1210	set_scene_3d_camera_pose	unknown|integer|real tuple	
+1211	render_scene_3d	unknown|integer	
+1212	remove_scene_3d_light	unknown|integer	
+1213	remove_scene_3d_instance	unknown|integer tuple	
+1214	remove_scene_3d_camera	unknown|integer	
+1215	display_scene_3d	unknown|unknown|string	
+1216	add_scene_3d_light	unknown|real tuple|string	integer
+1217	add_scene_3d_instance	unknown|unknown|real tuple	integer
+1218	add_scene_3d_camera	unknown|real tuple	integer
+1219	clear_scene_3d	unknown	
+1220	create_scene_3d		unknown
+1221	get_window_param	unknown|string	string tuple
+1222	set_window_param	unknown|string|string tuple	
+1223	set_shape	unknown|string	
+1224	set_rgb	unknown|integer tuple|integer tuple|integer tuple	
+1225	set_pixel	unknown|integer tuple	
+1226	set_part_style	unknown|integer	
+1227	set_part	unknown|integer|integer|integer|integer	
+1228	set_paint	unknown|string tuple	
+1229	set_line_width	unknown|real	
+1230	set_line_style	unknown|integer tuple	
+1231	set_line_approx	unknown|integer	
+1232	set_insert	unknown|string	
+1233	set_hsi	unknown|integer tuple|integer tuple|integer tuple	
+1234	set_gray	unknown|integer tuple	
+1235	set_draw	unknown|string	
+1236	set_comprise	unknown|string	
+1237	set_colored	unknown|integer	
+1238	set_color	unknown|string tuple	
+1239	get_shape	unknown	string
+1240	get_rgb	unknown	integer tuple|integer tuple|integer tuple
+1241	get_pixel	unknown	integer tuple
+1242	get_part_style	unknown	integer
+1243	get_part	unknown	integer|integer|integer|integer
+1244	get_paint	unknown	string tuple
+1245	get_line_width	unknown	real
+1246	get_line_style	unknown	integer tuple
+1247	get_line_approx	unknown	integer
+1248	get_insert	unknown	string
+1249	get_hsi	unknown	integer tuple|integer tuple|integer tuple
+1250	get_draw	unknown	string
+1251	get_comprise	unknown	string
+1252	query_shape		string tuple
+1253	query_paint	unknown	string tuple
+1254	query_line_width		integer|integer
+1255	query_insert	unknown	string tuple
+1256	query_gray	unknown	integer tuple
+1257	query_colored		integer tuple
+1258	query_all_colors	unknown	string tuple
+1259	query_color	unknown	string tuple
+1260	get_icon	unknown	
+1261	set_icon	unknown	
+1262	disp_region	unknown	
+1263	disp_rectangle2	unknown|real tuple|real tuple|real tuple|real tuple|real tuple	
+1264	disp_rectangle1	unknown|real tuple|real tuple|real tuple|real tuple	
+1265	disp_polygon	unknown|integer tuple|integer tuple	
+1266	disp_line	unknown|real tuple|real tuple|real tuple|real tuple	
+1267	disp_cross	unknown|real tuple|real tuple|real|real	
+1268	disp_image	unknown	
+1269	disp_channel	unknown|integer tuple	
+1270	disp_color	unknown	
+1271	disp_ellipse	unknown|integer tuple|integer tuple|real tuple|real tuple|real tuple	
+1272	disp_distribution	unknown|real tuple|integer|integer|integer	
+1273	disp_circle	unknown|real tuple|real tuple|real tuple	
+1274	disp_arrow	unknown|real tuple|real tuple|real tuple|real tuple|real	
+1275	disp_arc	unknown|real|real|real|integer tuple|integer tuple	
+1276	disp_obj	unknown	
+1277	set_mshape	unknown|string	
+1278	get_mshape	unknown	string
+1279	query_mshape	unknown	string tuple
+1280	get_mposition_sub_pix	unknown	real|real|integer
+1281	get_mposition	unknown	integer|integer|integer
+1282	get_mbutton_sub_pix	unknown	real|real|integer
+1283	get_mbutton	unknown	integer|integer|integer
+1284	write_lut	unknown|string	
+1285	disp_lut	unknown|integer|integer|integer	
+1286	query_lut	unknown	string tuple
+1287	get_lut_style	unknown	real|real|real
+1288	set_lut_style	unknown|real|real|real	
+1289	get_lut	unknown	string tuple
+1290	set_lut	unknown|string tuple	
+1291	get_fix	unknown	string
+1292	set_fix	unknown|string	
+1293	get_fixed_lut	unknown	string
+1294	set_fixed_lut	unknown|string	
+1295	create_drawing_object_text	integer|integer|string	unknown
+1296	get_drawing_object_iconic	unknown	
+1297	clear_drawing_object	unknown	
+1298	set_drawing_object_params	unknown|string tuple|real tuple	
+1299	get_drawing_object_params	unknown|string tuple	real tuple
+1300	set_drawing_object_xld	unknown	
+1301	create_drawing_object_xld	real tuple|real tuple	unknown
+1302	create_drawing_object_circle_sector	real|real|real|real|real	unknown
+1303	create_drawing_object_ellipse_sector	real|real|real|real|real|real|real	unknown
+1304	create_drawing_object_line	real|real|real|real	unknown
+1305	create_drawing_object_circle	real|real|real	unknown
+1306	create_drawing_object_ellipse	real|real|real|real|real	unknown
+1307	create_drawing_object_rectangle2	real|real|real|real|real	unknown
+1308	create_drawing_object_rectangle1	real|real|real|real	unknown
+1309	drag_region3	unknown|integer|integer	
+1310	drag_region2	unknown|integer|integer	
+1311	drag_region1	unknown	
+1312	draw_nurbs_interp_mod	unknown|string|string|string|string|string|integer|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+1313	draw_nurbs_interp	unknown|string|string|string|string|integer	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+1314	draw_nurbs_mod	unknown|string|string|string|string|string|integer|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple
+1315	draw_nurbs	unknown|string|string|string|string|integer	real tuple|real tuple|real tuple
+1316	draw_xld_mod	unknown|string|string|string|string|string	
+1317	draw_xld	unknown|string|string|string|string	
+1318	draw_rectangle2_mod	unknown|real|real|real|real|real	real|real|real|real|real
+1319	draw_rectangle2	unknown	real|real|real|real|real
+1320	draw_rectangle1_mod	unknown|real|real|real|real	real|real|real|real
+1321	draw_rectangle1	unknown	real|real|real|real
+1322	draw_point_mod	unknown|real|real	real|real
+1323	draw_point	unknown	real|real
+1324	draw_line_mod	unknown|real|real|real|real	real|real|real|real
+1325	draw_line	unknown	real|real|real|real
+1326	draw_ellipse_mod	unknown|real|real|real|real|real	real|real|real|real|real
+1327	draw_ellipse	unknown	real|real|real|real|real
+1328	draw_circle_mod	unknown|real|real|real	real|real|real
+1329	draw_circle	unknown	real|real|real
+1330	draw_region	unknown	
+1331	draw_polygon	unknown	
+1332	projection_pl	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1333	get_points_ellipse	real tuple|real|real|real|real|real	real tuple|real tuple
+1334	intersection_ll	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|integer tuple
+1335	intersection_contours_xld	string	real tuple|real tuple|integer
+1336	intersection_circle_contour_xld	real|real|real|real|real|string	real tuple|real tuple
+1337	intersection_circles	real|real|real|real|real|string|real|real|real|real|real|string	real tuple|real tuple|integer
+1338	intersection_line_contour_xld	real|real|real|real	real tuple|real tuple|integer
+1339	intersection_line_circle	real|real|real|real|real|real|real|real|real|string	real tuple|real tuple
+1340	intersection_lines	real|real|real|real|real|real|real|real	real|real|integer
+1341	intersection_segment_contour_xld	real|real|real|real	real tuple|real tuple|integer
+1342	intersection_segment_circle	real|real|real|real|real|real|real|real|real|string	real tuple|real tuple
+1343	intersection_segment_line	real|real|real|real|real|real|real|real	real tuple|real tuple|integer
+1344	intersection_segments	real|real|real|real|real|real|real|real	real tuple|real tuple|integer
+1345	clear_distance_transform_xld	unknown	
+1346	apply_distance_transform_xld	unknown	
+1347	read_distance_transform_xld	string	unknown
+1348	deserialize_distance_transform_xld	unknown	unknown
+1349	serialize_distance_transform_xld	unknown	unknown
+1350	write_distance_transform_xld	unknown|string	
+1351	set_distance_transform_xld_param	unknown|string tuple|string tuple	
+1352	get_distance_transform_xld_param	unknown|string tuple	string tuple
+1353	get_distance_transform_xld_contour	unknown	
+1354	create_distance_transform_xld	string|real	unknown
+1355	distance_contours_xld	string	
+1356	distance_cc_min	string tuple	real tuple
+1357	distance_cc	string tuple	real tuple|real tuple
+1358	distance_sc	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1359	distance_lc	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1360	distance_pc	real tuple|real tuple	real tuple|real tuple
+1361	distance_sr	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1362	distance_lr	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1363	distance_pr	real tuple|real tuple	real tuple|real tuple
+1364	angle_lx	real tuple|real tuple|real tuple|real tuple	real tuple
+1365	angle_ll	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple
+1366	distance_sl	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1367	distance_ss	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1368	distance_ps	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1369	distance_pl	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple
+1370	distance_pp	real tuple|real tuple|real tuple|real tuple	real tuple
+1371	compose_funct_1d	real tuple|real tuple|string	real tuple
+1372	invert_funct_1d	real tuple	real tuple
+1373	derivate_funct_1d	real tuple|string	real tuple
+1374	local_min_max_funct_1d	real tuple|string|string	real tuple|real tuple
+1375	zero_crossings_funct_1d	real tuple	real tuple
+1376	scale_y_funct_1d	real tuple|real|real	real tuple
+1377	negate_funct_1d	real tuple	real tuple
+1378	abs_funct_1d	real tuple	real tuple
+1379	get_y_value_funct_1d	real tuple|real tuple|string	real tuple
+1380	get_pair_funct_1d	real tuple|integer tuple	real tuple|real tuple
+1381	num_points_funct_1d	real tuple	integer
+1382	y_range_funct_1d	real tuple	real|real
+1383	x_range_funct_1d	real tuple	real|real
+1384	funct_1d_to_pairs	real tuple	real tuple|real tuple
+1385	sample_funct_1d	real tuple|real|real|real|string	real tuple
+1386	transform_funct_1d	real tuple|real tuple	real tuple
+1387	match_funct_1d_trans	real tuple|real tuple|string|real tuple|string tuple	real tuple|real|real tuple
+1388	distance_funct_1d	real tuple|real tuple|string tuple|real tuple	real tuple
+1389	smooth_funct_1d_gauss	real tuple|real	real tuple
+1390	integrate_funct_1d	real tuple	real|real tuple
+1391	read_funct_1d	string	real tuple
+1392	write_funct_1d	real tuple|string	
+1393	create_funct_1d_array	real tuple	real tuple
+1394	create_funct_1d_pairs	real tuple|real tuple	real tuple
+1395	smooth_funct_1d_mean	integer tuple|integer|integer	real tuple
+1396	texture_laws	string|integer|integer	
+1397	deviation_image	integer|integer	
+1398	entropy_image	integer|integer	
+1399	isotropic_diffusion	real|integer	
+1400	anisotropic_diffusion	string|real|real|integer	
+1401	smooth_image	string|real	
+1402	sigma_image	integer|integer|integer	
+1403	midrange_image	string	
+1404	trimmed_mean	integer|string	
+1405	median_separate	integer|integer|string	
+1406	median_rect	integer|integer	
+1407	median_image	string|integer|string	
+1408	median_weighted	string|integer	
+1409	rank_rect	integer|integer|integer	
+1410	rank_image	integer|string	
+1411	dual_rank	string|integer|integer|string	
+1412	mean_image	integer|integer	
+1413	info_smooth	string|real	integer|integer tuple
+1414	binomial_filter	integer|integer	
+1415	gauss_image	integer	
+1416	gauss_filter	integer	
+1417	eliminate_min_max	integer|integer|real|integer	
+1418	fill_interlace	string	
+1419	rank_n	integer	
+1420	mean_n		
+1421	eliminate_sp	integer|integer|integer|integer	
+1422	mean_sp	integer|integer|integer|integer	
+1423	points_sojka	integer|real|real|real|real|real|string	real tuple|real tuple
+1424	dots_image	integer|string|integer	
+1425	local_min_sub_pix	string|real|real	real tuple|real tuple
+1426	local_max_sub_pix	string|real|real	real tuple|real tuple
+1427	saddle_points_sub_pix	string|real|real	real tuple|real tuple
+1428	critical_points_sub_pix	string|real|real	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+1429	points_harris	real|real|real|real	real tuple|real tuple
+1430	points_harris_binomial	integer|integer|real|real|string	real tuple|real tuple
+1431	points_lepetit	integer|integer|integer|integer|string	integer tuple|integer tuple
+1432	points_foerstner	real|real|real|real|real|string|string	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+1433	estimate_noise	string|real	real tuple
+1434	noise_distribution_mean	integer	real tuple
+1435	add_noise_white	real	
+1436	add_noise_distribution	real tuple	
+1437	gauss_distribution	real	real tuple
+1438	sp_distribution	real|real	real tuple
+1439	deviation_n		
+1440	inpainting_texture	integer|integer|real|string|real	
+1441	inpainting_ct	real|real|real|real|real tuple	
+1442	inpainting_mcf	real|real|integer	
+1443	inpainting_ced	real|real|real|integer	
+1444	inpainting_aniso	string|real|real|integer|real	
+1445	harmonic_interpolation	real	
+1446	expand_domain_gray	integer	
+1447	topographic_sketch		
+1448	linear_trans_color	real tuple	
+1449	gen_principal_comp_trans		real tuple|real tuple|real tuple|real tuple|real tuple
+1450	principal_comp		real tuple
+1451	fuzzy_entropy	integer|integer	real tuple
+1452	fuzzy_perimeter	integer|integer	real tuple
+1453	gray_closing_shape	real|real|string	
+1454	gray_opening_shape	real|real|string	
+1455	gray_erosion_shape	real|real|string	
+1456	gray_dilation_shape	real|real|string	
+1457	gray_range_rect	integer|integer	
+1458	gray_closing_rect	integer|integer	
+1459	gray_opening_rect	integer|integer	
+1460	gray_erosion_rect	integer|integer	
+1461	gray_dilation_rect	integer|integer	
+1462	gray_skeleton		
+1463	lut_trans	integer tuple	
+1464	convol_image	string tuple|string	
+1465	convert_image_type	string	
+1466	real_to_vector_field	string	
+1467	vector_field_to_real		
+1468	real_to_complex		
+1469	complex_to_real		
+1470	region_to_mean		
+1471	gray_inside		
+1472	symmetry	integer|real|real	
+1473	select_grayvalues_from_channels		
+1474	depth_from_focus	string tuple|string tuple	
+1475	scene_flow_calib	real|real|string tuple|string tuple|real tuple|real tuple|real tuple	unknown
+1476	scene_flow_uncalib	real|real|string tuple|string tuple	
+1477	unwarp_image_vector_field		
+1478	derivate_vector_field	real tuple|string	
+1479	vector_field_length	string	
+1480	optical_flow_mg	string|real|real|real|real|string tuple|string tuple	
+1481	exhaustive_match_mg	string|integer|integer	
+1482	create_template_rot	integer|real|real|real|string|string	unknown
+1483	create_template	integer|integer|string|string	unknown
+1484	serialize_template	unknown	unknown
+1485	deserialize_template	unknown	unknown
+1486	write_template	unknown|string	
+1487	read_template	string	unknown
+1488	clear_all_templates		
+1489	clear_template	unknown	
+1490	set_offset_template	unknown|integer	
+1491	set_reference_template	unknown|real|real	
+1492	adapt_template	unknown	
+1493	fast_match_mg	unknown|real|integer tuple	
+1494	best_match_pre_mg	unknown|real|string|integer|integer	real|real|real
+1495	best_match_mg	unknown|real|string|integer|integer	real|real|real
+1496	fast_match	unknown|real	
+1497	best_match_rot_mg	unknown|real|real|real|string|integer	real tuple|real tuple|real tuple|real tuple
+1498	best_match_rot	unknown|real|real|real|string	real tuple|real tuple|real tuple|real tuple
+1499	best_match	unknown|real|string	real tuple|real tuple|real tuple
+1500	exhaustive_match	string	
+1501	corner_response	integer|real	
+1502	gen_gauss_pyramid	string|real	
+1503	monotony		
+1504	bandpass_image	string	
+1505	lines_color	real|real|real|string|string	
+1506	lines_gauss	real|real|real|string|string|string|string	
+1507	lines_facet	integer|real|real|string	
+1508	gen_filter_mask	string tuple|real|integer|integer	
+1509	gen_mean_filter	string|real|real|real|string|string|integer|integer	
+1510	gen_gauss_filter	real|real|real|string|string|integer|integer	
+1511	gen_derivative_filter	string|integer|string|string|integer|integer	
+1512	gen_std_bandpass	real|real|string|string|string|integer|integer	
+1513	gen_sin_bandpass	real|string|string|integer|integer	
+1514	gen_bandfilter	real|real|string|string|integer|integer	
+1515	gen_bandpass	real|real|string|string|integer|integer	
+1516	gen_lowpass	real|string|string|integer|integer	
+1517	gen_highpass	real|string|string|integer|integer	
+1518	power_ln		
+1519	power_real		
+1520	power_byte		
+1521	phase_deg		
+1522	phase_rad		
+1523	energy_gabor		
+1524	convol_gabor		
+1525	gen_gabor	real|real|real|real|string|string|integer|integer	
+1526	phase_correlation_fft		
+1527	correlation_fft		
+1528	convol_fft		
+1529	deserialize_fft_optimization_data	unknown	
+1530	serialize_fft_optimization_data		unknown
+1531	read_fft_optimization_data	string	
+1532	write_fft_optimization_data	string	
+1533	optimize_rft_speed	integer|integer|string	
+1534	optimize_fft_speed	integer|integer|string	
+1535	rft_generic	string|string|string|integer	
+1536	fft_image_inv		
+1537	fft_image		
+1538	fft_generic	string|integer|string|string|string	
+1539	shock_filter	real|integer|string|real	
+1540	mean_curvature_flow	real|real|integer	
+1541	coherence_enhancing_diff	real|real|real|integer	
+1542	equ_histo_image		
+1543	illuminate	integer|integer|real	
+1544	emphasize	integer|integer|real	
+1545	scale_image_max		
+1546	robinson_dir		
+1547	robinson_amp		
+1548	kirsch_dir		
+1549	kirsch_amp		
+1550	frei_dir		
+1551	frei_amp		
+1552	prewitt_dir		
+1553	prewitt_amp		
+1554	sobel_amp	string|integer tuple	
+1555	sobel_dir	string|integer tuple	
+1556	roberts	string	
+1557	laplace	string|integer tuple|string	
+1558	highpass_image	integer|integer	
+1559	info_edges	string|string|real	integer|integer tuple
+1560	edges_color_sub_pix	string|real|real|real	
+1561	edges_color	string|real|string|integer|integer	
+1562	edges_sub_pix	string|real|integer|integer	
+1563	edges_image	string|real|string|integer|integer	
+1564	derivate_gauss	real tuple|string	
+1565	laplace_of_gauss	real	
+1566	diff_of_gauss	real|real	
+1567	close_edges_length	integer|integer	
+1568	close_edges	integer	
+1569	detect_edge_segments	integer|integer|integer|integer	integer tuple|integer tuple|integer tuple|integer tuple
+1570	clear_all_color_trans_luts		
+1571	clear_color_trans_lut	unknown	
+1572	apply_color_trans_lut	unknown	
+1573	create_color_trans_lut	string|string|integer	unknown
+1574	cfa_to_rgb	string|string	
+1575	rgb1_to_gray		
+1576	rgb3_to_gray		
+1577	trans_from_rgb	string	
+1578	trans_to_rgb	string	
+1579	bit_mask	integer	
+1580	bit_slice	integer	
+1581	bit_rshift	integer	
+1582	bit_lshift	integer	
+1583	bit_not		
+1584	bit_xor		
+1585	bit_or		
+1586	bit_and		
+1587	gamma_image	real|real|real|real|string	
+1588	pow_image	real	
+1589	exp_image	string	
+1590	log_image	string	
+1591	atan2_image		
+1592	atan_image		
+1593	acos_image		
+1594	asin_image		
+1595	tan_image		
+1596	cos_image		
+1597	sin_image		
+1598	abs_diff_image	real	
+1599	sqrt_image		
+1600	sub_image	real|real	
+1601	scale_image	real|real	
+1602	div_image	real|real	
+1603	mult_image	real|real	
+1604	add_image	real|real	
+1605	abs_image		
+1606	min_image		
+1607	max_image		
+1608	invert_image		
+1609	adjust_mosaic_images	integer tuple|integer tuple|integer|real tuple|string|string tuple|string	
+1610	gen_cube_map_mosaic	real tuple|real tuple|integer|string tuple|string	
+1611	gen_spherical_mosaic	real tuple|real tuple|real|real|real|real|real|string tuple|string	
+1612	gen_bundle_adjusted_mosaic	real tuple|string tuple|string	real tuple
+1613	gen_projective_mosaic	integer|integer tuple|integer tuple|real tuple|string tuple|string	real tuple
+1614	projective_trans_image_size	real tuple|string|integer|integer|string	
+1615	projective_trans_image	real tuple|string|string|string	
+1616	affine_trans_image_size	real tuple|string|integer|integer	
+1617	affine_trans_image	real tuple|string|string	
+1618	zoom_image_factor	real|real|string	
+1619	zoom_image_size	integer|integer|string	
+1620	mirror_image	string	
+1621	rotate_image	real|string	
+1622	polar_trans_image_inv	real|real|real|real|real|real|integer|integer|string	
+1623	polar_trans_image_ext	real|real|real|real|real|real|integer|integer|string	
+1624	polar_trans_image	integer|integer|integer|integer	
+1625	vector_field_to_hom_mat2d		real tuple
+1626	deserialize_xld	unknown	
+1627	serialize_xld		unknown
+1628	read_polygon_xld_dxf	string|string tuple|real tuple	string tuple
+1629	write_polygon_xld_dxf	string	
+1630	read_contour_xld_dxf	string|string tuple|real tuple	string tuple
+1631	write_contour_xld_dxf	string	
+1632	copy_file	string|string	
+1633	set_current_dir	string	
+1634	get_current_dir		string
+1635	remove_dir	string	
+1636	make_dir	string	
+1637	list_files	string|string tuple	string tuple
+1638	delete_file	string	
+1639	file_exists	string	integer
+1640	read_object	string	
+1641	write_object	string	
+1642	deserialize_object	unknown	
+1643	serialize_object		unknown
+1644	deserialize_image	unknown	
+1645	serialize_image		unknown
+1646	deserialize_region	unknown	
+1647	serialize_region		unknown
+1648	write_region	string	
+1649	write_image	string|integer|string tuple	
+1650	read_sequence	integer|integer|integer|integer|integer|integer|integer|string|string|string|string|integer|string	
+1651	read_region	string	
+1652	read_image	string tuple	
+1653	open_file	string|string tuple	unknown
+1654	fwrite_string	unknown|string tuple	
+1655	fread_line	unknown	string|integer
+1656	fread_string	unknown	string|integer
+1657	fread_char	unknown	string
+1658	fnew_line	unknown	
+1659	close_file	unknown	
+1660	close_all_files		
+1661	test_closed_xld		integer tuple
+1662	get_grayval_contour_xld	string	real tuple
+1663	moments_any_points_xld	string|real tuple|real tuple|real tuple|integer tuple|integer tuple	real tuple
+1664	eccentricity_points_xld		real tuple
+1665	elliptic_axis_points_xld		real tuple|real tuple|real tuple
+1666	orientation_points_xld		real tuple
+1667	moments_points_xld		real tuple|real tuple|real tuple
+1668	area_center_points_xld		real tuple|real tuple|real tuple
+1669	test_self_intersection_xld	string	integer tuple
+1670	select_xld_point	real|real	
+1671	test_xld_point	real tuple|real tuple	integer tuple
+1672	select_shape_xld	string tuple|string|real tuple|real tuple	
+1673	orientation_xld		real tuple
+1674	eccentricity_xld		real tuple|real tuple|real tuple
+1675	compactness_xld		real tuple
+1676	diameter_xld		real tuple|real tuple|real tuple|real tuple|real tuple
+1677	convexity_xld		real tuple
+1678	circularity_xld		real tuple
+1679	elliptic_axis_xld		real tuple|real tuple|real tuple
+1680	smallest_rectangle2_xld		real tuple|real tuple|real tuple|real tuple|real tuple
+1681	smallest_rectangle1_xld		real tuple|real tuple|real tuple|real tuple
+1682	smallest_circle_xld		real tuple|real tuple|real tuple
+1683	shape_trans_xld	string	
+1684	length_xld		real tuple
+1685	moments_any_xld	string|string tuple|real tuple|real tuple|real tuple|integer tuple|integer tuple	real tuple
+1686	moments_xld		real tuple|real tuple|real tuple
+1687	area_center_xld		real tuple|real tuple|real tuple|string tuple
+1688	moments_region_central_invar		real tuple|real tuple|real tuple|real tuple
+1689	moments_region_central		real tuple|real tuple|real tuple|real tuple
+1690	moments_region_3rd_invar		real tuple|real tuple|real tuple|real tuple
+1691	moments_region_3rd		real tuple|real tuple|real tuple|real tuple
+1692	smallest_rectangle2		real tuple|real tuple|real tuple|real tuple|real tuple
+1693	smallest_rectangle1		integer tuple|integer tuple|integer tuple|integer tuple
+1694	smallest_circle		real tuple|real tuple|real tuple
+1695	select_shape_proto	string tuple|real|real	
+1696	region_features	string tuple	real tuple
+1697	select_shape	string tuple|string|real tuple|real tuple	
+1698	runlength_features		integer tuple|real tuple|real tuple|real tuple|integer tuple
+1699	find_neighbors	integer	integer tuple|integer tuple
+1700	moments_region_2nd_rel_invar		real tuple|real tuple
+1701	moments_region_2nd_invar		real tuple|real tuple|real tuple
+1702	moments_region_2nd		real tuple|real tuple|real tuple|real tuple|real tuple
+1703	distance_rr_min		real tuple|integer tuple|integer tuple|integer tuple|integer tuple
+1704	distance_rr_min_dil		integer tuple
+1705	diameter_region		integer tuple|integer tuple|integer tuple|integer tuple|real tuple
+1706	test_region_point	integer tuple|integer tuple	integer
+1707	get_region_index	integer|integer	integer tuple
+1708	select_region_point	integer|integer	
+1709	select_shape_std	string|real	
+1710	hamming_distance_norm	string tuple	integer tuple|real tuple
+1711	hamming_distance		integer tuple|real tuple
+1712	eccentricity		real tuple|real tuple|real tuple
+1713	euler_number		integer tuple
+1714	orientation_region		real tuple
+1715	elliptic_axis		real tuple|real tuple|real tuple
+1716	select_region_spatial	string	integer tuple|integer tuple
+1717	spatial_relation	integer	integer tuple|integer tuple|string tuple|string tuple
+1718	convexity		real tuple
+1719	contlength		real tuple
+1720	connect_and_holes		integer tuple|integer tuple
+1721	rectangularity		real tuple
+1722	compactness		real tuple
+1723	circularity		real tuple
+1724	area_holes		integer tuple
+1725	area_center		integer tuple|real tuple|real tuple
+1726	runlength_distribution		integer tuple|integer tuple
+1727	roundness		real tuple|real tuple|real tuple|real tuple
+1728	inner_rectangle1		integer tuple|integer tuple|integer tuple|integer tuple
+1729	inner_circle		real tuple|real tuple|real tuple
+1730	select_lines_longest	integer tuple|integer tuple|integer tuple|integer tuple|integer	integer tuple|integer tuple|integer tuple|integer tuple
+1731	partition_lines	integer tuple|integer tuple|integer tuple|integer tuple|string tuple|string|string tuple|string tuple	integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple
+1732	select_lines	integer tuple|integer tuple|integer tuple|integer tuple|string tuple|string|string tuple|string tuple	integer tuple|integer tuple|integer tuple|integer tuple
+1733	line_position	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple
+1734	line_orientation	real tuple|real tuple|real tuple|real tuple	real tuple
+1735	approx_chain_simple	integer tuple|integer tuple	integer tuple|integer tuple|real tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple
+1736	approx_chain	integer tuple|integer tuple|real|real|real|real|real|real|real|integer|integer|real|real|real	integer tuple|integer tuple|real tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple
+1737	fit_surface_first_order	string|integer|real	real tuple|real tuple|real tuple
+1738	fit_surface_second_order	string|integer|real	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+1739	gen_image_surface_second_order	string|real|real|real|real|real|real|real|real|integer|integer	
+1740	gen_image_surface_first_order	string|real|real|real|real|real|integer|integer	
+1741	shape_histo_point	string|integer|integer	real tuple|real tuple
+1742	shape_histo_all	string	real tuple|real tuple
+1743	gray_features	string tuple	real tuple
+1744	select_gray	string tuple|string|real tuple|real tuple	
+1745	min_max_gray	real	real tuple|real tuple|real tuple
+1746	intensity		real tuple|real tuple
+1747	gray_histo_range	real|real|integer	integer tuple|real
+1748	histo_2dim		
+1749	gray_histo_abs	real	integer tuple
+1750	gray_histo		integer tuple|real tuple
+1751	entropy_gray		real tuple|real tuple
+1752	cooc_feature_matrix		real|real|real|real
+1753	cooc_feature_image	integer|integer	real tuple|real tuple|real tuple|real tuple
+1754	gen_cooc_matrix	integer|integer	
+1755	moments_gray_plane		real tuple|real tuple|real tuple|real tuple|real tuple
+1756	plane_deviation		real tuple
+1757	elliptic_axis_gray		real tuple|real tuple|real tuple
+1758	area_center_gray		real tuple|real tuple|real tuple
+1759	gray_projections	string	real tuple|real tuple
+1760	get_data_code_2d_objects	unknown|integer|string	
+1761	get_data_code_2d_results	unknown|string|string tuple	string tuple
+1762	find_data_code_2d	unknown|string tuple|integer tuple	integer tuple|string tuple
+1763	set_data_code_2d_param	unknown|string tuple|string tuple	
+1764	get_data_code_2d_param	unknown|string tuple	string tuple
+1765	query_data_code_2d_params	unknown|string	string tuple
+1766	deserialize_data_code_2d_model	unknown	unknown
+1767	serialize_data_code_2d_model	unknown	unknown
+1768	read_data_code_2d_model	string	unknown
+1769	write_data_code_2d_model	unknown|string	
+1770	clear_all_data_code_2d_models		
+1771	clear_data_code_2d_model	unknown	
+1772	create_data_code_2d_model	string|string tuple|string tuple	unknown
+1773	deserialize_class_train_data	unknown	unknown
+1774	serialize_class_train_data	unknown	unknown
+1775	read_class_train_data	string	unknown
+1776	write_class_train_data	unknown|string	
+1777	select_sub_feature_class_train_data	unknown|integer tuple	unknown
+1778	set_feature_lengths_class_train_data	unknown|integer tuple|string tuple	
+1779	get_class_train_data_gmm	unknown	unknown
+1780	add_class_train_data_gmm	unknown|unknown	
+1781	get_class_train_data_mlp	unknown	unknown
+1782	add_class_train_data_mlp	unknown|unknown	
+1783	get_class_train_data_knn	unknown	unknown
+1784	add_class_train_data_knn	unknown|unknown	
+1785	get_class_train_data_svm	unknown	unknown
+1786	add_class_train_data_svm	unknown|unknown	
+1787	get_sample_num_class_train_data	unknown	integer
+1788	get_sample_class_train_data	unknown|integer	real tuple|integer
+1789	clear_all_class_train_data		
+1790	clear_class_train_data	unknown	
+1791	add_sample_class_train_data	unknown|string|real tuple|integer tuple	
+1792	create_class_train_data	integer	unknown
+1793	select_feature_set_mlp	unknown|string|string tuple|real tuple	unknown|string tuple|real tuple
+1794	select_feature_set_svm	unknown|string|string tuple|real tuple	unknown|string tuple|real tuple
+1795	select_feature_set_gmm	unknown|string|string tuple|real tuple	unknown|string tuple|real tuple
+1796	select_feature_set_knn	unknown|string|string tuple|real tuple	unknown|string tuple|real tuple
+1797	clear_all_class_knn		
+1798	clear_class_knn	unknown	
+1799	get_sample_num_class_knn	unknown	integer
+1800	get_sample_class_knn	unknown|integer	real tuple|integer tuple
+1801	deserialize_class_knn	unknown	unknown
+1802	serialize_class_knn	unknown	unknown
+1803	read_class_knn	string	unknown
+1804	write_class_knn	unknown|string	
+1805	get_params_class_knn	unknown|string tuple	integer tuple
+1806	set_params_class_knn	unknown|string tuple|integer tuple	
+1807	classify_class_knn	unknown|real tuple	integer tuple|real tuple
+1808	train_class_knn	unknown|string tuple|integer tuple	
+1809	add_sample_class_knn	unknown|real tuple|integer tuple	
+1810	create_class_knn	integer tuple	unknown
+1811	clear_all_class_lut		
+1812	clear_class_lut	unknown	
+1813	create_class_lut_knn	unknown|string tuple|string tuple	unknown
+1814	create_class_lut_gmm	unknown|string tuple|string tuple	unknown
+1815	create_class_lut_svm	unknown|string tuple|string tuple	unknown
+1816	create_class_lut_mlp	unknown|string tuple|string tuple	unknown
+1817	clear_all_class_gmm		
+1818	clear_class_gmm	unknown	
+1819	clear_samples_class_gmm	unknown	
+1820	deserialize_class_gmm	unknown	unknown
+1821	serialize_class_gmm	unknown	unknown
+1822	read_class_gmm	string	unknown
+1823	write_class_gmm	unknown|string	
+1824	read_samples_class_gmm	unknown|string	
+1825	write_samples_class_gmm	unknown|string	
+1826	classify_class_gmm	unknown|real tuple|integer	integer tuple|real tuple|real tuple|real tuple
+1827	evaluate_class_gmm	unknown|real tuple	real tuple|real|real
+1828	train_class_gmm	unknown|integer|real|string|real	integer tuple|integer tuple
+1829	get_prep_info_class_gmm	unknown|string	real tuple|real tuple
+1830	get_sample_num_class_gmm	unknown	integer
+1831	get_sample_class_gmm	unknown|integer	real tuple|integer
+1832	add_sample_class_gmm	unknown|real tuple|integer|real	
+1833	get_params_class_gmm	unknown	integer|integer|integer tuple|integer tuple|string
+1834	create_class_gmm	integer|integer|integer tuple|string|string|integer|integer	unknown
+1835	clear_all_class_svm		
+1836	clear_class_svm	unknown	
+1837	clear_samples_class_svm	unknown	
+1838	deserialize_class_svm	unknown	unknown
+1839	serialize_class_svm	unknown	unknown
+1840	read_class_svm	string	unknown
+1841	write_class_svm	unknown|string	
+1842	read_samples_class_svm	unknown|string	
+1843	write_samples_class_svm	unknown|string	
+1844	evaluate_class_svm	unknown|real tuple	real tuple
+1845	classify_class_svm	unknown|real tuple|integer tuple	integer tuple
+1846	reduce_class_svm	unknown|string|integer|real	unknown
+1847	train_class_svm	unknown|real|string	
+1848	get_prep_info_class_svm	unknown|string	real tuple|real tuple
+1849	get_support_vector_num_class_svm	unknown	integer|integer tuple
+1850	get_support_vector_class_svm	unknown|integer	real
+1851	get_sample_num_class_svm	unknown	integer
+1852	get_sample_class_svm	unknown|integer	real tuple|integer
+1853	add_sample_class_svm	unknown|real tuple|integer	
+1854	get_params_class_svm	unknown	integer|string|real|real|integer|string|string|integer
+1855	create_class_svm	integer|string|real|real|integer|string|string|integer	unknown
+1856	clear_all_class_mlp		
+1857	clear_class_mlp	unknown	
+1858	clear_samples_class_mlp	unknown	
+1859	deserialize_class_mlp	unknown	unknown
+1860	serialize_class_mlp	unknown	unknown
+1861	read_class_mlp	string	unknown
+1862	write_class_mlp	unknown|string	
+1863	read_samples_class_mlp	unknown|string	
+1864	write_samples_class_mlp	unknown|string	
+1865	classify_class_mlp	unknown|real tuple|integer tuple	integer tuple|real tuple
+1866	evaluate_class_mlp	unknown|real tuple	real tuple
+1867	train_class_mlp	unknown|integer|real|real	real|real tuple
+1868	get_prep_info_class_mlp	unknown|string	real tuple|real tuple
+1869	get_sample_num_class_mlp	unknown	integer
+1870	get_sample_class_mlp	unknown|integer	real tuple|real tuple
+1871	get_rejection_params_class_mlp	unknown|string tuple	string tuple
+1872	set_rejection_params_class_mlp	unknown|string tuple|string tuple	
+1873	add_sample_class_mlp	unknown|real tuple|integer tuple	
+1874	get_regularization_params_class_mlp	unknown|string	real tuple
+1875	set_regularization_params_class_mlp	unknown|string|real tuple	
+1876	get_params_class_mlp	unknown	integer|integer|integer|string|string|integer
+1877	create_class_mlp	integer|integer|integer|string|string|integer|integer	unknown
+1878	deserialize_class_box	unknown|unknown	
+1879	serialize_class_box	unknown	unknown
+1880	write_class_box	unknown|string	
+1881	set_class_box_param	unknown|string|real	
+1882	read_sampset	string	unknown
+1883	read_class_box	unknown|string	
+1884	learn_sampset_box	unknown|unknown|string|integer|real|integer	
+1885	learn_class_box	unknown|real tuple|integer	
+1886	get_class_box_param	unknown|string	real
+1887	clear_sampset	unknown	
+1888	close_class_box	unknown	
+1889	create_class_box		unknown
+1890	descript_class_box	unknown|integer	integer tuple|integer tuple|integer tuple|integer tuple|integer tuple|integer tuple
+1891	test_sampset_box	unknown|unknown	real
+1892	enquire_reject_class_box	unknown|real tuple	integer
+1893	enquire_class_box	unknown|real tuple	integer
+1894	close_all_class_box		
+1895	convert_map_type	string|integer	
+1896	vector_to_pose	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string|string tuple	real tuple|real tuple
+1897	proj_hom_mat2d_to_pose	real tuple|real tuple|string	real tuple
+1898	radial_distortion_self_calibration	integer|integer|real|integer|string|string|real	real tuple
+1899	cam_par_to_cam_mat	real tuple	real tuple|integer|integer
+1900	cam_mat_to_cam_par	real tuple|real|integer|integer	real tuple
+1901	stationary_camera_self_calibration	integer|integer|integer|integer|integer tuple|integer tuple|real tuple|real tuple|real tuple|real tuple|real tuple|integer tuple|string|string tuple|string	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+1902	get_rectangle_pose	real tuple|real tuple|real tuple|string|real	real tuple|real tuple|real tuple
+1903	get_circle_pose	real tuple|real tuple|string	real tuple|real tuple
+1904	radiometric_self_calibration	real tuple|string|string|real|integer	integer tuple
+1905	map_image		
+1906	gen_radial_distortion_map	real tuple|real tuple|string	
+1907	gen_image_to_world_plane_map	real tuple|real tuple|integer|integer|integer|integer|string|string	
+1908	image_to_world_plane	real tuple|real tuple|integer|integer|string|string	
+1909	contour_to_world_plane_xld	real tuple|real tuple|string	
+1910	image_points_to_world_plane	real tuple|real tuple|real tuple|real tuple|string	real tuple|real tuple
+1911	set_origin_pose	real tuple|real|real|real	real tuple
+1912	hand_eye_calibration	real tuple|real tuple|real tuple|real tuple|real tuple|integer tuple|real tuple|real tuple|string|string tuple	real tuple|real tuple|real tuple
+1913	get_pose_type	real tuple	string|string|string
+1914	convert_pose_type	real tuple|string|string|string	real tuple
+1915	create_pose	real|real|real|real|real|real|string|string|string	real tuple
+1916	change_radial_distortion_contours_xld	real tuple|real tuple	
+1917	change_radial_distortion_points	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1918	change_radial_distortion_image	real tuple|real tuple	
+1919	change_radial_distortion_cam_par	string|real tuple|real tuple	real tuple
+1920	gen_caltab	integer|integer|real|real|string|string	
+1921	create_caltab	integer|integer|real|integer tuple|integer tuple|string|string|string	
+1922	caltab_points	string	real tuple|real tuple|real tuple
+1923	get_line_of_sight	real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+1924	project_hom_point_hom_mat3d	real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple
+1925	project_point_hom_mat3d	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1926	project_3d_point	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple
+1927	cam_par_pose_to_hom_mat3d	real tuple|real tuple	real tuple
+1928	hom_mat3d_to_pose	real tuple	real tuple
+1929	pose_to_hom_mat3d	real tuple	real tuple
+1930	deserialize_cam_par	unknown	real tuple
+1931	serialize_cam_par	real tuple	unknown
+1932	deserialize_pose	unknown	real tuple
+1933	serialize_pose	real tuple	unknown
+1934	read_pose	string	real tuple
+1935	write_pose	real tuple|string	
+1936	read_cam_par	string	real tuple
+1937	write_cam_par	real tuple|string	
+1938	sim_caltab	string|real tuple|real tuple|integer|integer|integer|real	
+1939	disp_caltab	unknown|string|real tuple|real tuple|real	
+1940	camera_calibration	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|string tuple	real tuple|real tuple|real tuple
+1941	find_marks_and_pose	string|real tuple|integer|integer|integer|real|real|real	real tuple|real tuple|real tuple
+1942	find_caltab	string|integer tuple|integer tuple|integer	
+1943	clear_all_camera_setup_models		
+1944	clear_camera_setup_model	unknown	
+1945	serialize_camera_setup_model	unknown	unknown
+1946	deserialize_camera_setup_model	unknown	unknown
+1947	write_camera_setup_model	unknown|string	
+1948	read_camera_setup_model	string	unknown
+1949	get_camera_setup_param	unknown|integer tuple|string	real tuple
+1950	set_camera_setup_param	unknown|integer tuple|string|real tuple	
+1951	set_camera_setup_cam_param	unknown|integer tuple|string tuple|real tuple|real tuple	
+1952	create_camera_setup_model	integer	unknown
+1953	clear_all_calib_data		
+1954	clear_calib_data	unknown	
+1955	deserialize_calib_data	unknown	unknown
+1956	serialize_calib_data	unknown	unknown
+1957	read_calib_data	string	unknown
+1958	write_calib_data	unknown|string	
+1959	calibrate_hand_eye	unknown	real tuple
+1960	calibrate_cameras	unknown	real
+1961	remove_calib_data	unknown|string|integer tuple	
+1962	set_calib_data	unknown|string|integer tuple|string|string tuple	
+1963	find_calib_object	unknown|integer|integer|integer|string tuple|string tuple	
+1964	remove_calib_data_observ	unknown|integer|integer|integer	
+1965	get_calib_data_observ_contours	unknown|string|integer|integer|integer	
+1966	get_calib_data_observ_pose	unknown|integer|integer|integer	real tuple
+1967	set_calib_data_observ_pose	unknown|integer|integer|integer|real tuple	
+1968	get_calib_data_observ_points	unknown|integer|integer|integer	real tuple|real tuple|integer tuple|real tuple
+1969	set_calib_data_observ_points	unknown|integer|integer|integer|real tuple|real tuple|integer tuple|real tuple	
+1970	query_calib_data_observ_indices	unknown|string|integer	integer tuple|integer tuple
+1971	get_calib_data	unknown|string|integer tuple|string tuple	real tuple
+1972	set_calib_data_calib_object	unknown|integer|real tuple	
+1973	set_calib_data_cam_param	unknown|integer tuple|string tuple|real tuple	
+1974	create_calib_data	string|integer|integer	unknown
+1975	get_bead_inspection_param	unknown|string tuple	integer tuple
+1976	set_bead_inspection_param	unknown|string tuple|string tuple	
+1977	apply_bead_inspection_model	unknown	string tuple
+1978	clear_bead_inspection_model	unknown	
+1979	create_bead_inspection_model	integer|integer|integer|string|string tuple|integer tuple	unknown
+1980	deserialize_bar_code_model	unknown	unknown
+1981	serialize_bar_code_model	unknown	unknown
+1982	read_bar_code_model	string	unknown
+1983	write_bar_code_model	unknown|string	
+1984	get_bar_code_object	unknown|string|string	
+1985	get_bar_code_result	unknown|string|string	string tuple
+1986	decode_bar_code_rectangle2	unknown|string tuple|real tuple|real tuple|real tuple|real tuple|real tuple	string tuple
+1987	find_bar_code	unknown|string tuple	string tuple
+1988	query_bar_code_params	unknown|string	string tuple
+1989	get_bar_code_param_specific	unknown|string tuple|string tuple	real tuple
+1990	get_bar_code_param	unknown|string tuple	real tuple
+1991	set_bar_code_param_specific	unknown|string tuple|string tuple|real tuple	
+1992	set_bar_code_param	unknown|string tuple|real tuple	
+1993	clear_all_bar_code_models		
+1994	clear_bar_code_model	unknown	
+1995	create_bar_code_model	string tuple|real tuple	unknown
+1996	close_bg_esti	unknown	
+1997	give_bg_esti	unknown	
+1998	update_bg_esti	unknown	
+1999	run_bg_esti	unknown	
+2000	get_bg_esti_params	unknown	real|real|string|real|real|string|real|integer|real|real
+2001	set_bg_esti_params	unknown|real|real|string|real|real|string|real|integer|real|real	
+2002	create_bg_esti	real|real|string|real|real|string|real|integer|real|real	unknown
+2003	close_all_bg_esti		
+2004	control_io_channel	unknown|string|string tuple	string tuple
+2005	write_io_channel	unknown|integer tuple	integer tuple
+2006	read_io_channel	unknown	integer tuple|integer tuple
+2007	set_io_channel_param	unknown|string tuple|string tuple	
+2008	get_io_channel_param	unknown|string tuple	string tuple
+2009	close_io_channel	unknown	
+2010	open_io_channel	unknown|string tuple|string tuple|string tuple	unknown
+2011	query_io_device	unknown|string tuple|string tuple	string tuple
+2012	control_io_device	unknown|string|string tuple	string tuple
+2013	set_io_device_param	unknown|string tuple|string tuple	
+2014	get_io_device_param	unknown|string tuple	string tuple
+2015	close_io_device	unknown	
+2016	open_io_device	string|string|string tuple|string tuple	unknown
+2017	control_io_interface	string|string|string tuple	string tuple
+2018	query_io_interface	string|string tuple	string tuple
+2019	get_framegrabber_param	unknown|string tuple	string tuple
+2020	set_framegrabber_param	unknown|string tuple|string tuple	
+2021	get_framegrabber_callback	unknown|string	integer|integer
+2022	set_framegrabber_callback	unknown|string|integer|integer	
+2023	grab_data_async	unknown|real	string tuple
+2024	grab_data	unknown	string tuple
+2025	grab_image_async	unknown|real	
+2026	grab_image_start	unknown|real	
+2027	grab_image	unknown	
+2028	info_framegrabber	string|string	string|string tuple
+2029	close_all_framegrabbers		
+2030	close_framegrabber	unknown	
+2031	open_framegrabber	string|integer|integer|integer|integer|integer|integer|string|integer tuple|string tuple|real tuple|string|string tuple|string tuple|integer tuple|integer tuple	unknown
+2032	get_framegrabber_lut	unknown	integer tuple|integer tuple|integer tuple
+2033	set_framegrabber_lut	unknown|integer tuple|integer tuple|integer tuple	
+2034	add_scene_3d_label	unknown|string tuple|real tuple|string tuple|string tuple	integer
+2035	remove_scene_3d_label	unknown|integer tuple	
+2036	set_scene_3d_label_param	unknown|integer tuple|string|string tuple	
+2037	add_texture_inspection_model_image	unknown	integer tuple
+2038	apply_texture_inspection_model	unknown	unknown
+2039	bilateral_filter	real|real|string tuple|real tuple	
+2040	clear_ocr_class_cnn	unknown	
+2041	clear_texture_inspection_model	unknown	
+2042	clear_texture_inspection_result	unknown	
+2043	convert_coordinates_image_to_window	unknown|real tuple|real tuple	real tuple|real tuple
+2044	convert_coordinates_window_to_image	unknown|real tuple|real tuple	real tuple|real tuple
+2045	create_texture_inspection_model	string	unknown
+2046	deserialize_dual_quat	unknown	real tuple
+2047	deserialize_ocr_class_cnn	unknown	unknown
+2048	deserialize_texture_inspection_model	unknown	unknown
+2049	disp_text	unknown|string tuple|string|integer tuple|integer tuple|string tuple|string tuple|string tuple	
+2050	do_ocr_multi_class_cnn	unknown	string tuple|real tuple
+2051	do_ocr_single_class_cnn	unknown|integer tuple	string tuple|real tuple
+2052	do_ocr_word_cnn	unknown|string|integer|integer	string tuple|real tuple|string|real
+2053	dual_quat_compose	real tuple|real tuple	real tuple
+2054	dual_quat_conjugate	real tuple	real tuple
+2055	dual_quat_interpolate	real tuple|real tuple|real tuple	real tuple
+2056	dual_quat_normalize	real tuple	real tuple
+2057	dual_quat_to_hom_mat3d	real tuple	real tuple
+2058	dual_quat_to_pose	real tuple	real tuple
+2059	dual_quat_to_screw	real tuple|string	real|real|real|real|real|real|real|real
+2060	dual_quat_trans_line_3d	real tuple|string|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+2061	edges_object_model_3d	unknown|real|string tuple|real tuple	unknown
+2062	find_ncc_models	unknown|real tuple|real tuple|real tuple|integer tuple|real tuple|string tuple|integer tuple	real tuple|real tuple|real tuple|real tuple|integer tuple
+2063	find_surface_model_image	unknown|unknown|real|real|real tuple|string|string tuple|string tuple	real tuple|real tuple|unknown
+2064	flush_buffer	unknown	
+2065	get_ncc_model_region	unknown	
+2066	get_params_ocr_class_cnn	unknown|string tuple	integer tuple
+2067	get_rgba	unknown	integer tuple|integer tuple|integer tuple|integer tuple
+2068	get_stereo_model_object_model_3d	unknown|string tuple	unknown
+2069	get_texture_inspection_model_image	unknown	
+2070	get_texture_inspection_model_param	unknown|string tuple	integer tuple
+2071	get_texture_inspection_result_object	unknown|string tuple	
+2072	guided_filter	integer|real	
+2073	interleave_channels	string|string|integer	
+2074	pose_to_dual_quat	real tuple	real tuple
+2075	query_params_ocr_class_cnn	unknown	string tuple
+2076	read_ocr_class_cnn	string	unknown
+2077	read_texture_inspection_model	string	unknown
+2078	refine_surface_model_pose_image	unknown|unknown|real tuple|real tuple|string|string tuple|string tuple	real tuple|real tuple|unknown
+2079	remove_texture_inspection_model_image	unknown|integer tuple	integer tuple
+2080	screw_to_dual_quat	string|real|real|real|real|real|real|real|real	real tuple
+2081	segment_image_mser	string|integer tuple|integer tuple|integer|string tuple|string tuple	
+2082	send_mouse_double_click_event	unknown|integer|integer|integer	string
+2083	send_mouse_down_event	unknown|integer|integer|integer	string
+2084	send_mouse_drag_event	unknown|integer|integer|integer	string
+2085	send_mouse_up_event	unknown|integer|integer|integer	string
+2086	serialize_dual_quat	real tuple	unknown
+2087	serialize_ocr_class_cnn	unknown	unknown
+2088	serialize_texture_inspection_model	unknown	unknown
+2089	set_content_update_callback	unknown|integer|integer	
+2090	set_rgba	unknown|integer tuple|integer tuple|integer tuple|integer tuple	
+2091	set_surface_model_param	unknown|string|real tuple	
+2092	set_texture_inspection_model_param	unknown|string tuple|integer tuple	
+2093	train_texture_inspection_model	unknown	
+2094	write_texture_inspection_model	unknown|string	
+2095	uncalibrated_photometric_stereo	string tuple	
+2096	apply_dl_classifier	unknown	unknown
+2097	clear_dl_classifier	unknown	
+2098	clear_dl_classifier_result	unknown	
+2099	clear_dl_classifier_train_result	unknown	
+2100	clear_structured_light_model	unknown	
+2101	create_structured_light_model	string	unknown
+2102	decode_structured_light_pattern	unknown	
+2103	deserialize_dl_classifier	unknown	unknown
+2104	deserialize_structured_light_model	unknown	unknown
+2105	distance_cc_min_points	string tuple	real tuple|real tuple|real tuple|real tuple|real tuple
+2106	fuse_object_model_3d	unknown|real tuple|real|real|real|real|string tuple|string tuple|string tuple	unknown
+2107	gen_structured_light_pattern	unknown	
+2108	get_dl_classifier_param	unknown|string tuple	integer tuple
+2109	get_dl_classifier_result	unknown|string|string tuple	real tuple
+2110	get_dl_classifier_train_result	unknown|string tuple	real tuple
+2111	get_structured_light_model_param	unknown|string tuple	integer tuple
+2112	get_structured_light_object	unknown|string tuple	
+2113	height_width_ratio		integer tuple|integer tuple|real tuple
+2114	height_width_ratio_xld		real tuple|real tuple|real tuple
+2115	insert_obj	integer	
+2116	read_dl_classifier	string	unknown
+2117	read_structured_light_model	string	unknown
+2118	remove_obj	integer tuple	
+2119	replace_obj	integer tuple	
+2120	serialize_dl_classifier	unknown	unknown
+2121	serialize_structured_light_model	unknown	unknown
+2122	set_dl_classifier_param	unknown|string tuple|string tuple	
+2123	set_operator_timeout	string tuple|real tuple|string	
+2124	set_structured_light_model_param	unknown|string tuple|integer tuple	
+2125	train_dl_classifier_batch	unknown|string tuple	unknown
+2126	write_dl_classifier	unknown|string	
+2127	write_structured_light_model	unknown|string	
+2128	clear_handle	unknown	
+2129	deserialize_handle	unknown	unknown
+2130	handle_to_integer	unknown	integer tuple
+2131	integer_to_handle	integer tuple	unknown
+2132	serialize_handle	unknown	unknown
+2133	tuple_is_handle	unknown	integer
+2134	tuple_is_handle_elem	unknown	integer tuple
+2135	tuple_is_serializable	unknown	integer
+2136	tuple_is_serializable_elem	unknown	integer tuple
+2137	tuple_is_valid_handle	unknown	integer tuple
+2138	tuple_sem_type	unknown	string
+2139	tuple_sem_type_elem	unknown	string tuple
+2140	apply_dl_model	unknown|unknown|string tuple	unknown
+2141	clear_dl_model	unknown	
+2142	copy_dict	unknown|string tuple|string tuple	unknown
+2143	create_dict		unknown
+2144	create_dl_model_detection	string|integer|unknown	unknown
+2145	deserialize_dl_model	unknown	unknown
+2146	get_current_hthread_id		integer
+2147	get_dict_object	unknown|string	
+2148	get_dict_param	unknown|string|string tuple	string tuple
+2149	get_dict_tuple	unknown|string tuple	string tuple
+2150	get_dl_model_param	unknown|string	integer tuple
+2151	get_handle_object	unknown|string	
+2152	get_handle_param	unknown|string|string tuple	string tuple
+2153	get_handle_tuple	unknown|string	string tuple
+2154	get_system_info	string tuple	integer tuple
+2155	interrupt_operator	integer|string	
+2156	read_dict	string|string tuple|string tuple	unknown
+2157	read_dl_model	string	unknown
+2158	read_message	string|string tuple|string tuple	unknown
+2159	remove_dict_key	unknown|string tuple	
+2160	send_key_press_event	integer|string|integer	
+2161	send_key_release_event	integer|string|integer	
+2162	serialize_dl_model	unknown	unknown
+2163	set_dict_object	unknown|string	
+2164	set_dict_tuple	unknown|string tuple|string tuple	
+2165	set_dl_model_param	unknown|string|integer tuple	
+2166	train_dl_model_batch	unknown|unknown	unknown
+2167	write_dict	unknown|string|string tuple|string tuple	
+2168	write_dl_model	unknown|string	
+2169	write_message	unknown|string|string tuple|string tuple	
+2170	area_intersection_rectangle2	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple
+2171	get_contour_style	unknown	string
+2172	get_shape_model_clutter	unknown|string tuple	string tuple|real tuple|integer
+2173	set_contour_style	unknown|string	
+2174	set_shape_model_clutter	unknown|real tuple|integer|string tuple|real tuple	
+2175	find_box_3d	unknown|real tuple|real tuple|real tuple|real|unknown	real tuple|real tuple|unknown|unknown
+2176	fread_bytes	unknown|integer	integer tuple|integer
+2177	fwrite_bytes	unknown|integer tuple	integer
+2178	gen_dl_model_heatmap	unknown|unknown|string|integer|unknown	unknown
+2179	read_image_metadata	string|string|string	string
+2180	rectangularity_xld		real tuple
+2181	remove_object_model_3d_attrib	unknown|string tuple	unknown
+2182	remove_object_model_3d_attrib_mod	unknown|string tuple	
+2183	train_dl_model_anomaly_dataset	unknown|unknown|unknown	unknown
+2184	watersheds_marker		
+2185	write_image_metadata	string|string|string|string	
+2186	tuple_acosh	real tuple	real tuple
+2187	tuple_asinh	real tuple	real tuple
+2188	tuple_atanh	real tuple	real tuple
+2189	tuple_cbrt	real tuple	real tuple
+2190	tuple_erf	real tuple	real tuple
+2191	tuple_erfc	real tuple	real tuple
+2192	tuple_exp10	real tuple	real tuple
+2193	tuple_exp2	real tuple	real tuple
+2194	tuple_hypot	real tuple|real tuple	real tuple
+2195	tuple_lgamma	real tuple	real tuple
+2196	tuple_log2	real tuple	real tuple
+2197	tuple_tgamma	real tuple	real tuple
+2198	adapt_shape_model_high_noise	unknown|string tuple	unknown
+2199	add_dl_pruning_batch	unknown|unknown|unknown	
+2200	apply_deep_ocr	unknown|string	unknown
+2201	create_deep_ocr	string tuple|string tuple	unknown
+2202	create_dl_pruning	unknown|string|unknown	unknown
+2203	crop_rectangle2	real tuple|real tuple|real tuple|real tuple|real tuple|string|string	
+2204	gen_dl_pruned_model	unknown|unknown	unknown
+2205	get_deep_ocr_param	unknown|string	integer tuple
+2206	get_dl_device_param	unknown|string	string tuple
+2207	get_dl_pruning_param	unknown|string	integer tuple
+2208	query_available_dl_devices	string tuple|string tuple	unknown
+2209	read_deep_ocr	string	unknown
+2210	set_deep_ocr_param	unknown|string|real tuple	
+2211	set_dl_pruning_param	unknown|string|real tuple	
+2212	write_deep_ocr	unknown|string	
+2213	optimize_dl_model_for_inference	unknown|unknown|string|unknown|unknown	unknown|unknown
+2214	set_dl_device_param	unknown|string tuple|string tuple	
+2215	create_dl_layer_activation	unknown|string|string|string tuple|string tuple	unknown
+2216	create_dl_layer_batch_normalization	unknown|string|string|real|string|string tuple|string tuple	unknown
+2217	create_dl_layer_class_id_conversion	unknown|string|string|string tuple|string tuple	unknown
+2218	create_dl_layer_concat	unknown|string|string|string tuple|string tuple	unknown
+2219	create_dl_layer_convolution	unknown|string|integer tuple|integer tuple|integer tuple|integer|integer|string tuple|string|string tuple|string tuple	unknown
+2220	create_dl_layer_dense	unknown|string|integer|string tuple|string tuple	unknown
+2221	create_dl_layer_depth_max	unknown|string|string|string tuple|string tuple	unknown|unknown
+2222	create_dl_layer_dropout	unknown|string|real|string tuple|string tuple	unknown
+2223	create_dl_layer_elementwise	unknown|string|string|real tuple|string tuple|string tuple	unknown
+2224	create_dl_layer_input	string|integer tuple|string tuple|string tuple	unknown
+2225	create_dl_layer_loss_cross_entropy	unknown|unknown|unknown|string|real|string tuple|string tuple	unknown
+2226	create_dl_layer_loss_ctc	unknown|unknown|unknown|unknown|string|string tuple|string tuple	unknown
+2227	create_dl_layer_loss_distance	unknown|unknown|unknown|string|string|real|string tuple|string tuple	unknown
+2228	create_dl_layer_loss_focal	unknown|unknown|unknown|unknown|string|real|real|real tuple|string|string tuple|string tuple	unknown
+2229	create_dl_layer_loss_huber	unknown|unknown|unknown|unknown|string|real|real|string tuple|string tuple	unknown
+2230	create_dl_layer_lrn	unknown|string|integer|real|real|real|string|string tuple|string tuple	unknown
+2231	create_dl_layer_pooling	unknown|string|integer tuple|integer tuple|string tuple|string|string tuple|string tuple	unknown
+2232	create_dl_layer_reshape	unknown|string|integer tuple|string tuple|string tuple	unknown
+2233	create_dl_layer_softmax	unknown|string|string tuple|string tuple	unknown
+2234	create_dl_layer_transposed_convolution	unknown|string|integer|integer|integer|integer|string tuple|string tuple|string tuple	unknown
+2235	create_dl_layer_zoom_factor	unknown|string|real|real|string|string|string tuple|string tuple	unknown
+2236	create_dl_layer_zoom_size	unknown|string|integer|integer|string|string|string tuple|string tuple	unknown
+2237	create_dl_layer_zoom_to_layer_size	unknown|unknown|string|string|string|string tuple|string tuple	unknown
+2238	create_dl_model	unknown	unknown
+2239	create_generic_shape_model		unknown
+2240	find_generic_shape_model	unknown	unknown|integer
+2241	get_dl_layer_param	unknown|string	real tuple
+2242	get_dl_model_layer	unknown|string tuple	unknown
+2243	get_dl_model_layer_activations	unknown|string	
+2244	get_dl_model_layer_gradients	unknown|string	
+2245	get_dl_model_layer_param	unknown|string|string	string tuple
+2246	get_dl_model_layer_weights	unknown|string|string	
+2247	get_generic_shape_model_param	unknown|string tuple	real tuple
+2248	get_generic_shape_model_result	unknown|string tuple|string	real tuple
+2249	get_generic_shape_model_result_object	unknown|string tuple|string	
+2250	load_dl_model_weights	unknown|unknown	integer tuple
+2251	set_dl_model_layer_param	unknown|string|string|string tuple	
+2252	set_dl_model_layer_weights	unknown|string|string	
+2253	set_generic_shape_model_object	unknown|string tuple	
+2254	set_generic_shape_model_param	unknown|string tuple|real tuple	
+2255	train_generic_shape_model	unknown	
+2256	dict_to_json	unknown|string tuple|string tuple	string tuple
+2257	distance_point_line	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple
+2258	distance_point_pluecker_line	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple
+2259	get_generic_shape_model_object	unknown|string tuple	
+2260	json_to_dict	string tuple|string tuple|string tuple	unknown
+2261	pluecker_line_to_point_direction	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+2262	pluecker_line_to_points	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+2263	point_direction_to_pluecker_line	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+2264	point_pluecker_line_to_hom_mat3d	string|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple
+2265	points_to_pluecker_line	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple|real tuple|real tuple|real tuple
+2266	set_dict_tuple_at	unknown|string|integer tuple|string tuple	
+2267	create_dl_layer_permutation	unknown|string|integer tuple|string tuple|string tuple	unknown
+2268	dual_quat_trans_point_3d	real tuple|real tuple|real tuple|real tuple	real tuple|real tuple|real tuple
+2269	equ_histo_image_rect	string|integer|integer|real	
+2270	get_measure_param	unknown|string tuple	real tuple
+2271	mean_image_shape		
+2272	tuple_join	string tuple|string tuple	string tuple
+2273	compare_memory_block	unknown|unknown	integer
+2274	create_dl_layer_depth_to_space	unknown|string|integer|string|string tuple|string tuple	unknown
+2275	create_dl_layer_identity	unknown|string|string tuple|string tuple	unknown
+2276	create_memory_block_extern	integer|integer|integer	unknown
+2277	create_memory_block_extern_copy	integer|integer	unknown
+2278	decrypt_serialized_item	unknown|unknown	unknown
+2279	encrypt_serialized_item	unknown|unknown	unknown
+2280	get_memory_block_ptr	unknown	integer|integer
+2281	image_to_memory_block	string|integer	unknown
+2282	memory_block_to_image	unknown	
+2283	read_encrypted_item	string	unknown
+2284	read_memory_block	string	unknown
+2285	tuple_constant	string	integer
+2286	tuple_is_nan_elem	real tuple	integer
+2287	write_encrypted_item	unknown|string	
+2288	write_memory_block	unknown|string	
+2289	add_image_border	integer tuple|integer tuple	
+2290	apply_deep_counting_model	unknown	integer tuple|unknown
+2291	create_deep_counting_model	string tuple|real tuple	unknown
+2292	create_dl_layer_matmul	unknown|unknown|string|string tuple|string tuple	unknown
+2293	get_deep_counting_model_param	unknown|string	real
+2294	prepare_deep_counting_model	unknown	
+2295	read_deep_counting_model	string	unknown
+2296	set_deep_counting_model_param	unknown|string tuple|real tuple	
+2297	write_deep_counting_model	unknown|string	
+2298	create_dl_layer_reduce	unknown|string|string|integer tuple|string tuple|string tuple	unknown
+2299	reconstruct_surface_structured_light	unknown	unknown
+2300	intersection_region_contour_xld	string	
+2301	tuple_repeat	integer tuple|integer	integer tuple
+2302	tuple_repeat_elem	integer tuple|integer	integer tuple
+2303	tuple_str_replace	string tuple|string tuple|string tuple	string tuple
+2304	apply_deep_matching_3d	unknown	unknown
+2305	fit_dl_out_of_distribution	unknown|unknown|unknown	
+2306	get_deep_matching_3d_param	unknown|string tuple	string tuple
+2307	read_deep_matching_3d	string	unknown
+2308	set_deep_matching_3d_param	unknown|string tuple|string tuple	
+2309	test_region_points	integer tuple|integer tuple	integer tuple
+2310	tuple_str_distance	string tuple|string tuple|string	integer tuple
+2311	write_deep_matching_3d	unknown|string	

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/rx3.txt', 'output', fh)</l>
+<l>NL := chr(10)</l>
+<l>BS := chr(92)</l>
+<l>Pat := BS + BS + BS + 's*' + BS + 'n'</l>
+<l>D1 := ['abc']</l>
+<l>tuple_regexp_test (D1, Pat, A)</l>
+<l>fwrite_string (fh, 'one elem num=' + (|A|$'d') + ' v=' + (A$'s'))</l>
+<l>fnew_line (fh)</l>
+<l>D2 := ['abc','x']</l>
+<l>tuple_regexp_test (D2, Pat, B)</l>
+<l>fwrite_string (fh, 'two none num=' + (|B|$'d') + ' v=' + (B$'s'))</l>
+<l>fnew_line (fh)</l>
+<l>D3 := ['abc','a' + BS + NL + 'b']</l>
+<l>tuple_regexp_test (D3, Pat, C)</l>
+<l>fwrite_string (fh, 'two onehit num=' + (|C|$'d') + ' v=' + (C$'s'))</l>
+<l>fnew_line (fh)</l>
+<l>D4 := ['a' + BS + NL + 'b','c' + BS + NL + 'd']</l>
+<l>tuple_regexp_test (D4, Pat, D)</l>
+<l>fwrite_string (fh, 'two both num=' + (|D|$'d') + ' v=' + (D$'s'))</l>
+<l>fnew_line (fh)</l>
+<l>tuple_regexp_test ([], Pat, E)</l>
+<l>fwrite_string (fh, 'empty num=' + (|E|$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

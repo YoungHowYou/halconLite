@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_rectangle1 (R, 10, 20, 40, 60)</l>
+<l>move_region (R, M1, 0, 640)</l>
+<l>smallest_rectangle1 (M1, A1, A2, A3, A4)</l>
+<l>area_center (M1, AA, AR, AK)</l>
+<l>move_region (R, M2, 600, 700)</l>
+<l>area_center (M2, AB, AR2, AK2)</l>
+<l>move_region (R, M3, -0.5, -0.6)</l>
+<l>smallest_rectangle1 (M3, C1, C2, C3, C4)</l>
+<l>move_region (R, M4, -0.4, -0.6)</l>
+<l>smallest_rectangle1 (M4, D1, D2, D3, D4)</l>
+<l>clip_region (R, K1, -100, -100, 1000, 1000)</l>
+<l>area_center (K1, KA, KR, KK)</l>
+<l>smallest_rectangle1 (K1, L1, L2, L3, L4)</l>
+<l>clip_region (R, K2, 40, 60, 40, 60)</l>
+<l>area_center (K2, KB, KR2, KK2)</l>
+<l>clip_region (R, K3, 10, 20, 10, 20)</l>
+<l>area_center (K3, KC, KR3, KK3)</l>
+<l>clip_region (R, K4, 41, 61, 100, 200)</l>
+<l>area_center (K4, KD, KR4, KK4)</l>
+</body>
+</procedure>
+</hdevelop>

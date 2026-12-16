@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface>
+</interface>
+<body>
+<l>q := never_seen + 1</l>
+<l>count_obj (unknown_obj, cnt)</l>
+<l>gen_empty_obj (empty)</l>
+<l>count_obj (empty, zc)</l>
+<l>gen_rectangle1 (reg, 0, 0, 3, 3)</l>
+<l>count_obj (reg, rc)</l>
+<l>area_center (reg, ar, rr, col)</l>
+<l>obj_as_tuple := reg</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

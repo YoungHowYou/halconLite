@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>D := ['abc.png','ABC.png','x.png','y.jpg','def.png']</l>
+<l>tuple_regexp_select (D, 'abc', S1)</l>
+<l>tuple_regexp_select (D, ['abc','ignore_case'], S2)</l>
+<l>tuple_regexp_select (D, ['abc','invert_match'], S3)</l>
+<l>tuple_regexp_select (D, '[a-z]+\.png', S4)</l>
+<l>tuple_regexp_select (D, '^[a-c]', S5)</l>
+<l>tuple_regexp_select (D, 'png|jpg', S6)</l>
+<l>tuple_regexp_select (D, '[[:upper:]]', S7)</l>
+<l>tuple_regexp_select (D, '^.{3}\.png$', S8)</l>
+<l>tuple_regexp_match (D, 'abc', M1)</l>
+<l>tuple_regexp_match ('ab12cd', '[a-z]+', M2)</l>
+<l>tuple_regexp_test (D, 'abc', T1)</l>
+<l>tuple_regexp_replace (D, 'abc', 'XY', P1)</l>
+<l>tuple_regexp_select (D, 'a+b', S9)</l>
+<l>tuple_regexp_select (D, 'de?f', S10)</l>
+<l>tuple_regexp_select (D, '(ab|xy)', S11)</l>
+<l>tuple_regexp_select (D, '\d', S12)</l>
+</body>
+</procedure>
+</hdevelop>

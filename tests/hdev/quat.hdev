@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>quat_to_hom_mat3d ([1, 0, 0, 0], Q1)</l>
+<l>quat_to_hom_mat3d ([0, 1, 0, 0], Q2)</l>
+<l>quat_to_hom_mat3d ([0, 0, 1, 0], Q3)</l>
+<l>quat_to_hom_mat3d ([0.5, 0.5, 0.5, 0.5], Q4)</l>
+<l>quat_to_hom_mat3d ([2, 0, 0, 0], Q5)</l>
+<l>quat_to_hom_mat3d ([0.9537169516813187, 0.3007057995042731, 0, 0], Q6)</l>
+<l>quat_to_hom_mat3d ([0.8775825618903728, 0, 0.47942553860420301, 0], Q7)</l>
+<l>quat_to_hom_mat3d ([0.8387587854154421, 0.2347135804327077, 0.3919956190661893, 0.29670845588243069], Q8)</l>
+</body>
+</procedure>
+</hdevelop>

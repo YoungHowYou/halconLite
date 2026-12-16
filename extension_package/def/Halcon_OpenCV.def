@@ -1,0 +1,4573 @@
+roi_grid_contrast<- Croi_grid_contrast[image::row0,col0,row1,col1,gridType:contrast]
+short.german
+  Mittlerer Michelson-Gitterkontrast eines ROI entlang der Profilrichtung.;
+
+short.english
+  计算单个 ROI 内网格 Michelson 对比度的算术平均值（对齐 C++ gridLineContrast）：GridType='vertical'（条带沿列方向变化）时逐行取剖面，'horizontal'（条带沿行方向变化）时逐列取剖面。单条剖面按相邻灰度升降方向突变提取局部峰/谷，返回 (mean(Peaks)-mean(Troughs))/(mean(Peaks)+mean(Troughs))；无峰值返回 0.0，有峰无谷返回 NaN（汇总平均按 IEEE 754 传播 NaN）。ROI 为 0-based 闭区间 [Row0,Row1]×[Col0,Col1]，只读支持 byte/uint2/real 单通道。错误码：30001 不支持的像素类型；30002 ROI 坐标越界；30003 GridType 非法。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Grid, Contrast, Michelson, ROI, Focus;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 原始图像（byte / uint2 / real 单通道，只读）;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  row0:              input_control;
+  description.english: ROI 左上角行坐标（0-based，闭区间）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  col0:              input_control;
+  description.english: ROI 左上角列坐标（0-based，闭区间）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  row1:              input_control;
+  description.english: ROI 右下角行坐标（0-based，闭区间，>= row0）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  col1:              input_control;
+  description.english: ROI 右下角列坐标（0-based，闭区间，>= col0）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  gridType:          input_control;
+  description.english: 网格条带方向：'vertical'（条带沿列方向变化，逐行取剖面，默认）或 'horizontal'（条带沿行方向变化，逐列取剖面）;
+  default_type:      string;
+  multivalue:        false;
+  sem_type:          string;
+  type_list:         string;
+  default_value:     "vertical";
+
+parameter
+  contrast:          output_control;
+  description.english: ROI 内所有剖面对比度的算术平均值（含无谷值剖面时为 NaN）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+
+cv_dft<- Ccv_dft[image:imageOut:flags,nonzeroRows:]
+short.german
+  Diskrete Fourier-Transformation mit OpenCV (cv::dft).;
+
+short.english
+  1:1 封装 cv::dft(src, dst, flags, nonzeroRows)。输入支持 byte/uint2/real 单通道实数图或 2 通道实数+虚数图（内部统一转 CV_32F 计算，复数输入按通道 1=实部、通道 2=虚部交错组装）。Flags 支持整数或字符串（'forward'/'inverse'/'scale'/'rows'/'complex_output'/'real_output'/'complex_input'，支持 '|' 组合如 'scale|rows'），NonzeroRows 默认 0。输出 imageOut 统一为 real(float) 图像：复数结果挂到输出对象的 2 个通道（1=实部，2=虚部），单通道实数结果挂 1 个通道。错误码：30001 类型/通道不支持；30002 Flags 非法；30003 OpenCV 计算失败。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, DFT, FFT, Fourier, Complex, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入图像：byte / uint2 / real 单通道实数，或 2 通道（1=实部，2=虚部）;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  imageOut:          output_object;
+  description.english: 输出 real 图像：复数结果含 2 个通道（1=实部，2=虚部），单通道结果含 1 个通道;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  flags:             input_control;
+  description.english: OpenCV DFT 标志：整数或字符串（'forward'(0) / 'inverse'(1) / 'scale'(2) / 'rows'(4) / 'complex_output'(16) / 'real_output'(32) / 'complex_input'(64)），可用 '|' 组合，默认 0;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     0;
+
+parameter
+  nonzeroRows:       input_control;
+  description.english: 每行非零元素个数（0 表示整行参与变换），对应 cv::dft 的 nonzeroRows;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+
+cv_split<- Ccv_split[image:imageOut::]
+short.german
+  Zerlegt ein Mehrkanal-Bild in einzelne Kanäle (cv::split).;
+
+short.english
+  1:1 封装 cv::split(m, mv)：将 1~4 通道的 HALCON 图像（byte/uint2/real，各通道 planar 存储）拆分为独立单通道图像 tuple，输出对象 imageOut 的第 i 个对象即原图第 i 个通道。错误码：30001 类型不支持或通道数 >4；30002 通道尺寸不一致或 OpenCV 失败。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Split, Channels, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入多通道图像（1~4 通道，byte / uint2 / real）;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  imageOut:          output_object;
+  description.english: 拆分后的单通道图像对象 tuple（每通道一张图）;
+  sem_type:           image;
+  multivalue:         true;
+
+cv_merge<- Ccv_merge[images:imageOut::]
+short.german
+  Fuegt mehrere Einzelkanal-Bilder zu einem Mehrkanal-Bild zusammen (cv::merge).;
+
+short.english
+  1:1 封装 cv::merge(mv, dst)：将 N 张同类型（byte/uint2/real）、同尺寸的单通道图像合成为 1 张 N 通道 HALCON 图像（planar 存储）。错误码：30001 图像数量 <1 或类型不支持；30002 图像类型/尺寸不一致或 OpenCV 失败。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Merge, Channels, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  images:            input_object;
+  description.english: 待合并的单通道图像 tuple（N≥1，类型与尺寸须一致）;
+  sem_type:           image;
+  multivalue:         true;
+
+parameter
+  imageOut:          output_object;
+  description.english: 合并后的 N 通道图像;
+  sem_type:           image;
+  multivalue:         false;
+
+cv_min_max_loc<- Ccv_min_max_loc[image,mask:::minVal,maxVal,minCol,minRow,maxCol,maxRow]
+short.german
+  Findet Minimum, Maximum und deren Positionen (cv::minMaxLoc).;
+
+short.english
+  1:1 封装 cv::minMaxLoc(img, &minVal, &maxVal, &minLoc, &maxLoc, mask)。输入支持 byte/uint2/real 单通道（HALCON uint2 内部转 CV_32F 计算），mask 为可选 byte 单通道掩码（无掩码时传空对象）。输出 minVal/maxVal 为实数，minCol/minRow/maxCol/maxRow 为 0-based 像素坐标。错误码：30001 图像类型或掩码不符；30002 OpenCV 计算失败。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, MinMax, Extrema, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像（byte / uint2 / real）;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  mask:              input_object;
+  description.english: 可选 byte 单通道掩码；不使用掩码时传空对象;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  minVal:            output_control;
+  description.english: 最小值;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  maxVal:            output_control;
+  description.english: 最大值;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  minCol:            output_control;
+  description.english: 最小值列坐标（0-based）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  minRow:            output_control;
+  description.english: 最小值行坐标（0-based）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  maxCol:            output_control;
+  description.english: 最大值列坐标（0-based）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  maxRow:            output_control;
+  description.english: 最大值行坐标（0-based）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+cv_erode<- Ccv_erode[image,kernel:imageOut:anchorX,anchorY,iterations,borderType,borderValue:]
+short.german
+  Bilderosion mit strukturierendem Element (cv::erode).;
+
+short.english
+  1:1 封装 cv::erode(src, dst, kernel, anchor, iterations, borderType, borderValue)。输入 byte/uint2/real 单通道，kernel 为 byte/uint2/real 单通道结构元（内部转 CV_8U）；AnchorX/AnchorY 默认 -1（核中心），Iterations 默认 1，BorderType 支持字符串/整数（默认 'border_constant'）。BorderValue 默认 1.7976931348623157e+308（DBL_MAX），对应 OpenCV morphologyDefaultBorderValue()，在 border_constant 下等价窗口截断（+inf）；HDevelop 中请传 1e308（贴 double 上限的字面量无法解析）；输出与输入同类型同尺寸。错误码：30001 类型不支持；30002 参数非法；30003 OpenCV 失败。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Erode, Morphology, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像（byte / uint2 / real）;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  kernel:            input_object;
+  description.english: 结构元素（byte / uint2 / real 单通道，内部转 CV_8U）;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  imageOut:          output_object;
+  description.english: 腐蚀结果，类型与尺寸同输入;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  anchorX:           input_control;
+  description.english: 锚点列坐标（-1=核中心）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     -1;
+
+parameter
+  anchorY:           input_control;
+  description.english: 锚点行坐标（-1=核中心）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     -1;
+
+parameter
+  iterations:        input_control;
+  description.english: 迭代次数（默认 1）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     1;
+
+parameter
+  borderType:        input_control;
+  description.english: 边界模式（字符串如 'border_constant'/'border_replicate'/'border_reflect101' 或整数，默认 'border_constant'）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     "border_constant";
+
+parameter
+  borderValue:       input_control;
+  description.english: 常数边界值（默认 1.7976931348623157e+308 即 OpenCV morphologyDefaultBorderValue，等价 +inf 窗口截断）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     1.7976931348623157e+308;
+
+cv_dilate<- Ccv_dilate[image,kernel:imageOut:anchorX,anchorY,iterations,borderType,borderValue:]
+short.german
+  Bilddilatation mit strukturierendem Element (cv::dilate).;
+
+short.english
+  1:1 封装 cv::dilate(src, dst, kernel, anchor, iterations, borderType, borderValue)。输入 byte/uint2/real 单通道，kernel 为 byte/uint2/real 单通道结构元（内部转 CV_8U）；AnchorX/AnchorY 默认 -1，Iterations 默认 1，BorderType 默认 'border_constant'。BorderValue 默认 -1.7976931348623157e+308（-DBL_MAX），对应 OpenCV morphologyDefaultBorderValue()，在 border_constant 下等价窗口截断（-inf）；HDevelop 中请传 -1e308；输出与输入同类型同尺寸。错误码：30001 类型不支持；30002 参数非法；30003 OpenCV 失败。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Dilate, Morphology, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像（byte / uint2 / real）;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  kernel:            input_object;
+  description.english: 结构元素（byte / uint2 / real 单通道，内部转 CV_8U）;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  imageOut:          output_object;
+  description.english: 膨胀结果，类型与尺寸同输入;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  anchorX:           input_control;
+  description.english: 锚点列坐标（-1=核中心）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     -1;
+
+parameter
+  anchorY:           input_control;
+  description.english: 锚点行坐标（-1=核中心）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     -1;
+
+parameter
+  iterations:        input_control;
+  description.english: 迭代次数（默认 1）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     1;
+
+parameter
+  borderType:        input_control;
+  description.english: 边界模式（字符串或整数，默认 'border_constant'）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     "border_constant";
+
+parameter
+  borderValue:       input_control;
+  description.english: 常数边界值（默认 -1.7976931348623157e+308 即 -DBL_MAX，等价 -inf 窗口截断）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     -1.7976931348623157e+308;
+
+cv_resize<- Ccv_resize[image:imageOut:width,height,fx,fy,interpolation:]
+short.german
+  Resize an image using OpenCV.;
+
+short.english
+  缩放图像，1:1 对应 cv::resize(src, dst, dsize, fx, fy, interpolation)。Width/Height 同时大于 0 时作为输出尺寸 dsize；否则按 Fx/Fy 比例缩放（OpenCV 语义：dsize 为空才用 fx/fy；两者都为 0 时报错）。Interpolation 可传枚举字符串 nearest(0)/linear(1)/area(2)/cubic(3)/lanczos4(4)（大小写不敏感）或 OpenCV 整数常量，默认 1=INTER_LINEAR。支持 byte/uint2/real 单通道，输出与输入同类型。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Resize, Scale, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像（byte/uint2/real）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型与输入一致，尺寸由 Width/Height 或 Fx/Fy 决定。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  width:             input_control;
+  description.english: 输出宽度；与 Height 同时大于 0 时按此尺寸输出，否则改用 Fx/Fy。;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+
+parameter
+  height:            input_control;
+  description.english: 输出高度；与 Width 同时大于 0 时按此尺寸输出，否则改用 Fx/Fy。;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+
+parameter
+  fx:                input_control;
+  description.english: 水平缩放比例；Width/Height 均为 0 时生效，须大于 0。;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.0;
+
+parameter
+  fy:                input_control;
+  description.english: 垂直缩放比例；Width/Height 均为 0 时生效，须大于 0。;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.0;
+
+parameter
+  interpolation:     input_control;
+  description.english: 插值方式：nearest(0)/linear(1)/area(2)/cubic(3)/lanczos4(4)，大小写不敏感，也可直接传 OpenCV 整数常量，默认 1=INTER_LINEAR。;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     1;
+
+cv_plane_fit_multi<- Ccv_plane_fit_multi[::X,Y,Z,DistThresh,MaxIters,Confidence,GeometricDist,RefineRounds,Seed,MaxPlanes,MinInlierFrac:A,B,C,InlierCount,NumPlanes]
+short.german
+  Extrahiert mehrere Ebenen z = a*x + b*y + c per sequentiellem RANSAC.;
+
+short.english
+  顺序多平面提取（算法本体在 cv_flow 库 cvflow::plane_fit_multi）：反复执行 plane_fit → 剔除其内点 → 在剩余点上再拟合，直到内点占比低于 MinInlierFrac 或达到 MaxPlanes。数据含多个平面结构（台阶/多表面）时，避免次结构被当成离群点丢弃——每个结构各自得到一个平面，A/B/C/InlierCount 按平面逐个输出（第 i 个平面的系数为 A[i]/B[i]/C[i]），NumPlanes 为实际提取的平面数。局限：若一个平面能"穿过"多个密集小簇（簇尺寸 × 台阶高/簇间距 < DistThresh），单次拟合会把多簇吞成一个假象平面，本算子无法区分——此时应按 XY 位置先分簇再分别调用 cv_plane_fit。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Fit, Plane, RANSAC, 3D, Multi;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  X:                 input_control;
+  description.english: 三维点 x 坐标元组（长度须与 Y、Z 相同，至少 3 个）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real,integer;
+
+parameter
+  Y:                 input_control;
+  description.english: 三维点 y 坐标元组（长度须与 X、Z 相同）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real,integer;
+
+parameter
+  Z:                 input_control;
+  description.english: 三维点 z 坐标元组（长度须与 X、Y 相同）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real,integer;
+
+parameter
+  DistThresh:        input_control;
+  description.english: 内点阈值（与 Z 同单位，须大于 0）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.02;
+  assertion:         DistThresh > 0.0;
+
+parameter
+  MaxIters:          input_control;
+  description.english: RANSAC 最大迭代次数;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     2000;
+  assertion:         MaxIters >= 1;
+
+parameter
+  Confidence:        input_control;
+  description.english: 自适应提前退出的置信度，须在 (0,1) 开区间内;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.99;
+
+parameter
+  GeometricDist:     input_control;
+  description.english: 内点距离定义：0=竖直残差（默认，推荐高度场），1=垂直距离;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+  assertion:         GeometricDist == 0 || GeometricDist == 1;
+
+parameter
+  RefineRounds:      input_control;
+  description.english: 精拟合额外轮数（总次数 = 本值 + 1，须大于等于 0）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     1;
+  assertion:         RefineRounds >= 0;
+
+parameter
+  Seed:              input_control;
+  description.english: RANSAC 随机种子，固定值保证结果可复现;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     2654435769;
+
+parameter
+  MaxPlanes:         input_control;
+  description.english: 最多提取平面数（须大于等于 1）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+  assertion:         MaxPlanes >= 1;
+
+parameter
+  MinInlierFrac:     input_control;
+  description.english: 内点占比下限（占原始总点数，须在 (0,1]），某轮内点占比低于此值即停止提取;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.05;
+  assertion:         MinInlierFrac > 0.0 && MinInlierFrac <= 1.0;
+
+parameter
+  A:                 output_control;
+  description.english: 各平面的系数 a（第 i 个平面为 A[i]，z = a*x + b*y + c）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  B:                 output_control;
+  description.english: 各平面的系数 b（第 i 个平面为 B[i]）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  C:                 output_control;
+  description.english: 各平面的系数 c（第 i 个平面为 C[i]）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  InlierCount:       output_control;
+  description.english: 各平面的最终内点数（第 i 个平面为 InlierCount[i]）;
+  default_type:      integer;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  NumPlanes:         output_control;
+  description.english: 实际提取的平面数（1 至 MaxPlanes）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+cv_plane_fit<- Ccv_plane_fit[::X,Y,Z,DistThresh,MaxIters,Confidence,GeometricDist,RefineRounds,Seed:A,B,C,InlierCount,Inliers]
+short.german
+  Passt eine Ebene z = a*x + b*y + c an 3D-Punkte an (RANSAC + Kleinste Quadrate).;
+
+short.english
+  三维平面鲁棒拟合（算法本体在 cv_flow 库 cvflow::plane_fit），流程为 (x,y) 中心化 → RANSAC 粗筛 → 内点竖直残差最小二乘精拟合（RefineRounds+1 轮重收集）。拟合显式高度场平面 z = a*x + b*y + c，对少量离群点鲁棒；X/Y/Z 为等长三维点坐标元组（至少 3 个点）。DistThresh 为内点阈值（与 Z 同单位，竖直残差或垂直距离由 GeometricDist 决定：0=竖直残差（默认，推荐高度场），1=垂直距离 d=|r|/sqrt(1+a^2+b^2)）；MaxIters/Confidence 控制 RANSAC 自适应迭代；Seed 固定随机种子保证可复现。注意：无法表示竖直平面，数据若实为竖直平面会返回病态解（|a|、|b| 极大），调用方应校验 a*a+b*b 足够小且内点过半；InlierCount/Inliers/Rms 可用于判断结果可信度（Rms 为内点竖直残差均方根）。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Fit, Plane, RANSAC, 3D;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  X:                 input_control;
+  description.english: 三维点 x 坐标元组（长度须与 Y、Z 相同，至少 3 个）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real,integer;
+
+parameter
+  Y:                 input_control;
+  description.english: 三维点 y 坐标元组（长度须与 X、Z 相同）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real,integer;
+
+parameter
+  Z:                 input_control;
+  description.english: 三维点 z 坐标元组（长度须与 X、Y 相同）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real,integer;
+
+parameter
+  DistThresh:        input_control;
+  description.english: 内点阈值（与 Z 同单位，须大于 0）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.02;
+  assertion:         DistThresh > 0.0;
+
+parameter
+  MaxIters:          input_control;
+  description.english: RANSAC 最大迭代次数;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     2000;
+  assertion:         MaxIters >= 1;
+
+parameter
+  Confidence:        input_control;
+  description.english: 自适应提前退出的置信度，须在 (0,1) 开区间内;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.99;
+
+parameter
+  GeometricDist:     input_control;
+  description.english: 内点距离定义：0=竖直残差（默认，推荐高度场），1=垂直距离;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+  assertion:         GeometricDist == 0 || GeometricDist == 1;
+
+parameter
+  RefineRounds:      input_control;
+  description.english: 精拟合额外轮数（总次数 = 本值 + 1，须大于等于 0）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     1;
+  assertion:         RefineRounds >= 0;
+
+parameter
+  Seed:              input_control;
+  description.english: RANSAC 随机种子，固定值保证结果可复现;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     2654435769;
+
+parameter
+  A:                 output_control;
+  description.english: 平面系数 a（z = a*x + b*y + c）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  B:                 output_control;
+  description.english: 平面系数 b（z = a*x + b*y + c）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  C:                 output_control;
+  description.english: 平面系数 c（z = a*x + b*y + c）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  InlierCount:       output_control;
+  description.english: 最终内点数;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  Inliers:           output_control;
+  description.english: 最终内点索引元组（0 基，对应 X/Y/Z 的元素位置）;
+  default_type:      integer;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         integer;
+cv_circle_measure_pos<- Ccv_circle_measure_pos[image::CenterRow,CenterColumn,Radius,NumPoints,AngleStart,AngleExtent,Length1,Length2,Sigma,Threshold,Transition:Row,Column,Amplitude,Angle]
+short.german
+  Misst kreisförmig angeordnete Kanten mit einem eindimensionalen Gaußfilter (OpenCV).;
+
+short.english
+  圆周边缘测量（算法本体在 cv_flow 库 cvflow::circle_measure_pos）。把整圆或一段圆弧均分为 NumPoints 个采样点（theta_i = AngleStart + i*AngleExtent/NumPoints），以每个采样点为测量矩形中心、theta_i 为主轴方向（径向朝外）调用一维边缘测量；某个采样点命中多条边缘时只保留离圆心最远的那条。输出按圆周角递增排列的边缘行/列坐标、振幅与该点的圆周角。Length1 是径向半长，Length2 是切向半宽；Length1 若大于等于 Radius，测量矩形会越过圆心、可能把对侧边缘当成"最远"结果。未见边缘的采样点直接跳过，故输出长度可能小于 NumPoints。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Measure, Edge, Circle, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 单通道 byte / uint2 / real（内部转 byte）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  CenterRow:         input_control;
+  description.english: 圆心行坐标 y;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          circle.center.y;
+  type_list:         real,integer;
+  default_value:     0.0;
+
+parameter
+  CenterColumn:      input_control;
+  description.english: 圆心列坐标 x;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          circle.center.x;
+  type_list:         real,integer;
+  default_value:     0.0;
+
+parameter
+  Radius:            input_control;
+  description.english: 圆周半径（像素，须大于 0）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          circle.radius;
+  type_list:         real,integer;
+  default_value:     50.0;
+  assertion:         Radius > 0.0;
+
+parameter
+  NumPoints:         input_control;
+  description.english: 均分点数（须大于 0；整圆时首尾不重复）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     36;
+  assertion:         NumPoints > 0;
+
+parameter
+  AngleStart:        input_control;
+  description.english: 起始圆周角（弧度，x 轴正向为 0，逆时针为正）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.0;
+
+parameter
+  AngleExtent:       input_control;
+  description.english: 张角（弧度，2*pi 为整圆，可为负表示顺时针）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     6.283185307179586;
+
+parameter
+  Length1:           input_control;
+  description.english: 沿主轴（径向）半长，须大于等于 1;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     10.0;
+  assertion:         Length1 >= 1.0;
+
+parameter
+  Length2:           input_control;
+  description.english: 垂直主轴（切向）半宽;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     3.0;
+
+parameter
+  Sigma:             input_control;
+  description.english: 高斯平滑标准差，须大于 0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     1.0;
+  assertion:         Sigma > 0.0;
+
+parameter
+  Threshold:         input_control;
+  description.english: 振幅阈值（边缘两侧灰度差下限）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     5.0;
+
+parameter
+  Transition:        input_control;
+  description.english: 极性：0=全部，1=亮到暗（振幅为正），-1=暗到亮（振幅为负）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+
+parameter
+  Row:               output_control;
+  description.english: 边缘行坐标（按圆周角递增，可能与 Column 长度相同）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  Column:            output_control;
+  description.english: 边缘列坐标;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  Amplitude:         output_control;
+  description.english: 所选边缘的振幅（带符号）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  Angle:             output_control;
+  description.english: 该采样点的圆周角（弧度）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+cv_circle_fit<- Ccv_circle_fit[::Row,Column,RansacThresh,MaxIters,Confidence,MinInliers,SigmaMult,MaxSigmaIters,RefineLS,MaxLSIters,LSTol,Seed:CenterRow,CenterColumn,Radius,InlierCount,Rms]
+short.german
+  Passt einen Kreis an Punktwolken an (RANSAC + 3-Sigma + geometrische Kleinste Quadrate).;
+
+short.english
+  圆周拟合（算法本体在 cv_flow 库 cvflow::circle_fit），流程为 RANSAC 去噪、3 sigma 准则精化、几何最小二乘最终精化，残差统一用真实径向距离 |norm(p-c)-r| 而非代数距离。典型用法是把 cv_circle_measure_pos 得到的 Row/Column 直接喂进来求圆心与半径。RansacThresh 为内点阈值（像素），MaxIters/Confidence 控制 RANSAC 迭代，MinInliers 是成功所需的内部点数下限，SigmaMult 小于等于 0 表示关闭 3 sigma 步，RefineLS 控制是否做最终几何最小二乘，Seed 传 0 表示按时间取随机种子（不可复现）。InlierCount/Rms 可用于判断结果可信度。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Fit, Circle, RANSAC, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  Row:               input_control;
+  description.english: 采样点行坐标元组;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real,integer;
+
+parameter
+  Column:            input_control;
+  description.english: 采样点列坐标元组（长度须与 Row 相同）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real,integer;
+
+parameter
+  RansacThresh:      input_control;
+  description.english: 内点阈值（径向距离，像素，须大于 0）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     2.0;
+  assertion:         RansacThresh > 0.0;
+
+parameter
+  MaxIters:          input_control;
+  description.english: RANSAC 最大迭代次数;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     2000;
+  assertion:         MaxIters >= 1;
+
+parameter
+  Confidence:        input_control;
+  description.english: 自适应提前退出的置信度，须在 (0,1) 开区间内;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.99;
+
+parameter
+  MinInliers:        input_control;
+  description.english: 成功所需内点数下限（须大于等于 3）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+  assertion:         MinInliers >= 3;
+
+parameter
+  SigmaMult:         input_control;
+  description.english: 3 sigma 剔除倍数，小于等于 0 表示关闭该步;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     3.0;
+
+parameter
+  MaxSigmaIters:     input_control;
+  description.english: 3 sigma 迭代轮数上限;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+parameter
+  RefineLS:          input_control;
+  description.english: 是否做最终几何最小二乘精化：0=否，1=是;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     1;
+
+parameter
+  MaxLSIters:        input_control;
+  description.english: 几何最小二乘 Gauss-Newton 迭代上限;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     50;
+
+parameter
+  LSTol:             input_control;
+  description.english: 几何最小二乘的参数增量收敛阈值;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     1e-10;
+
+parameter
+  Seed:              input_control;
+  description.english: 随机种子，0 表示按时间取（结果不可复现）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     12345;
+
+parameter
+  CenterRow:         output_control;
+  description.english: 拟合圆心行坐标;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          circle.center.y;
+  type_list:         real;
+
+parameter
+  CenterColumn:      output_control;
+  description.english: 拟合圆心列坐标;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          circle.center.x;
+  type_list:         real;
+
+parameter
+  Radius:            output_control;
+  description.english: 拟合圆半径;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          circle.radius;
+  type_list:         real;
+
+parameter
+  InlierCount:       output_control;
+  description.english: 参与最终拟合的内点数;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  Rms:               output_control;
+  description.english: 内点径向残差的均方根;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+cv_in_range<- Ccv_in_range[image:imageOut:lowerb,upperb:]
+short.german
+  Segmentieren eines Bildes nach Wertebereich mit OpenCV (cv::inRange).;
+
+short.english
+  范围阈值分割，对应 cv::inRange：逐通道判断像素值是否落在 [Lowerb, Upperb] 闭区间内，所有通道都满足的像素输出 255、否则 0，得到单通道 byte 掩膜图（配合 cv_bin_to_region 可转成区域）。Lowerb / Upperb 为长度 1~4 的实数元组，语义与 cv::Scalar 相同（分量按通道序号对应，未给出的分量按 0 处理，故通道数须 <=4）。支持 byte/int1/uint2/int2/int4/real 图像，输出恒为 byte。注意与 HALCON 原生 in_range 的差异：原生算子直接输出 Region，本算子输出掩膜图像。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Threshold, Range, Mask, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入图像，支持 byte/int1/uint2/int2/int4/real，可多通道（<=4）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 掩膜图（byte 单通道，255=在范围内 / 0=范围外），尺寸与输入一致;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  lowerb:            input_control;
+  description.english: 下限（实数元组，1~4 个分量，按通道顺序对应，语义同 cv::Scalar）;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           number;
+  type_list:          real,integer;
+
+parameter
+  upperb:            input_control;
+  description.english: 上限（实数元组，1~4 个分量，按通道顺序对应，语义同 cv::Scalar）;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           number;
+  type_list:          real,integer;
+
+
+cv_sep_filter2d<- Ccv_sep_filter2d[image,kernelX,kernelY:imageOut:ddepth,anchorX,anchorY,delta,borderType:]
+short.german
+  Separable linear filtering of an image with two 1D kernels (OpenCV).;
+
+short.english
+  可分离线性滤波，对应 cv::sepFilter2D：先按 kernelX 逐行卷积、再按 kernelY 逐列卷积，等效于一次二维卷积但每像素运算量为 O(kx+ky) 而非 O(kx*ky)。两个核都是一维核（行向量 1×N 或列向量 N×1，real 单通道图像）；OpenCV 的惯用法是两个参数传同一个核（如 cv_gaussian_kernel 的输出列向量），此处不限定朝向。Ddepth 支持字符串枚举（same/u8/u16/f32）或整数：-1/'same' 保持输入类型，'u8'/'u16'/'f32' 分别输出 byte/uint2/real（'s16'/'s32'/'f64' 无 HALCON 对应类型或 OpenCV 不支持，报 30006）；Anchor 指定锚点（-1=核中心）；BorderType 支持字符串枚举或整数；Delta 为结果叠加偏移量。支持 byte / uint2 / real 单通道，输出尺寸与输入一致。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Filter, Convolution, Separable, Gaussian, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 单通道 byte / uint2 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  kernelX:           input_object;
+  description.english: 行方向一维核（real 单通道，1×N 或 N×1；可直接用 cv_gaussian_kernel 的输出）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  kernelY:           input_object;
+  description.english: 列方向一维核（real 单通道，1×N 或 N×1；惯用法是与 kernelX 传同一个核）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 与输入同尺寸；类型由 Ddepth 决定（默认与输入同类型）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  ddepth:            input_control;
+  description.english: 输出深度（'same'=-1 / 'u8' / 'u16' / 'f32' 或整数）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:      -1;
+
+parameter
+  anchorX:           input_control;
+  description.english: 锚点 X（-1=核中心）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:          integer;
+  default_value:      -1;
+
+parameter
+  anchorY:           input_control;
+  description.english: 锚点 Y（-1=核中心）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:          integer;
+  default_value:      -1;
+
+parameter
+  delta:             input_control;
+  description.english: 结果叠加偏移量;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:          real,integer;
+  default_value:      0.0;
+
+parameter
+  borderType:        input_control;
+  description.english: 边界模式：枚举字符串 constant(0)/replicate(1)/reflect(2)/wrap(3)/reflect101(4)/default(4)/transparent(5)/isolated(16)，大小写不敏感且 border_ 前缀可省；也可直接传整数，默认 4=BORDER_DEFAULT。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:      4;
+
+cv_gaussian_kernel<- Ccv_gaussian_kernel[:Kernel:ksize,sigma:]
+short.german
+  Generate a Gaussian kernel as a single-channel real (float32) image (cv::getGaussianKernel).;
+
+short.english
+  生成高斯核（real 单通道图像 = float32），1:1 封装 cv::getGaussianKernel：输出 ksize×1 列向量（元素和归一化为 1），与库函数返回值完全一致，可直接作 cv_sep_filter2d 的 kernelX/kernelY。ksize 为核长度（>=1，建议奇数）；sigma<=0 时按 OpenCV 规则自动推算：奇数 ksize<=7 用 OpenCV 内建小核表（ksize=3 → [0.25,0.5,0.25]），其余 sigma=0.3*((ksize-1)*0.5-1)+0.8。输出为全图域单通道 real 图像。本算子不加形状参数（与库接口保持一致）；需要行向量核时对输出调 cv_reshape(Kernel, 1, KernelRow)。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Gaussian, Kernel, Convolution, Filter, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  Kernel:            output_object;
+  description.english: 高斯核图像（real 单通道 float32，ksize×1 列向量，与 cv::getGaussianKernel 返回值一致）;
+  sem_type:          image;
+  multivalue:        false;
+
+parameter
+  ksize:             input_control;
+  description.english: 核长度（>=1，建议奇数；偶数时核关于半整数中心对称，与 cv::getGaussianKernel 一致）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     5;
+
+parameter
+  sigma:             input_control;
+  description.english: 标准差；<=0 时按 OpenCV 规则自动推算（见算子说明）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.0;
+
+cv_add<- Ccv_add[imageA,imageB:imageOut:dtype:]
+short.german
+  Compute the per-element sum of two images (OpenCV).;
+
+short.english
+  两图逐元素相加（饱和截断），对应 cv::add。支持 byte/uint2/int4/real 单通道，两图类型尺寸须一致。Dtype 指定输出类型：-1 或 'same' 保持输入类型，'u8'/'u16'/'s32'/'f32' 分别输出 byte/uint2/int4/real（'s8'/'s16'/'f64' 无 HALCON 对应类型，会报错）。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Add, Arithmetic, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: 单通道 byte / uint2 / int4 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: 与 ImageA 同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像（类型由 Dtype 决定，尺寸同输入）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  dtype:             input_control;
+  description.english: 输出类型（-1/'same'=同输入；'u8'/'u16'/'s32'/'f32' 或 CV 深度整数）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     -1;
+
+
+cv_add_masked<- Ccv_add_masked[imageA,imageB,mask:imageOut:dtype:]
+short.german
+  Compute the per-element sum of two images with mask (OpenCV).;
+
+short.english
+  带掩膜的逐元素相加，对应 cv::add 的 mask 参数。Mask 为 byte 单通道图像（非零处参与运算，尺寸须与输入一致），掩膜外像素保持 imageA 原值。其余同 cv_add。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Add, Arithmetic, Mask, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: 单通道 byte / uint2 / int4 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: 与 ImageA 同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  mask:              input_object;
+  description.english: byte 单通道掩膜，非零处参与运算（尺寸须与输入一致）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像（类型由 Dtype 决定，尺寸同输入）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  dtype:             input_control;
+  description.english: 输出类型（-1/'same'=同输入；'u8'/'u16'/'s32'/'f32' 或 CV 深度整数）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     -1;
+
+
+cv_subtract_masked<- Ccv_subtract_masked[imageA,imageB,mask:imageOut:dtype:]
+short.german
+  Compute the per-element difference of two images with mask (OpenCV).;
+
+short.english
+  带掩膜的逐元素相减，对应 cv::subtract 的 mask 参数。Mask 为 byte 单通道图像（非零处参与运算，尺寸须与输入一致），掩膜外像素保持 imageA 原值。其余同 cv_subtract。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Subtract, Arithmetic, Mask, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: 单通道 byte / uint2 / int4 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: 与 ImageA 同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  mask:              input_object;
+  description.english: byte 单通道掩膜，非零处参与运算（尺寸须与输入一致）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像（类型由 Dtype 决定，尺寸同输入）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  dtype:             input_control;
+  description.english: 输出类型（-1/'same'=同输入；'u8'/'u16'/'s32'/'f32' 或 CV 深度整数）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     -1;
+
+
+cv_multiply<- Ccv_multiply[imageA,imageB:imageOut:scale,dtype:]
+short.german
+  Compute the per-element product of two images (OpenCV).;
+
+short.english
+  两图逐元素相乘（饱和截断），对应 cv::multiply：Out = saturate(Scale * A * B)。Scale 为乘性系数，默认 1.0。支持 byte/uint2/int4/real 单通道，两图类型尺寸须一致。Dtype 语义同 cv_add。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Multiply, Arithmetic, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: 单通道 byte / uint2 / int4 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: 与 ImageA 同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像（类型由 Dtype 决定，尺寸同输入）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  scale:             input_control;
+  description.english: 乘性系数，默认 1.0;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     1.0;
+
+parameter
+  dtype:             input_control;
+  description.english: 输出类型（-1/'same'=同输入；'u8'/'u16'/'s32'/'f32' 或 CV 深度整数）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     -1;
+
+
+cv_multiply_masked<- Ccv_multiply_masked[imageA,imageB,mask:imageOut:scale,dtype:]
+short.german
+  Compute the per-element product of two images with mask (OpenCV).;
+
+short.english
+  带掩膜的逐元素相乘：掩膜外像素保持 imageA 原值，掩膜内 Out = saturate(Scale * A * B)。Mask 为 byte 单通道图像（尺寸须与输入一致）。其余同 cv_multiply。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Multiply, Arithmetic, Mask, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: 单通道 byte / uint2 / int4 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: 与 ImageA 同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  mask:              input_object;
+  description.english: byte 单通道掩膜，非零处参与运算（尺寸须与输入一致）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像（类型由 Dtype 决定，尺寸同输入）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  scale:             input_control;
+  description.english: 乘性系数，默认 1.0;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     1.0;
+
+parameter
+  dtype:             input_control;
+  description.english: 输出类型（-1/'same'=同输入；'u8'/'u16'/'s32'/'f32' 或 CV 深度整数）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     -1;
+
+
+cv_divide<- Ccv_divide[imageA,imageB:imageOut:scale,dtype:]
+short.german
+  Compute the per-element quotient of two images (OpenCV).;
+
+short.english
+  两图逐元素相除，对应 cv::divide：Out = saturate(Scale * A / B)，除零结果为 0（real 图同样：除数为 0 或结果非有限（±inf/NaN）一律输出 0，不会出现 inf/NaN）。整数结果为四舍五入（非截断）：255/2=128、5/2=2。Scale 为乘性系数，默认 1.0。支持 byte/uint2/int4/real 单通道，两图类型尺寸须一致。Dtype 语义同 cv_add。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Divide, Arithmetic, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: 单通道 byte / uint2 / int4 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: 与 ImageA 同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像（类型由 Dtype 决定，尺寸同输入）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  scale:             input_control;
+  description.english: 乘性系数，默认 1.0;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     1.0;
+
+parameter
+  dtype:             input_control;
+  description.english: 输出类型（-1/'same'=同输入；'u8'/'u16'/'s32'/'f32' 或 CV 深度整数）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     -1;
+
+
+cv_divide_masked<- Ccv_divide_masked[imageA,imageB,mask:imageOut:scale,dtype:]
+short.german
+  Compute the per-element quotient of two images with mask (OpenCV).;
+
+short.english
+  带掩膜的逐元素相除：掩膜外像素保持 imageA 原值，掩膜内 Out = saturate(Scale * A / B)，除零结果为 0（real 图同样：除数为 0 或结果非有限一律输出 0）。Mask 为 byte 单通道图像（尺寸须与输入一致）。其余同 cv_divide。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Divide, Arithmetic, Mask, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: 单通道 byte / uint2 / int4 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: 与 ImageA 同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  mask:              input_object;
+  description.english: byte 单通道掩膜，非零处参与运算（尺寸须与输入一致）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像（类型由 Dtype 决定，尺寸同输入）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  scale:             input_control;
+  description.english: 乘性系数，默认 1.0;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     1.0;
+
+parameter
+  dtype:             input_control;
+  description.english: 输出类型（-1/'same'=同输入；'u8'/'u16'/'s32'/'f32' 或 CV 深度整数）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     -1;
+
+
+remap<- CHCremap[::hv_DictHandle:]
+short.german
+  Laplace Filter.;
+  
+short.english
+  几何变换重映射，对应 cv::remap。InputImage/OutputImage/MapX/MapY 以 dict 对象传入（uint2 输入，real 映射图）；每个像素按映射表取源坐标，支持桶形/枕形畸变校正等。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  hv_DictHandle:      input_control;
+  description.english: HALCON 原生 dict 句柄（create_dict 创建）：键 InputImage=输入图、OutputImage=输出图、MapX/MapY=映射图。;
+  default_type:       handle;
+  multivalue:         false;
+  sem_type:           handle;
+  type_list:          handle;
+
+
+PNGOut<-CHPNGOut[inimage:outimage::]
+short.german
+  Laplace Filter.;
+  
+short.english
+  PNG 图像编码输出。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  inimage:           input_object;
+  description.english: byte「乱码图」;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  outimage:           output_object;
+  description.english: 还原后的图像（8/16 位，1/3 通道）;
+  sem_type:           image;
+  multivalue:         optional;
+
+PNGIn<-CHPNGIn[inimage:outimage:acceleration:]
+short.german
+  Laplace Filter.;
+  
+short.english
+  PNG 图像解码输入。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  inimage:           input_object;
+  description.english: 8/16 位，单/三通道;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  outimage:           output_object;
+  description.english: byte「乱码图」;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  acceleration:       input_control;
+  description.english: PNG 压缩级别;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+
+add_roi<-Cadd_roi[smallimage,bigimage::sy,sx,ew,eh:]
+short.german
+  Add ROI to big image.;
+  
+short.english
+  ROI 加法：大图指定矩形区域与同样大小的小图逐像素相加（A + B∩Roi），结果写回大图（原地修改）。仅支持 uint2；小图尺寸必须等于 ROI（ew×eh）。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  smallimage:         input_object;
+  description.english: 小图（uint2，尺寸必须等于 ROI 的 ew×eh）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  bigimage:           input_object;
+  description.english: 大图（uint2，结果原地写回）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  sy:                 input_control;
+  description.english: ROI 左上角行坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  sx:                 input_control;
+  description.english: ROI 左上角列坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  ew:                 input_control;
+  description.english: ROI 宽度（= 小图宽度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  eh:                 input_control;
+  description.english: ROI 高度（= 小图高度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+
+mul_roi<-Cmul_roi[smallimage,bigimage::sy,sx,ew,eh:]
+short.german
+  Multiply ROI to big image.;
+  
+short.english
+  ROI 乘法：大图 ROI 与小图逐像素相乘，结果写回大图（原地修改）。仅支持 uint2。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  smallimage:         input_object;
+  description.english: 小图（uint2，尺寸必须等于 ROI 的 ew×eh）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  bigimage:           input_object;
+  description.english: 大图（uint2，结果原地写回）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  sy:                 input_control;
+  description.english: ROI 左上角行坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  sx:                 input_control;
+  description.english: ROI 左上角列坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  ew:                 input_control;
+  description.english: ROI 宽度（= 小图宽度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  eh:                 input_control;
+  description.english: ROI 高度（= 小图高度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+
+sub_B_roi<-Csub_B_roi[smallimage,bigimage::sy,sx,ew,eh:]
+short.german
+  Subtract ROI from big image (B - small).;
+  
+short.english
+  ROI 减法（B 系）：小图减大图 ROI（B − A∩Roi），结果写回大图。仅支持 uint2。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  smallimage:         input_object;
+  description.english: 小图（uint2，尺寸必须等于 ROI 的 ew×eh）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  bigimage:           input_object;
+  description.english: 大图（uint2，结果原地写回）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  sy:                 input_control;
+  description.english: ROI 左上角行坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  sx:                 input_control;
+  description.english: ROI 左上角列坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  ew:                 input_control;
+  description.english: ROI 宽度（= 小图宽度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  eh:                 input_control;
+  description.english: ROI 高度（= 小图高度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+
+div_B_roi<-Cdiv_B_roi[smallimage,bigimage::sy,sx,ew,eh:]
+short.german
+  Divide ROI from big image (B / small).;
+  
+short.english
+  ROI 除法（B 系）：小图除以大图 ROI（整除），结果写回大图。仅支持 uint2。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  smallimage:         input_object;
+  description.english: 小图（uint2，尺寸必须等于 ROI 的 ew×eh）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  bigimage:           input_object;
+  description.english: 大图（uint2，结果原地写回）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  sy:                 input_control;
+  description.english: ROI 左上角行坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  sx:                 input_control;
+  description.english: ROI 左上角列坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  ew:                 input_control;
+  description.english: ROI 宽度（= 小图宽度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  eh:                 input_control;
+  description.english: ROI 高度（= 小图高度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+
+div_A_roi<-Cdiv_A_roi[smallimage,bigimage::sy,sx,ew,eh:]
+short.german
+  Divide big image by ROI (small / B).;
+  
+short.english
+  ROI 除法（A 系）：大图 ROI 除以小图（整除），结果写回大图。仅支持 uint2。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  smallimage:         input_object;
+  description.english: 小图（uint2，尺寸必须等于 ROI 的 ew×eh）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  bigimage:           input_object;
+  description.english: 大图（uint2，结果原地写回）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  sy:                 input_control;
+  description.english: ROI 左上角行坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  sx:                 input_control;
+  description.english: ROI 左上角列坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  ew:                 input_control;
+  description.english: ROI 宽度（= 小图宽度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  eh:                 input_control;
+  description.english: ROI 高度（= 小图高度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+
+sub_A_roi<-Csub_A_roi[smallimage,bigimage::sy,sx,ew,eh:]
+short.german
+  Subtract big image from ROI (small - B).;
+  
+short.english
+  ROI 减法（A 系）：大图 ROI 减小图（(A∩Roi) − B），结果写回大图。仅支持 uint2。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  smallimage:         input_object;
+  description.english: 小图（uint2，尺寸必须等于 ROI 的 ew×eh）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  bigimage:           input_object;
+  description.english: 大图（uint2，结果原地写回）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  sy:                 input_control;
+  description.english: ROI 左上角行坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  sx:                 input_control;
+  description.english: ROI 左上角列坐标。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  ew:                 input_control;
+  description.english: ROI 宽度（= 小图宽度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  eh:                 input_control;
+  description.english: ROI 高度（= 小图高度）。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+
+CLAHE_image<-CCLAHE_image[inimage:outimage:k_width,k_height,clipLimit:]
+short.german
+  CLAHE image enhancement.;
+  
+short.english
+  对比度受限自适应直方图均衡，对应 cv::CLAHE。支持 byte/uint2 单通道；TileGridSize 为网格行列数，ClipLimit 为对比度限制阈值。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  inimage:           input_object;
+  description.english: 单通道 byte / uint2;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  outimage:           output_object;
+  description.english: 与输入同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  k_width:            input_control;
+  description.english: 分块宽度;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  k_height:           input_control;
+  description.english: 分块高度;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+parameter
+  clipLimit:          input_control;
+  description.english: 对比度裁剪阈值;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+
+write_image_exif<- CWriteImageExif[::image_path,latitude,longitude,altitude,aperture,shutter_speed,iso_number,focal_length,date_time,camera_make,camera_model:]
+short.german
+  Write EXIF metadata to image file.;
+  
+short.english
+  给已有图像文件写入 EXIF 元数据（GPS 经纬度/海拔、光圈、快门、ISO、焦距、时间、厂商/型号），基于 exiv2。文件须先存在；字段以多值控制参数传入。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, EXIF, Metadata, GPS;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image_path:         input_control;
+  description.english: 图像文件路径（须已存在）。;
+  default_type:       string;
+  multivalue:         false;
+  sem_type:           filename;
+  type_list:          string;
+
+parameter
+  latitude:           input_control;
+  description.english: 纬度;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          real,integer;
+  default_value:      0.0;
+
+parameter
+  longitude:          input_control;
+  description.english: 经度;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          real,integer;
+  default_value:      0.0;
+
+parameter
+  altitude:           input_control;
+  description.english: 海拔（米）;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          real,integer;
+  default_value:      0.0;
+
+parameter
+  aperture:           input_control;
+  description.english: 光圈值;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          real,integer;
+  default_value:      0.0;
+
+parameter
+  shutter_speed:      input_control;
+  description.english: 快门速度（秒）。;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          real,integer;
+  default_value:      0.0;
+
+parameter
+  iso_number:         input_control;
+  description.english: ISO 感光度。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+  default_value:      100;
+
+parameter
+  focal_length:       input_control;
+  description.english: 焦距（mm）。;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          real,integer;
+  default_value:      0.0;
+
+parameter
+  date_time:          input_control;
+  description.english: 拍摄时间（格式 YYYY:MM:DD HH:MM:SS）。;
+  default_type:       string;
+  multivalue:         false;
+  sem_type:           string;
+  type_list:          string;
+  default_value:      "";
+
+parameter
+  camera_make:        input_control;
+  description.english: 相机厂商字符串。;
+  default_type:       string;
+  multivalue:         false;
+  sem_type:           string;
+  type_list:          string;
+  default_value:      "Camera";
+
+parameter
+  camera_model:       input_control;
+  description.english: 相机型号字符串。;
+  default_type:       string;
+  multivalue:         false;
+  sem_type:           string;
+  type_list:          string;
+  default_value:      "Model";
+
+cv_orb_detect<- Ccv_orb_detect[::DictHandle:]
+short.german
+  ORB feature detection and descriptor computation using OpenCV.;
+
+short.english
+  ORB 特征检测与描述子计算，对应 cv::ORB。输入为 8 位单通道图像（以 dict 对象 InputImage 传入）；输出关键点坐标/数量与描述子（byte，32×N）写回同一 dict。检测参数经 dict 键全开放（NFeatures/ScaleFactor/NLevels/EdgeThreshold/FirstLevel/WTA_K/ScoreType/PatchSize/FastThreshold），未设键取 OpenCV 默认。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, ORB, Feature, Detection, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  DictHandle:         input_control;
+  description.english: HALCON 原生 dict 句柄（create_dict 创建）：设置项以键值传入，未设取默认；结果写回同一 dict。;
+  default_type:       handle;
+  multivalue:         false;
+  sem_type:           handle;
+  type_list:          handle;
+
+
+cv_akaze_detect<- Ccv_akaze_detect[::DictHandle:]
+short.german
+  AKAZE feature detection and descriptor computation using OpenCV.;
+
+short.english
+  AKAZE 特征检测与描述子计算，对应 cv::AKAZE。输入 8 位单通道图像，输出关键点与描述子写回 dict。参数经 dict 键全开放（DescriptorType/Threshold/NOctaves/NOctaveLayers/Diffusivity 等），未设取默认。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, AKAZE, Feature, Detection, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  DictHandle:         input_control;
+  description.english: HALCON 原生 dict 句柄（create_dict 创建）：设置项以键值传入，未设取默认；结果写回同一 dict。;
+  default_type:       handle;
+  multivalue:         false;
+  sem_type:           handle;
+  type_list:          handle;
+
+
+cv_sift_detect<- Ccv_sift_detect[::DictHandle:]
+short.german
+  SIFT feature detection and descriptor computation using OpenCV.;
+
+short.english
+  SIFT 特征检测与描述子计算，对应 cv::SIFT。输入 8 位单通道图像，输出 128 维浮点描述子。参数经 dict 键全开放（NFeatures/NOctaveLayers/ContrastThreshold/EdgeThreshold/Sigma）。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, SIFT, Feature, Detection, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  DictHandle:         input_control;
+  description.english: HALCON 原生 dict 句柄（create_dict 创建）：设置项以键值传入，未设取默认；结果写回同一 dict。;
+  default_type:       handle;
+  multivalue:         false;
+  sem_type:           handle;
+  type_list:          handle;
+
+
+cv_bf_knn_match<- Ccv_bf_knn_match[::DictHandle:]
+short.german
+  BF KNN feature matching with Lowe's ratio test using OpenCV.;
+
+short.english
+  BF 暴力匹配，对应 cv::BFMatcher。参考/目标描述子以 dict 图像传入，输出匹配索引与良好匹配数写回 dict。CrossCheck=1 时走 bf.match()（互为最佳匹配），=0 时走 knnMatch+Lowe ratio test（K≥2）。NormType 默认 NORM_HAMMING，适配 ORB/AKAZE 二进制描述子。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, BF, KNN, Match, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  DictHandle:         input_control;
+  description.english: HALCON 原生 dict 句柄（create_dict 创建）：设置项以键值传入，未设取默认；结果写回同一 dict。;
+  default_type:       handle;
+  multivalue:         false;
+  sem_type:           handle;
+  type_list:          handle;
+
+
+cv_estimate_affine_partial2d<- Ccv_estimate_affine_partial2d[::DictHandle:]
+short.german
+  Estimate partial affine transformation using RANSAC (OpenCV).;
+
+short.english
+  部分仿射变换估计（4 自由度：平移+旋转+各向同性缩放），对应 cv::estimateAffinePartial2D。源/目标点集经 dict 元组传入（各 ≥3 点），结果 HomMat2D（2×3 展开）/Success/InlierCount 及平移/角度/缩放写回 dict；Method/MaxIters/Confidence/RefineIters 经 dict 键可调。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Affine, RANSAC, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  DictHandle:         input_control;
+  description.english: HALCON 原生 dict 句柄（create_dict 创建）：设置项以键值传入，未设取默认；结果写回同一 dict。;
+  default_type:       handle;
+  multivalue:         false;
+  sem_type:           handle;
+  type_list:          handle;
+
+cv_estimate_rigid_2d<- Ccv_estimate_rigid_2d[::DictHandle:]
+short.german
+  Estimate rigid transformation (rotation + translation) using RANSAC (OpenCV).;
+
+short.english
+  刚体变换估计（平移+旋转，无缩放），自实现 RANSAC：每轮采样 2 点对闭式解 cos/sin+平移，统计内点取最优。点集经 dict 传入，MaxIter/Seed 可调；结果 HomMat2D/角度/平移写回 dict，Scale 恒为 1.0。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Rigid, Rotation, Translation, RANSAC, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  DictHandle:         input_control;
+  description.english: HALCON 原生 dict 句柄（create_dict 创建）：设置项以键值传入，未设取默认；结果写回同一 dict。;
+  default_type:       handle;
+  multivalue:         false;
+  sem_type:           handle;
+  type_list:          handle;
+
+cv_affine_trans_image<- Ccv_affine_trans_image[Image:ImageAffineTrans:HomMat2D,Interpolation,AdaptImageSize:]
+short.german
+  Apply an affine transformation to an image using OpenCV (cv::warpAffine).;
+
+short.english
+  对图像做仿射变换（缩放/旋转/平移/斜切），内部走 cv::warpAffine。HomMat2D 为 6 元素 hom_mat2d（口径与 hom_mat2d_* 一致，可直接用 cv_estimate_affine_partial2d / cv_estimate_affine_2d / vector_to_hom_mat2d 的结果）。Interpolation 收 'nearest_neighbor' / 'bilinear' / 'constant' / 'weighted' / 'bicubic'（默认 'constant'；其中 'bilinear' / 'constant' / 'weighted' 都映射到 cv::INTER_LINEAR）。AdaptImageSize 收 'true' / 'false'（默认 'false'）——'false' 输出与输入同尺寸，'true' 输出尺寸按变换后图像的包围盒自适应。图像外区域填 0。支持 byte / uint2 / real 单通道。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Affine, Transform, Warp, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  Image:             input_object;
+  description.english: 单通道 byte / uint2 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  ImageAffineTrans:   output_object;
+  description.english: 变换后的图像（与输入同类型；AdaptImageSize='false' 时与输入同尺寸）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  HomMat2D:          input_control;
+  description.english: 6 元素 hom_mat2d（HALCON 口径，可直接用 hom_mat2d_* / vector_to_hom_mat2d / cv_estimate_affine_partial2d / cv_estimate_affine_2d 的输出）;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real,integer;
+
+parameter
+  Interpolation:     input_control;
+  description.english: 插值方式：nearest_neighbor / bilinear / constant（默认） / weighted / bicubic;
+  default_type:      string;
+  multivalue:        false;
+  sem_type:          string;
+  type_list:         string,integer;
+  default_value:     "constant";
+
+parameter
+  AdaptImageSize:    input_control;
+  description.english: 输出尺寸是否自适应：true / false（默认 false）;
+  default_type:      string;
+  multivalue:        false;
+  sem_type:          string;
+  type_list:         string,integer;
+  default_value:     "false";
+
+cv_write_image<- Ccv_write_image[inimage::filename,compression:]
+short.german
+  Save image as PNG file.;
+  
+short.english
+  写图像文件，对应 cv::imwrite。支持 byte/uint2 单通道按扩展名编码（png/jpg/bmp 等）；写失败返回错误码。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, PNG, Write, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  inimage:           input_object;
+  description.english: 8/16 位，单/三通道;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  filename:          input_control;
+  description.english: 输出文件路径;
+  default_type:      string;
+  multivalue:        false;
+  sem_type:          string;
+  type_list:         string;
+
+parameter
+  compression:       input_control;
+  description.english: PNG 压缩级别，默认 3;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+cv_mat_mul<- Ccv_mat_mul[imageA,imageB:outimage:alpha,beta,flags:]
+
+short.german
+  Matrix multiplication of two 16-bit single-channel images.;
+
+short.english
+  两个 16 位单通道图像做矩阵乘法，对应 cv::gemm：C = alpha*A*B (+ beta)。A 为 m×k、B 为 k×n，结果 C 为 m×n；内部转 double 计算后饱和截断回 16 位。Flags 支持字符串枚举（none/transpose_a/transpose_b/transpose_c）或整数 0/1/2/4。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Matrix, Multiply, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: 16 位单通道（m×k）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: 16 位单通道（k×n）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  outimage:           output_object;
+  description.english: 16 位单通道（m×n）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  alpha:             input_control;
+  description.english: 乘积系数，默认 1.0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     1.0;
+
+parameter
+  beta:              input_control;
+  description.english: 叠加项系数，默认 0.0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     0.0;
+
+parameter
+  flags:             input_control;
+  description.english: 转置标志（'none'/'transpose_a'/'transpose_b'/'transpose_c' 或 0/1/2/4）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     0;
+  value_list:        0,1,2,4;
+
+cv_median_blur<- Ccv_median_blur[image:imageOut:ksize:]
+short.german
+  Median blur filter for images using OpenCV.;
+
+short.english
+  中值滤波，对应 cv::medianBlur。支持 byte/uint2/real 单通道；16 位与浮点图仅支持 Ksize=3 或 5。Ksize 为 ≥1 的奇数核尺寸。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Median, Blur, Filter, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 单通道 byte / uint2 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 与输入同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  ksize:             input_control;
+  description.english: 滤波核尺寸，≥3 的奇数，默认 3;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+cv_reshape<- Ccv_reshape[image:imageOut:rows:]
+short.german
+  Reshape an image matrix using OpenCV (single channel).;
+
+short.english
+  改变图像尺寸（最近邻重采样），对应 cv::resize。输出宽为 Rows 参数（历史命名），高度按比例缩放。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Reshape, Matrix, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 单通道 byte / uint2 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 与输入同类型，新尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  rows:              input_control;
+  description.english: 输出图像新高度；0 表示保持原高度;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+
+cv_filter2d<- Ccv_filter2d[image,kernel:imageOut:ddepth,anchorX,anchorY,delta,borderType:]
+short.german
+  Convolve an image with a kernel using OpenCV.;
+
+short.english
+  图像卷积，对应 cv::filter2D。卷积核经 real 单通道图像传入；Ddepth 支持字符串枚举（same/u8/u16/f32）或整数（-1=保持原深度，'u8'/'u16'/'f32' 分别输出 byte/uint2/real）；Anchor 指定锚点（-1=核中心）；BorderType 支持字符串枚举或整数。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Filter, Convolution, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 单通道 byte / uint2 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  kernel:            input_object;
+  description.english: 卷积核，必须为 real 单通道，任意宽高;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 与输入同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  ddepth:            input_control;
+  description.english: 输出深度（'same'=-1 / 'u8' / 'u16' / 'f32' 或整数）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:         string,integer;
+  default_value:      -1;
+
+parameter
+  anchorX:           input_control;
+  description.english: 锚点 X（-1=核中心）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+  default_value:      -1;
+
+parameter
+  anchorY:           input_control;
+  description.english: 锚点 Y（-1=核中心）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          integer;
+  default_value:      -1;
+
+parameter
+  delta:             input_control;
+  description.english: 结果叠加偏移量;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          real,integer;
+  default_value:      0.0;
+
+parameter
+  borderType:        input_control;
+  description.english: 边界模式：枚举字符串 constant(0)/replicate(1)/reflect(2)/wrap(3)/reflect101(4)/default(4)/transparent(5)/isolated(16)，大小写不敏感且 border_ 前缀可省；也可直接传整数，默认 4=BORDER_DEFAULT。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:         string,integer;
+  default_value:      4;
+
+cv_measure_pos<- Ccv_measure_pos[image::Column,Row,Phi,Length1,Length2,Sigma,Threshold,Transition:RowEdge,ColumnEdge,Amplitude]
+short.german
+  Misst gerade Kanten mit einem eindimensionalen Gaußfilter (OpenCV).;
+
+short.english
+  一维边缘测量，复刻 HALCON measure_pos（算法本体在 cvr 库 cvr_measure_pos，7 步管线：剖面提取→高斯一阶导核→卷积→局部极大值+阈值→抛物线亚像素→排序→去重/方向过滤/映射）。沿测量矩形主轴扫描，输出边缘行/列坐标与振幅。注意：暗→亮边缘振幅为负（transition=-1 选中），亮→暗为正。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Measure, Edge, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 单通道 byte / uint2 / real（内部转 byte）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  Column:            input_control;
+  description.english: 测量矩形中心列坐标 x;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     0.0;
+
+parameter
+  Row:               input_control;
+  description.english: 测量矩形中心行坐标 y;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     0.0;
+
+parameter
+  Phi:               input_control;
+  description.english: 主轴角度（弧度，逆时针为正）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     0.0;
+
+parameter
+  Length1:           input_control;
+  description.english: 沿主轴半长;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     10.0;
+
+parameter
+  Length2:           input_control;
+  description.english: 垂直主轴半宽;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     5.0;
+
+parameter
+  Sigma:             input_control;
+  description.english: 高斯平滑标准差;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     1.0;
+
+parameter
+  Threshold:         input_control;
+  description.english: 振幅阈值;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     5.0;
+
+parameter
+  Transition:        input_control;
+  description.english: 0=全部，1=暗→亮，-1=亮→暗;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+
+parameter
+  RowEdge:           output_control;
+  description.english: 边缘行坐标;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  ColumnEdge:        output_control;
+  description.english: 边缘列坐标;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  Amplitude:         output_control;
+  description.english: 边缘振幅;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+cv_blur<- Ccv_blur[image:imageOut:kwidth,kheight,anchorX,anchorY,borderType:]
+short.german
+  Smooth an image using a normalized box filter (OpenCV).;
+
+short.english
+  对图像做归一化盒式滤波（均值滤波），对应 cv::blur；输出与输入同类型同尺寸的单通道图像，支持 byte / uint2 / real。AnchorX/AnchorY 指定核锚点（-1=核中心）；BorderType 由接口传入，可传枚举字符串（如 border_default，大小写不敏感）或 OpenCV 整数常量（默认 4=BORDER_DEFAULT）；核宽/高须为 ≥1 的奇数。;
+
+
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Blur, Smooth, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像（byte/uint2/real）。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  kwidth:            input_control;
+  description.english: 滤波核宽度，≥1 的奇数，默认 3。;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+parameter
+  kheight:           input_control;
+  description.english: 滤波核高度，≥1 的奇数，默认 3。;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+parameter
+  anchorX:           input_control;
+  description.english: 锚点 X（-1=核中心），默认 -1。;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     -1;
+
+parameter
+  anchorY:           input_control;
+  description.english: 锚点 Y（-1=核中心），默认 -1。;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     -1;
+
+parameter
+  borderType:        input_control;
+  description.english: 边界模式：枚举字符串 constant(0)/replicate(1)/reflect(2)/wrap(3)/reflect101(4)/default(4)/transparent(5)/isolated(16)，大小写不敏感且 border_ 前缀可省；也可直接传整数，默认 4=BORDER_DEFAULT。;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     4;
+
+cv_subtract<- Ccv_subtract[imageA,imageB:imageOut:dtype:]
+short.german
+  Compute the per-element difference of two images (OpenCV).;
+
+short.english
+  两图逐元素相减（饱和截断），对应 cv::subtract。支持 byte/uint2/int4/real 单通道，两图类型尺寸须一致。Dtype 指定输出类型：-1 或 'same' 保持输入类型，'u8'/'u16'/'s32'/'f32' 分别输出 byte/uint2/int4/real（'s8'/'s16'/'f64' 无 HALCON 对应类型，会报错）。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Subtract, Arithmetic, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: 单通道 byte / uint2 / int4 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: 与 ImageA 同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像（类型由 Dtype 决定，尺寸同输入）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  dtype:             input_control;
+  description.english: 输出类型（-1/'same'=同输入；'u8'/'u16'/'s32'/'f32' 或 CV 深度整数）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     -1;
+
+
+cv_add_weighted<- Ccv_add_weighted[imageA,imageB:imageOut:alpha,beta,gamma:]
+short.german
+  Computes the weighted sum of two images (OpenCV).;
+
+short.english
+  两图加权相加：Out = alpha*Src1 + beta*Src2 + gamma，对应 cv::addWeighted。支持 byte/uint2/real 单通道。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, AddWeighted, Arithmetic, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: 单通道 byte / uint2 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: 与 ImageA 同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 与输入同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  alpha:             input_control;
+  description.english: 权重，默认 1.0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     1.0;
+
+parameter
+  beta:              input_control;
+  description.english: 权重，默认 1.0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     1.0;
+
+parameter
+  gamma:             input_control;
+  description.english: 偏置，默认 0.0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     0.0;
+
+cv_solve<- Ccv_solve[imageA,imageB:imageX:methodId:]
+short.german
+  Solve linear equations using OpenCV.;
+
+short.english
+  线性方程组求解 Ax=b，对应 cv::solve。A、B 为 real 单通道图像（A 为 n×n 方阵，B 为 n×m 右端），输出 X（n×m real）；flags 对应 DECOMP_* 方法。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Solve, Linear, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.english: real 单通道矩阵 A（m×n）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.english: real 单通道矩阵 b（m×1 或 m×k）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageX:            output_object;
+  description.english: 解 x（n×1 或 n×k，real）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  methodId:          input_control;
+  description.english: 求解方法，默认 0;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+
+cv_estimate_affine_2d<- Ccv_estimate_affine_2d[::methodId,ransacThreshold,srcRow,srcCol,dstRow,dstCol,maxIters,confidence,refineIters:homMat2D,success,inlierCount]
+short.german
+  Estimate full affine transformation using OpenCV.;
+
+short.english
+  完整仿射变换估计（6 参数），对应 cv::estimateAffine2D。源/目标点集为等长实数元组（≥3 点）；MethodId（RANSAC=8 默认/LMEDS=4）、MaxIters/Confidence/RefineIters 可调；输出 6 元素矩阵 [R00,R10,T0,R01,R11,T1]，顺序同 HALCON hom_mat2d。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Affine, RANSAC, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  methodId:          input_control;
+  description.english: RANSAC=8（默认）/ LMEDS=4;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     8;
+
+parameter
+  ransacThreshold:   input_control;
+  description.english: 重投影阈值，默认 3.0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     3.0;
+
+parameter
+  srcRow:            input_control;
+  description.english: 源点行 / 列坐标;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  srcCol:            input_control;
+  description.english: 源点行 / 列坐标;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  dstRow:            input_control;
+  description.english: 目标点行 / 列坐标;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  dstCol:            input_control;
+  description.english: 目标点行 / 列坐标;
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  maxIters:          input_control;
+  description.english: RANSAC 最大迭代次数，默认 2000;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     2000;
+
+parameter
+  confidence:        input_control;
+  description.english: 置信度，默认 0.99;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     0.99;
+
+parameter
+  refineIters:       input_control;
+  description.english: 最小二乘精炼迭代次数，默认 10;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     10;
+
+parameter
+  homMat2D:          output_control;
+  description.english: 6 元素仿射矩阵 [R00,R10,T0,R01,R11,T1];
+  default_type:      real;
+  multivalue:        true;
+  sem_type:          number;
+  type_list:         real;
+
+parameter
+  success:           output_control;
+  description.english: 1 = 成功，0 = 失败;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+parameter
+  inlierCount:       output_control;
+  description.english: 内点数量;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+cv_threshold_triangle<- Ccv_threshold_triangle[image:imageOut::threshValue]
+short.german
+  Triangle automatic thresholding using OpenCV.;
+
+short.english
+  三角法自动阈值分割（THRESH_TRIANGLE），仅支持 8 位单通道。输出二值图与自动阈值。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Threshold, Triangle, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: **仅 8 位单通道**（OpenCV 限制）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 二值图（byte，0 / 255）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  threshValue:       output_control;
+  description.english: 自动计算出的阈值;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+
+
+cv_threshold<- Ccv_threshold[image:imageOut:thresh,maxval,type:threshUsed]
+short.german
+  Schwellenwertbildung mit OpenCV.;
+
+short.english
+  固定/自动阈值分割，对应 cv::threshold。Type 支持字符串枚举或整数：基础类型 binary/binary_inv/trunc/tozero/tozero_inv，可与 otsu/triangle 用 | 组合（如 binary|otsu）。支持 byte/uint2/real；OTSU/TRIANGLE 仅 byte。输出实际使用阈值 ThreshUsed。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Threshold, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  thresh:            input_control;
+  description.english: 阈值（OTSU/TRIANGLE 时作初值，实际值见 ThreshUsed）。;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          real,integer;
+  default_value:      128.0;
+
+parameter
+  maxval:            input_control;
+  description.english: 最大值（二值化输出值）。;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          real,integer;
+  default_value:      255.0;
+
+parameter
+  type:              input_control;
+  description.english: 阈值类型：字符串（binary/binary_inv/trunc/tozero/tozero_inv，可与 otsu/triangle 用 | 组合）或整数。;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:         string,integer;
+  default_value:      0;
+  value_list:         0,1,2,3,4,7,8,16;
+
+parameter
+  threshUsed:        output_control;
+  description.english: 实际使用的阈值（OTSU/TRIANGLE 时为自动值）。;
+  default_type:       real;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:          real;
+
+
+cv_calc_hist<- Ccv_calc_hist[image:histogram:histSize,rangeMin,rangeMax:]
+short.german
+  Compute gray-level histogram using OpenCV.;
+
+short.english
+  灰度直方图，对应 cv::calcHist。支持 byte/uint2/real 单通道；输出 1×HistSize 的 real 直方图，范围 [RangeMin, RangeMax)。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Histogram, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 单通道 byte / uint2 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  histogram:         output_object;
+  description.english: real，1×HistSize（各桶计数）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  histSize:          input_control;
+  description.english: 直方图桶数，默认 256;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     256;
+
+parameter
+  rangeMin:          input_control;
+  description.english: 像素值范围，默认 0.0 / 256.0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     0.0;
+
+parameter
+  rangeMax:          input_control;
+  description.english: 像素值范围，默认 0.0 / 256.0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     256.0;
+
+cv_match_template<- Ccv_match_template[image,templateImage:result:methodId:]
+short.german
+  Template matching using OpenCV (TM_CCOEFF_NORMED).;
+
+short.english
+  模板匹配，对应 cv::matchTemplate。支持 byte/real（OpenCV 限制不支持 16 位）；MethodId 支持字符串枚举（sqdiff/sqdiff_normed/ccorr/ccorr_normed/ccoeff/ccoeff_normed）或 0-5，默认 ccoeff_normed。输出 real 得分图，尺寸 (W−w+1)×(H−h+1)。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Template, Match, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 单通道 byte / real（OpenCV 限制，不支持 16 位）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  templateImage:     input_object;
+  description.english: 与 Image 同类型，尺寸 ≤ Image;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  result:            output_object;
+  description.english: real 得分图，尺寸 (W−w+1)×(H−h+1);
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  methodId:          input_control;
+  description.english: 匹配方法（'sqdiff'/'sqdiff_normed'/'ccorr'/'ccorr_normed'/'ccoeff'/'ccoeff_normed' 或 0-5，默认 5）;
+  default_type:       integer;
+  multivalue:         false;
+  sem_type:           number;
+  type_list:         string,integer;
+  default_value:      5;
+  value_list:         0,1,2,3,4,5;
+
+cv_kmeans<- Ccv_kmeans[samples:labels,centers:K,attempts,termEps,termMaxIter,flags:]
+short.german
+  K-means clustering using OpenCV.;
+
+short.english
+  K 均值聚类，对应 cv::kmeans。样本为 real N×D 图像（N 样本每行 D 维）；输出 Labels（N×1）与 Centers（K×D）。Flags 支持字符串枚举（random/pp/use_initial_labels）或整数，默认 pp。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, KMeans, Cluster, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  samples:           input_object;
+  description.english: real N×D（N 个样本，每行 D 维特征）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  labels:            output_object;
+  description.english: real N×1（整数标签，以浮点承载）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  centers:           output_object;
+  description.english: real K×D 聚类中心;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  K:                 input_control;
+  description.english: 聚类数，默认 2;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     2;
+
+parameter
+  attempts:          input_control;
+  description.english: 重复尝试次数，默认 10;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     10;
+
+parameter
+  termEps:           input_control;
+  description.english: 终止精度，默认 1.0e-4;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     1.0e-4;
+
+parameter
+  termMaxIter:       input_control;
+  description.english: 最大迭代次数，默认 100;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     100;
+
+parameter
+  flags:             input_control;
+  description.english: 中心初始化（'random'/'pp'/'use_initial_labels' 或 0/1/2，默认 1）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     1;
+  value_list:        0,1,2;
+
+cv_multi_frame_median<- Ccv_multi_frame_median[images:imageMedian::]
+short.german
+  Berechnet den pixelweisen Median über mehrere Real-Bilder (OpenCV).;
+
+short.english
+  多帧中值滤波：对 N 张同尺寸 real 图像逐像素取中值，输出单张 real 中值图（N=3 有特化快路径）。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Median, MultiFrame, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  images:            input_object;
+  description.english: N 张 real 单通道图，尺寸一致，N ≥ 2;
+  sem_type:           image;
+  multivalue:         true;
+
+parameter
+  imageMedian:       output_object;
+  description.english: real 单通道中值图;
+  sem_type:           image;
+  multivalue:         optional;
+
+cv_sobel<- Ccv_sobel[image:imageOut:Dx,Dy,Ksize,Ddepth,Scale,Delta,BorderType:]
+short.german
+  Kantendetektion mit dem Sobel-Operator (OpenCV).;
+
+short.english
+  Sobel 一阶导数边缘检测，对应 cv::Sobel。输入 byte/uint2/real，输出 real 梯度；Dx/Dy 为求导阶数（0/1，和≥1），Ksize 为核尺寸（1/3/5/7），Ddepth 支持字符串枚举（same/s16/f32/f64），BorderType 支持字符串枚举或整数。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Sobel, Edge, Gradient, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 单通道 byte / uint2 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:          output_object;
+  description.english: 统一输出 real（CV_32F，梯度含符号）;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  Dx:                input_control;
+  description.english: x 方向导数阶数（0~2），默认 1;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     1;
+
+parameter
+  Dy:                input_control;
+  description.english: y 方向导数阶数（0~2），默认 0;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+
+parameter
+  Ksize:             input_control;
+  description.english: 核尺寸（1 / 3 / 5 / 7），默认 3;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+parameter
+  Ddepth:            input_control;
+  description.english: 输出深度：'same'(-1)/'s16'(3)/'f32'(5)/'f64'(6) 或对应整数（其余深度 OpenCV 不支持或 HALCON 无对应类型），默认 -1=同输入（与 cv::Sobel 一致）。;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     -1;
+
+parameter
+  Scale:             input_control;
+  description.english: 缩放系数，默认 1.0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     1.0;
+
+parameter
+  Delta:             input_control;
+  description.english: 偏置，默认 0.0;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     0.0;
+
+parameter
+  BorderType:        input_control;
+  description.english: 边界模式：枚举字符串 constant(0)/replicate(1)/reflect(2)/wrap(3)/reflect101(4)/default(4)/transparent(5)/isolated(16)，大小写不敏感且 border_ 前缀可省；也可直接传整数，默认 4=BORDER_DEFAULT。;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         string,integer;
+  default_value:     4;
+
+cv_magnitude<- Ccv_magnitude[X,Y:Magnitude::]
+short.german
+  Berechnet die Gradienten-Magnitude sqrt(X^2+Y^2) (OpenCV).;
+
+short.english
+  二维向量模长 sqrt(x²+y²)，对应 cv::magnitude。输入两图同类型同尺寸（byte/uint2/real），内部转 32F 计算，输出 real。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Magnitude, Gradient, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  X:                 input_object;
+  description.english: 单通道 byte / uint2 / real;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  Y:                 input_object;
+  description.english: 与 X 同类型同尺寸;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  Magnitude:         output_object;
+  description.english: 统一输出 real（CV_32F）;
+  sem_type:           image;
+  multivalue:         optional;
+
+cv_morphology_ex<- Ccv_morphology_ex[image:imageOut:op,shape,kwidth,kheight,iterations:]
+
+short.english
+  通用灰度形态学，对应 cv::morphologyEx。Op/Shape 支持字符串枚举（erode/dilate/open/close/gradient/tophat/blackhat × rect/cross/ellipse）或整数；Iterations≥1 循环实现。支持 byte/uint2/real。;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Morphology, Grayscale, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  op:                input_control;
+  description.english: 形态学操作（erode/dilate/open/close/gradient/tophat/blackhat，也可整数 0-6）;
+  default_type:      string;
+  multivalue:        false;
+  sem_type:          string;
+  type_list:         string,integer;
+  default_value:     "open";
+
+parameter
+  shape:             input_control;
+  description.english: 结构元形状（rect/cross/ellipse，也可整数 0-2）;
+  default_type:      string;
+  multivalue:        false;
+  sem_type:          string;
+  type_list:         string,integer;
+  default_value:     "rect";
+
+parameter
+  kwidth:            input_control;
+  description.english: 核宽度，≥1;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+parameter
+  kheight:           input_control;
+  description.english: 核高度，≥1;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+parameter
+  iterations:        input_control;
+  description.english: 迭代次数 ≥1（morphologyEx 循环实现）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     1;
+
+cv_gray_erosion_rect<- Ccv_gray_erosion_rect[image:imageOut:width,height:]
+
+short.english
+  灰度腐蚀（矩形核），对应 cv::morphologyEx MORPH_ERODE。核尺寸 Width×Height；支持 byte/uint2/real，输出同类型。;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Morphology, Grayscale, Erosion, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  width:             input_control;
+  description.english: 矩形核宽度（MaskWidth）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+parameter
+  height:            input_control;
+  description.english: 矩形核高度（MaskHeight）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+cv_gray_dilation_rect<- Ccv_gray_dilation_rect[image:imageOut:width,height:]
+
+short.english
+  灰度膨胀（矩形核），对应 cv::morphologyEx MORPH_DILATE。核尺寸 Width×Height；支持 byte/uint2/real。;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Morphology, Grayscale, Dilation, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  width:             input_control;
+  description.english: 矩形核宽度（MaskWidth）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+parameter
+  height:            input_control;
+  description.english: 矩形核高度（MaskHeight）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+cv_gray_opening_rect<- Ccv_gray_opening_rect[image:imageOut:width,height:]
+
+short.english
+  灰度开运算（矩形核）：先腐蚀后膨胀，去亮噪点。对应 cv::morphologyEx MORPH_OPEN。;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Morphology, Grayscale, Opening, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  width:             input_control;
+  description.english: 矩形核宽度（MaskWidth）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+parameter
+  height:            input_control;
+  description.english: 矩形核高度（MaskHeight）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+cv_gray_closing_rect<- Ccv_gray_closing_rect[image:imageOut:width,height:]
+
+short.english
+  灰度闭运算（矩形核）：先膨胀后腐蚀，填暗孔洞。对应 cv::morphologyEx MORPH_CLOSE。;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Morphology, Grayscale, Closing, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  width:             input_control;
+  description.english: 矩形核宽度（MaskWidth）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+parameter
+  height:            input_control;
+  description.english: 矩形核高度（MaskHeight）;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     3;
+
+cv_gray_erosion_circle<- Ccv_gray_erosion_circle[image:imageOut:radius:]
+
+short.english
+  灰度腐蚀（圆核）：核为 2R+1 椭圆核。对应 cv::morphologyEx MORPH_ERODE。;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Morphology, Grayscale, Erosion, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  radius:            input_control;
+  description.english: 圆半径（核尺寸 = 2R+1 椭圆核）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     3.0;
+
+cv_gray_dilation_circle<- Ccv_gray_dilation_circle[image:imageOut:radius:]
+
+short.english
+  灰度膨胀（圆核）：核为 2R+1 椭圆核。对应 cv::morphologyEx MORPH_DILATE。;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Morphology, Grayscale, Dilation, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  radius:            input_control;
+  description.english: 圆半径（核尺寸 = 2R+1 椭圆核）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     3.0;
+
+cv_gray_opening_circle<- Ccv_gray_opening_circle[image:imageOut:radius:]
+
+short.english
+  灰度开运算（圆核）。对应 cv::morphologyEx MORPH_OPEN，核尺寸 2R+1。;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Morphology, Grayscale, Opening, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  radius:            input_control;
+  description.english: 圆半径（核尺寸 = 2R+1 椭圆核）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     3.0;
+
+cv_gray_closing_circle<- Ccv_gray_closing_circle[image:imageOut:radius:]
+
+short.english
+  灰度闭运算（圆核）。对应 cv::morphologyEx MORPH_CLOSE，核尺寸 2R+1。;
+
+module
+  foundation;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Morphology, Grayscale, Closing, OpenCV;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.english: 输入单通道图像。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:           output_object;
+  description.english: 输出图像，类型尺寸与输入一致。;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  radius:            input_control;
+  description.english: 圆半径（核尺寸 = 2R+1 椭圆核）;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real,integer;
+  default_value:     3.0;

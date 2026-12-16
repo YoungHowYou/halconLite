@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Image, 'printer_chip/printer_chip_01')</l>
+<l>threshold (Image, Region0, 128, 255)</l>
+<l>count_seconds (T0)</l>
+<l>for i := 1 to 100 by 1</l>
+<l>  threshold (Image, Region, 128, 255)</l>
+<l>endfor</l>
+<l>count_seconds (T1)</l>
+<l>for i := 1 to 100 by 1</l>
+<l>  connection (Region0, Connected)</l>
+<l>endfor</l>
+<l>count_seconds (T2)</l>
+<l>for i := 1 to 100 by 1</l>
+<l>  reduce_domain (Image, Region0, ImageReduced)</l>
+<l>endfor</l>
+<l>count_seconds (T3)</l>
+<l>for i := 1 to 100 by 1</l>
+<l>  area_center (Region0, Area, Row, Column)</l>
+<l>endfor</l>
+<l>count_seconds (T4)</l>
+<l>threshold_ms := (T1-T0)*1000</l>
+<l>connection_ms := (T2-T1)*1000</l>
+<l>reduce_domain_ms := (T3-T2)*1000</l>
+<l>area_center_ms := (T4-T3)*1000</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_image_const (Image, 'byte', 6, 5)</l>
+<l>Rows := []</l>
+<l>Cols := []</l>
+<l>Vals := []</l>
+<l>for r := 0 to 4 by 1</l>
+<l>    for c := 0 to 5 by 1</l>
+<l>        Rows := [Rows, r]</l>
+<l>        Cols := [Cols, c]</l>
+<l>        Vals := [Vals, 10 * r + c]</l>
+<l>    endfor</l>
+<l>endfor</l>
+<l>set_grayval (Image, Rows, Cols, Vals)</l>
+<l>PI := [1, 0, 0, 0, 1, 0, 0, 0, 1]</l>
+<l>projective_trans_image (Image, P1, PI, 'nearest_neighbor', 'false', 'false')</l>
+<l>get_image_size (P1, W1, H1)</l>
+<l>get_grayval (P1, [0,1,2], [0,1,2], G1)</l>
+<l>PI3 := [1, 0, 0, 0, 1, 0, 0.01, 0.02, 1]</l>
+<l>projective_trans_image (Image, P2, PI3, 'nearest_neighbor', 'false', 'false')</l>
+<l>get_image_size (P2, W2, H2)</l>
+<l>get_grayval (P2, [0,1,2,3,4], [0,1,2,3,4], G2)</l>
+<l>projective_trans_image (Image, P3, PI3, 'bilinear', 'false', 'false')</l>
+<l>get_grayval (P3, [0,1,2,3,4], [0,1,2,3,4], G3)</l>
+<l>projective_trans_image (Image, P4, PI3, 'nearest_neighbor', 'true', 'false')</l>
+<l>get_image_size (P4, W4, H4)</l>
+<l>PT := [1, 0, 1, 0, 1, 2, 0, 0, 1]</l>
+<l>projective_trans_image (Image, P5, PT, 'nearest_neighbor', 'false', 'false')</l>
+<l>get_grayval (P5, [1,2,3], [2,3,4], G5)</l>
+</body>
+</procedure>
+</hdevelop>

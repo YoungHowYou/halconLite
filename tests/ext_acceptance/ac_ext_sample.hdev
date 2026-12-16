@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Image, 'printer_chip/printer_chip_01')</l>
+<l>crop_part (Image, Part, 10, 20, 60, 40)</l>
+<l>convert_image_type (Part, Real, 'real')</l>
+<l>std_sort (Real, SortedD, 1)</l>
+<l>std_sort (Real, SortedA, 0)</l>
+<l>eigen_svd (Real, U, S, V)</l>
+<l>get_image_size (U, UW, UH)</l>
+<l>get_image_size (S, SW, SH)</l>
+<l>get_image_size (V, VW, VH)</l>
+<l>get_grayval (SortedD, 0, 0, D00)</l>
+<l>get_grayval (SortedD, 39, 59, D39)</l>
+<l>get_grayval (SortedA, 0, 0, A00)</l>
+<l>get_grayval (SortedA, 39, 59, A39)</l>
+<l>get_grayval (S, 0, 0, S00)</l>
+<l>get_grayval (S, 0, 1, S01)</l>
+<l>get_grayval (S, 0, 39, S39)</l>
+<l>get_grayval (U, 0, 0, U00)</l>
+<l>get_grayval (V, 0, 0, V00)</l>
+</body>
+</procedure>
+</hdevelop>

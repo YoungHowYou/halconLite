@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (ColRgb, 'brycecanyon1')</l>
+<l>decompose3 (ColRgb, Rch, Gch, Bch)</l>
+<l>rgb1_to_gray (ColRgb, GrayImg)</l>
+<l>get_grayval (GrayImg, [0,7,15], [0,7,15], GrayV)</l>
+<l>get_grayval (Rch, [0,7,15], [0,7,15], RV)</l>
+<l>get_grayval (Gch, [0,7,15], [0,7,15], GV)</l>
+<l>get_grayval (Bch, [0,7,15], [0,7,15], BV)</l>
+<l>get_image_type (GrayImg, GrayTyp)</l>
+<l>get_image_size (GrayImg, GrayW, GrayH)</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

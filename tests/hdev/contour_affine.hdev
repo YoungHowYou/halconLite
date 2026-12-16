@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_contour_polygon_xld (C1, [0, 10, 20], [0, 10, 0])</l>
+<l>affine_trans_contour_xld (C1, T1, [1, 0, 0, 0, 1, 0])</l>
+<l>get_contour_xld (T1, R1, K1)</l>
+<l>affine_trans_contour_xld (C1, T2, [2, 0, 5, 0, 3, 7])</l>
+<l>get_contour_xld (T2, R2, K2)</l>
+<l>affine_trans_contour_xld (C1, T3, [0, -1, 100, 1, 0, 200])</l>
+<l>get_contour_xld (T3, R3, K3)</l>
+<l>affine_trans_contour_xld (C1, T4, [0.7071067811865476, -0.7071067811865476, 0, 0.7071067811865476, 0.7071067811865476, 0])</l>
+<l>get_contour_xld (T4, R4, K4)</l>
+<l>gen_contour_polygon_xld (C2, [100.5, 200.25, 300.125], [50.75, 60.5, 70.25])</l>
+<l>affine_trans_contour_xld (C2, T5, [0.5, 0.25, -10, -0.75, 1.5, 30])</l>
+<l>get_contour_xld (T5, R5, K5)</l>
+<l>concat_obj (C1, C2, CBoth)</l>
+<l>affine_trans_contour_xld (CBoth, T6, [1.5, 0, 0, 0, 1.5, 0])</l>
+<l>count_obj (T6, NT6)</l>
+<l>select_obj (T6, T6a, 1)</l>
+<l>get_contour_xld (T6a, R6, K6)</l>
+<l>select_obj (T6, T6b, 2)</l>
+<l>get_contour_xld (T6b, R7, K7)</l>
+<l>affine_trans_contour_xld (C1, T8, [1, 1, 0, 0, 1, 0])</l>
+<l>get_contour_xld (T8, R8, K8)</l>
+<l>affine_trans_contour_xld (C1, T9, [0, 0, 3, 0, 0, 4])</l>
+<l>get_contour_xld (T9, R9, K9)</l>
+</body>
+</procedure>
+</hdevelop>

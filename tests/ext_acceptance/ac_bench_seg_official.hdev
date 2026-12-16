@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* 分段计时基准：纯运行时 / semseg / cv，定位效率差距层级</c>
+<l>dev_update_off ()</l>
+<l>ImgPath := 'C:/Users/haoyu.yang/Desktop/source/MMSegmentation_young/test_data/images/0358ba237a9b4f4081862f4f2f49de68.png'</l>
+<l>read_image (Image, ImgPath)</l>
+<l>ModelPath := 'C:/Users/haoyu.yang/Desktop/source/halconLite/build/acceptance/bin/examples/extension_package/resunet34/semseg_544_int8.xml'</l>
+<c>* ---- 段0: 纯运行时（无扩展包）threshold+area 500 次 ----</c>
+<l>count_seconds (T0)</l>
+<l>for I := 1 to 500 by 1</l>
+<l>    threshold (Image, Reg, 100, 255)</l>
+<l>    area_center (Reg, A, R, C)</l>
+<l>    concat_obj (Image, Image, Images2)</l>
+<l>endfor</l>
+<l>count_seconds (T1)</l>
+<c>* ---- 段1: semseg load + 30 次 predict ----</c>
+<l>create_dict (HD)</l>
+<l>set_dict_tuple (HD, '工程路径', ModelPath)</l>
+<l>set_dict_tuple (HD, '使用设备', 'CPU')</l>
+<l>count_seconds (T2)</l>
+<l>semseg_load_model (HD, ModelHandle)</l>
+<l>count_seconds (T3)</l>
+<l>clear_dict (HD)</l>
+<l>for I := 1 to 30 by 1</l>
+<l>    create_dict (D)</l>
+<l>    set_dict_object (Image, D, 'InputImage')</l>
+<l>    semseg_predict (ModelHandle, D)</l>
+<l>    get_dict_object (LabelImage, D, 'LabelImage')</l>
+<l>    clear_dict (D)</l>
+<l>endfor</l>
+<l>count_seconds (T4)</l>
+<c>* ---- 段2: cv_median_blur 200 次 ----</c>
+<l>read_image (Chip, 'printer_chip/printer_chip_01')</l>
+<l>crop_part (Chip, Part, 10, 20, 60, 40)</l>
+<l>convert_image_type (Part, RealT, 'real')</l>
+<l>for I := 1 to 200 by 1</l>
+<l>    cv_median_blur (Image, Med, 5)</l>
+<l>endfor</l>
+<l>count_seconds (T5)</l>
+<c>* ---- 段3: std_sort 200 次 ----</c>
+<l>read_image (Chip, 'printer_chip/printer_chip_01')</l>
+<l>crop_part (Chip, Part, 10, 20, 60, 40)</l>
+<l>convert_image_type (Part, RealT, 'real')</l>
+<l>for I := 1 to 200 by 1</l>
+<l>    std_sort (RealT, SortedA, 0)</l>
+<l>endfor</l>
+<l>count_seconds (T6)</l>
+<l>B0 := T1 - T0</l>
+<l>B1load := T3 - T2</l>
+<l>B1pred := (T4 - T3) / 30.0</l>
+<l>B2 := (T5 - T4) / 200.0</l>
+<l>B3 := (T6 - T5) / 200.0</l>
+<l>Result := 'pure_rt_500=' + B0 + ' load=' + B1load + ' pred_per=' + B1pred + ' median_per=' + B2 + ' sort_per=' + B3</l>
+</body>
+</procedure>
+</hdevelop>

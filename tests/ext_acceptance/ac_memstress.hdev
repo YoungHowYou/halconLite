@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* ============================================================</c>
+<c>* 扩展包内存压力脚本：semseg predict + dict 生命周期 + 数学/cv 算子</c>
+<c>* 大循环 Rounds 轮，每轮 semseg×15 + math×30 + cv×30，</c>
+<c>* 进程常驻，由外部定时采样工作集对比我方/官方增长曲线。</c>
+<c>* 运行：bash tests/ext_acceptance/memstress_run.sh</c>
+<c>* ============================================================</c>
+<l>dev_update_off ()</l>
+<l>Rounds := 12</l>
+<l>open_file ('memstress_progress.log', 'append', FileH)</l>
+<c>* ---- 循环外准备 ----</c>
+<l>ModelPath := 'C:/Users/haoyu.yang/Desktop/source/halconLite/build/acceptance/bin/examples/extension_package/resunet34/semseg_544_int8.xml'</l>
+<l>ImgPath := 'C:/Users/haoyu.yang/Desktop/source/MMSegmentation_young/test_data/images/0358ba237a9b4f4081862f4f2f49de68.png'</l>
+<l>read_image (ImageColor, ImgPath)</l>
+<l>count_channels (ImageColor, Channels)</l>
+<l>if (Channels &gt; 1)</l>
+<l>    rgb1_to_gray (ImageColor, Image)</l>
+<l>else</l>
+<l>    copy_obj (ImageColor, Image, 1, 1)</l>
+<l>endif</l>
+<l>read_image (Chip, 'printer_chip/printer_chip_01')</l>
+<l>crop_part (Chip, Part, 10, 20, 60, 40)</l>
+<l>convert_image_type (Part, Real, 'real')</l>
+<l>gen_image_const (A, 'real', 4, 4)</l>
+<l>set_grayval (A, [0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3], [0,1,2,3,0,1,2,3,0,1,2,3,0,1,2,3], [10,2,3,1, 2,12,1,4, 3,1,11,2, 1,4,2,9])</l>
+<l>gen_image_const (B, 'real', 2, 4)</l>
+<l>set_grayval (B, [0,0,1,1,2,2,3,3], [0,1,0,1,0,1,0,1], [1,2, 3,4, 5,6, 7,8])</l>
+<l>gen_image_const (Xg, 'real', 10, 1)</l>
+<l>set_grayval (Xg, [0,0,0,0,0,0,0,0,0,0], [0,1,2,3,4,5,6,7,8,9], [0,1,2,3,4,5,6,7,8,9])</l>
+<l>gen_image_const (Yg, 'real', 10, 1)</l>
+<l>set_grayval (Yg, [0,0,0,0,0,0,0,0,0,0], [0,1,2,3,4,5,6,7,8,9], [0,1,4,9,16,25,36,49,64,81])</l>
+<l>gen_image_const (XIg, 'real', 7, 1)</l>
+<l>set_grayval (XIg, [0,0,0,0,0,0,0], [0,1,2,3,4,5,6], [0.5, 2.5, 8.5, -1, 10, 4.0, 4.5])</l>
+<l>XD := [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0]</l>
+<l>YD := [3*exp(2*0.1)+1, 3*exp(2*0.2)+1, 3*exp(2*0.3)+1, 3*exp(2*0.4)+1, 3*exp(2*0.5)+1, 3*exp(2*0.6)+1, 3*exp(2*0.7)+1, 3*exp(2*0.8)+1, 3*exp(2*0.9)+1, 3*exp(2*1.0)+1]</l>
+<l>create_dict (HLoad)</l>
+<l>set_dict_tuple (HLoad, '工程路径', ModelPath)</l>
+<l>set_dict_tuple (HLoad, '使用设备', 'CPU')</l>
+<l>semseg_load_model (HLoad, ModelHandle)</l>
+<l>clear_dict (HLoad)</l>
+<c>* ---- 大循环 ----</c>
+<l>for R := 1 to Rounds by 1</l>
+<l>    StopWatch := R</l>
+<c>    * 段1: semseg predict + dict 生命周期（镜像层 JSON/图像往返）</c>
+<l>    for I := 1 to 15 by 1</l>
+<l>        create_dict (D)</l>
+<l>        set_dict_object (Image, D, 'InputImage')</l>
+<l>        semseg_predict (ModelHandle, D)</l>
+<l>        get_dict_object (LabelImage, D, 'LabelImage')</l>
+<l>        get_image_size (LabelImage, LW, LH)</l>
+<l>        clear_dict (D)</l>
+<l>    endfor</l>
+<c>    * 段2: 数学算子（std/arma/eigen + lm 句柄生命周期）</c>
+<l>    for I := 1 to 30 by 1</l>
+<l>        std_sort (Real, SortedA, 0)</l>
+<l>        arma_interp1 (Xg, Yg, XIg, YIlin, 'linear')</l>
+<l>        eigen_ldlt (A, B, Xldlt)</l>
+<l>        cv_lm_create (['a*exp(b*x)+c'], ['a','b','c'], ['x'], LmH)</l>
+<l>        cv_lm_fit (LmH, XD, YD, [], [1,1,1], 50, 0, Lp, Lrss, Lit, Lst, Lmsg)</l>
+<l>        cv_fit_clear (LmH)</l>
+<l>    endfor</l>
+<c>    * 段3: OpenCV 图像算子 + orb dict 生命周期</c>
+<l>    for I := 1 to 30 by 1</l>
+<l>        cv_threshold (Image, BW, 128, 255, 'binary', TUsed)</l>
+<l>        cv_median_blur (Image, Med, 5)</l>
+<l>        CLAHE_image (Image, Cla, 8, 8, 2.0)</l>
+<l>        create_dict (OD)</l>
+<l>        set_dict_object (Image, OD, 'InputImage')</l>
+<l>        cv_orb_detect (OD)</l>
+<l>        clear_dict (OD)</l>
+<l>    endfor</l>
+<l>    fwrite_string (FileH, 'round ' + R + ' done\n')</l>
+<l>endfor</l>
+<l>fwrite_string (FileH, 'MEMSTRESS DONE\n')</l>
+<l>close_file (FileH)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>* object tuples are displayed element by element, later ones on top</l>
+<l>gen_image_const (A, 'byte', 40, 30)</l>
+<l>gen_image_const (B, 'byte', 20, 10)</l>
+<l>gen_image_proto (A, A, 100)</l>
+<l>gen_image_proto (B, B, 200)</l>
+<l>concat_obj (A, B, ImgT)</l>
+<l>dev_open_window (0, 0, 40, 30, 'black', WH)</l>
+<l>dev_set_part (0, 0, 29, 39)</l>
+<l>dev_display (ImgT)</l>
+<l>dump_window_image (D1, WH)</l>
+<l>get_grayval (D1, [0,0,9,9,29], [0,19,9,19,39], G1)</l>
+<l>dev_clear_window ()</l>
+<l>disp_image (ImgT, WH)</l>
+<l>dump_window_image (D2, WH)</l>
+<l>get_grayval (D2, [0,0,9,9,29], [0,19,9,19,39], G2)</l>
+<l>* region tuple</l>
+<l>dev_clear_window ()</l>
+<l>gen_rectangle1 (R1, 1, 1, 5, 5)</l>
+<l>gen_rectangle1 (R2, 10, 20, 15, 30)</l>
+<l>concat_obj (R1, R2, RT)</l>
+<l>dev_set_color ('red')</l>
+<l>dev_display (RT)</l>
+<l>dump_window_image (D3, WH)</l>
+<l>decompose3 (D3, D3r, D3g, D3b)</l>
+<l>get_grayval (D3r, [3,3,12], [3,10,25], Cred)</l>
+<l>dev_clear_window ()</l>
+<l>dev_set_color ('green')</l>
+<l>disp_region (RT, WH)</l>
+<l>dump_window_image (D4, WH)</l>
+<l>decompose3 (D4, D4r, D4g, D4b)</l>
+<l>get_grayval (D4g, [3,3,12], [3,10,25], Cgreen)</l>
+<l>* mixed tuple: image first, then a region in the current colour</l>
+<l>dev_clear_window ()</l>
+<l>concat_obj (A, R1, MixT)</l>
+<l>dev_display (MixT)</l>
+<l>dump_window_image (D6, WH)</l>
+<l>get_grayval (D6, [0,3], [0,3], Gmix)</l>
+<l>* pointer accessors answer one entry per object (the addresses themselves are
+  process specific, so only their count and the size answers are compared)</l>
+<l>get_image_pointer1 (ImgT, P1, T1, W1, H1)</l>
+<l>NP1 := |P1|</l>
+<l>NT1 := |T1|</l>
+<l>get_image_pointer1 (A, P0, T0, W0, H0)</l>
+<l>NP0 := |P0|</l>
+<l>P1 := 'pointer'</l>
+<l>P0 := 'pointer'</l>
+<l>dev_close_window ()</l>
+</body>
+</procedure>
+</hdevelop>

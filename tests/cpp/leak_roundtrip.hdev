@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="roundtrip">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+</io>
+<oo>
+<par name="Out" base_type="iconic" dimension="0"/>
+</oo>
+</interface>
+<body>
+<l>try</l>
+<l>gray_features (Image, Image, 'mean', Gray)</l>
+<l>catch (Exception)</l>
+<l>select_obj (Image, Image, 1)</l>
+<l>endtry</l>
+<l>count_obj (Image, N)</l>
+<l>copy_obj (Image, Out, 1, -1)</l>
+</body>
+<docu id="roundtrip">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l></l>
+<l>* xld_basic -- the five contour operators, every expected value measured on</l>
+<l>* bin/hrun.exe first (see plan.md 35.1).  get_contour_xld answers the points</l>
+<l>* as stored, length_xld sums the open polyline.</l>
+<l>gen_cross_contour_xld (Cross0, 100, 200, 20, 0)</l>
+<l>get_contour_xld (Cross0, R0, C0)</l>
+<l>length_xld (Cross0, L0)</l>
+<l>count_obj (Cross0, N0)</l>
+<l></l>
+<l>gen_cross_contour_xld (Cross45, 100, 200, 20, 0.785398)</l>
+<l>get_contour_xld (Cross45, R45, C45)</l>
+<l>length_xld (Cross45, L45)</l>
+<l></l>
+<l>gen_contour_polygon_xld (Poly4, [1,2,3,4], [5,6,7,8])</l>
+<l>length_xld (Poly4, L1)</l>
+<l>get_contour_xld (Poly4, PR, PC)</l>
+<l>count_obj (Poly4, N1)</l>
+<l></l>
+<l>gen_contour_polygon_xld (Poly2, [1,2], [5,6])</l>
+<l>length_xld (Poly2, L2)</l>
+<l></l>
+<l>gen_contour_polygon_xld (Box, [0,0,10,10,0], [0,10,10,0,0])</l>
+<l>gen_region_contour_xld (Box, BoxRegion, 'filled')</l>
+<l>area_center (BoxRegion, BoxArea, BoxRow, BoxCol)</l>
+<l></l>
+<l>* a tuple of centres makes an object tuple, one contour per element</l>
+<l>gen_cross_contour_xld (Crosses, [10,20], [30,40], 10, 0)</l>
+<l>count_obj (Crosses, N2)</l>
+<l>length_xld (Crosses, L3)</l>
+<l></l>
+</body>
+</procedure>
+</hdevelop>

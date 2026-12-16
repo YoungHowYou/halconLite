@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* P5 expressions, built in functions, indexing and control flow</c>
+<l>s := 'ab' + 'cd'</l>
+<l>n := strlen(s)</l>
+<l>v := [10, 20, 30]</l>
+<l>e0 := v[0]</l>
+<l>e2 := v[2]</l>
+<l>mx := max(v)</l>
+<l>mn := min(v)</l>
+<l>sm := sum(v)</l>
+<l>av := mean(v)</l>
+<l>r1 := round(2.5)</l>
+<l>r2 := round(-2.5)</l>
+<l>i2 := int(2.7)</l>
+<l>sq := sqrt(9)</l>
+<l>ab := abs(-7)</l>
+<l>k := 0</l>
+<l>while (k &lt; 4)</l>
+<l>    k := k + 1</l>
+<l>endwhile</l>
+<l>t := 0</l>
+<l>repeat</l>
+<l>    t := t + 2</l>
+<l>until (t &gt;= 6)</l>
+<l>g := 0</l>
+<l>if (k &gt; 10)</l>
+<l>    g := 1</l>
+<l>elseif (k &gt; 3)</l>
+<l>    g := 2</l>
+<l>else</l>
+<l>    g := 3</l>
+<l>endif</l>
+<l>b1 := 0</l>
+<l>for j := 1 to 10 by 1</l>
+<l>    if (j &gt; 3)</l>
+<l>        break</l>
+<l>    endif</l>
+<l>    b1 := b1 + j</l>
+<l>endfor</l>
+<l>c1 := 0</l>
+<l>for j2 := 1 to 5 by 1</l>
+<l>    if (j2 = 3)</l>
+<l>        continue</l>
+<l>    endif</l>
+<l>    c1 := c1 + j2</l>
+<l>endfor</l>
+<l>neg := -[1, 2]</l>
+<l>mlt := [1, 2, 3] * 2</l>
+<l>sub := [1, 2, 3] - 1</l>
+<l>cmp := [1, 2, 3] &gt; 2</l>
+<l>lgc := 1 and 0</l>
+<l>nt := not 0</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

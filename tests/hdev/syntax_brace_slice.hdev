@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+* X{i} is str_bit_select and X{a:b} is substr (b inclusive) in the shipped
+* engine -- the names are not callable, they only appear in the error text.
+<l>S := 'abcdef'</l>
+<l>a_one := S{0}</l>
+<l>b_last := S{5}</l>
+<l>c_past := S{6}</l>
+<l>d_range := S{0:3}</l>
+<l>e_mid := S{2:2}</l>
+<l>f_big := S{0:5}</l>
+<l>g_rev := S{4:2}</l>
+<l>h_tail := S{1:3} + 'Z'</l>
+<l>i_len := |S{1:3}|</l>
+<l>j_char := S{3}</l>
+<l>k_concat := S{0:1} + S{4:5}</l>
+<l>try</l>
+<l>    l_overrun := S{0:99}</l>
+<l>catch (x_overrun)</l>
+<l>    overrun := x_overrun</l>
+<l>endtry</l>
+<l>try</l>
+<l>    m_neg := S{-1}</l>
+<l>catch (x_neg)</l>
+<l>    neg := x_neg</l>
+<l>endtry</l>
+<l>try</l>
+<l>    n_realidx := S{1.5:3}</l>
+<l>catch (x_realidx)</l>
+<l>    realidx := x_realidx</l>
+<l>endtry</l>
+<l>E := ''</l>
+<l>try</l>
+<l>    o_empty := E{0:0}</l>
+<l>catch (x_empty)</l>
+<l>    empty := x_empty</l>
+<l>endtry</l>
+</body>
+<docu id="main"><parameters/></docu>
+</procedure>
+</hdevelop>

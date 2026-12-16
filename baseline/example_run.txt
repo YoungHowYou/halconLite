@@ -1,0 +1,957 @@
+# real runs of the shipped example corpus (tools/example_run.py)
+# script  status  detail
+1D-Measuring/gen_measure_arc.hdev	runtime	#9055 Operator is disabled
+1D-Measuring/gen_measure_rectangle2.hdev	runtime	#9055 Operator is disabled
+2D-Metrology/apply_metrology_model.hdev	runtime	#9055 Operator is disabled
+3D-Matching/3D-Box/find_box_3d.hdev	runtime	#9055 Operator is disabled
+3D-Matching/3D-Gripping-Point-Detection/3d_gripping_point_detection_training_workflow.hdev	runtime	#9055 Operator is disabled
+3D-Matching/3D-Gripping-Point-Detection/3d_gripping_point_detection_workflow.hdev	runtime	#9055 Operator is disabled
+3D-Matching/Deep-3D-Matching/deep_3d_matching_workflow.hdev	runtime	#9055 Operator is disabled
+3D-Matching/Deformable-Surface-Based/find_deformable_surface_model.hdev	runtime	#9055 Operator is disabled
+3D-Matching/Shape-Based/create_shape_model_3d_ignore_part_polarity.hdev	runtime	#9055 Operator is disabled
+3D-Matching/Shape-Based/create_shape_model_3d_lowest_model_level.hdev	runtime	#9055 Operator is disabled
+3D-Matching/Shape-Based/find_shape_model_3d_recompute_score.hdev	runtime	#9055 Operator is disabled
+3D-Matching/Surface-Based/debug_find_surface_model.hdev	runtime	#9055 Operator is disabled
+3D-Matching/Surface-Based/find_surface_model.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Matching/Surface
+3D-Matching/Surface-Based/find_surface_model_noisy_data.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Matching/Surface
+3D-Matching/Surface-Based/find_surface_model_restrict_rotation_range.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Matching/Surface
+3D-Matching/Surface-Based/find_surface_model_self_similar_poses.hdev	file	Error #5200 in initialize_visualization@1: HALCON operator error  in procedure: 'initialize_visualization' lin
+3D-Matching/Surface-Based/find_surface_model_view_based_score.hdev	runtime	#9055 Operator is disabled
+3D-Matching/Surface-Based/find_surface_model_with_edges.hdev	runtime	#9055 Operator is disabled
+3D-Matching/Surface-Based/find_surface_model_with_edges_simple.hdev	runtime	#9055 Operator is disabled
+3D-Matching/Surface-Based/find_symmetric_3d_objects.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Creation/gen_primitives_object_model_3d.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Creation/read_object_model_3d_generic_ascii.hdev	runtime	#5 list element has an unsupported type
+3D-Object-Model/Creation/set_object_model_3d_attrib.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Features/moments_object_model_3d.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Features/select_object_model_3d.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Object-Model/Fea
+3D-Object-Model/Features/smallest_bounding_box_object_model_3d.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Segmentation/fit_primitives_object_model_3d.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Object-Model/Seg
+3D-Object-Model/Segmentation/measure_plant.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Segmentation/reduce_object_model_3d_by_view.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Segmentation/reduce_object_model_3d_to_visible_parts.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Segmentation/remove_background_for_3d_object_localization.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Object-Model/Seg
+3D-Object-Model/Segmentation/remove_bin_for_3d_object_localization.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Object-Model/Seg
+3D-Object-Model/Segmentation/sample_object_model_3d.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Object-Model/Seg
+3D-Object-Model/Segmentation/segment_object_model_3d.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Object-Model/Seg
+3D-Object-Model/Segmentation/select_points_object_model_3d.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Segmentation/select_points_object_model_3d_by_density.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Object-Model/Seg
+3D-Object-Model/Transformations/connection_object_model_3d.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/fuse_object_model_3d_workflow.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/interactive_intersection.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/intersect_plane_object_model_3d.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/projective_trans_object_model_3d.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/rigid_trans_object_model_3d.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/simplify_object_model_3d.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/smooth_object_model_3d.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/triangulate_object_model_3d_greedy.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/triangulate_object_model_3d_implicit.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/triangulate_object_model_3d_xyz_mapping.hdev	runtime	#9055 Operator is disabled
+3D-Object-Model/Transformations/xyz_attrib_to_object_model_3d.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Object-Model/Tra
+3D-Reconstruction/Binocular-Stereo/binocular_disparity.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/binocular_disparity_comparison.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/binocular_disparity_mg.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/binocular_disparity_ms.hdev	runtime	#9055 binocular_disparity_ms: Operator is disabled
+3D-Reconstruction/Binocular-Stereo/binocular_disparity_segmentation.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/binocular_distance_mg.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/binocular_distance_ms.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/disparity_image_to_xyz.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/disparity_to_point_3d.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/intersect_lines_of_sight.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/match_fundamental_matrix_distortion_ransac_general.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/match_fundamental_matrix_distortion_ransac_trans.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/uncalib_stereo_boxes.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Binocular-Stereo/vector_to_fundamental_matrix_distortion.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Depth-From-Focus/depth_from_focus.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Multi-View/reconstruct_points_stereo.hdev	runtime	#5 list element has an unsupported type
+3D-Reconstruction/Multi-View/reconstruct_surface_mixed_camera_types.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Multi-View/reconstruct_surface_stereo_disparity_method.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Multi-View/reconstruct_surface_stereo_fusion.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Multi-View/reconstruct_surface_stereo_fusion_workflow.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Multi-View/reconstruct_surface_stereo_pairwise_workflow.hdev	runtime	#9055 Operator is disabled
+3D-Reconstruction/Sheet-Of-Light/calibrate_sheet_of_light_3d_calib_object.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/3D-Reconstruction/S
+3D-Reconstruction/Structured-Light/structured_light_3d_surface_reconstruction.hdev	runtime	#21001 [9055, <n>, 21000, <n>, <n>, <n>, <n>, <n>]
+3D-Reconstruction/Structured-Light/structured_light_calibration.hdev	runtime	#9055 Operator is disabled
+Applications/Alignment/inspect_shampoo_label.hdev	runtime	#9055 Operator is disabled
+Applications/Bar-Codes/circular_barcode.hdev	runtime	#1303 Wrong value of control parameter 3
+Applications/Battery-Inspection/battery_electrode_sheet_inspection.hdev	runtime	#9055 Operator is disabled
+Applications/Battery-Inspection/detect_3d_defects_on_battery_surface.hdev	runtime	#9055 Operator is disabled
+Applications/Battery-Inspection/inspect_and_identify_battery_cells.hdev	runtime	#9055 Operator is disabled
+Applications/Color-Inspection/classify_fuses_gmm_based_lut.hdev	runtime	#9055 Operator is disabled
+Applications/Color-Inspection/color_fuses_lut_trans.hdev	runtime	#9055 Operator is disabled
+Applications/Completeness-Check/ball.hdev	runtime	#1303 Wrong value of control parameter 3
+Applications/Completeness-Check/board.hdev	runtime	#9055 Operator is disabled
+Applications/Completeness-Check/check_blister.hdev	runtime	#9055 Operator is disabled
+Applications/Completeness-Check/check_blister_mixed.hdev	runtime	#7200 shape_trans: operator 'shape_trans' did not set 'Blister' (7200)
+Applications/Completeness-Check/check_bottle_crate.hdev	runtime	#7200 fill_up: operator 'fill_up' did not set 'FilledCandidates' (7200)
+Applications/Completeness-Check/check_cable_labels.hdev	runtime	#9055 Operator is disabled
+Applications/Completeness-Check/check_hazelnut_wafers.hdev	runtime	#1303 Wrong value of control parameter 3
+Applications/Completeness-Check/check_soft_cheese.hdev	runtime	#9055 Operator is disabled
+Applications/Completeness-Check/color_segmentation_pizza.hdev	runtime	#9055 Operator is disabled
+Applications/Completeness-Check/count_fish_sticks.hdev	runtime	#9055 Operator is disabled
+Applications/Completeness-Check/ic.hdev	runtime	#9055 Operator is disabled
+Applications/Completeness-Check/inspect_bottle_mouth.hdev	runtime	#9055 Operator is disabled
+Applications/Completeness-Check/inspect_solar_fingers.hdev	runtime	#1303 Wrong value of control parameter 3
+Applications/Completeness-Check/segment_plants.hdev	runtime	#9055 Operator is disabled
+Applications/Data-Codes/aztec_optimized_settings.hdev	runtime	#5100 Wrong (logical) window number
+Applications/Data-Codes/aztec_simple.hdev	runtime	#9055 Operator is disabled
+Applications/Data-Codes/dotcode_optimized_settings.hdev	runtime	#5100 Wrong (logical) window number
+Applications/Data-Codes/dotcode_simple.hdev	runtime	#9055 Operator is disabled
+Applications/Data-Codes/ecc200_optimized_settings.hdev	runtime	#9055 Operator is disabled
+Applications/Data-Codes/ecc200_simple.hdev	runtime	#9055 Operator is disabled
+Applications/Data-Codes/micro_qr_optimized_settings.hdev	runtime	#5100 Wrong (logical) window number
+Applications/Data-Codes/micro_qr_simple.hdev	runtime	#9055 Operator is disabled
+Applications/Data-Codes/pdf417_bottle.hdev	runtime	#9055 Operator is disabled
+Applications/Data-Codes/pdf417_optimized_settings.hdev	runtime	#9055 Operator is disabled
+Applications/Data-Codes/pdf417_simple.hdev	runtime	#9055 Operator is disabled
+Applications/Data-Codes/qrcode_optimized_settings.hdev	runtime	#9055 Operator is disabled
+Applications/Data-Codes/qrcode_simple.hdev	runtime	#9055 Operator is disabled
+Applications/General/correct_vignetting.hdev	runtime	#9055 Operator is disabled
+Applications/General/create_high_dynamic_range_image.hdev	runtime	#9055 Operator is disabled
+Applications/General/determine_sharpness.hdev	runtime	#9055 Operator is disabled
+Applications/General/paddle_game.hdev	runtime	#21061 Control variable 'AcqHandle' is not instantiated (no value)
+Applications/General/sony_polarsens_polarization_angle_degree.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/angio.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/apply_metrology_model_diamond.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/ball_seq.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/check_fish_stick_dimension.hdev	runtime	#7200 fill_up: operator 'fill_up' did not set 'RegionFillUp' (7200)
+Applications/Measuring-2D/circles.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/correct_measure_direction.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/determine_die_pitch_fft_correlation.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/extract_clips_xl.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/fin.hdev	runtime	#5100 Wrong (logical) window number
+Applications/Measuring-2D/fuzzy_measure_pin.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/holes.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/hull.hdev	runtime	#7200 shape_trans: operator 'shape_trans' did not set 'ConvexHull' (7200)
+Applications/Measuring-2D/inspect_frame_width.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/inspect_gasket_local_deformable.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/inspect_harddisk_temperature.hdev	ok	
+Applications/Measuring-2D/measure_arc.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/measure_ball_bond.hdev	runtime	#7200 fill_up: operator 'fill_up' did not set 'RegionFillUp' (7200)
+Applications/Measuring-2D/measure_circuit_width_lines_gauss.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/measure_diamond.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/measure_fill_level.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/measure_lcd_cells.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/measure_pads_subpix.hdev	runtime	#7200 fill_up: operator 'fill_up' did not set 'RegionFillUp' (7200)
+Applications/Measuring-2D/measure_pin.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/measure_stamping_part.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/measure_tft_cells.hdev	runtime	#1303 Wrong value of control parameter 3
+Applications/Measuring-2D/particle.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/pm_measure_board.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/rim.hdev	runtime	#3101 Unknown feature
+Applications/Measuring-2D/segment_ball_bond_lead_frame.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/segment_wedge_bonds.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-2D/track_wires_on_chip.hdev	ok	
+Applications/Measuring-2D/vessel.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/3d_coordinates.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/calibrate_sheet_of_light_calplate.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/check_smd_tilt.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/disparity.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/inspect_3d_surface_intersections.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Applications/Measur
+Applications/Measuring-3D/intersect_lines_of_sight_targets.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/measure_bga_dff.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/measure_solder_paste_dff.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/phot_stereo_braille.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/reconstruct_connection_rod_calib.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/reconstruct_connection_rod_uncalib.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/resistor.hdev	runtime	#9055 Operator is disabled
+Applications/Measuring-3D/world_coordinates_line_scan.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/autobahn.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/board_components.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/board_segmentation_uncalib.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/classify_pills_auto_select_features.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/dem.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Applications/Object
+Applications/Object-Recognition-2D/dem_trees.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Applications/Object
+Applications/Object-Recognition-2D/detect_brochure_pages.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/forest.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/gen_principal_comp_trans.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Applications/Object
+Applications/Object-Recognition-2D/high.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Applications/Object
+Applications/Object-Recognition-2D/locate_cookie_box.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/locate_cookie_box_multiple_models.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/pm_multiple_dxf_models.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/pm_multiple_models.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/roads.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-2D/texture.hdev	runtime	#9055 Operator is disabled
+Applications/Object-Recognition-3D/locate_cylinder_3d.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/bottle.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/bottlet.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/dotprt.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/engraved.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/engraved_cnn.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/engravedt.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/find_text_bottle_label.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/find_text_dongle.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/find_text_expiration_date.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/font.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/fontt.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Applications/OCR/fo
+Applications/OCR/generate_system_font.hdev	missing_op	regexp_test
+Applications/OCR/letter.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/lettert.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Applications/OCR/le
+Applications/OCR/ocr_cd_print_polar_trans.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/ocr_dongle.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/ocr_embossed_photometric_stereo.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/ocr_gradient_feature.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/ocr_lot_number.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/ocr_tire_photometric_stereo.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/ocr_wafer_semi_font.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/ocr_yogurt.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/ocr_yogurt_auto.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/ocrcolor.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/ocrcolort.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/read_braille_photometric_stereo.hdev	runtime	#9055 Operator is disabled
+Applications/OCR/rotchar.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/clip.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/determine_grid_rotation_fft.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/determine_rotation_almost_rotationally_symmetric_objects.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/determine_wafer_rotation_angle.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/find_cocoa_packages_local_deformable.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/find_cocoa_packages_max_deformation.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/find_mirror_dies.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/find_pads.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/find_peanut_chocolate_candies_local_deformable.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/find_smd_fast.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/matching_defocused_pcb.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/matching_deformed_bulb.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/matching_image_border.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/matching_multi_channel_clamp.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/matching_multi_channel_yogurt.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/pm_world_plane.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/rotation_from_optical_flow.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-2D/sequence_diff.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-3D/3d_matching_clamps.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-3D/3d_position_of_circles.hdev	runtime	#3101 Unknown feature
+Applications/Position-Recognition-3D/3d_position_of_rectangle.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-3D/determine_pose_square_tube.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-3D/get_rectangle_pose_barcode.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-3D/locate_car_door.hdev	runtime	#9055 Operator is disabled
+Applications/Position-Recognition-3D/locate_engine_parts.hdev	runtime	#9055 Operator is disabled
+Applications/Print-Inspection/adaption_ocv.hdev	runtime	#9055 Operator is disabled
+Applications/Print-Inspection/inspect_bottle_label_360_degree.hdev	runtime	#9055 Operator is disabled
+Applications/Print-Inspection/print_check.hdev	runtime	#7200 shape_trans: operator 'shape_trans' did not set 'RegionTrans' (7200)
+Applications/Print-Inspection/print_check_single_chars.hdev	runtime	#7200 shape_trans: operator 'shape_trans' did not set 'RegionTrans' (7200)
+Applications/Print-Inspection/print_quality.hdev	runtime	#9055 Operator is disabled
+Applications/Print-Inspection/stamp_catalogue.hdev	runtime	#3101 Unknown feature
+Applications/Robot-Vision/locate_pipe_joints_stereo.hdev	runtime	#9055 Operator is disabled
+Applications/Robot-Vision/pick_and_place_2d.hdev	runtime	#5100 Wrong (logical) window number
+Applications/Robot-Vision/pick_and_place_with_2d_matching_moving_cam.hdev	runtime	#9055 Operator is disabled
+Applications/Robot-Vision/pick_and_place_with_2d_matching_stationary_cam.hdev	runtime	#9055 Operator is disabled
+Applications/Robot-Vision/reconstruct_3d_object_model_for_matching.hdev	runtime	#9055 Operator is disabled
+Applications/Robot-Vision/track_engine_part.hdev	runtime	#9055 Operator is disabled
+Applications/Security-Systems/optical_flow.hdev	runtime	#9055 Operator is disabled
+Applications/Security-Systems/optical_flow_bicycle.hdev	runtime	#9055 Operator is disabled
+Applications/Security-Systems/optical_flow_hydraulic_engineering.hdev	runtime	#9055 Operator is disabled
+Applications/Security-Systems/xing.hdev	runtime	#9055 Operator is disabled
+Applications/Surface-Inspection/check_for_holes_sheet_of_light.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Applications/Surfac
+Applications/Surface-Inspection/compare_surface_sheet_of_light.hdev	runtime	#9055 Operator is disabled
+Applications/Surface-Inspection/detect_indent_fft.hdev	runtime	#9055 Operator is disabled
+Applications/Surface-Inspection/detect_mura_defects_blur.hdev	runtime	#9055 Operator is disabled
+Applications/Surface-Inspection/detect_mura_defects_texture.hdev	runtime	#9055 Operator is disabled
+Applications/Surface-Inspection/determine_tilt_slant_photometric_stereo.hdev	runtime	#9055 Operator is disabled
+Applications/Surface-Inspection/inspect_blister_photometric_stereo.hdev	runtime	#9055 Operator is disabled
+Applications/Surface-Inspection/inspect_flooring_photometric_stereo.hdev	runtime	#9055 Operator is disabled
+Applications/Surface-Inspection/inspect_flooring_uncalib_photometric_stereo.hdev	runtime	#9055 Operator is disabled
+Applications/Surface-Inspection/inspect_leather_photometric_stereo.hdev	runtime	#9055 Operator is disabled
+Applications/Surface-Inspection/inspect_shampoo_label_photometric_stereo.hdev	runtime	#9055 Operator is disabled
+Applications/Texture-Inspection/remove_texture_fft.hdev	runtime	#9055 Operator is disabled
+Applications/Texture-Inspection/remove_texture_guided_filter.hdev	runtime	#9055 Operator is disabled
+Applications/Traffic-Monitoring/detect_road_signs.hdev	runtime	#9055 Operator is disabled
+Applications/Wafer-Inspection/inspect_wafer.hdev	runtime	#5100 Wrong (logical) window number
+Calibration/Binocular/binocular_calibration.hdev	runtime	#9055 Operator is disabled
+Calibration/Hand-Eye/calibrate_hand_eye_scara_moving_cam.hdev	runtime	#9055 Operator is disabled
+Calibration/Hand-Eye/calibrate_hand_eye_scara_stationary_cam.hdev	runtime	#9055 Operator is disabled
+Calibration/Hand-Eye/calibrate_hand_eye_scara_stationary_cam_approx.hdev	runtime	#9055 Operator is disabled
+Calibration/Hand-Eye/calibrate_hand_eye_stationary_3d_sensor.hdev	runtime	#9055 Operator is disabled
+Calibration/Hand-Eye/calibrate_hand_eye_stationary_cam_approx.hdev	runtime	#9055 Operator is disabled
+Calibration/Hand-Eye/calibrate_hand_eye_stationary_cam_approx_sphere.hdev	runtime	#9055 Operator is disabled
+Calibration/Hand-Eye/calibrate_hand_eye_stationary_cam_stochastic.hdev	runtime	#9055 Operator is disabled
+Calibration/Hand-Eye/check_hand_eye_calibration_input_poses.hdev	runtime	#9055 Operator is disabled
+Calibration/Hand-Eye/pick_and_place_scara_stationary_cam.hdev	runtime	#9055 Operator is disabled
+Calibration/Multi-View/calibrate_cameras_hypercentric.hdev	runtime	#9055 Operator is disabled
+Calibration/Multi-View/calibrate_cameras_monocular.hdev	runtime	#9055 Operator is disabled
+Calibration/Multi-View/calibrate_cameras_multiple_camera_setup.hdev	runtime	#9055 Operator is disabled
+Calibration/Multi-View/calibrate_cameras_precision.hdev	runtime	#9055 Operator is disabled
+Calibration/Multi-View/calibrate_cameras_telecentric_line_scan_stereo.hdev	runtime	#9055 Operator is disabled
+Calibration/Multi-View/calibrate_cameras_telecentric_tilt.hdev	runtime	#5 list element has an unsupported type
+Calibration/Multi-View/calibrate_cameras_telecentric_tilt_stereo.hdev	runtime	#9055 Operator is disabled
+Calibration/Multi-View/check_calib_image_quality.hdev	runtime	#21001 ['The file 0/calib/calplate_160mm.cpd could not be opend.']
+Calibration/Multi-View/compare_calibration_models.hdev	runtime	#9055 Operator is disabled
+Calibration/Multi-View/line_scan_calibration.hdev	runtime	#9055 Operator is disabled
+Calibration/Multi-View/line_scan_telecentric_calibration.hdev	runtime	#9055 Operator is disabled
+Calibration/Rectification/change_radial_distortion_contours_xld.hdev	runtime	#9055 Operator is disabled
+Calibration/Rectification/change_radial_distortion_image.hdev	runtime	#9055 Operator is disabled
+Calibration/Rectification/change_radial_distortion_points.hdev	runtime	#9055 Operator is disabled
+Calibration/Rectification/image_to_world_plane.hdev	runtime	#9055 Operator is disabled
+Calibration/Rectification/lens_distortions.hdev	runtime	#9055 Operator is disabled
+Calibration/Self-Calibration/radial_distortion_comparison.hdev	runtime	#9055 Operator is disabled
+Calibration/Self-Calibration/radial_distortion_self_calibration.hdev	runtime	#9055 Operator is disabled
+Calibration/Self-Calibration/radiometric_self_calibration.hdev	runtime	#9055 Operator is disabled
+Calibration/Self-Calibration/stationary_camera_self_calibration.hdev	runtime	#9055 Operator is disabled
+Classification/Feature-Selection/auto_select_region_features.hdev	runtime	#9055 Operator is disabled
+Classification/Feature-Selection/classify_bottle_mouth.hdev	runtime	#9055 Operator is disabled
+Classification/Gaussian-Mixture-Models/class_overlap_gmm.hdev	runtime	#9055 Operator is disabled
+Classification/k-Nearest-Neighbor/classify_pills_hyperspectral.hdev	missing_op	regexp_test
+Classification/k-Nearest-Neighbor/nearest_neighbors.hdev	runtime	#9055 Operator is disabled
+Classification/k-Nearest-Neighbor/set_params_class_knn.hdev	runtime	#9055 Operator is disabled
+Classification/Neural-Nets/class_overlap.hdev	runtime	#9055 Operator is disabled
+Classification/Neural-Nets/mlp_regularization.hdev	runtime	#9055 Operator is disabled
+Classification/Neural-Nets/regression.hdev	runtime	#9055 Operator is disabled
+Classification/Neural-Nets/set_rejection_params_class_mlp.hdev	runtime	#9055 Operator is disabled
+Classification/Support-Vector-Machines/class_overlap_svm.hdev	runtime	#9055 Operator is disabled
+Classification/Support-Vector-Machines/get_support_vector_class_svm.hdev	runtime	#9055 Operator is disabled
+Classification/Support-Vector-Machines/novelty_detection.hdev	runtime	#9055 Operator is disabled
+Control/assign.hdev	ok	
+Control/comment.hdev	ok	
+Control/exit.hdev	ok	
+Control/for.hdev	runtime	#1303 Wrong value of control parameter 3
+Control/import.hdev	ok	
+Control/par_start.hdev	runtime	#9055 Operator is disabled
+Control/stop.hdev	runtime	#9055 Operator is disabled
+Control/switch_case.hdev	ok	
+Control/try_catch.hdev	ok	
+Control/variable_types.hdev	ok	
+Control/vector_variables.hdev	ok	
+Control/while.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/AnomalyDetection/dl_anomaly_detection_global_context_inference.hdev	runtime	#21067 ImageDir                : "pcb_anomaly"
+Deep-Learning/AnomalyDetection/dl_anomaly_detection_global_context_workflow.hdev	runtime	#1301 error in operation: 'substr'
+Deep-Learning/AnomalyDetection/dl_anomaly_detection_workflow.hdev	runtime	#21067 ImageDir                : "bottles"
+Deep-Learning/Classification/classify_pill_defects_deep_learning_1_preprocess.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Classification/classify_pill_defects_deep_learning_2_train.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Classification/classify_pill_defects_deep_learning_3_evaluate.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Classification/classify_pill_defects_deep_learning_4_infer.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Classification/detect_out_of_distribution_samples_for_classification.hdev	file	Error #21001 in prepare_dataset_and_model@9: User defined exception ('throw')  in procedure: 'prepare_dataset_
+Deep-Learning/Classification/dl_classification_workflow.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Classification/optimize_dl_model_for_inference_classification.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Classification/prune_dl_model_classification_workflow.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Classification/show_feature_maps_for_dl_classification.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/DeepLearningTool/import_model_from_dlt.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Detection/detect_pills_deep_learning_1_prepare.hdev	crash	0xC0000005
+Deep-Learning/Detection/detect_pills_deep_learning_2_train.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Detection/detect_pills_deep_learning_3_evaluate.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Detection/detect_pills_deep_learning_4_infer.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Detection/dl_detection_with_orientation_workflow.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Detection/dl_detection_workflow.hdev	runtime	#21012 HALCON error: Wrong value of control parameter 2
+Deep-Learning/Framework/create_dl_model_classification.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Framework/create_dl_model_segmentation.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Instance-Segmentation/dl_instance_segmentation_workflow.hdev	crash	0xC0000374
+Deep-Learning/MultiLabelClassification/dl_multi_label_classification_workflow.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Segmentation/dl_segmentation_workflow.hdev	runtime	#21067 ImageDir                : "pill"
+Deep-Learning/Segmentation/segment_edges_deep_learning.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Segmentation/segment_edges_deep_learning_with_retraining.hdev	file	Error #5200 in dev_disp_description_intro@1: HALCON operator error  in procedure: 'dev_disp_description_intro'
+Deep-Learning/Segmentation/segment_pill_defects_deep_learning_1_preprocess.hdev	file	Error #5200 in dev_display_screen_segmentation_data@34: HALCON operator error  in procedure: 'dev_display_scre
+Deep-Learning/Segmentation/segment_pill_defects_deep_learning_2_train.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Segmentation/segment_pill_defects_deep_learning_3_evaluate.hdev	runtime	#9055 Operator is disabled
+Deep-Learning/Segmentation/segment_pill_defects_deep_learning_4_infer.hdev	runtime	#9055 Operator is disabled
+Develop/dev_clear_window.hdev	runtime	#9055 Operator is disabled
+Develop/dev_close_inspect_ctrl.hdev	ok	
+Develop/dev_close_window.hdev	ok	
+Develop/dev_disp_text.hdev	runtime	#9055 Operator is disabled
+Develop/dev_display.hdev	runtime	#9055 Operator is disabled
+Develop/dev_error_var.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Develop/dev_error_v
+Develop/dev_inspect_ctrl.hdev	runtime	#9055 Operator is disabled
+Develop/dev_open_dialog.hdev	ok	
+Develop/dev_open_file_selection_dialog.hdev	ok	
+Develop/dev_open_tool.hdev	ok	
+Develop/dev_open_window.hdev	ok	
+Develop/dev_set_check.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Develop/dev_set_che
+Develop/dev_set_part.hdev	ok	
+Develop/dev_set_window_extents.hdev	ok	
+Develop/test_jit_speedup.hdev	runtime	#9055 Operator is disabled
+explore_halcon.hdev	runtime	#9055 Operator is disabled
+File/Access/fnew_line.hdev	runtime	#9055 Operator is disabled
+File/Access/fread_bytes.hdev	runtime	#5215 Error while opening the file
+File/Access/fread_char.hdev	runtime	#5215 Error while opening the file
+File/Access/fread_line.hdev	runtime	#5215 Error while opening the file
+File/Access/fread_string.hdev	runtime	#5215 Error while opening the file
+File/Access/open_file.hdev	runtime	#9055 Operator is disabled
+File/Images/read_image_benchmark.hdev	runtime	#9055 Operator is disabled
+File/Images/read_write_image_metadata.hdev	runtime	#9055 Operator is disabled
+File/Images/write_image.hdev	runtime	#9055 Operator is disabled
+File/Images/write_image_benchmark.hdev	runtime	#9055 Operator is disabled
+File/Misc/file_exists.hdev	runtime	#9055 Operator is disabled
+File/Misc/list_files.hdev	ok	
+File/Misc/make_and_remove_dir.hdev	ok	
+File/Misc/write_object.hdev	runtime	#9055 Operator is disabled
+File/Region/read_region.hdev	runtime	#9055 Operator is disabled
+File/Region/write_region.hdev	runtime	#9055 Operator is disabled
+File/Tuple/serialize_handle.hdev	runtime	#9055 Operator is disabled
+File/XLD/dxf_input_output.hdev	runtime	#9055 Operator is disabled
+Filters/Arithmetic/abs_image.hdev	runtime	#9055 Operator is disabled
+Filters/Arithmetic/add_image.hdev	runtime	#9055 Operator is disabled
+Filters/Arithmetic/div_image.hdev	runtime	#9055 Operator is disabled
+Filters/Arithmetic/max_image.hdev	runtime	#9055 Operator is disabled
+Filters/Arithmetic/min_image.hdev	runtime	#9055 Operator is disabled
+Filters/Arithmetic/mult_image.hdev	runtime	#9055 Operator is disabled
+Filters/Arithmetic/sub_image.hdev	runtime	#9055 Operator is disabled
+Filters/Color/cfa_to_rgb.hdev	runtime	#9055 Operator is disabled
+Filters/Color/color_trans_lut.hdev	ok	
+Filters/Edges/close_edges.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/close_edgeslength.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/derivate_gauss.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/diff_of_gauss.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/edges_color.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/edges_color_sub_pix.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/edges_image.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/edges_sub_pix.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/frei_amp.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/frei_dir.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/highpass_image.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/info_edges.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/kirsch_amp.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/kirsch_dir.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/laplace.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/laplace_of_gauss.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/prewitt_amp.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/prewitt_dir.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/roberts.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/robinson_amp.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/robinson_dir.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/sobel_amp.hdev	runtime	#9055 Operator is disabled
+Filters/Edges/sobel_dir.hdev	runtime	#9055 Operator is disabled
+Filters/Enhancement/coherence_enhancing_diff.hdev	runtime	#9055 Operator is disabled
+Filters/Enhancement/emphasize.hdev	runtime	#9055 Operator is disabled
+Filters/Enhancement/enhance_details.hdev	runtime	#9055 Operator is disabled
+Filters/Enhancement/equ_histo_image.hdev	runtime	#9055 Operator is disabled
+Filters/Enhancement/equ_histo_image_rect.hdev	runtime	#9055 Operator is disabled
+Filters/Enhancement/illuminate.hdev	runtime	#9055 Operator is disabled
+Filters/Enhancement/mean_curvature_flow.hdev	runtime	#9055 Operator is disabled
+Filters/Enhancement/scale_image_max.hdev	runtime	#9055 Operator is disabled
+Filters/Enhancement/shock_filter.hdev	runtime	#9055 Operator is disabled
+Filters/FFT/find_scratches_bandpass_fft.hdev	runtime	#9055 Operator is disabled
+Filters/FFT/gen_filter_mask.hdev	runtime	#9055 Operator is disabled
+Filters/FFT/gen_mean_filter.hdev	runtime	#9055 Operator is disabled
+Filters/FFT/optimize_fft_speed.hdev	runtime	#9055 Operator is disabled
+Filters/FFT/phase_correlation_fft.hdev	runtime	#9055 Operator is disabled
+Filters/FFT/rft_generic.hdev	runtime	#9055 Operator is disabled
+Filters/Geometric-Transformations/affine_transform_image.hdev	runtime	#9055 Operator is disabled
+Filters/Geometric-Transformations/affine_transform_image_size.hdev	runtime	#9055 Operator is disabled
+Filters/Geometric-Transformations/blended_mosaic.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Filters/Geometric-T
+Filters/Geometric-Transformations/convert_map_type.hdev	runtime	#9055 Operator is disabled
+Filters/Geometric-Transformations/map_image.hdev	runtime	#9055 Operator is disabled
+Filters/Geometric-Transformations/projective_trans_image.hdev	runtime	#9055 Operator is disabled
+Filters/Geometric-Transformations/projective_trans_image_reduced.hdev	runtime	#9055 Operator is disabled
+Filters/Inpainting/harmonic_interpolation.hdev	runtime	#9055 Operator is disabled
+Filters/Inpainting/inpainting_aniso.hdev	runtime	#9055 Operator is disabled
+Filters/Inpainting/inpainting_ced.hdev	runtime	#9055 Operator is disabled
+Filters/Inpainting/inpainting_ct.hdev	runtime	#9055 Operator is disabled
+Filters/Inpainting/inpainting_mcf.hdev	runtime	#9055 Operator is disabled
+Filters/Inpainting/inpainting_texture.hdev	runtime	#9055 Operator is disabled
+Filters/Lines/bandpass_image.hdev	runtime	#9055 Operator is disabled
+Filters/Lines/lines_color.hdev	runtime	#9055 Operator is disabled
+Filters/Lines/lines_facet.hdev	runtime	#9055 Operator is disabled
+Filters/Lines/lines_gauss.hdev	runtime	#9055 Operator is disabled
+Filters/Match/exhaustive_match.hdev	runtime	#9055 Operator is disabled
+Filters/Match/gen_gauss_pyramid.hdev	runtime	#9055 Operator is disabled
+Filters/Misc/lut_trans.hdev	runtime	#9055 Operator is disabled
+Filters/Misc/symmetry.hdev	runtime	#9055 Operator is disabled
+Filters/Points/corner_response.hdev	runtime	#9055 Operator is disabled
+Filters/Points/dots_image.hdev	runtime	#9055 Operator is disabled
+Filters/Points/interest_points_comparison.hdev	runtime	#9055 Operator is disabled
+Filters/Points/points_foerstner.hdev	runtime	#9055 Operator is disabled
+Filters/Points/points_foerstner_ellipses.hdev	runtime	#9055 Operator is disabled
+Filters/Points/points_foerstner_rotation.hdev	runtime	#9055 Operator is disabled
+Filters/Points/points_harris.hdev	runtime	#9055 Operator is disabled
+Filters/Points/points_harris_binomial.hdev	runtime	#9055 Operator is disabled
+Filters/Points/points_harris_rotation.hdev	runtime	#9055 Operator is disabled
+Filters/Points/points_lepetit.hdev	runtime	#9055 Operator is disabled
+Filters/Points/points_sojka.hdev	runtime	#9055 Operator is disabled
+Filters/Scene-Flow/scene_flow_globe.hdev	runtime	#9055 Operator is disabled
+Filters/Smoothing/binomial_filter.hdev	runtime	#9055 Operator is disabled
+Filters/Smoothing/compare_edge_preserving_smoothing.hdev	runtime	#9055 Operator is disabled
+Filters/Smoothing/compare_gauss_filters.hdev	runtime	#9055 Operator is disabled
+Filters/Smoothing/fill_interlace.hdev	runtime	#9055 Operator is disabled
+Filters/Smoothing/isotropic_diffusion.hdev	runtime	#9055 Operator is disabled
+Filters/Smoothing/median_image.hdev	runtime	#9055 Operator is disabled
+Filters/Smoothing/median_rect.hdev	runtime	#9055 Operator is disabled
+Filters/Smoothing/rank_image.hdev	runtime	#9055 Operator is disabled
+Filters/Smoothing/rank_n.hdev	runtime	#9055 Operator is disabled
+Filters/Smoothing/rank_rect.hdev	runtime	#9055 Operator is disabled
+Filters/Texture/entropy_image.hdev	runtime	#9055 Operator is disabled
+Filters/Texture/texture_laws.hdev	runtime	#9055 Operator is disabled
+Filters/Texture/texture_laws_mlp.hdev	runtime	#9055 Operator is disabled
+Graphics/Mouse/get_mposition.hdev	runtime	#9055 Operator is disabled
+Graphics/Object/create_drawing_object_circle_sector.hdev	runtime	#9055 Operator is disabled
+Graphics/Object/create_drawing_object_rectangle2.hdev	runtime	#9055 Operator is disabled
+Graphics/Output/disp_object_model_3d.hdev	runtime	#9055 Operator is disabled
+Graphics/Output/disp_xld.hdev	runtime	#9055 Operator is disabled
+Graphics/Output/plot_tuple.hdev	runtime	#9055 Operator is disabled
+Graphics/Parameters/advanced_visualization_settings.hdev	runtime	#9055 Operator is disabled
+Graphics/Parameters/cancel_draw_result.hdev	runtime	#21001 [9055, <n>, 21000, <n>, <n>, <n>, <n>, <n>]
+Graphics/Parameters/set_paint_3d_plot.hdev	runtime	#9055 Operator is disabled
+Graphics/Scene-3D/display_scene_3d.hdev	runtime	#9055 Operator is disabled
+Graphics/Text/read_string.hdev	runtime	#9055 Operator is disabled
+Graphics/Text/set_tposition.hdev	runtime	#9055 Operator is disabled
+Graphics/Text/write_string.hdev	runtime	#9055 Operator is disabled
+Graphics/Window/dump_window_data.hdev	runtime	#9055 Operator is disabled
+halcon_basic_concepts.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/25industrial.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/25interleaved.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_autodiscrimination.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_orientation.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_param_contrast_min.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_param_element_size_variable.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_param_majority_voting.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_param_meas_thresh_abs.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_param_num_scanlines.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_param_orientation.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_param_scanning_control.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_param_stop_after_result_num.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_param_width_height.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_quiet_zone.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_small_elements_robustness.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_status.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/barcode_training.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/codabar.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/code128.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/code32.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/code39.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/composite_print_quality_isoiec15416.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/decode_bar_code_rectangle2.hdev	runtime	#5100 Wrong (logical) window number
+Identification/Bar-Code/defect_barcode.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/defect_ean13.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/ean13.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/ean13addon5.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/ean8.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/gs1_128.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/gs1databar_composite.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/gs1databar_expanded.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/gs1databar_expanded_stacked.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/gs1databar_limited.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/gs1databar_omnidir.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/gs1databar_stacked.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/gs1databar_stacked_omnidir.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/gs1databar_truncated.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/inspect_scanlines.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/msi.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/print_quality_isoiec15416.hdev	runtime	#9055 Operator is disabled
+Identification/Bar-Code/set_bar_code_param_specific.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/2d_data_codes_arbitrary_distortions.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/2d_data_codes_data_access.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/2d_data_codes_default_settings.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/2d_data_codes_minimize_module_gaps.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/2d_data_codes_minimize_noise.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/2d_data_codes_rectify_symbol.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/calibration_aimdpm_1_2006.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/ecc200_contrast_tolerance.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/ecc200_direct_mark_quality_semi_t10.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/ecc200_finder_pattern_tolerance.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/ecc200_print_quality.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/ecc200_print_quality_intermediate_results.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/ecc200_print_quality_modules.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/ecc200_small_modules_robustness.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/ecc200_training.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/gs1_data_codes.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/print_quality_aimdpm_1_2006.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/print_quality_reflectance_reference.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/print_quality_smallest_module_size.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/qrcode_deformed.hdev	runtime	#9055 Operator is disabled
+Identification/Data-Code/qrcode_with_common_problems.hdev	runtime	#9055 Operator is disabled
+Image/Access/get_grayval_contour_xld.hdev	runtime	#9055 Operator is disabled
+Image/Access/get_grayval_interpolated.hdev	runtime	#9055 Operator is disabled
+Image/Acquisition/file.hdev	runtime	#9055 Operator is disabled
+Image/Acquisition/file_directory.hdev	runtime	#9055 Operator is disabled
+Image/Acquisition/file_sequence.hdev	runtime	#9055 Operator is disabled
+Image/Creation/gen_image_interleaved.hdev	runtime	#9055 Operator is disabled
+Image/Features/area_center_gray.hdev	runtime	#9055 Operator is disabled
+Image/Features/cooc_feature_image.hdev	runtime	#9055 Operator is disabled
+Image/Features/cooc_feature_matrix.hdev	runtime	#9055 Operator is disabled
+Image/Features/elliptic_axis_gray.hdev	runtime	#9055 Operator is disabled
+Image/Features/entropy_gray.hdev	runtime	#9055 Operator is disabled
+Image/Features/estimate_noise.hdev	runtime	#9055 Operator is disabled
+Image/Features/fuzzy_entropy.hdev	runtime	#9055 Operator is disabled
+Image/Features/fuzzy_perimeter.hdev	runtime	#9055 Operator is disabled
+Image/Features/gen_cooc_matrix.hdev	runtime	#9055 Operator is disabled
+Image/Features/gray_features.hdev	runtime	#3101 Unknown feature
+Image/Features/gray_histo.hdev	runtime	#9055 Operator is disabled
+Image/Features/gray_histo_range.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Image/Features/gray
+Image/Features/gray_moments.hdev	runtime	#9055 Operator is disabled
+Image/Features/gray_projections.hdev	runtime	#9055 Operator is disabled
+Image/Features/histo_2dim.hdev	runtime	#9055 Operator is disabled
+Image/Features/intensity.hdev	ok	
+Image/Features/min_max_gray.hdev	runtime	#9055 Operator is disabled
+Image/Format/tile_channels.hdev	runtime	#9055 Operator is disabled
+Image/Format/tile_channels_reduced.hdev	runtime	#9055 Operator is disabled
+Image/Format/tile_images.hdev	runtime	#9055 Operator is disabled
+Image/Format/tile_images_offset.hdev	runtime	#9055 Operator is disabled
+Image/Format/tile_images_reduced.hdev	runtime	#9055 Operator is disabled
+Image/Format/tile_images_size.hdev	runtime	#9055 Operator is disabled
+Image/Manipulation/paint_xld.hdev	runtime	#9055 Operator is disabled
+Image/Manipulation/set_grayval.hdev	ok	
+Inspection/Bead-Inspection/apply_bead_inspection_model.hdev	runtime	#9055 Operator is disabled
+Inspection/OCV/write_ocv.hdev	runtime	#9055 Operator is disabled
+Inspection/Structured-Light/structured_light_partially_specular.hdev	runtime	#9055 Operator is disabled
+Inspection/Structured-Light/structured_light_tap_collar.hdev	runtime	#9055 Operator is disabled
+Inspection/Texture-Inspection/apply_texture_inspection_model.hdev	runtime	#9055 Operator is disabled
+Inspection/Texture-Inspection/apply_texture_inspection_model_color.hdev	runtime	#9055 Operator is disabled
+Inspection/Texture-Inspection/apply_texture_inspection_model_simple.hdev	runtime	#9055 Operator is disabled
+Manuals/HDevelop/arithmetic.hdev	ok	
+Manuals/HDevelop/bit.hdev	ok	
+Manuals/HDevelop/compare.hdev	ok	
+Manuals/HDevelop/dictionary_notation.hdev	runtime	#5 an output object must be a variable
+Manuals/HDevelop/euclid_distance.hdev	ok	
+Manuals/HDevelop/sine.hdev	runtime	#9055 Operator is disabled
+Manuals/HDevelop/string.hdev	ok	
+Manuals/HDevelop/tuple.hdev	ok	
+Matching/Correlation-Based/determine_ncc_model_params.hdev	runtime	#9055 Operator is disabled
+Matching/Correlation-Based/find_ncc_model_defocused.hdev	runtime	#9055 Operator is disabled
+Matching/Correlation-Based/find_ncc_model_defocused_precision.hdev	runtime	#9055 Operator is disabled
+Matching/Correlation-Based/find_ncc_model_exposure.hdev	runtime	#9055 Operator is disabled
+Matching/Correlation-Based/ncc_matching_workflow.hdev	runtime	#5100 Wrong (logical) window number
+Matching/Deep-Counting/deep_counting.hdev	runtime	#9055 Operator is disabled
+Matching/Deep-Counting/deep_counting_workflow.hdev	runtime	#5100 Wrong (logical) window number
+Matching/Deformable/create_local_deformable_model_xld.hdev	runtime	#9055 Operator is disabled
+Matching/Deformable/create_planar_calib_deformable_model_xld.hdev	runtime	#9055 Operator is disabled
+Matching/Deformable/create_planar_uncalib_deformable_model_xld.hdev	runtime	#9055 Operator is disabled
+Matching/Deformable/find_local_deformable_model.hdev	runtime	#9055 Operator is disabled
+Matching/Descriptor-Based/pose_from_point_correspondences.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/adapt_shape_model_high_noise.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/alignment_for_ocr_in_semiconductor.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/create_average_shape_model.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/create_shape_model_xld.hdev	runtime	#1303 Wrong value of control parameter 3
+Matching/Shape-Based/find_aniso_shape_model.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/find_generic_shape_model_workflow.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/find_generic_shape_model_xld_workflow.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/find_scaled_shape_model.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/find_shape_low_contrast_high_noise.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/find_shape_model_clutter.hdev	runtime	#7200 reduce_domain: operator 'reduce_domain' did not set 'ImageReduced' (7200)
+Matching/Shape-Based/find_shape_model_max_deformation.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/set_shape_model_min_contrast.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/set_shape_model_model_cache.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/set_shape_model_timeout.hdev	runtime	#9055 Operator is disabled
+Matching/Shape-Based/train_generic_shape_model_sample_workflow.hdev	runtime	#9055 Operator is disabled
+Matrix/adjust_circle_matrix.hdev	runtime	#9055 Operator is disabled
+Matrix/hom_mat_3d_from_3d_point_correspondences.hdev	runtime	#9055 Operator is disabled
+Matrix/solve_linear_equation.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/gray_closing_rect.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/gray_closing_shape.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/gray_dilation_rect.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/gray_dilation_shape.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/gray_erosion_rect.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/gray_erosion_shape.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/gray_erosion_subpix.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/gray_opening.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/gray_opening_rect.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/gray_opening_shape.hdev	runtime	#9055 Operator is disabled
+Morphology/Gray-Values/pcb_inspection.hdev	runtime	#9055 Operator is disabled
+Morphology/Region/count_pellets.hdev	ok	
+Morphology/Region/opening.hdev	ok	
+Object/Information/compare_obj.hdev	runtime	#9055 Operator is disabled
+Object/Manipulation/insert_obj.hdev	runtime	#9055 Operator is disabled
+Object/Manipulation/obj_diff.hdev	runtime	#9055 Operator is disabled
+Object/Manipulation/remove_obj.hdev	runtime	#9055 Operator is disabled
+Object/Manipulation/replace_obj.hdev	runtime	#9055 Operator is disabled
+OCR/Convolutional-Neural-Networks/compare_ocr_pretrained_mlp_cnn.hdev	runtime	#9055 Operator is disabled
+OCR/Convolutional-Neural-Networks/label_word_process_cnn.hdev	runtime	#9055 Operator is disabled
+OCR/Convolutional-Neural-Networks/letters_cnn.hdev	runtime	#9055 Operator is disabled
+OCR/Deep-OCR/deep_ocr_detection_training_workflow.hdev	runtime	#9055 Operator is disabled
+OCR/Deep-OCR/deep_ocr_prelabel_dataset.hdev	runtime	#9055 Operator is disabled
+OCR/Deep-OCR/deep_ocr_recognition_training_workflow.hdev	runtime	#9055 Operator is disabled
+OCR/Deep-OCR/deep_ocr_workflow.hdev	runtime	#9055 Operator is disabled
+OCR/Feature-Selection/optimize_svm_parameter.hdev	runtime	#9055 Operator is disabled
+OCR/k-Nearest-Neighbor/letters_knn.hdev	runtime	#9055 Operator is disabled
+OCR/Lexica/lexicon.hdev	runtime	#9055 Operator is disabled
+OCR/Neural-Nets/label_word_process_mlp.hdev	runtime	#9055 Operator is disabled
+OCR/Neural-Nets/letters_mlp.hdev	runtime	#9055 Operator is disabled
+OCR/Neural-Nets/regularized_ocr_mlp.hdev	runtime	#9055 Operator is disabled
+OCR/Segmentation/find_text.hdev	runtime	#9055 Operator is disabled
+OCR/Segmentation/find_text_dot_print.hdev	runtime	#9055 Operator is disabled
+OCR/Segmentation/find_text_separate_touching_chars.hdev	runtime	#9055 Operator is disabled
+OCR/Segmentation/select_characters.hdev	runtime	#9055 Operator is disabled
+OCR/Segmentation/text_line_orientation.hdev	runtime	#9055 Operator is disabled
+OCR/Segmentation/text_line_slant.hdev	runtime	#9055 Operator is disabled
+OCR/Support-Vector-Machines/compare_ocr_svm_mlp.hdev	runtime	#9055 Operator is disabled
+OCR/Support-Vector-Machines/letters_svm.hdev	runtime	#9055 Operator is disabled
+OCR/Training-Files/protect_ocr_trainf.hdev	runtime	#9055 Operator is disabled
+Regions/Access/get_region_contour.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_checker_region.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_circle.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_ellipse.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_empty_region.hdev	ok	
+Regions/Creation/gen_grid_region.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_random_region.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_random_regions.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_rectangle1.hdev	ok	
+Regions/Creation/gen_rectangle2.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_region_histo.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_region_hline.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_region_line.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_region_points.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_region_polygon.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_region_polygon_filled.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/gen_region_runs.hdev	runtime	#9055 Operator is disabled
+Regions/Creation/label_to_region.hdev	runtime	#9055 Operator is disabled
+Regions/Features/area_center.hdev	runtime	#9055 Operator is disabled
+Regions/Features/area_holes.hdev	runtime	#9055 Operator is disabled
+Regions/Features/circularity.hdev	runtime	#9055 Operator is disabled
+Regions/Features/compactness.hdev	runtime	#9055 Operator is disabled
+Regions/Features/connect_and_holes.hdev	runtime	#9055 Operator is disabled
+Regions/Features/contlength.hdev	runtime	#9055 Operator is disabled
+Regions/Features/convexity.hdev	runtime	#9055 Operator is disabled
+Regions/Features/diameter_region.hdev	runtime	#9055 Operator is disabled
+Regions/Features/eccentricity.hdev	runtime	#9055 Operator is disabled
+Regions/Features/elliptic_axis.hdev	runtime	#9055 Operator is disabled
+Regions/Features/euler_number.hdev	runtime	#9055 Operator is disabled
+Regions/Features/find_neighbors.hdev	runtime	#9055 Operator is disabled
+Regions/Features/get_region_index.hdev	runtime	#9055 Operator is disabled
+Regions/Features/get_region_thickness.hdev	runtime	#9055 Operator is disabled
+Regions/Features/hamming_distance.hdev	runtime	#9055 Operator is disabled
+Regions/Features/inner_circle.hdev	runtime	#9055 Operator is disabled
+Regions/Features/inner_rectangle1.hdev	runtime	#9055 Operator is disabled
+Regions/Features/moments_region_2nd.hdev	runtime	#9055 Operator is disabled
+Regions/Features/moments_region_2nd_invar.hdev	runtime	#9055 Operator is disabled
+Regions/Features/orientation_region.hdev	runtime	#9055 Operator is disabled
+Regions/Features/rectangularity.hdev	runtime	#9055 Operator is disabled
+Regions/Features/roundness.hdev	runtime	#9055 Operator is disabled
+Regions/Features/runlength_distribution.hdev	runtime	#9055 Operator is disabled
+Regions/Features/runlength_features.hdev	runtime	#9055 Operator is disabled
+Regions/Features/select_region_point.hdev	runtime	#9055 Operator is disabled
+Regions/Features/select_region_spatial.hdev	runtime	#9055 Operator is disabled
+Regions/Features/select_shape.hdev	runtime	#9055 Operator is disabled
+Regions/Features/select_shape_proto.hdev	runtime	#9055 Operator is disabled
+Regions/Features/select_shape_std.hdev	runtime	#9055 Operator is disabled
+Regions/Features/smallest_circle.hdev	runtime	#9055 Operator is disabled
+Regions/Features/smallest_rectangle1.hdev	runtime	#9055 Operator is disabled
+Regions/Features/smallest_rectangle2.hdev	runtime	#9055 Operator is disabled
+Regions/Features/spatial_relation.hdev	runtime	#9055 Operator is disabled
+Regions/Geometric-Transformations/affine_trans_region.hdev	runtime	#9055 Operator is disabled
+Regions/Geometric-Transformations/mirror_region.hdev	runtime	#9055 Operator is disabled
+Regions/Geometric-Transformations/move_region.hdev	runtime	#9055 Operator is disabled
+Regions/Geometric-Transformations/projective_trans_region.hdev	runtime	#9055 Operator is disabled
+Regions/Geometric-Transformations/transpose_region.hdev	runtime	#9055 Operator is disabled
+Regions/Geometric-Transformations/zoom_region.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/background_seg.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/clip_region.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/clip_region_rel.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/closest_point_transform.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/connection.hdev	ok	
+Regions/Transformations/distance_transform.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/distance_transform_interactive.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/distance_transform_metrics.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/eliminate_runs.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/expand_region.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/fill_up.hdev	ok	
+Regions/Transformations/fill_up_shape.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/junction_skeleton.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/max_connection.hdev	ok	
+Regions/Transformations/partition_dynamic.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/partition_rectangle.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/rank_region.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/remove_noise_region.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/shape_trans.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/skeleton.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/sort_region.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/split_skeleton_lines.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/split_skeleton_lines2.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/split_skeleton_region.hdev	runtime	#9055 Operator is disabled
+Regions/Transformations/split_skeleton_region2.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/class_2dim_sup.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/class_2dim_unsup.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/class_ndim_norm.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/classify_image_class_gmm.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/classify_image_class_knn.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/classify_image_class_lut.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/classify_image_class_mlp.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/classify_image_class_svm.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/novelty_detection_gmm.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/novelty_detection_mlp.hdev	runtime	#9055 Operator is disabled
+Segmentation/Classification/novelty_detection_svm.hdev	runtime	#9055 Operator is disabled
+Segmentation/Edges/hysteresis_threshold.hdev	runtime	#9055 Operator is disabled
+Segmentation/Edges/nonmax_suppression_amp.hdev	runtime	#9055 Operator is disabled
+Segmentation/Edges/nonmax_suppression_dir.hdev	runtime	#9055 Operator is disabled
+Segmentation/MSER/segment_image_mser.hdev	runtime	#9055 Operator is disabled
+Segmentation/Region-Growing/expand_gray.hdev	runtime	#9055 Operator is disabled
+Segmentation/Region-Growing/expand_gray_ref.hdev	runtime	#9055 Operator is disabled
+Segmentation/Region-Growing/regiongrowing.hdev	runtime	#9055 Operator is disabled
+Segmentation/Region-Growing/regiongrowing_mean.hdev	runtime	#9055 Operator is disabled
+Segmentation/Region-Growing/regiongrowing_n.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/auto_threshold.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/binary_threshold.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/char_threshold.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/check_difference.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/dual_threshold.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/dyn_threshold.hdev	missing_op	is_handle_elem
+Segmentation/Threshold/fast_threshold_vs_threshold.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/histo_to_thresh.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/local_threshold.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/threshold.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/threshold_sub_pix.hdev	runtime	#9055 Operator is disabled
+Segmentation/Threshold/var_threshold.hdev	runtime	#5100 Wrong (logical) window number
+Segmentation/Threshold/zero_crossing.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/critical_points_sub_pix.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/local_max.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/local_max_sub_pix.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/local_min.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/lowlands.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/lowlands_center.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/plateaus.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/plateaus_center.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/pouring.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/saddle_points_sub_pix.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/watersheds.hdev	runtime	#9055 Operator is disabled
+Segmentation/Topography/watersheds_marker.hdev	runtime	#9055 watersheds_marker: Operator is disabled
+Segmentation/Topography/watersheds_threshold.hdev	runtime	#9055 Operator is disabled
+System/Compute-Devices/compute_devices.hdev	runtime	#9055 Operator is disabled
+System/Information/get_operator_info.hdev	other	timeout
+System/Information/get_param_info.hdev	ok	
+System/Multithreading/get_current_hthread_id.hdev	ok	
+System/Multithreading/interrupt_operator.hdev	runtime	#9055 Operator is disabled
+System/Multithreading/message_queue_as_container.hdev	runtime	#9055 Operator is disabled
+System/Multithreading/message_queue_producer_consumer.hdev	runtime	#21067 Message                 : ["This example demonstrates the basic use of message queues for data", "delivery among multipl
+System/Multithreading/message_queue_producer_consumer_abort.hdev	runtime	#9055 Operator is disabled
+System/Multithreading/pipeline_multiple_threads_per_stage.hdev	runtime	#9055 Operator is disabled
+System/Multithreading/pipeline_one_thread_per_stage.hdev	runtime	#9055 Operator is disabled
+System/Parallelization/optimize_aop.hdev	runtime	#9055 Operator is disabled
+System/Parallelization/query_aop_info.hdev	runtime	#9055 Operator is disabled
+System/Parallelization/simulate_aop.hdev	runtime	#9055 Operator is disabled
+System/Parameters/query_system_parameters.hdev	runtime	#9055 Operator is disabled
+System/Serial/serial.hdev	runtime	#9055 Operator is disabled
+System/Serialized-Item/encrypt_decrypt_serialized_item.hdev	runtime	#9055 Operator is disabled
+System/Sockets/generic_socket_receive_data.hdev	runtime	#9055 Operator is disabled
+System/Sockets/generic_socket_send_data.hdev	runtime	#9055 Operator is disabled
+System/Sockets/generic_socket_TLS_echo_server.hdev	runtime	#9055 Operator is disabled
+System/Sockets/generic_socket_transmit_memory_block.hdev	runtime	#9055 Operator is disabled
+System/Sockets/receive_serialized_item.hdev	runtime	#9055 Operator is disabled
+System/Sockets/send_serialized_item.hdev	runtime	#9055 Operator is disabled
+System/Sockets/sock_recv.hdev	runtime	#9055 Operator is disabled
+System/Sockets/sock_send.hdev	runtime	#9055 Operator is disabled
+System/Sockets/xld_recv.hdev	runtime	#9055 Operator is disabled
+System/Sockets/xld_send.hdev	runtime	#9055 Operator is disabled
+Tools/Function/compose_funct_1d.hdev	runtime	#9055 Operator is disabled
+Tools/Function/invert_funct_1d.hdev	runtime	#9055 Operator is disabled
+Tools/Function/match_function_trans.hdev	runtime	#9055 Operator is disabled
+Tools/Function/match_function_trans_time.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/angle_ll.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/angle_lx.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/apply_distance_transform_xld.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/area_intersection_rectangle2.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_cc_min.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_cc_min_points.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_lr.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_pc.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_pl.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_pp.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_pr.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_ps.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_sl.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_sr.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/distance_ss.hdev	runtime	#9055 Operator is disabled
+Tools/Geometry/intersection_contours.hdev	other	timeout
+Tools/Geometry/projection_pl.hdev	runtime	#9055 Operator is disabled
+Tools/Grid-Rectification/gen_arbitrary_distortion_map.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Tools/Grid-Rectific
+Tools/Grid-Rectification/grid_rectification.hdev	runtime	#9055 Operator is disabled
+Tools/Hough/hough_lines.hdev	runtime	#9055 Operator is disabled
+Tools/Hough/hough_lines_dir.hdev	runtime	#9055 Operator is disabled
+Tools/Interpolation/interpolate_scattered_data.hdev	runtime	#9055 Operator is disabled
+Tools/Mosaicking/adjust_mosaic_images.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Tools/Mosaicking/ad
+Tools/Mosaicking/gen_projective_mosaic.hdev	runtime	#9055 Operator is disabled
+Tools/Mosaicking/mosaicking_pyramid.hdev	runtime	#9055 Operator is disabled
+Tools/Mosaicking/proj_match_points_distortion_ransac.hdev	runtime	#9055 Operator is disabled
+Tools/Mosaicking/proj_match_points_distortion_ransac_guided.hdev	runtime	#9055 Operator is disabled
+Tools/Mosaicking/two_camera_calibrated_mosaicking.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/hom_mat2d_reflect.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/hom_mat2d_rotate.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/hom_mat2d_slant.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/hom_mat2d_to_affine_par.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/hom_mat2d_translate.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/hom_vector_to_proj_hom_mat2d.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/point_line_to_hom_mat2d.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/projective_trans_pixel.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/projective_trans_point_2d.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/vector_angle_to_rigid.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/vector_to_aniso.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/vector_to_proj_hom_mat2d.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/vector_to_rigid.hdev	runtime	#9055 Operator is disabled
+Transformations/2D-Transformations/vector_to_similarity.hdev	runtime	#9055 Operator is disabled
+Transformations/3D-Transformations/vector_to_hom_mat3d.hdev	runtime	#9055 Operator is disabled
+Transformations/Dual-Quaternions/explain_dual_quaternions.hdev	runtime	#9055 Operator is disabled
+Transformations/Poses/explain_poses.hdev	runtime	#9055 Operator is disabled
+Transformations/Poses/get_circle_pose.hdev	runtime	#9055 Operator is disabled
+Transformations/Poses/pose_average.hdev	file	Error #5200 in main (C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/hdevelop/Transformations/Pos
+Transformations/Poses/pose_compose.hdev	runtime	#9055 Operator is disabled
+Transformations/Poses/pose_invert.hdev	runtime	#9055 Operator is disabled
+Transformations/Poses/show_coordinate_systems_hand_eye.hdev	runtime	#9055 Operator is disabled
+Tuple/Comparison/tuple_compare_elem.hdev	ok	
+Tuple/Data-Containers/dictionary.hdev	runtime	#9055 Operator is disabled
+Tuple/Data-Containers/dictionary_migration.hdev	runtime	#5 an output object must be a variable
+Tuple/Features/tuple_histo_range.hdev	runtime	#9055 Operator is disabled
+Tuple/Manipulation/tuple_insert.hdev	runtime	#9055 Operator is disabled
+Tuple/Manipulation/tuple_replace.hdev	runtime	#9055 Operator is disabled
+Tuple/Selection/tuple_find.hdev	ok	
+Tuple/Selection/tuple_select_mask.hdev	ok	
+Tuple/Sets/tuple_sets.hdev	missing_op	intersection
+Tuple/String-Operations/tuple_operators_using_unicode.hdev	runtime	#9055 Operator is disabled
+Tuple/String-Operations/tuple_ord_chr.hdev	ok	
+Tuple/String-Operations/tuple_regexp.hdev	runtime	#9055 Operator is disabled
+Tuple/String-Operations/tuple_split_join.hdev	ok	
+Tuple/String-Operations/tuple_str_distance.hdev	runtime	#9055 Operator is disabled
+Tuple/String-Operations/tuple_substr.hdev	runtime	#9055 Operator is disabled
+Tuple/Type/tuple_numeric_limits.hdev	runtime	#21061 Control variable 'FloatNan' is not instantiated (no value)
+Tuple/Type/tuple_type.hdev	runtime	#9055 Operator is disabled
+XLD/Creation/gen_contour_region_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Creation/gen_nurbs_interp.hdev	runtime	#9055 Operator is disabled
+XLD/Features/features_points_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/fit_circle_contour_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/fit_ellipse_contour_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/fit_ellipse_tooth_rim_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/fit_line_contour_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/fit_rectangle2_contour_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/select_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/select_shape_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/select_xld_point.hdev	runtime	#9055 Operator is disabled
+XLD/Features/statistics_points_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/test_closed_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/test_self_intersection_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Features/test_xld_point.hdev	runtime	#9055 Operator is disabled
+XLD/Geometric-Transformations/gen_parallel_contour_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Geometric-Transformations/projective_trans_contour_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Sets/difference_closed_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Sets/difference_closed_polygons_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Sets/intersection_closed_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Sets/intersection_closed_polygons_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Sets/intersection_region_contour_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Sets/symm_difference_closed_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Sets/symm_difference_closed_polygons_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Sets/union2_closed_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Sets/union2_closed_polygons_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Transformations/clip_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Transformations/clip_end_points_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Transformations/close_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Transformations/crop_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Transformations/shape_trans_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Transformations/sort_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Transformations/union_cocircular_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Transformations/union_contours_xld.hdev	runtime	#9055 Operator is disabled
+XLD/Transformations/union_cotangential_contours_xld.hdev	runtime	#9055 Operator is disabled
+
+# summary: 921 scripts
+#   ok            43    4.7%
+#   missing_op     4    0.4%
+#   runtime      839   91.1%
+#   file          31    3.4%
+#   parse          0    0.0%
+#   crash          2    0.2%
+#   other          2    0.2%
+# top missing operators:
+#   regexp_test                        2 scripts
+#   is_handle_elem                     1 scripts
+#   intersection                       1 scripts
+# top failing operators (run time):
+#   #9055 Operator is disabled         787 scripts
+#   #5100 Wrong (logical) window number 10 scripts
+#   #1303 Wrong value of control parameter 3 7 scripts
+#   #7200 shape_trans                  4 scripts
+#   #7200 fill_up                      4 scripts
+#   #3101 Unknown feature              4 scripts
+#   #5215 Error while opening the file 4 scripts
+#   #5 list element has an unsupported type 3 scripts
+#   #21067 ImageDir                    3 scripts
+#   #21001 [9055, <n>, 21000, <n>, <n>, <n>, <n>, <n>] 2 scripts
+#   #5 an output object must be a variable 2 scripts
+#   #9055 binocular_disparity_ms       1 scripts
+#   #21061 Control variable 'AcqHandle' is not instantiated (no value) 1 scripts
+#   #21001 ['The file 0/calib/calplate_160mm.cpd could not be opend.'] 1 scripts
+#   #1301 error in operation           1 scripts
+#   #21012 HALCON error                1 scripts
+#   #7200 reduce_domain                1 scripts
+#   #9055 watersheds_marker            1 scripts
+#   #21067 Message                     1 scripts
+#   #21061 Control variable 'FloatNan' is not instantiated (no value) 1 scripts

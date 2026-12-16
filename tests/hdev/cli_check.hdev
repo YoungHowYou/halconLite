@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l></l>
+<l>* cli_check -- fixture for the hrun -c regression in run_tests.ps1.</l>
+<l>Five := 5</l>
+<l>Zero := 0</l>
+<l>TrueStr := 'true'</l>
+<l>Empty := []</l>
+<l>Multi := [1,2]</l>
+</body>
+</procedure>
+</hdevelop>

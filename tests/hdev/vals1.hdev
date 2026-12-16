@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/vals.txt', 'output', fh)</l>
+<l>get_param_info ('threshold', 'Mode', 'values', V)</l>
+<l>fwrite_string (fh, 'threshold|Mode|values num=' + (|V|$'d'))</l>
+<l>for i := 0 to |V|-1 by 1</l>
+<l>  if (i &lt; 6)</l>
+<l>    fwrite_string (fh, ' [' + (i$'d') + ']=' + (V[i]$'s'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info ('threshold', 'Mode', 'value_list', V)</l>
+<l>fwrite_string (fh, 'threshold|Mode|value_list num=' + (|V|$'d'))</l>
+<l>for i := 0 to |V|-1 by 1</l>
+<l>  if (i &lt; 6)</l>
+<l>    fwrite_string (fh, ' [' + (i$'d') + ']=' + (V[i]$'s'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info ('threshold', 'MinGray', 'values', V)</l>
+<l>fwrite_string (fh, 'threshold|MinGray|values num=' + (|V|$'d'))</l>
+<l>for i := 0 to |V|-1 by 1</l>
+<l>  if (i &lt; 6)</l>
+<l>    fwrite_string (fh, ' [' + (i$'d') + ']=' + (V[i]$'s'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info ('threshold', 'MinGray', 'value_list', V)</l>
+<l>fwrite_string (fh, 'threshold|MinGray|value_list num=' + (|V|$'d'))</l>
+<l>for i := 0 to |V|-1 by 1</l>
+<l>  if (i &lt; 6)</l>
+<l>    fwrite_string (fh, ' [' + (i$'d') + ']=' + (V[i]$'s'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info ('open_window', 'Mode', 'values', V)</l>
+<l>fwrite_string (fh, 'open_window|Mode|values num=' + (|V|$'d'))</l>
+<l>for i := 0 to |V|-1 by 1</l>
+<l>  if (i &lt; 6)</l>
+<l>    fwrite_string (fh, ' [' + (i$'d') + ']=' + (V[i]$'s'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info ('open_window', 'Mode', 'value_list', V)</l>
+<l>fwrite_string (fh, 'open_window|Mode|value_list num=' + (|V|$'d'))</l>
+<l>for i := 0 to |V|-1 by 1</l>
+<l>  if (i &lt; 6)</l>
+<l>    fwrite_string (fh, ' [' + (i$'d') + ']=' + (V[i]$'s'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info ('set_color', 'Color', 'values', V)</l>
+<l>fwrite_string (fh, 'set_color|Color|values num=' + (|V|$'d'))</l>
+<l>for i := 0 to |V|-1 by 1</l>
+<l>  if (i &lt; 6)</l>
+<l>    fwrite_string (fh, ' [' + (i$'d') + ']=' + (V[i]$'s'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info ('set_color', 'Color', 'value_list', V)</l>
+<l>fwrite_string (fh, 'set_color|Color|value_list num=' + (|V|$'d'))</l>
+<l>for i := 0 to |V|-1 by 1</l>
+<l>  if (i &lt; 6)</l>
+<l>    fwrite_string (fh, ' [' + (i$'d') + ']=' + (V[i]$'s'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info ('connection', 'Connectivity', 'values', V)</l>
+<l>fwrite_string (fh, 'connection|Connectivity|values num=' + (|V|$'d'))</l>
+<l>for i := 0 to |V|-1 by 1</l>
+<l>  if (i &lt; 6)</l>
+<l>    fwrite_string (fh, ' [' + (i$'d') + ']=' + (V[i]$'s'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info ('connection', 'Connectivity', 'value_list', V)</l>
+<l>fwrite_string (fh, 'connection|Connectivity|value_list num=' + (|V|$'d'))</l>
+<l>for i := 0 to |V|-1 by 1</l>
+<l>  if (i &lt; 6)</l>
+<l>    fwrite_string (fh, ' [' + (i$'d') + ']=' + (V[i]$'s'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>fnew_line (fh)</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,2 @@
+  Error #1402 in main (C:/Users/haoyu.yang/Desktop/source/halconLite/ЖўЮЌТы/ЖўЮЌТы.hdev)@13: HALCON operator error  in procedure: 'main' line: 13, set_part: 
+Wrong number of values of control parameter 2

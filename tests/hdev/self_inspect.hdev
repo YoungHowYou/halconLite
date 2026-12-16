@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>* The introspection operators.  Their tables are generated from the shipped</l>
+<l>* runtime (tools/gen_operator_names.py, gen_operator_docs.py,</l>
+<l>* gen_operator_params.py); these are the values it answers.</l>
+<l>* get_param_info 'values' and 'value_list' are not covered: a value list</l>
+<l>* mixes integers and strings, and no script in the corpus asks for them.</l>
+<l>get_param_names ('threshold', IO, OO, IC, OC)</l>
+<l>get_param_names ('gen_rectangle1', IO2, OO2, IC2, OC2)</l>
+<l>get_param_names ('read_image', IO3, OO3, IC3, OC3)</l>
+<l>try</l>
+<l>get_param_names ('no_such_op_zz', A1, B1, C1, D1)</l>
+<l>catch (E1)</l>
+<l>m1 := 'ERR'</l>
+<l>endtry</l>
+<l>try</l>
+<l>get_param_names (5, A2, B2, C2, D2)</l>
+<l>catch (E2)</l>
+<l>m2 := 'ERR'</l>
+<l>endtry</l>
+<l>get_operator_info ('threshold', 'module', M1)</l>
+<l>get_operator_info ('threshold', 'parallelization', M2)</l>
+<l>get_operator_info ('threshold', 'parallel_method', M3)</l>
+<l>get_operator_info ('threshold', 'short', M4)</l>
+<l>get_operator_info ('threshold', 'see_also', M5)</l>
+<l>get_operator_info ('threshold', 'parameter', M6)</l>
+<l>get_operator_info ('threshold', 'compute_device', M7)</l>
+<l>get_operator_info ('binomial_filter', 'compute_device', M8)</l>
+<l>get_operator_info ('threshold', 'attention', M9)</l>
+<l>try</l>
+<l>get_operator_info ('threshold', 'name', N1)</l>
+<l>catch (E3)</l>
+<l>m3 := 'ERR'</l>
+<l>endtry</l>
+<l>get_param_info ('threshold', 'Image', 'sem_type', P1)</l>
+<l>get_param_info ('threshold', 'Image', 'type_list', P2)</l>
+<l>get_param_info ('threshold', 'MinGray', 'type_list', P3)</l>
+<l>try</l>
+<l>get_param_info ('threshold', 'Bogus', 'type_list', P4)</l>
+<l>catch (E4)</l>
+<l>m4 := 'ERR'</l>
+<l>endtry</l>
+<l>try</l>
+<l>get_param_info ('no_such_op_zz', 'X', 'type_list', P5)</l>
+<l>catch (E5)</l>
+<l>m5 := 'ERR'</l>
+<l>endtry</l>
+<l>try</l>
+<l>get_param_info ('threshold', 'Image', 'bogus', P6)</l>
+<l>catch (E6)</l>
+<l>m6 := 'ERR'</l>
+<l>endtry</l>
+<l>get_param_str_val := 'true'</l>
+<l>B1t := true</l>
+<l>B0f := false</l>
+<l>Bsum := true + false + 1</l>
+</body>
+</procedure>
+</hdevelop>

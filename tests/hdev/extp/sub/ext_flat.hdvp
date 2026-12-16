@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="ext_flat">
+<interface>
+<ic>
+<par name="X" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Y" base_type="ctrl" dimension="0"/>
+<par name="N" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<l>Y := ['SUBDIR', X]</l>
+<l>N := |Y|</l>
+<l>return ()</l>
+</body>
+<docu id="ext_flat"><abstract lang="en_US">probe</abstract><short lang="en_US">probe</short><parameters><parameter id="X"/><parameter id="Y"/><parameter id="N"/></parameters></docu>
+</procedure>
+</hdevelop>

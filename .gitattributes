@@ -1,0 +1,2 @@
+# generated decomp listings are byte-exact artefacts: never rewrite line endings
+docs/decomp/** -text

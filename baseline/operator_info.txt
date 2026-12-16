@@ -1,0 +1,2314 @@
+# operator metadata dumped from the shipped runtime
+# opid	name	num_in_ctrl	num_out_ctrl	num_in_obj	num_out_obj	in_ctrl_types	out_ctrl_types
+0	union_cotangential_contours_xld	7	0	1	1	ffffffs	
+1	polar_trans_contour_xld_inv	10	0	1	1	ffffffiiii	
+2	polar_trans_contour_xld	8	0	1	1	ffffffii	
+3	gen_nurbs_interp	4	3	0	0	FFFi	FFF
+4	gen_contour_nurbs_xld	7	0	0	1	FFSSiff	
+5	union2_closed_polygons_xld	0	0	2	1		
+6	union2_closed_contours_xld	0	0	2	1		
+7	symm_difference_closed_polygons_xld	0	0	2	1		
+8	symm_difference_closed_contours_xld	0	0	2	1		
+9	difference_closed_polygons_xld	0	0	2	1		
+10	difference_closed_contours_xld	0	0	2	1		
+11	intersection_closed_polygons_xld	0	0	2	1		
+12	intersection_closed_contours_xld	0	0	2	1		
+13	union_cocircular_contours_xld	8	0	1	1	ffffffsi	
+14	crop_contours_xld	5	0	1	1	ffffs	
+15	gen_cross_contour_xld	4	0	0	1	FFff	
+16	sort_contours_xld	3	0	1	1	sss	
+17	merge_cont_line_scan_xld	4	0	2	2	ifsi	
+18	read_polygon_xld_arc_info	1	0	0	1	s	
+19	write_polygon_xld_arc_info	1	0	1	0	s	
+20	read_contour_xld_arc_info	1	0	0	1	s	
+21	write_contour_xld_arc_info	1	0	1	0	s	
+22	read_world_file	1	1	0	0	s	F
+23	gen_parallel_contour_xld	2	0	1	1	sf	
+24	gen_rectangle2_contour_xld	5	0	0	1	FFFFF	
+25	dist_rectangle2_contour_points_xld	6	1	1	0	ifffff	F
+26	fit_rectangle2_contour_xld	6	6	1	0	sifiif	FFFFFS
+27	segment_contour_attrib_xld	4	0	1	1	SsFF	
+28	segment_contours_xld	4	0	1	1	siff	
+29	fit_circle_contour_xld	6	6	1	0	sifiif	FFFFFS
+30	fit_line_contour_xld	5	7	1	0	siiif	FFFFFFF
+31	dist_ellipse_contour_points_xld	7	1	1	0	sifffff	F
+32	dist_ellipse_contour_xld	8	4	1	0	siifffff	FFFF
+33	fit_ellipse_contour_xld	7	8	1	0	sifiiif	FFFFFFFS
+34	gen_circle_contour_xld	7	0	0	1	FFFFFSf	
+35	gen_ellipse_contour_xld	9	0	0	1	FFFFFFFSf	
+36	add_noise_white_contour_xld	2	0	1	1	if	
+37	combine_roads_xld	4	0	4	1	ffff	
+38	max_parallels_xld	0	0	1	1		
+39	mod_parallels_xld	4	0	2	2	fiif	
+40	info_parallels_xld	0	6	2	0		ffiiff
+41	get_parallels_xld	0	8	1	0		FFFFFFFF
+42	gen_parallels_xld	4	0	1	1	fffs	
+43	get_lines_xld	0	6	1	0		FFFFFF
+44	get_polygon_xld	0	4	1	0		FFFF
+45	gen_polygons_xld	2	0	1	1	sf	
+46	split_contours_xld	3	0	1	1	sii	
+47	projective_trans_contour_xld	1	0	1	1	F	
+48	affine_trans_polygon_xld	1	0	1	1	F	
+49	affine_trans_contour_xld	1	0	1	1	F	
+50	close_contours_xld	0	0	1	1		
+51	clip_end_points_contours_xld	2	0	1	1	sf	
+52	clip_contours_xld	4	0	1	1	iiii	
+53	local_max_contours_xld	3	0	2	1	iii	
+54	union_straight_contours_histo_xld	7	1	1	2	iiiiiii	I
+55	union_straight_contours_xld	5	0	1	1	fffss	
+56	union_collinear_contours_ext_xld	13	0	1	1	ffffffffffffs	
+57	union_collinear_contours_xld	5	0	1	1	ffffs	
+58	union_adjacent_contours_xld	3	0	1	1	ffs	
+59	select_contours_xld	5	0	1	1	sffff	
+60	get_regress_params_xld	0	10	1	0		IFFFFFFFFF
+61	regress_contours_xld	2	0	1	1	si	
+62	get_contour_angle_xld	3	1	1	0	ssi	F
+63	smooth_contours_xld	1	0	1	1	i	
+64	contour_point_num_xld	0	1	1	0		I
+65	query_contour_global_attribs_xld	0	1	1	0		S
+66	get_contour_global_attrib_xld	1	1	1	0	S	F
+67	query_contour_attribs_xld	0	1	1	0		S
+68	get_contour_attrib_xld	1	1	1	0	s	F
+69	get_contour_xld	0	2	1	0		FF
+70	gen_contour_region_xld	1	0	1	1	s	
+71	gen_contour_polygon_rounded_xld	4	0	0	1	FFFf	
+72	gen_contour_polygon_xld	2	0	0	1	FF	
+73	gen_contours_skeleton_xld	2	0	1	1	is	
+74	disp_xld	1	0	1	0	h	
+75	wiener_filter_ni	2	0	3	1	ii	
+76	wiener_filter	0	0	3	1		
+77	gen_psf_motion	5	0	0	1	iifii	
+78	simulate_motion	3	0	1	1	fii	
+79	gen_psf_defocus	3	0	0	1	iif	
+80	simulate_defocus	1	0	1	1	f	
+81	deserialize_variation_model	1	1	0	0	h	h
+82	serialize_variation_model	1	1	0	0	h	h
+83	read_variation_model	1	1	0	0	s	h
+84	write_variation_model	2	0	0	0	hs	
+85	get_thresh_images_variation_model	1	0	0	2	h	
+86	get_variation_model	1	0	0	2	h	
+87	compare_ext_variation_model	2	0	1	1	hs	
+88	compare_variation_model	1	0	1	1	h	
+89	prepare_direct_variation_model	3	0	2	0	hFF	
+90	prepare_variation_model	3	0	0	0	hFF	
+91	train_variation_model	1	0	1	0	h	
+92	clear_all_variation_models	0	0	0	0		
+93	clear_variation_model	1	0	0	0	h	
+94	clear_train_data_variation_model	1	0	0	0	h	
+95	create_variation_model	4	1	0	0	iiss	h
+96	tuple_union	2	1	0	0	II	I
+97	tuple_intersection	2	1	0	0	II	I
+98	tuple_difference	2	1	0	0	II	I
+99	tuple_symmdiff	2	1	0	0	II	I
+100	tuple_is_string_elem	1	1	0	0	S	I
+101	tuple_is_real_elem	1	1	0	0	F	I
+102	tuple_is_int_elem	1	1	0	0	I	I
+103	tuple_type_elem	1	1	0	0	F	I
+104	tuple_is_mixed	1	1	0	0	S	i
+105	tuple_is_string	1	1	0	0	S	i
+106	tuple_is_real	1	1	0	0	F	i
+107	tuple_is_int	1	1	0	0	I	i
+108	tuple_type	1	1	0	0	F	i
+109	tuple_histo_range	4	2	0	0	Fffi	If
+110	tuple_regexp_select	2	1	0	0	SS	S
+111	tuple_regexp_test	2	1	0	0	SS	i
+112	tuple_regexp_replace	3	1	0	0	SSs	S
+113	tuple_regexp_match	2	1	0	0	SS	S
+114	tuple_rand	1	1	0	0	i	F
+115	tuple_length	1	1	0	0	I	i
+116	tuple_sgn	1	1	0	0	F	I
+117	tuple_max2	2	1	0	0	FF	F
+118	tuple_min2	2	1	0	0	FF	F
+119	tuple_max	1	1	0	0	I	F
+120	tuple_min	1	1	0	0	I	F
+121	tuple_cumul	1	1	0	0	I	F
+122	tuple_select_rank	2	1	0	0	Ii	i
+123	tuple_median	1	1	0	0	I	i
+124	tuple_sum	1	1	0	0	I	F
+125	tuple_mean	1	1	0	0	I	f
+126	tuple_deviation	1	1	0	0	I	F
+127	tuple_uniq	1	1	0	0	I	I
+128	tuple_find_last	2	1	0	0	II	i
+129	tuple_find_first	2	1	0	0	II	i
+130	tuple_find	2	1	0	0	II	I
+131	tuple_sort_index	1	1	0	0	I	I
+132	tuple_sort	1	1	0	0	I	I
+133	tuple_inverse	1	1	0	0	I	I
+134	tuple_concat	2	1	0	0	II	I
+135	tuple_select_range	3	1	0	0	III	I
+136	tuple_last_n	2	1	0	0	Ii	I
+137	tuple_first_n	2	1	0	0	Ii	I
+138	tuple_insert	3	1	0	0	IiI	I
+139	tuple_replace	3	1	0	0	III	I
+140	tuple_remove	2	1	0	0	II	I
+141	tuple_select_mask	2	1	0	0	II	I
+142	tuple_select	2	1	0	0	II	I
+143	tuple_str_bit_select	2	1	0	0	Si	S
+144	tuple_gen_sequence	3	1	0	0	iii	I
+145	tuple_gen_const	2	1	0	0	ii	I
+146	tuple_environment	1	1	0	0	S	S
+147	tuple_split	2	1	0	0	SS	S
+148	tuple_substr	3	1	0	0	SII	S
+149	tuple_str_last_n	2	1	0	0	SI	S
+150	tuple_str_first_n	2	1	0	0	SI	S
+151	tuple_strrchr	2	1	0	0	SS	I
+152	tuple_strchr	2	1	0	0	SS	I
+153	tuple_strrstr	2	1	0	0	SS	I
+154	tuple_strstr	2	1	0	0	SS	I
+155	tuple_strlen	1	1	0	0	S	I
+156	tuple_less_equal_elem	2	1	0	0	II	I
+157	tuple_less_elem	2	1	0	0	II	I
+158	tuple_greater_equal_elem	2	1	0	0	II	I
+159	tuple_greater_elem	2	1	0	0	II	I
+160	tuple_not_equal_elem	2	1	0	0	II	I
+161	tuple_equal_elem	2	1	0	0	II	I
+162	tuple_less_equal	2	1	0	0	II	i
+163	tuple_less	2	1	0	0	II	i
+164	tuple_greater_equal	2	1	0	0	II	i
+165	tuple_greater	2	1	0	0	II	i
+166	tuple_not_equal	2	1	0	0	II	i
+167	tuple_equal	2	1	0	0	II	i
+168	tuple_not	1	1	0	0	I	I
+169	tuple_xor	2	1	0	0	II	I
+170	tuple_or	2	1	0	0	II	I
+171	tuple_and	2	1	0	0	II	I
+172	tuple_bnot	1	1	0	0	I	I
+173	tuple_bxor	2	1	0	0	II	I
+174	tuple_bor	2	1	0	0	II	I
+175	tuple_band	2	1	0	0	II	I
+176	tuple_rsh	2	1	0	0	II	I
+177	tuple_lsh	2	1	0	0	II	I
+178	tuple_chrt	1	1	0	0	I	S
+179	tuple_ords	1	1	0	0	S	I
+180	tuple_chr	1	1	0	0	I	S
+181	tuple_ord	1	1	0	0	S	I
+182	tuple_string	2	1	0	0	Fs	S
+183	tuple_is_number	1	1	0	0	F	I
+184	tuple_number	1	1	0	0	S	F
+185	tuple_round	1	1	0	0	F	I
+186	tuple_int	1	1	0	0	F	I
+187	tuple_real	1	1	0	0	F	F
+188	tuple_ldexp	2	1	0	0	FF	F
+189	tuple_fmod	2	1	0	0	FF	F
+190	tuple_mod	2	1	0	0	II	I
+191	tuple_ceil	1	1	0	0	F	F
+192	tuple_floor	1	1	0	0	F	F
+193	tuple_pow	2	1	0	0	FF	F
+194	tuple_log10	1	1	0	0	F	F
+195	tuple_log	1	1	0	0	F	F
+196	tuple_exp	1	1	0	0	F	F
+197	tuple_tanh	1	1	0	0	F	F
+198	tuple_cosh	1	1	0	0	F	F
+199	tuple_sinh	1	1	0	0	F	F
+200	tuple_rad	1	1	0	0	F	F
+201	tuple_deg	1	1	0	0	F	F
+202	tuple_atan2	2	1	0	0	FF	F
+203	tuple_atan	1	1	0	0	F	F
+204	tuple_acos	1	1	0	0	F	F
+205	tuple_asin	1	1	0	0	F	F
+206	tuple_tan	1	1	0	0	F	F
+207	tuple_cos	1	1	0	0	F	F
+208	tuple_sin	1	1	0	0	F	F
+209	tuple_fabs	1	1	0	0	F	F
+210	tuple_sqrt	1	1	0	0	F	F
+211	tuple_abs	1	1	0	0	F	F
+212	tuple_neg	1	1	0	0	F	F
+213	tuple_div	2	1	0	0	FF	F
+214	tuple_mult	2	1	0	0	FF	F
+215	tuple_sub	2	1	0	0	FF	F
+216	tuple_add	2	1	0	0	FF	F
+217	deserialize_tuple	1	1	0	0	h	F
+218	serialize_tuple	1	1	0	0	F	h
+219	write_tuple	2	0	0	0	Fs	
+220	read_tuple	1	1	0	0	s	F
+221	pose_average	5	2	0	0	IFsff	FF
+222	quat_rotate_point_3d	4	3	0	0	Ffff	fff
+223	quat_conjugate	1	1	0	0	F	F
+224	quat_normalize	1	1	0	0	F	F
+225	axis_angle_to_quat	4	1	0	0	ffff	F
+226	quat_to_pose	1	1	0	0	F	F
+227	pose_invert	1	1	0	0	F	F
+228	pose_compose	2	1	0	0	FF	F
+229	quat_to_hom_mat3d	1	1	0	0	F	F
+230	pose_to_quat	1	1	0	0	F	F
+231	quat_interpolate	3	1	0	0	FFF	F
+232	quat_compose	2	1	0	0	FF	F
+233	deserialize_hom_mat3d	1	1	0	0	h	F
+234	serialize_hom_mat3d	1	1	0	0	F	h
+235	deserialize_hom_mat2d	1	1	0	0	h	F
+236	serialize_hom_mat2d	1	1	0	0	F	h
+237	deserialize_quat	1	1	0	0	h	F
+238	serialize_quat	1	1	0	0	F	h
+239	projective_trans_hom_point_3d	5	4	0	0	FFFFF	FFFF
+240	projective_trans_point_3d	4	3	0	0	FFFF	FFF
+241	affine_trans_point_3d	4	3	0	0	FFFF	FFF
+242	vector_to_hom_mat3d	7	1	0	0	sFFFFFF	F
+243	hom_mat3d_determinant	1	1	0	0	F	f
+244	hom_mat3d_transpose	1	1	0	0	F	F
+245	hom_mat3d_invert	1	1	0	0	F	F
+246	hom_mat3d_compose	2	1	0	0	FF	F
+247	hom_mat3d_rotate_local	3	1	0	0	FfS	F
+248	hom_mat3d_rotate	6	1	0	0	FfSfff	F
+249	hom_mat3d_scale_local	4	1	0	0	Ffff	F
+250	hom_mat3d_scale	7	1	0	0	Fffffff	F
+251	hom_mat3d_translate_local	4	1	0	0	Ffff	F
+252	hom_mat3d_translate	4	1	0	0	Ffff	F
+253	hom_mat3d_identity	0	1	0	0		F
+254	hom_mat3d_project	4	1	0	0	Ffff	F
+255	bundle_adjust_mosaic	11	4	0	0	iiIIFFFFFIs	FFFF
+256	proj_match_points_distortion_ransac_guided	13	5	2	0	FFFFsiFffisfi	FffII
+257	proj_match_points_distortion_ransac	15	5	2	0	FFFFsiiiiiFisfi	FffII
+258	proj_match_points_ransac_guided	12	3	2	0	FFFFsiFfisfi	FII
+259	proj_match_points_ransac	15	3	2	0	FFFFsiiiiiFisfi	FII
+260	vector_to_proj_hom_mat2d_distortion	13	3	0	0	FFFFFFFFFFiis	Fff
+261	hom_vector_to_proj_hom_mat2d	7	1	0	0	FFFFFFs	F
+262	vector_to_proj_hom_mat2d	11	2	0	0	FFFFsFFFFFF	FF
+263	hom_mat2d_to_affine_par	1	6	0	0	F	ffffff
+264	vector_angle_to_rigid	6	1	0	0	ffffff	F
+265	point_line_to_hom_mat2d	7	1	0	0	sFFFFFF	F
+266	vector_to_rigid	4	1	0	0	FFFF	F
+267	vector_to_similarity	4	1	0	0	FFFF	F
+268	vector_to_aniso	4	1	0	0	FFFF	F
+269	vector_to_hom_mat2d	4	1	0	0	FFFF	F
+270	projective_trans_pixel	3	2	0	0	FFF	FF
+271	projective_trans_point_2d	4	3	0	0	FFFF	FFF
+272	affine_trans_pixel	3	2	0	0	FFF	FF
+273	affine_trans_point_2d	3	2	0	0	FFF	FF
+274	hom_mat2d_determinant	1	1	0	0	F	f
+275	hom_mat2d_transpose	1	1	0	0	F	F
+276	hom_mat2d_invert	1	1	0	0	F	F
+277	hom_mat2d_compose	2	1	0	0	FF	F
+278	hom_mat2d_reflect_local	3	1	0	0	Fff	F
+279	hom_mat2d_reflect	5	1	0	0	Fffff	F
+280	hom_mat2d_slant_local	3	1	0	0	Ffs	F
+281	hom_mat2d_slant	5	1	0	0	Ffsff	F
+282	hom_mat2d_rotate_local	2	1	0	0	Ff	F
+283	hom_mat2d_rotate	4	1	0	0	Ffff	F
+284	hom_mat2d_scale_local	3	1	0	0	Fff	F
+285	hom_mat2d_scale	5	1	0	0	Fffff	F
+286	hom_mat2d_translate_local	3	1	0	0	Fff	F
+287	hom_mat2d_translate	3	1	0	0	Fff	F
+288	hom_mat2d_identity	0	1	0	0		F
+289	clear_all_scattered_data_interpolators	0	0	0	0		
+290	clear_scattered_data_interpolator	1	0	0	0	H	
+291	interpolate_scattered_data	3	1	0	0	hFF	F
+292	create_scattered_data_interpolator	6	1	0	0	sFFFSF	h
+293	interpolate_scattered_data_points_to_image	8	0	0	1	sFFFiiSF	
+294	interpolate_scattered_data_image	3	0	2	1	sSS	
+295	get_system_time	0	8	0	0		iiiiiiii
+296	get_compute_device_param	2	1	0	0	hs	S
+297	set_compute_device_param	3	0	0	0	hsS	
+298	release_all_compute_devices	0	0	0	0		
+299	release_compute_device	1	0	0	0	h	
+300	deactivate_all_compute_devices	0	0	0	0		
+301	deactivate_compute_device	1	0	0	0	h	
+302	activate_compute_device	1	0	0	0	h	
+303	init_compute_device	2	0	0	0	hS	
+304	open_compute_device	1	1	0	0	i	h
+305	get_compute_device_info	2	1	0	0	is	S
+306	query_available_compute_devices	0	1	0	0		I
+307	clear_serial	2	0	0	0	hs	
+308	write_serial	2	0	0	0	hI	
+309	read_serial	2	1	0	0	hi	I
+310	get_serial_param	1	7	0	0	h	iissiii
+311	set_serial_param	8	0	0	0	hiissiii	
+312	close_all_serials	0	0	0	0		
+313	close_serial	1	0	0	0	h	
+314	open_serial	1	1	0	0	s	h
+315	wait_seconds	1	0	0	0	f	
+316	system_call	1	0	0	0	s	
+317	set_system	2	0	0	0	SS	
+318	set_check	1	0	0	0	S	
+319	reset_obj_db	3	0	0	0	iii	
+320	get_system	1	1	0	0	S	I
+321	get_check	0	1	0	0		S
+322	get_error_text	1	1	0	0	i	s
+323	count_seconds	0	1	0	0		f
+324	count_relation	1	1	0	0	s	i
+325	receive_image	1	0	0	1	h	
+326	send_image	1	0	1	0	h	
+327	receive_region	1	0	0	1	h	
+328	send_region	1	0	1	0	h	
+329	receive_xld	1	0	0	1	h	
+330	send_xld	1	0	1	0	h	
+331	receive_tuple	1	1	0	0	h	s
+332	send_tuple	2	0	0	0	hs	
+333	receive_data	2	2	0	0	hS	ss
+334	send_data	4	0	0	0	hsSS	
+335	get_socket_param	2	1	0	0	hS	s
+336	set_socket_param	3	0	0	0	hSS	
+337	get_next_socket_data_type	1	1	0	0	h	s
+338	get_socket_descriptor	1	1	0	0	h	i
+339	close_all_sockets	0	0	0	0		
+340	close_socket	1	0	0	0	h	
+341	socket_accept_connect	2	1	0	0	hs	h
+342	open_socket_connect	4	1	0	0	siSS	h
+343	open_socket_accept	3	1	0	0	iSS	h
+344	get_extended_error_info	0	3	0	0		sis
+345	get_modules	0	2	0	0		Si
+346	binocular_distance_ms	9	0	2	2	FFFiiiiSS	
+347	binocular_disparity_ms	6	0	2	2	iiiiSS	
+348	binocular_distance_mg	10	0	2	2	FFFffffsSS	
+349	binocular_disparity_mg	7	0	2	2	ffffsSS	
+350	reconst3d_from_fundamental_matrix	12	5	0	0	FFFFFFFFFFFF	FFFFF
+351	gen_binocular_proj_rectification	8	3	0	2	FFiiiiis	FFF
+352	vector_to_fundamental_matrix_distortion	13	7	0	0	FFFFFFFFFFiis	FffFFFF
+353	rel_pose_to_fundamental_matrix	4	2	0	0	FFFF	FF
+354	essential_to_fundamental_matrix	4	2	0	0	FFFF	FF
+355	vector_to_rel_pose	13	7	0	0	FFFFFFFFFFFFs	FFFFFFF
+356	vector_to_essential_matrix	13	7	0	0	FFFFFFFFFFFFs	FFFFFFF
+357	vector_to_fundamental_matrix	11	8	0	0	FFFFFFFFFFs	FFfFFFFF
+358	match_fundamental_matrix_distortion_ransac	15	5	2	0	FFFFsiiiiiFisfi	FffII
+359	match_rel_pose_ransac	17	5	2	0	FFFFFFsiiiiiFisfi	FFFII
+360	match_essential_matrix_ransac	17	5	2	0	FFFFFFsiiiiiFisfi	FFFII
+361	match_fundamental_matrix_ransac	15	5	2	0	FFFFsiiiiiFisfi	FFfII
+362	binocular_distance	13	0	2	2	FFFsiifiiifSS	
+363	binocular_disparity	10	0	2	2	siifiiifSs	
+364	intersect_lines_of_sight	7	4	0	0	FFFFFFF	FFFF
+365	disparity_image_to_xyz	3	0	1	3	FFF	
+366	disparity_to_point_3d	6	3	0	0	FFFFFF	FFF
+367	disparity_to_distance	4	1	0	0	FFFF	F
+368	distance_to_disparity	4	1	0	0	FFFF	F
+369	gen_binocular_rectification_map	6	5	0	2	FFFfss	FFFFF
+370	binocular_calibration	12	6	0	0	FFFFFFFFFFFS	FFFFFF
+371	query_spy	0	2	0	0		SS
+372	set_spy	2	0	0	0	ss	
+373	get_spy	1	1	0	0	s	s
+374	read_sheet_of_light_model	1	1	0	0	s	h
+375	write_sheet_of_light_model	2	0	0	0	hs	
+376	deserialize_sheet_of_light_model	1	1	0	0	h	h
+377	serialize_sheet_of_light_model	1	1	0	0	h	h
+378	create_sheet_of_light_calib_object	5	0	0	0	ffffs	
+379	calibrate_sheet_of_light	1	1	0	0	h	f
+380	get_sheet_of_light_result_object_model_3d	1	1	0	0	h	h
+381	get_sheet_of_light_result	2	0	0	1	hS	
+382	apply_sheet_of_light_calibration	1	0	1	0	h	
+383	set_profile_sheet_of_light	2	0	1	0	hI	
+384	measure_profile_sheet_of_light	2	0	1	0	hI	
+385	set_sheet_of_light_param	3	0	0	0	hsS	
+386	get_sheet_of_light_param	2	1	0	0	hs	S
+387	query_sheet_of_light_params	2	1	0	0	hs	S
+388	reset_sheet_of_light_model	1	0	0	0	h	
+389	clear_all_sheet_of_light_models	0	0	0	0		
+390	clear_sheet_of_light_model	1	0	0	0	h	
+391	create_sheet_of_light_model	2	1	1	0	SI	h
+392	shade_height_field	5	0	1	1	ffffs	
+393	estimate_al_am	0	2	1	0		FF
+394	estimate_sl_al_zc	0	2	1	0		FF
+395	estimate_sl_al_lr	0	2	1	0		FF
+396	estimate_tilt_zc	0	1	1	0		F
+397	estimate_tilt_lr	0	1	1	0		F
+398	reconstruct_height_field_from_gradient	3	0	1	1	sSI	
+399	photometric_stereo	6	0	1	3	FFSsSI	
+400	sfs_pentland	4	0	1	1	ffff	
+401	sfs_orig_lr	4	0	1	1	ffff	
+402	sfs_mod_lr	4	0	1	1	ffff	
+403	receive_serialized_item	1	1	0	0	h	h
+404	send_serialized_item	2	0	0	0	hh	
+405	fwrite_serialized_item	2	0	0	0	hh	
+406	fread_serialized_item	1	1	0	0	h	h
+407	clear_all_serialized_items	0	0	0	0		
+408	clear_serialized_item	1	0	0	0	H	
+409	get_serialized_item_ptr	1	2	0	0	h	ii
+410	create_serialized_item_ptr	3	1	0	0	iis	h
+411	fit_primitives_object_model_3d	3	1	0	0	HSS	H
+412	segment_object_model_3d	3	1	0	0	HSS	H
+413	clear_all_text_results	0	0	0	0		
+414	clear_text_result	1	0	0	0	H	
+415	get_text_object	2	0	0	1	hS	
+416	get_text_result	2	1	0	0	hS	I
+417	find_text	1	1	1	0	h	h
+418	get_text_model_param	2	1	0	0	hs	I
+419	set_text_model_param	3	0	0	0	hSI	
+420	clear_all_text_models	0	0	0	0		
+421	clear_text_model	1	0	0	0	H	
+422	create_text_model_reader	2	1	0	0	ss	h
+423	create_text_model	0	1	0	0		h
+424	select_characters	12	0	1	1	ssIIssssssis	
+425	segment_characters	8	1	2	2	ssssIIii	I
+426	text_line_slant	3	1	2	0	iff	F
+427	text_line_orientation	3	1	2	0	iff	F
+428	classify_image_class_lut	1	0	1	1	h	
+429	classify_image_class_knn	2	0	1	2	hf	
+430	add_samples_image_class_knn	1	0	2	0	h	
+431	classify_image_class_gmm	2	0	1	1	hf	
+432	add_samples_image_class_gmm	2	0	2	0	hf	
+433	classify_image_class_svm	1	0	1	1	h	
+434	add_samples_image_class_svm	1	0	2	0	h	
+435	classify_image_class_mlp	2	0	1	1	hf	
+436	add_samples_image_class_mlp	1	0	2	0	h	
+437	learn_ndim_norm	3	3	3	0	sff	FFf
+438	learn_ndim_box	1	0	3	0	h	
+439	class_ndim_box	1	0	1	1	h	
+440	class_ndim_norm	4	0	1	1	ssFF	
+441	class_2dim_sup	0	0	3	1		
+442	class_2dim_unsup	2	0	2	1	ii	
+443	check_difference	6	0	2	1	siiiii	
+444	char_threshold	2	1	2	1	ff	I
+445	label_to_region	0	0	1	1		
+446	nonmax_suppression_amp	1	0	1	1	s	
+447	nonmax_suppression_dir	1	0	2	1	s	
+448	hysteresis_threshold	3	0	1	1	iii	
+449	binary_threshold	2	1	1	1	ss	I
+450	local_threshold	4	0	1	1	ssSI	
+451	var_threshold	5	0	1	1	iiffs	
+452	dyn_threshold	2	0	2	1	fs	
+453	threshold	2	0	1	1	FF	
+454	threshold_sub_pix	1	0	1	1	f	
+455	regiongrowing_n	4	0	1	1	sffi	
+456	regiongrowing	4	0	1	1	iifi	
+457	regiongrowing_mean	4	0	1	1	IIfi	
+458	pouring	3	0	1	1	sii	
+459	watersheds_threshold	1	0	1	1	i	
+460	watersheds	0	0	1	2		
+461	zero_crossing	0	0	1	1		
+462	zero_crossing_sub_pix	0	0	1	1		
+463	dual_threshold	3	0	1	1	iff	
+464	expand_line	4	0	1	1	issf	
+465	local_min	0	0	1	1		
+466	lowlands	0	0	1	1		
+467	lowlands_center	0	0	1	1		
+468	local_max	0	0	1	1		
+469	plateaus	0	0	1	1		
+470	plateaus_center	0	0	1	1		
+471	histo_to_thresh	2	2	0	0	If	II
+472	auto_threshold	1	0	1	1	f	
+473	bin_threshold	0	0	1	1		
+474	fast_threshold	3	0	1	1	ffi	
+475	polar_trans_region_inv	11	0	1	1	ffffffiiiis	
+476	polar_trans_region	9	0	1	1	ffffffiis	
+477	merge_regions_line_scan	3	0	2	2	isi	
+478	partition_rectangle	2	0	1	1	ff	
+479	partition_dynamic	2	0	1	1	ff	
+480	region_to_label	3	0	1	1	sii	
+481	region_to_bin	4	0	1	1	iiii	
+482	union2	0	0	2	1		
+483	union1	0	0	1	1		
+484	closest_point_transform	5	0	1	2	sssii	
+485	distance_transform	4	0	1	1	ssii	
+486	skeleton	0	0	1	1		
+487	projective_trans_region	2	0	1	1	Fs	
+488	affine_trans_region	2	0	1	1	Fs	
+489	mirror_region	2	0	1	1	si	
+490	zoom_region	2	0	1	1	ff	
+491	move_region	2	0	1	1	ii	
+492	junctions_skeleton	0	0	1	2		
+493	intersection	0	0	2	1		
+494	interjacent	1	0	1	1	s	
+495	fill_up	0	0	1	1		
+496	fill_up_shape	3	0	1	1	sff	
+497	expand_region	2	0	2	1	is	
+498	clip_region_rel	4	0	1	1	iiii	
+499	clip_region	4	0	1	1	iiii	
+500	rank_region	3	0	1	1	iii	
+501	connection	0	0	1	1		
+502	symm_difference	0	0	2	1		
+503	difference	0	0	2	1		
+504	complement	0	0	1	1		
+505	background_seg	0	0	1	1		
+506	hamming_change_region	3	0	1	1	iii	
+507	remove_noise_region	1	0	1	1	s	
+508	shape_trans	1	0	1	1	s	
+509	expand_gray	3	0	3	1	ssI	
+510	expand_gray_ref	4	0	3	1	ssII	
+511	split_skeleton_lines	1	4	1	0	i	IIII
+512	split_skeleton_region	1	0	1	1	i	
+513	gen_region_histo	4	0	0	1	Iiii	
+514	eliminate_runs	2	0	1	1	ii	
+515	surface_normals_object_model_3d	4	1	0	0	HsSF	H
+516	smooth_object_model_3d	4	1	0	0	HsSF	H
+517	triangulate_object_model_3d	4	2	0	0	HsSF	HI
+518	clear_all_stereo_models	0	0	0	0		
+519	clear_stereo_model	1	0	0	0	h	
+520	reconstruct_points_stereo	6	5	0	0	hFFFii	FFFFI
+521	reconstruct_surface_stereo	1	1	1	0	h	h
+522	get_stereo_model_object	3	0	0	1	hIs	
+523	get_stereo_model_image_pairs	1	2	0	0	h	II
+524	set_stereo_model_image_pairs	3	0	0	0	hII	
+525	get_stereo_model_param	2	1	0	0	hS	F
+526	set_stereo_model_param	3	0	0	0	hSF	
+527	create_stereo_model	4	1	0	0	hsSF	h
+528	get_message_queue_param	2	1	0	0	hS	S
+529	set_message_queue_param	3	0	0	0	hSS	
+530	dequeue_message	3	1	0	0	hSS	H
+531	enqueue_message	4	0	0	0	hHSS	
+532	clear_message_queue	1	0	0	0	H	
+533	create_message_queue	0	1	0	0		h
+534	get_message_param	3	1	0	0	hsS	S
+535	set_message_param	4	0	0	0	hsSS	
+536	get_message_obj	2	0	0	1	hs	
+537	set_message_obj	2	0	1	0	hs	
+538	get_message_tuple	2	1	0	0	hs	S
+539	set_message_tuple	3	0	0	0	hsS	
+540	clear_message	1	0	0	0	H	
+541	create_message	0	1	0	0		h
+542	clear_all_conditions	0	0	0	0		
+543	clear_condition	1	0	0	0	h	
+544	broadcast_condition	1	0	0	0	h	
+545	signal_condition	1	0	0	0	h	
+546	timed_wait_condition	3	0	0	0	hhi	
+547	wait_condition	2	0	0	0	hh	
+548	create_condition	2	1	0	0	SS	h
+549	clear_all_barriers	0	0	0	0		
+550	clear_barrier	1	0	0	0	h	
+551	wait_barrier	1	0	0	0	h	
+552	create_barrier	3	1	0	0	SSi	h
+553	clear_all_events	0	0	0	0		
+554	clear_event	1	0	0	0	h	
+555	signal_event	1	0	0	0	h	
+556	try_wait_event	1	1	0	0	h	i
+557	wait_event	1	0	0	0	h	
+558	create_event	2	1	0	0	SS	h
+559	clear_all_mutexes	0	0	0	0		
+560	clear_mutex	1	0	0	0	h	
+561	unlock_mutex	1	0	0	0	h	
+562	try_lock_mutex	1	1	0	0	h	i
+563	lock_mutex	1	0	0	0	h	
+564	create_mutex	2	1	0	0	SS	h
+565	get_threading_attrib	1	3	0	0	i	SSS
+566	set_aop_info	5	0	0	0	SSSsI	
+567	get_aop_info	4	1	0	0	sSSs	S
+568	query_aop_info	3	2	0	0	sSS	SS
+569	optimize_aop	5	0	0	0	SSsSS	
+570	write_aop_knowledge	3	0	0	0	sSS	
+571	read_aop_knowledge	3	2	0	0	sSS	SS
+572	test_access	3	0	1	1	iii	
+573	obj_diff	0	0	2	1		
+574	set_grayval	3	0	1	0	IIF	
+575	paint_xld	1	0	2	1	F	
+576	paint_region	2	0	2	1	Fs	
+577	overpaint_region	2	0	2	0	Fs	
+578	gen_image_proto	1	0	1	1	f	
+579	paint_gray	0	0	2	1		
+580	overpaint_gray	0	0	2	0		
+581	integer_to_obj	1	0	0	1	I	
+582	obj_to_integer	2	1	1	0	ii	I
+583	copy_obj	2	0	1	1	ii	
+584	concat_obj	0	0	2	1		
+585	clear_obj	0	0	1	0		
+586	copy_image	0	0	1	1		
+587	select_obj	1	0	1	1	I	
+588	compare_obj	1	1	2	0	f	i
+589	test_subset_region	0	1	2	0		I
+590	test_equal_region	0	1	2	0		i
+591	test_equal_obj	0	1	2	0		i
+592	count_obj	0	1	1	0		i
+593	get_channel_info	2	1	1	0	sI	S
+594	get_obj_class	0	1	1	0		S
+595	gen_image_interleaved	12	0	0	1	isiiisiiiiii	
+596	gen_region_polygon_xld	1	0	1	1	s	
+597	gen_region_contour_xld	1	0	1	1	s	
+598	gen_region_polygon_filled	2	0	0	1	II	
+599	gen_region_polygon	2	0	0	1	II	
+600	gen_region_points	2	0	0	1	II	
+601	gen_region_runs	3	0	0	1	III	
+602	gen_rectangle2	5	0	0	1	FFFFF	
+603	gen_rectangle1	4	0	0	1	FFFF	
+604	gen_random_region	2	0	0	1	ii	
+605	gen_image3	6	0	0	1	siiiii	
+606	gen_image1	4	0	0	1	siii	
+607	gen_image_const	3	0	0	1	sii	
+608	gen_ellipse_sector	7	0	0	1	FFFFFFF	
+609	gen_ellipse	5	0	0	1	FFFFF	
+610	gen_circle_sector	5	0	0	1	FFFFF	
+611	gen_circle	3	0	0	1	FFF	
+612	gen_checker_region	4	0	0	1	iiii	
+613	gen_grid_region	5	0	0	1	iisii	
+614	gen_random_regions	10	0	0	1	sffffffiii	
+615	gen_region_hline	2	0	0	1	FF	
+616	gen_region_line	4	0	0	1	IIII	
+617	gen_empty_obj	0	0	0	1		
+618	gen_empty_region	0	0	0	1		
+619	gen_image_gray_ramp	7	0	0	1	fffiiii	
+620	gen_image3_extern	7	0	0	1	siiiiii	
+621	gen_image1_extern	5	0	0	1	siiii	
+622	gen_image1_rect	8	0	0	1	iiiiiisi	
+623	get_image_pointer1_rect	0	6	1	0		iiiiii
+624	get_image_pointer3	0	6	1	0		IIISII
+625	get_image_pointer1	0	4	1	0		ISII
+626	get_image_type	0	1	1	0		S
+627	get_image_size	0	2	1	0		II
+628	get_image_time	0	8	1	0		iiiiiiii
+629	get_grayval_interpolated	3	1	1	0	FFs	F
+630	get_grayval	2	1	1	0	II	F
+631	get_region_thickness	0	2	1	0		II
+632	get_region_polygon	1	2	1	0	f	II
+633	get_region_points	0	2	1	0		II
+634	get_region_contour	0	2	1	0		II
+635	get_region_runs	0	3	1	0		III
+636	get_region_chain	0	3	1	0		iiI
+637	get_region_convex	0	2	1	0		II
+638	do_ocv_simple	7	1	1	0	hSssssf	F
+639	traind_ocv_proj	3	0	1	0	hSs	
+640	deserialize_ocv	1	1	0	0	h	h
+641	serialize_ocv	1	1	0	0	h	h
+642	read_ocv	1	1	0	0	s	h
+643	write_ocv	2	0	0	0	hs	
+644	close_all_ocvs	0	0	0	0		
+645	close_ocv	1	0	0	0	h	
+646	create_ocv_proj	1	1	0	0	S	h
+647	do_ocr_word_knn	4	4	2	0	hsii	SFsf
+648	deserialize_ocr_class_knn	1	1	0	0	h	h
+649	serialize_ocr_class_knn	1	1	0	0	h	h
+650	read_ocr_class_knn	1	1	0	0	s	h
+651	write_ocr_class_knn	2	0	0	0	hs	
+652	clear_all_ocr_class_knn	0	0	0	0		
+653	clear_ocr_class_knn	1	0	0	0	h	
+654	create_ocr_class_knn	7	1	0	0	iisSSSI	h
+655	trainf_ocr_class_knn	4	0	0	0	hSSI	
+656	get_features_ocr_class_knn	2	1	1	0	hs	F
+657	get_params_ocr_class_knn	1	7	0	0	h	iisSSsi
+658	do_ocr_multi_class_knn	1	2	2	0	h	SF
+659	do_ocr_single_class_knn	3	2	2	0	hII	SF
+660	select_feature_set_trainf_knn	7	3	0	0	SSsiiSF	hSF
+661	select_feature_set_trainf_mlp_protected	8	3	0	0	SSSsiiSF	hSF
+662	select_feature_set_trainf_mlp	7	3	0	0	SSsiiSF	hSF
+663	select_feature_set_trainf_svm_protected	8	3	0	0	SSSsiiSF	hSF
+664	select_feature_set_trainf_svm	7	3	0	0	SSsiiSF	hSF
+665	clear_all_lexica	0	0	0	0		
+666	clear_lexicon	1	0	0	0	h	
+667	suggest_lexicon	2	2	0	0	hs	si
+668	lookup_lexicon	2	1	0	0	hs	i
+669	inspect_lexicon	1	1	0	0	h	S
+670	import_lexicon	2	1	0	0	ss	h
+671	create_lexicon	2	1	0	0	sS	h
+672	clear_all_ocr_class_svm	0	0	0	0		
+673	clear_ocr_class_svm	1	0	0	0	H	
+674	deserialize_ocr_class_svm	1	1	0	0	h	h
+675	serialize_ocr_class_svm	1	1	0	0	h	h
+676	read_ocr_class_svm	1	1	0	0	s	h
+677	write_ocr_class_svm	2	0	0	0	hs	
+678	get_features_ocr_class_svm	2	1	1	0	hs	F
+679	do_ocr_word_svm	4	3	2	0	hsii	Ssf
+680	do_ocr_multi_class_svm	1	1	2	0	h	S
+681	do_ocr_single_class_svm	2	1	2	0	hI	S
+682	reduce_ocr_class_svm	4	1	0	0	hsif	h
+683	trainf_ocr_class_svm_protected	5	0	0	0	hSSfs	
+684	trainf_ocr_class_svm	4	0	0	0	hSfs	
+685	get_prep_info_ocr_class_svm	3	2	0	0	hSs	FF
+686	get_support_vector_num_ocr_class_svm	1	2	0	0	h	iI
+687	get_support_vector_ocr_class_svm	2	1	0	0	hI	f
+688	get_params_ocr_class_svm	1	11	0	0	h	iisSSsffssi
+689	create_ocr_class_svm	11	1	0	0	iisSSsffssi	h
+690	clear_all_ocr_class_mlp	0	0	0	0		
+691	clear_ocr_class_mlp	1	0	0	0	H	
+692	deserialize_ocr_class_mlp	1	1	0	0	h	h
+693	serialize_ocr_class_mlp	1	1	0	0	h	h
+694	read_ocr_class_mlp	1	1	0	0	s	h
+695	write_ocr_class_mlp	2	0	0	0	hs	
+696	get_features_ocr_class_mlp	2	1	1	0	hs	F
+697	do_ocr_word_mlp	4	4	2	0	hsii	SFsf
+698	do_ocr_multi_class_mlp	1	2	2	0	h	SF
+699	do_ocr_single_class_mlp	2	2	2	0	hI	SF
+700	trainf_ocr_class_mlp_protected	6	2	0	0	hSSiff	fF
+701	trainf_ocr_class_mlp	5	2	0	0	hSiff	fF
+702	get_prep_info_ocr_class_mlp	3	2	0	0	hSs	FF
+703	get_rejection_params_ocr_class_mlp	2	1	0	0	hS	S
+704	set_rejection_params_ocr_class_mlp	3	0	0	0	hSS	
+705	get_regularization_params_ocr_class_mlp	2	1	0	0	hs	F
+706	set_regularization_params_ocr_class_mlp	3	0	0	0	hsF	
+707	get_params_ocr_class_mlp	1	8	0	0	h	iisSSisi
+708	create_ocr_class_mlp	9	1	0	0	iisSSisii	h
+709	serialize_ocr	1	1	0	0	h	h
+710	deserialize_ocr	1	1	0	0	h	h
+711	write_ocr	2	0	0	0	hs	
+712	read_ocr	1	1	0	0	s	h
+713	do_ocr_single	1	2	2	0	h	SF
+714	do_ocr_multi	1	2	2	0	h	SF
+715	info_ocr_class_box	1	7	0	0	h	iiiiiSS
+716	create_ocr_class_box	5	1	0	0	iiiSS	h
+717	traind_ocr_class_box	2	1	2	0	hS	f
+718	trainf_ocr_class_box	2	1	0	0	hS	f
+719	protect_ocr_trainf	3	0	0	0	sSs	
+720	write_ocr_trainf	2	0	2	0	Ss	
+721	ocr_change_char	2	0	0	0	hS	
+722	close_ocr	1	0	0	0	h	
+723	sort_region	3	0	1	1	Sss	
+724	close_all_ocrs	0	0	0	0		
+725	testd_ocr_class_box	2	1	2	0	hS	F
+726	crop_domain_rel	4	0	1	1	iiii	
+727	ocr_get_features	1	1	1	0	h	F
+728	concat_ocr_trainf	2	0	0	0	Ss	
+729	write_ocr_trainf_image	2	0	1	0	Ss	
+730	append_ocr_trainf	2	0	2	0	Ss	
+731	read_ocr_trainf_names_protected	2	2	0	0	SS	SI
+732	read_ocr_trainf_names	1	2	0	0	S	SI
+733	read_ocr_trainf_select	2	1	0	1	SS	S
+734	read_ocr_trainf	1	1	0	1	S	S
+735	pruning	1	0	1	1	i	
+736	boundary	1	0	1	1	s	
+737	fitting	0	0	2	1		
+738	gen_struct_elements	3	0	0	1	sii	
+739	transpose_region	2	0	1	1	ii	
+740	thinning_seq	2	0	1	1	si	
+741	thinning_golay	2	0	1	1	si	
+742	thinning	3	0	3	1	iii	
+743	thickening_seq	2	0	1	1	si	
+744	thickening_golay	2	0	1	1	si	
+745	thickening	3	0	3	1	iii	
+746	hit_or_miss_seq	1	0	1	1	s	
+747	hit_or_miss_golay	2	0	1	1	si	
+748	hit_or_miss	2	0	3	1	ii	
+749	golay_elements	4	0	0	2	siii	
+750	morph_skiz	2	0	1	1	ii	
+751	morph_skeleton	0	0	1	1		
+752	morph_hat	0	0	2	1		
+753	bottom_hat	0	0	2	1		
+754	top_hat	0	0	2	1		
+755	minkowski_sub2	3	0	2	1	iii	
+756	minkowski_sub1	1	0	2	1	i	
+757	minkowski_add2	3	0	2	1	iii	
+758	minkowski_add1	1	0	2	1	i	
+759	closing_rectangle1	2	0	1	1	ii	
+760	closing_golay	2	0	1	1	si	
+761	closing_circle	1	0	1	1	f	
+762	closing	0	0	2	1		
+763	opening_seg	0	0	2	1		
+764	opening_golay	2	0	1	1	si	
+765	opening_rectangle1	2	0	1	1	ii	
+766	opening_circle	1	0	1	1	f	
+767	opening	0	0	2	1		
+768	erosion_seq	2	0	1	1	si	
+769	erosion_golay	3	0	1	1	sii	
+770	erosion_rectangle1	2	0	1	1	ii	
+771	erosion_circle	1	0	1	1	f	
+772	erosion2	3	0	2	1	iii	
+773	erosion1	1	0	2	1	i	
+774	dilation_seq	2	0	1	1	si	
+775	dilation_golay	3	0	1	1	sii	
+776	dilation_rectangle1	2	0	1	1	ii	
+777	dilation_circle	1	0	1	1	f	
+778	dilation2	3	0	2	1	iii	
+779	dilation1	1	0	2	1	i	
+780	gray_bothat	0	0	2	1		
+781	gray_tophat	0	0	2	1		
+782	gray_closing	0	0	2	1		
+783	gray_opening	0	0	2	1		
+784	gray_dilation	0	0	2	1		
+785	gray_erosion	0	0	2	1		
+786	read_gray_se	1	0	0	1	s	
+787	gen_disc_se	4	0	0	1	siif	
+788	get_metrology_object_model_contour	3	0	0	1	hIf	
+789	get_metrology_object_result_contour	4	0	0	1	hISf	
+790	align_metrology_model	4	0	0	0	hfff	
+791	add_metrology_object_generic	9	1	0	0	hSFffffSF	i
+792	get_metrology_model_param	2	1	0	0	hs	S
+793	set_metrology_model_param	3	0	0	0	hsS	
+794	deserialize_metrology_model	1	1	0	0	h	h
+795	serialize_metrology_model	1	1	0	0	h	h
+796	transform_metrology_object	6	0	0	0	hSFFFS	
+797	write_metrology_model	2	0	0	0	hs	
+798	read_metrology_model	1	1	0	0	s	h
+799	copy_metrology_model	2	1	0	0	hS	i
+800	copy_metrology_object	2	1	0	0	hS	I
+801	get_metrology_object_num_instances	2	1	0	0	hI	F
+802	get_metrology_object_result	5	1	0	0	hISSS	F
+803	get_metrology_object_measures	3	2	0	1	hSs	FF
+804	apply_metrology_model	1	0	1	0	h	
+805	get_metrology_object_indices	1	1	0	0	h	I
+806	reset_metrology_object_fuzzy_param	2	0	0	0	hS	
+807	reset_metrology_object_param	2	0	0	0	hS	
+808	get_metrology_object_fuzzy_param	3	1	0	0	hSS	F
+809	get_metrology_object_param	3	1	0	0	hSS	S
+810	set_metrology_object_fuzzy_param	4	0	0	0	hSSF	
+811	set_metrology_object_param	4	0	0	0	hSSS	
+812	add_metrology_object_rectangle2_measure	12	1	0	0	hFFFFFffffSF	i
+813	add_metrology_object_line_measure	11	1	0	0	hFFFFffffSF	i
+814	add_metrology_object_ellipse_measure	12	1	0	0	hFFFFFffffSF	i
+815	add_metrology_object_circle_measure	10	1	0	0	hFFFffffSF	i
+816	clear_all_metrology_models	0	0	0	0		
+817	clear_metrology_model	1	0	0	0	h	
+818	clear_metrology_object	2	0	0	0	hS	
+819	set_metrology_model_image_size	3	0	0	0	hii	
+820	create_metrology_model	0	1	0	0		h
+821	serialize_measure	1	1	0	0	h	h
+822	deserialize_measure	1	1	0	0	h	h
+823	write_measure	2	0	0	0	hs	
+824	read_measure	1	1	0	0	s	h
+825	measure_thresh	4	3	1	0	hffs	FFF
+826	close_all_measures	0	0	0	0		
+827	close_measure	1	0	0	0	h	
+828	measure_projection	1	1	1	0	h	F
+829	reset_fuzzy_measure	2	0	0	0	hs	
+830	set_fuzzy_measure_norm_pair	4	0	0	0	hfsF	
+831	set_fuzzy_measure	3	0	0	0	hsF	
+832	fuzzy_measure_pairing	7	10	1	0	hfffssi	FFFFFFFFFF
+833	fuzzy_measure_pairs	5	11	1	0	hfffs	FFFFFFFFFFF
+834	fuzzy_measure_pos	5	5	1	0	hfffs	FFFFF
+835	measure_pairs	5	8	1	0	hffss	FFFFFFFF
+836	measure_pos	5	4	1	0	hffss	FFFF
+837	translate_measure	3	0	0	0	hff	
+838	gen_measure_arc	9	1	0	0	ffffffiis	h
+839	gen_measure_rectangle2	8	1	0	0	fffffiis	h
+840	deserialize_matrix	1	1	0	0	h	h
+841	serialize_matrix	1	1	0	0	h	h
+842	read_matrix	1	1	0	0	s	h
+843	write_matrix	3	0	0	0	hss	
+844	orthogonal_decompose_matrix	4	2	0	0	hsss	hh
+845	decompose_matrix	2	2	0	0	hs	hh
+846	svd_matrix	3	3	0	0	hss	hhh
+847	generalized_eigenvalues_general_matrix	3	4	0	0	hhs	hhhh
+848	generalized_eigenvalues_symmetric_matrix	3	2	0	0	hhs	hh
+849	eigenvalues_general_matrix	2	4	0	0	hs	hhhh
+850	eigenvalues_symmetric_matrix	2	2	0	0	hs	hh
+851	solve_matrix	4	1	0	0	hsfh	h
+852	determinant_matrix	2	1	0	0	hs	f
+853	invert_matrix_mod	3	0	0	0	hsf	
+854	invert_matrix	3	1	0	0	hsf	h
+855	transpose_matrix_mod	1	0	0	0	h	
+856	transpose_matrix	1	1	0	0	h	h
+857	max_matrix	2	1	0	0	hs	h
+858	min_matrix	2	1	0	0	hs	h
+859	pow_matrix_mod	3	0	0	0	hsf	
+860	pow_matrix	3	1	0	0	hsf	h
+861	pow_element_matrix_mod	2	0	0	0	hh	
+862	pow_element_matrix	2	1	0	0	hh	h
+863	pow_scalar_element_matrix_mod	2	0	0	0	hf	
+864	pow_scalar_element_matrix	2	1	0	0	hf	h
+865	sqrt_matrix_mod	1	0	0	0	h	
+866	sqrt_matrix	1	1	0	0	h	h
+867	abs_matrix_mod	1	0	0	0	h	
+868	abs_matrix	1	1	0	0	h	h
+869	norm_matrix	2	1	0	0	hs	f
+870	mean_matrix	2	1	0	0	hs	h
+871	sum_matrix	2	1	0	0	hs	h
+872	div_element_matrix_mod	2	0	0	0	hh	
+873	div_element_matrix	2	1	0	0	hh	h
+874	mult_element_matrix_mod	2	0	0	0	hh	
+875	mult_element_matrix	2	1	0	0	hh	h
+876	scale_matrix_mod	2	0	0	0	hf	
+877	scale_matrix	2	1	0	0	hf	h
+878	sub_matrix_mod	2	0	0	0	hh	
+879	sub_matrix	2	1	0	0	hh	h
+880	add_matrix_mod	2	0	0	0	hh	
+881	add_matrix	2	1	0	0	hh	h
+882	mult_matrix_mod	3	0	0	0	hhs	
+883	mult_matrix	3	1	0	0	hhs	h
+884	get_size_matrix	1	2	0	0	h	ii
+885	repeat_matrix	3	1	0	0	hii	h
+886	copy_matrix	1	1	0	0	h	h
+887	set_diagonal_matrix	3	0	0	0	hhi	
+888	get_diagonal_matrix	2	1	0	0	hi	h
+889	set_sub_matrix	4	0	0	0	hhii	
+890	get_sub_matrix	5	1	0	0	hiiii	h
+891	set_full_matrix	2	0	0	0	hF	
+892	get_full_matrix	1	1	0	0	h	F
+893	set_value_matrix	4	0	0	0	hIIF	
+894	get_value_matrix	3	1	0	0	hII	F
+895	clear_all_matrices	0	0	0	0		
+896	clear_matrix	1	0	0	0	H	
+897	create_matrix	3	1	0	0	iiF	h
+898	clear_all_sample_identifiers	0	0	0	0		
+899	clear_sample_identifier	1	0	0	0	h	
+900	deserialize_sample_identifier	1	1	0	0	h	h
+901	read_sample_identifier	1	1	0	0	s	h
+902	serialize_sample_identifier	1	1	0	0	h	h
+903	write_sample_identifier	2	0	0	0	hs	
+904	apply_sample_identifier	5	2	1	0	hifSF	IF
+905	get_sample_identifier_param	2	1	0	0	hs	f
+906	set_sample_identifier_param	3	0	0	0	hsf	
+907	get_sample_identifier_object_info	3	1	0	0	hIS	I
+908	set_sample_identifier_object_info	4	0	0	0	hIsS	
+909	remove_sample_identifier_training_data	3	0	0	0	hii	
+910	remove_sample_identifier_preparation_data	3	0	0	0	hii	
+911	train_sample_identifier	3	0	0	0	hSF	
+912	add_sample_identifier_training_data	4	1	1	0	hiSF	i
+913	prepare_sample_identifier	4	0	0	0	hsSS	
+914	add_sample_identifier_preparation_data	4	1	1	0	hiSF	i
+915	create_sample_identifier	2	1	0	0	SS	h
+916	deserialize_shape_model	1	1	0	0	h	h
+917	read_shape_model	1	1	0	0	s	h
+918	serialize_shape_model	1	1	0	0	h	h
+919	write_shape_model	2	0	0	0	hs	
+920	clear_all_shape_models	0	0	0	0		
+921	clear_shape_model	1	0	0	0	h	
+922	get_shape_model_contours	2	0	0	1	hi	
+923	determine_shape_model_params	10	2	1	0	iffFFssIiS	SF
+924	get_shape_model_params	1	9	0	0	h	IfffFFFsi
+925	get_shape_model_origin	1	2	0	0	h	ff
+926	set_shape_model_origin	3	0	0	0	hff	
+927	find_aniso_shape_models	13	7	1	0	HFFFFFFFIFSIF	FFFFFFI
+928	find_scaled_shape_models	11	6	1	0	HFFFFFIFSIF	FFFFFI
+929	find_shape_models	9	5	1	0	HFFFIFSIF	FFFFI
+930	find_aniso_shape_model	13	6	1	0	hffffffFifSIf	FFFFFF
+931	find_scaled_shape_model	11	5	1	0	hffffFifSIf	FFFFF
+932	find_shape_model	9	4	1	0	hffFifSIf	FFFF
+933	set_shape_model_metric	3	0	1	0	hFs	
+934	set_shape_model_param	3	0	0	0	hSF	
+935	create_aniso_shape_model_xld	13	1	1	0	ifffffffffSsi	h
+936	create_scaled_shape_model_xld	10	1	1	0	iffffffSsi	h
+937	create_shape_model_xld	7	1	1	0	ifffSsi	h
+938	create_aniso_shape_model	14	1	1	0	ifffffffffSsIi	h
+939	create_scaled_shape_model	11	1	1	0	iffffffSsIi	h
+940	create_shape_model	8	1	1	0	ifffSsIi	h
+941	inspect_shape_model	2	0	1	2	iI	
+942	clear_all_descriptor_models	0	0	0	0		
+943	clear_descriptor_model	1	0	0	0	H	
+944	deserialize_descriptor_model	1	1	0	0	h	h
+945	serialize_descriptor_model	1	1	0	0	h	h
+946	read_descriptor_model	1	1	0	0	s	h
+947	write_descriptor_model	2	0	0	0	hs	
+948	find_calib_descriptor_model	9	2	1	0	hSISFFiFS	FF
+949	find_uncalib_descriptor_model	8	2	1	0	hSISFFiS	FF
+950	get_descriptor_model_points	3	2	0	0	hsi	FF
+951	get_descriptor_model_params	1	5	0	0	h	sSISI
+952	create_calib_descriptor_model	8	1	1	0	FFsSISIi	h
+953	create_uncalib_descriptor_model	6	1	1	0	sSISIi	h
+954	get_descriptor_model_results	3	1	0	0	his	S
+955	get_descriptor_model_origin	1	2	0	0	h	ff
+956	set_descriptor_model_origin	3	0	0	0	hff	
+957	get_deformable_model_origin	1	2	0	0	h	ff
+958	set_deformable_model_origin	3	0	0	0	hff	
+959	set_deformable_model_param	3	0	0	0	hSF	
+960	get_deformable_model_params	2	1	0	0	hS	S
+961	get_deformable_model_contours	2	0	0	1	hi	
+962	determine_deformable_model_params	12	2	1	0	iffFFssIiSFS	SF
+963	deserialize_deformable_model	1	1	0	0	h	h
+964	serialize_deformable_model	1	1	0	0	h	h
+965	read_deformable_model	1	1	0	0	s	h
+966	write_deformable_model	2	0	0	0	hs	
+967	clear_all_deformable_models	0	0	0	0		
+968	clear_deformable_model	1	0	0	0	H	
+969	find_local_deformable_model	15	3	1	3	hfffffffififSSI	FFF
+970	find_planar_calib_deformable_model	14	3	1	0	hfffffffifIfSI	FFF
+971	find_planar_uncalib_deformable_model	14	2	1	0	hfffffffifIfSI	FF
+972	set_local_deformable_model_metric	2	0	2	0	hs	
+973	set_planar_calib_deformable_model_metric	3	0	1	0	hFs	
+974	set_planar_uncalib_deformable_model_metric	3	0	1	0	hFs	
+975	create_local_deformable_model_xld	15	1	1	0	iFFffFffFfSsiSI	h
+976	create_planar_calib_deformable_model_xld	17	1	1	0	FFiFFffFffFfSsiSI	h
+977	create_planar_uncalib_deformable_model_xld	15	1	1	0	iFFffFffFfSsiSI	h
+978	create_local_deformable_model	16	1	1	0	iFFffFffFfSsIiSI	h
+979	create_planar_calib_deformable_model	18	1	1	0	FFiFFffFffFfSsIiSI	h
+980	create_planar_uncalib_deformable_model	16	1	1	0	iFFffFffFfSsIiSI	h
+981	clear_all_ncc_models	0	0	0	0		
+982	clear_ncc_model	1	0	0	0	h	
+983	deserialize_ncc_model	1	1	0	0	h	h
+984	serialize_ncc_model	1	1	0	0	h	h
+985	read_ncc_model	1	1	0	0	s	h
+986	write_ncc_model	2	0	0	0	hs	
+987	determine_ncc_model_params	5	2	1	0	iffsS	SF
+988	get_ncc_model_params	1	5	0	0	h	ifffs
+989	get_ncc_model_origin	1	2	0	0	h	ff
+990	set_ncc_model_origin	3	0	0	0	hff	
+991	find_ncc_model	8	4	1	0	hfffifsI	FFFF
+992	set_ncc_model_param	3	0	0	0	hSF	
+993	create_ncc_model	5	1	1	0	ifffs	h
+994	get_found_component_model	10	4	0	1	hIIFFFFIis	FFFF
+995	find_component_model	14	8	1	0	hIFFfifsssFSIF	IIFFFFFI
+996	clear_all_component_models	0	0	0	0		
+997	clear_component_model	1	0	0	0	h	
+998	get_component_model_tree	3	9	0	2	hIs	IIFFFFFFF
+999	get_component_model_params	1	3	0	0	h	FIH
+1000	deserialize_component_model	1	1	0	0	h	h
+1001	serialize_component_model	1	1	0	0	h	h
+1002	read_component_model	1	1	0	0	s	h
+1003	write_component_model	2	0	0	0	hs	
+1004	create_component_model	15	2	2	0	IIFffIIIIFIFsSS	hI
+1005	create_trained_component_model	10	2	0	0	hffIFIFsSS	hI
+1006	clear_all_training_components	0	0	0	0		
+1007	clear_training_components	1	0	0	0	h	
+1008	get_component_relations	3	7	0	1	his	FFFFFFF
+1009	get_training_components	4	4	0	1	hsss	FFFF
+1010	modify_component_relations	5	0	0	0	hSSFF	
+1011	deserialize_training_components	1	1	0	0	h	h
+1012	serialize_training_components	1	1	0	0	h	h
+1013	read_training_components	1	1	0	0	s	h
+1014	write_training_components	2	0	0	0	hs	
+1015	cluster_model_components	4	0	1	1	hsff	
+1016	inspect_clustered_components	4	0	0	1	hsff	
+1017	train_model_components	11	1	3	1	IIIFIIFssff	h
+1018	gen_initial_components	6	0	1	1	IIIsSF	
+1019	get_deformable_surface_matching_result	3	1	0	0	hSI	I
+1020	clear_deformable_surface_matching_result	1	0	0	0	H	
+1021	clear_deformable_surface_model	1	0	0	0	H	
+1022	deserialize_deformable_surface_model	1	1	0	0	h	h
+1023	serialize_deformable_surface_model	1	1	0	0	h	h
+1024	read_deformable_surface_model	1	1	0	0	s	h
+1025	write_deformable_surface_model	2	0	0	0	hs	
+1026	refine_deformable_surface_model	6	2	0	0	hhfhSS	FH
+1027	find_deformable_surface_model	6	2	0	0	hhffSS	FH
+1028	get_deformable_surface_model_param	2	1	0	0	hS	F
+1029	add_deformable_surface_model_reference_point	4	1	0	0	hFFF	I
+1030	add_deformable_surface_model_sample	2	0	0	0	hH	
+1031	create_deformable_surface_model	4	1	0	0	hfSS	h
+1032	get_surface_matching_result	3	1	0	0	hSi	I
+1033	clear_all_surface_matching_results	0	0	0	0		
+1034	clear_surface_matching_result	1	0	0	0	H	
+1035	clear_all_surface_models	0	0	0	0		
+1036	clear_surface_model	1	0	0	0	H	
+1037	deserialize_surface_model	1	1	0	0	h	h
+1038	serialize_surface_model	1	1	0	0	h	h
+1039	read_surface_model	1	1	0	0	s	h
+1040	write_surface_model	2	0	0	0	hs	
+1041	refine_surface_model_pose	7	3	0	0	hhFFsSS	FFH
+1042	find_surface_model	8	3	0	0	hhffFsSS	FFH
+1043	get_surface_model_param	2	1	0	0	hS	F
+1044	create_surface_model	4	1	0	0	hfSS	h
+1045	create_cam_pose_look_at_point	8	1	0	0	FFFFFFSF	F
+1046	convert_point_3d_spher_to_cart	5	3	0	0	FFFss	FFF
+1047	convert_point_3d_cart_to_spher	5	3	0	0	FFFss	FFF
+1048	clear_all_shape_model_3d	0	0	0	0		
+1049	clear_shape_model_3d	1	0	0	0	H	
+1050	deserialize_shape_model_3d	1	1	0	0	h	h
+1051	serialize_shape_model_3d	1	1	0	0	h	h
+1052	read_shape_model_3d	1	1	0	0	s	h
+1053	write_shape_model_3d	2	0	0	0	hs	
+1054	trans_pose_shape_model_3d	3	1	0	0	hFs	F
+1055	project_shape_model_3d	5	0	0	1	hFFsf	
+1056	get_shape_model_3d_contours	3	1	0	1	hii	F
+1057	get_shape_model_3d_params	2	1	0	0	hS	S
+1058	find_shape_model_3d	6	3	1	0	hffISI	FFF
+1059	create_shape_model_3d	17	1	0	0	hFfffsffffffffiSI	h
+1060	simplify_object_model_3d	5	1	0	0	HsfSS	H
+1061	distance_object_model_3d	6	0	0	0	hhFfSS	
+1062	union_object_model_3d	2	1	0	0	Hs	h
+1063	set_object_model_3d_attrib_mod	4	0	0	0	hSsF	
+1064	set_object_model_3d_attrib	4	1	0	0	hSsF	h
+1065	gen_empty_object_model_3d	0	1	0	0		h
+1066	sample_object_model_3d	5	1	0	0	HsFSF	H
+1067	register_object_model_3d_global	6	2	0	0	HFSISF	FF
+1068	register_object_model_3d_pair	5	2	0	0	hhsSF	FF
+1069	gen_object_model_3d_from_points	3	1	0	0	FFF	h
+1070	gen_box_object_model_3d	4	1	0	0	FFFF	H
+1071	gen_plane_object_model_3d	3	1	0	0	FFF	h
+1072	gen_sphere_object_model_3d_center	4	1	0	0	FFFF	H
+1073	gen_sphere_object_model_3d	2	1	0	0	FF	H
+1074	gen_cylinder_object_model_3d	4	1	0	0	FFFF	H
+1075	smallest_bounding_box_object_model_3d	2	4	0	0	Hs	FFFF
+1076	smallest_sphere_object_model_3d	1	2	0	0	H	FF
+1077	intersect_plane_object_model_3d	2	1	0	0	HF	H
+1078	convex_hull_object_model_3d	1	1	0	0	H	H
+1079	select_object_model_3d	5	1	0	0	HSsFF	H
+1080	area_object_model_3d	1	1	0	0	H	F
+1081	max_diameter_object_model_3d	1	1	0	0	H	F
+1082	moments_object_model_3d	2	1	0	0	HS	F
+1083	volume_object_model_3d_relative_to_plane	4	1	0	0	HFSS	F
+1084	reduce_object_model_3d_by_view	3	1	1	0	HFF	H
+1085	connection_object_model_3d	3	1	0	0	HSF	H
+1086	select_points_object_model_3d	4	1	0	0	HSFF	H
+1087	get_disp_object_model_3d_info	4	1	0	0	hFFS	I
+1088	render_object_model_3d	5	0	0	1	HFFSS	
+1089	disp_object_model_3d	6	0	0	0	hHFFSS	
+1090	copy_object_model_3d	2	1	0	0	hS	h
+1091	prepare_object_model_3d	5	0	0	0	HssSS	
+1092	object_model_3d_to_xyz	4	0	0	3	HsFF	
+1093	xyz_to_object_model_3d	0	1	3	0		h
+1094	get_object_model_3d_params	2	1	0	0	HS	S
+1095	project_object_model_3d	5	0	0	1	hFFSS	
+1096	rigid_trans_object_model_3d	2	1	0	0	HF	H
+1097	projective_trans_object_model_3d	2	1	0	0	HF	H
+1098	affine_trans_object_model_3d	2	1	0	0	HF	H
+1099	clear_all_object_model_3d	0	0	0	0		
+1100	clear_object_model_3d	1	0	0	0	H	
+1101	serialize_object_model_3d	1	1	0	0	h	h
+1102	deserialize_object_model_3d	1	1	0	0	h	h
+1103	write_object_model_3d	5	0	0	0	hssSS	
+1104	read_object_model_3d	4	2	0	0	ssSS	HS
+1105	read_kalman	1	4	0	0	s	IFFF
+1106	update_kalman	4	3	0	0	sIFF	IFF
+1107	filter_kalman	4	2	0	0	IFFF	FF
+1108	query_operator_info	0	1	0	0		S
+1109	query_param_info	0	1	0	0		S
+1110	get_operator_name	1	1	0	0	s	S
+1111	get_param_types	1	2	0	0	s	SS
+1112	get_param_num	1	6	0	0	s	siiiis
+1113	get_param_names	1	4	0	0	s	SSSS
+1114	get_operator_info	2	1	0	0	ss	S
+1115	get_param_info	3	1	0	0	sss	S
+1116	search_operator	1	1	0	0	s	S
+1117	get_keywords	1	1	0	0	s	S
+1118	get_chapter_info	1	1	0	0	S	S
+1119	channels_to_image	0	0	1	1		
+1120	image_to_channels	0	0	1	1		
+1121	compose7	0	0	7	1		
+1122	compose6	0	0	6	1		
+1123	compose5	0	0	5	1		
+1124	compose4	0	0	4	1		
+1125	compose3	0	0	3	1		
+1126	compose2	0	0	2	1		
+1127	decompose7	0	0	1	7		
+1128	decompose6	0	0	1	6		
+1129	decompose5	0	0	1	5		
+1130	decompose4	0	0	1	4		
+1131	decompose3	0	0	1	3		
+1132	decompose2	0	0	1	2		
+1133	count_channels	0	1	1	0		I
+1134	append_channel	0	0	2	1		
+1135	access_channel	1	0	1	1	i	
+1136	tile_images_offset	8	0	1	1	IIIIIIii	
+1137	tile_images	2	0	1	1	is	
+1138	tile_channels	2	0	1	1	is	
+1139	crop_domain	0	0	1	1		
+1140	crop_rectangle1	4	0	1	1	IIII	
+1141	crop_part	4	0	1	1	IIII	
+1142	change_format	2	0	1	1	ii	
+1143	change_domain	0	0	2	1		
+1144	add_channels	0	0	2	1		
+1145	rectangle1_domain	4	0	1	1	iiii	
+1146	reduce_domain	0	0	2	1		
+1147	full_domain	0	0	1	1		
+1148	get_domain	0	0	1	1		
+1149	hough_circles	3	0	1	1	III	
+1150	hough_circle_trans	1	0	1	1	I	
+1151	hough_lines_dir	8	2	1	2	iisiiiis	FF
+1152	hough_line_trans_dir	2	0	1	1	ii	
+1153	hough_lines	4	2	1	0	iiii	FF
+1154	hough_line_trans	1	0	1	1	i	
+1155	select_matching_lines	4	2	1	1	FFii	FF
+1156	find_rectification_grid	2	0	1	1	ff	
+1157	create_rectification_grid	3	0	0	0	fis	
+1158	connect_grid_points	4	0	1	1	FFIf	
+1159	gen_grid_rectification_map	5	0	2	2	isFFs	
+1160	gen_arbitrary_distortion_map	7	0	0	1	iFFiiis	
+1161	get_window_background_image	1	0	0	1	h	
+1162	set_drawing_object_callback	3	0	0	0	hSI	
+1163	detach_background_from_window	1	0	0	0	h	
+1164	attach_background_to_window	1	0	1	0	h	
+1165	detach_drawing_object_from_window	2	0	0	0	hh	
+1166	attach_drawing_object_to_window	2	0	0	0	hh	
+1167	update_window_pose	6	0	0	0	hffffs	
+1168	unproject_coordinates	3	3	1	0	hff	iii
+1169	get_os_window_handle	1	2	0	0	h	ii
+1170	set_window_dc	2	0	0	0	hi	
+1171	new_extern_window	5	1	0	0	iiiii	h
+1172	slide_image	3	0	0	0	hhh	
+1173	set_window_type	1	0	0	0	s	
+1174	set_window_extents	5	0	0	0	hiiii	
+1175	get_window_attr	1	1	0	0	s	s
+1176	set_window_attr	2	0	0	0	ss	
+1177	query_window_type	0	1	0	0		S
+1178	open_window	7	1	0	0	iiiiiss	h
+1179	open_textwindow	10	1	0	0	iiiiississ	h
+1180	move_rectangle	7	0	0	0	hIIIIII	
+1181	get_window_type	1	1	0	0	h	s
+1182	get_window_pointer3	1	5	0	0	h	iiiii
+1183	get_window_extents	1	4	0	0	h	iiii
+1184	dump_window_image	1	0	0	1	h	
+1185	dump_window	3	0	0	0	hSs	
+1186	copy_rectangle	8	0	0	0	hhIIIIII	
+1187	close_window	1	0	0	0	H	
+1188	clear_window	1	0	0	0	h	
+1189	clear_rectangle	5	0	0	0	hIIII	
+1190	write_string	2	0	0	0	hS	
+1191	set_tshape	2	0	0	0	hs	
+1192	set_tposition	3	0	0	0	hii	
+1193	read_string	3	1	0	0	hsi	s
+1194	read_char	1	2	0	0	h	ss
+1195	new_line	1	0	0	0	h	
+1196	get_tshape	1	1	0	0	h	s
+1197	get_tposition	1	2	0	0	h	ii
+1198	get_font_extents	1	4	0	0	h	iiii
+1199	get_string_extents	2	4	0	0	hS	iiii
+1200	query_font	1	1	0	0	h	S
+1201	query_tshape	1	1	0	0	h	S
+1202	set_font	2	0	0	0	hs	
+1203	get_font	1	1	0	0	h	s
+1204	get_display_scene_3d_info	5	1	0	0	hhFFS	I
+1205	set_scene_3d_to_world_pose	2	0	0	0	hF	
+1206	set_scene_3d_param	3	0	0	0	hss	
+1207	set_scene_3d_light_param	4	0	0	0	hiSS	
+1208	set_scene_3d_instance_pose	3	0	0	0	hIF	
+1209	set_scene_3d_instance_param	4	0	0	0	hISS	
+1210	set_scene_3d_camera_pose	3	0	0	0	hiF	
+1211	render_scene_3d	2	0	0	1	hi	
+1212	remove_scene_3d_light	2	0	0	0	hi	
+1213	remove_scene_3d_instance	2	0	0	0	hI	
+1214	remove_scene_3d_camera	2	0	0	0	hi	
+1215	display_scene_3d	3	0	0	0	hhs	
+1216	add_scene_3d_light	3	1	0	0	hFs	i
+1217	add_scene_3d_instance	3	1	0	0	hHF	i
+1218	add_scene_3d_camera	2	1	0	0	hF	i
+1219	clear_scene_3d	1	0	0	0	H	
+1220	create_scene_3d	0	1	0	0		h
+1221	get_window_param	2	1	0	0	hs	S
+1222	set_window_param	3	0	0	0	hsS	
+1223	set_shape	2	0	0	0	hs	
+1224	set_rgb	4	0	0	0	hIII	
+1225	set_pixel	2	0	0	0	hI	
+1226	set_part_style	2	0	0	0	hi	
+1227	set_part	5	0	0	0	hiiii	
+1228	set_paint	2	0	0	0	hS	
+1229	set_line_width	2	0	0	0	hf	
+1230	set_line_style	2	0	0	0	hI	
+1231	set_line_approx	2	0	0	0	hi	
+1232	set_insert	2	0	0	0	hs	
+1233	set_hsi	4	0	0	0	hIII	
+1234	set_gray	2	0	0	0	hI	
+1235	set_draw	2	0	0	0	hs	
+1236	set_comprise	2	0	0	0	hs	
+1237	set_colored	2	0	0	0	hi	
+1238	set_color	2	0	0	0	hS	
+1239	get_shape	1	1	0	0	h	s
+1240	get_rgb	1	3	0	0	h	III
+1241	get_pixel	1	1	0	0	h	I
+1242	get_part_style	1	1	0	0	h	i
+1243	get_part	1	4	0	0	h	iiii
+1244	get_paint	1	1	0	0	h	S
+1245	get_line_width	1	1	0	0	h	f
+1246	get_line_style	1	1	0	0	h	I
+1247	get_line_approx	1	1	0	0	h	i
+1248	get_insert	1	1	0	0	h	s
+1249	get_hsi	1	3	0	0	h	III
+1250	get_draw	1	1	0	0	h	s
+1251	get_comprise	1	1	0	0	h	s
+1252	query_shape	0	1	0	0		S
+1253	query_paint	1	1	0	0	h	S
+1254	query_line_width	0	2	0	0		ii
+1255	query_insert	1	1	0	0	h	S
+1256	query_gray	1	1	0	0	h	I
+1257	query_colored	0	1	0	0		I
+1258	query_all_colors	1	1	0	0	h	S
+1259	query_color	1	1	0	0	h	S
+1260	get_icon	1	0	0	1	h	
+1261	set_icon	1	0	1	0	h	
+1262	disp_region	1	0	1	0	h	
+1263	disp_rectangle2	6	0	0	0	hFFFFF	
+1264	disp_rectangle1	5	0	0	0	hFFFF	
+1265	disp_polygon	3	0	0	0	hII	
+1266	disp_line	5	0	0	0	hFFFF	
+1267	disp_cross	5	0	0	0	hFFff	
+1268	disp_image	1	0	1	0	h	
+1269	disp_channel	2	0	1	0	hI	
+1270	disp_color	1	0	1	0	h	
+1271	disp_ellipse	6	0	0	0	hIIFFF	
+1272	disp_distribution	5	0	0	0	hFiii	
+1273	disp_circle	4	0	0	0	hFFF	
+1274	disp_arrow	6	0	0	0	hFFFFf	
+1275	disp_arc	6	0	0	0	hfffII	
+1276	disp_obj	1	0	1	0	h	
+1277	set_mshape	2	0	0	0	hs	
+1278	get_mshape	1	1	0	0	h	s
+1279	query_mshape	1	1	0	0	h	S
+1280	get_mposition_sub_pix	1	3	0	0	h	ffi
+1281	get_mposition	1	3	0	0	h	iii
+1282	get_mbutton_sub_pix	1	3	0	0	h	ffi
+1283	get_mbutton	1	3	0	0	h	iii
+1284	write_lut	2	0	0	0	hs	
+1285	disp_lut	4	0	0	0	hiii	
+1286	query_lut	1	1	0	0	h	S
+1287	get_lut_style	1	3	0	0	h	fff
+1288	set_lut_style	4	0	0	0	hfff	
+1289	get_lut	1	1	0	0	h	S
+1290	set_lut	2	0	0	0	hS	
+1291	get_fix	1	1	0	0	h	s
+1292	set_fix	2	0	0	0	hs	
+1293	get_fixed_lut	1	1	0	0	h	s
+1294	set_fixed_lut	2	0	0	0	hs	
+1295	create_drawing_object_text	3	1	0	0	iis	h
+1296	get_drawing_object_iconic	1	0	0	1	h	
+1297	clear_drawing_object	1	0	0	0	h	
+1298	set_drawing_object_params	3	0	0	0	hSF	
+1299	get_drawing_object_params	2	1	0	0	hS	F
+1300	set_drawing_object_xld	1	0	1	0	h	
+1301	create_drawing_object_xld	2	1	0	0	FF	h
+1302	create_drawing_object_circle_sector	5	1	0	0	fffff	h
+1303	create_drawing_object_ellipse_sector	7	1	0	0	fffffff	h
+1304	create_drawing_object_line	4	1	0	0	ffff	h
+1305	create_drawing_object_circle	3	1	0	0	fff	h
+1306	create_drawing_object_ellipse	5	1	0	0	fffff	h
+1307	create_drawing_object_rectangle2	5	1	0	0	fffff	h
+1308	create_drawing_object_rectangle1	4	1	0	0	ffff	h
+1309	drag_region3	3	0	2	1	hii	
+1310	drag_region2	3	0	1	1	hii	
+1311	drag_region1	1	0	1	1	h	
+1312	draw_nurbs_interp_mod	10	6	0	1	hsssssiFFF	FFFFFF
+1313	draw_nurbs_interp	6	6	0	1	hssssi	FFFFFF
+1314	draw_nurbs_mod	10	3	0	1	hsssssiFFF	FFF
+1315	draw_nurbs	6	3	0	1	hssssi	FFF
+1316	draw_xld_mod	6	0	1	1	hsssss	
+1317	draw_xld	5	0	0	1	hssss	
+1318	draw_rectangle2_mod	6	5	0	0	hfffff	fffff
+1319	draw_rectangle2	1	5	0	0	h	fffff
+1320	draw_rectangle1_mod	5	4	0	0	hffff	ffff
+1321	draw_rectangle1	1	4	0	0	h	ffff
+1322	draw_point_mod	3	2	0	0	hff	ff
+1323	draw_point	1	2	0	0	h	ff
+1324	draw_line_mod	5	4	0	0	hffff	ffff
+1325	draw_line	1	4	0	0	h	ffff
+1326	draw_ellipse_mod	6	5	0	0	hfffff	fffff
+1327	draw_ellipse	1	5	0	0	h	fffff
+1328	draw_circle_mod	4	3	0	0	hfff	fff
+1329	draw_circle	1	3	0	0	h	fff
+1330	draw_region	1	0	0	1	h	
+1331	draw_polygon	1	0	0	1	h	
+1332	projection_pl	6	2	0	0	FFFFFF	FF
+1333	get_points_ellipse	6	2	0	0	Ffffff	FF
+1334	intersection_ll	8	3	0	0	FFFFFFFF	FFI
+1335	intersection_contours_xld	1	3	2	0	s	FFi
+1336	intersection_circle_contour_xld	6	2	1	0	fffffs	FF
+1337	intersection_circles	12	3	0	0	fffffsfffffs	FFi
+1338	intersection_line_contour_xld	4	3	1	0	ffff	FFi
+1339	intersection_line_circle	10	2	0	0	fffffffffs	FF
+1340	intersection_lines	8	3	0	0	ffffffff	ffi
+1341	intersection_segment_contour_xld	4	3	1	0	ffff	FFi
+1342	intersection_segment_circle	10	2	0	0	fffffffffs	FF
+1343	intersection_segment_line	8	3	0	0	ffffffff	FFi
+1344	intersection_segments	8	3	0	0	ffffffff	FFi
+1345	clear_distance_transform_xld	1	0	0	0	h	
+1346	apply_distance_transform_xld	1	0	1	1	h	
+1347	read_distance_transform_xld	1	1	0	0	s	h
+1348	deserialize_distance_transform_xld	1	1	0	0	h	h
+1349	serialize_distance_transform_xld	1	1	0	0	h	h
+1350	write_distance_transform_xld	2	0	0	0	hs	
+1351	set_distance_transform_xld_param	3	0	0	0	hSS	
+1352	get_distance_transform_xld_param	2	1	0	0	hS	S
+1353	get_distance_transform_xld_contour	1	0	0	1	h	
+1354	create_distance_transform_xld	2	1	1	0	sf	h
+1355	distance_contours_xld	1	0	2	1	s	
+1356	distance_cc_min	1	1	2	0	S	F
+1357	distance_cc	1	2	2	0	S	FF
+1358	distance_sc	4	2	1	0	FFFF	FF
+1359	distance_lc	4	2	1	0	FFFF	FF
+1360	distance_pc	2	2	1	0	FF	FF
+1361	distance_sr	4	2	1	0	FFFF	FF
+1362	distance_lr	4	2	1	0	FFFF	FF
+1363	distance_pr	2	2	1	0	FF	FF
+1364	angle_lx	4	1	0	0	FFFF	F
+1365	angle_ll	8	1	0	0	FFFFFFFF	F
+1366	distance_sl	8	2	0	0	FFFFFFFF	FF
+1367	distance_ss	8	2	0	0	FFFFFFFF	FF
+1368	distance_ps	6	2	0	0	FFFFFF	FF
+1369	distance_pl	6	1	0	0	FFFFFF	F
+1370	distance_pp	4	1	0	0	FFFF	F
+1371	compose_funct_1d	3	1	0	0	FFs	F
+1372	invert_funct_1d	1	1	0	0	F	F
+1373	derivate_funct_1d	2	1	0	0	Fs	F
+1374	local_min_max_funct_1d	3	2	0	0	Fss	FF
+1375	zero_crossings_funct_1d	1	1	0	0	F	F
+1376	scale_y_funct_1d	3	1	0	0	Fff	F
+1377	negate_funct_1d	1	1	0	0	F	F
+1378	abs_funct_1d	1	1	0	0	F	F
+1379	get_y_value_funct_1d	3	1	0	0	FFs	F
+1380	get_pair_funct_1d	2	2	0	0	FI	FF
+1381	num_points_funct_1d	1	1	0	0	F	i
+1382	y_range_funct_1d	1	2	0	0	F	ff
+1383	x_range_funct_1d	1	2	0	0	F	ff
+1384	funct_1d_to_pairs	1	2	0	0	F	FF
+1385	sample_funct_1d	5	1	0	0	Ffffs	F
+1386	transform_funct_1d	2	1	0	0	FF	F
+1387	match_funct_1d_trans	5	3	0	0	FFsFS	FfF
+1388	distance_funct_1d	4	1	0	0	FFSF	F
+1389	smooth_funct_1d_gauss	2	1	0	0	Ff	F
+1390	integrate_funct_1d	1	2	0	0	F	fF
+1391	read_funct_1d	1	1	0	0	s	F
+1392	write_funct_1d	2	0	0	0	Fs	
+1393	create_funct_1d_array	1	1	0	0	F	F
+1394	create_funct_1d_pairs	2	1	0	0	FF	F
+1395	smooth_funct_1d_mean	3	1	0	0	Iii	F
+1396	texture_laws	3	0	1	1	sii	
+1397	deviation_image	2	0	1	1	ii	
+1398	entropy_image	2	0	1	1	ii	
+1399	isotropic_diffusion	2	0	1	1	fi	
+1400	anisotropic_diffusion	4	0	1	1	sffi	
+1401	smooth_image	2	0	1	1	sf	
+1402	sigma_image	3	0	1	1	iii	
+1403	midrange_image	1	0	2	1	s	
+1404	trimmed_mean	2	0	2	1	is	
+1405	median_separate	3	0	1	1	iis	
+1406	median_rect	2	0	1	1	ii	
+1407	median_image	3	0	1	1	sis	
+1408	median_weighted	2	0	1	1	si	
+1409	rank_rect	3	0	1	1	iii	
+1410	rank_image	2	0	2	1	is	
+1411	dual_rank	4	0	1	1	siis	
+1412	mean_image	2	0	1	1	ii	
+1413	info_smooth	2	2	0	0	sf	iI
+1414	binomial_filter	2	0	1	1	ii	
+1415	gauss_image	1	0	1	1	i	
+1416	gauss_filter	1	0	1	1	i	
+1417	eliminate_min_max	4	0	1	1	iifi	
+1418	fill_interlace	1	0	1	1	s	
+1419	rank_n	1	0	1	1	i	
+1420	mean_n	0	0	1	1		
+1421	eliminate_sp	4	0	1	1	iiii	
+1422	mean_sp	4	0	1	1	iiii	
+1423	points_sojka	7	2	1	0	ifffffs	FF
+1424	dots_image	3	0	1	1	isi	
+1425	local_min_sub_pix	3	2	1	0	sff	FF
+1426	local_max_sub_pix	3	2	1	0	sff	FF
+1427	saddle_points_sub_pix	3	2	1	0	sff	FF
+1428	critical_points_sub_pix	3	6	1	0	sff	FFFFFF
+1429	points_harris	4	2	1	0	ffff	FF
+1430	points_harris_binomial	5	2	1	0	iiffs	FF
+1431	points_lepetit	5	2	1	0	iiiis	II
+1432	points_foerstner	7	10	1	0	fffffss	FFFFFFFFFF
+1433	estimate_noise	2	1	1	0	sf	F
+1434	noise_distribution_mean	1	1	2	0	i	F
+1435	add_noise_white	1	0	1	1	f	
+1436	add_noise_distribution	1	0	1	1	F	
+1437	gauss_distribution	1	1	0	0	f	F
+1438	sp_distribution	2	1	0	0	ff	F
+1439	deviation_n	0	0	1	1		
+1440	inpainting_texture	5	0	2	1	iifsf	
+1441	inpainting_ct	5	0	2	1	ffffF	
+1442	inpainting_mcf	3	0	2	1	ffi	
+1443	inpainting_ced	4	0	2	1	fffi	
+1444	inpainting_aniso	5	0	2	1	sffif	
+1445	harmonic_interpolation	1	0	2	1	f	
+1446	expand_domain_gray	1	0	1	1	i	
+1447	topographic_sketch	0	0	1	1		
+1448	linear_trans_color	1	0	1	1	F	
+1449	gen_principal_comp_trans	0	5	1	0		FFFFF
+1450	principal_comp	0	1	1	1		F
+1451	fuzzy_entropy	2	1	2	0	ii	F
+1452	fuzzy_perimeter	2	1	2	0	ii	F
+1453	gray_closing_shape	3	0	1	1	ffs	
+1454	gray_opening_shape	3	0	1	1	ffs	
+1455	gray_erosion_shape	3	0	1	1	ffs	
+1456	gray_dilation_shape	3	0	1	1	ffs	
+1457	gray_range_rect	2	0	1	1	ii	
+1458	gray_closing_rect	2	0	1	1	ii	
+1459	gray_opening_rect	2	0	1	1	ii	
+1460	gray_erosion_rect	2	0	1	1	ii	
+1461	gray_dilation_rect	2	0	1	1	ii	
+1462	gray_skeleton	0	0	1	1		
+1463	lut_trans	1	0	1	1	I	
+1464	convol_image	2	0	1	1	Ss	
+1465	convert_image_type	1	0	1	1	s	
+1466	real_to_vector_field	1	0	2	1	s	
+1467	vector_field_to_real	0	0	1	2		
+1468	real_to_complex	0	0	2	1		
+1469	complex_to_real	0	0	1	2		
+1470	region_to_mean	0	0	2	1		
+1471	gray_inside	0	0	1	1		
+1472	symmetry	3	0	1	1	iff	
+1473	select_grayvalues_from_channels	0	0	2	1		
+1474	depth_from_focus	2	0	1	2	SS	
+1475	scene_flow_calib	7	1	5	0	ffSSFFF	H
+1476	scene_flow_uncalib	4	0	5	2	ffSS	
+1477	unwarp_image_vector_field	0	0	2	1		
+1478	derivate_vector_field	2	0	1	1	Fs	
+1479	vector_field_length	1	0	1	1	s	
+1480	optical_flow_mg	7	0	2	1	sffffSS	
+1481	exhaustive_match_mg	3	0	2	1	sii	
+1482	create_template_rot	6	1	1	0	ifffss	h
+1483	create_template	4	1	1	0	iiss	h
+1484	serialize_template	1	1	0	0	h	h
+1485	deserialize_template	1	1	0	0	h	h
+1486	write_template	2	0	0	0	hs	
+1487	read_template	1	1	0	0	s	h
+1488	clear_all_templates	0	0	0	0		
+1489	clear_template	1	0	0	0	h	
+1490	set_offset_template	2	0	0	0	hi	
+1491	set_reference_template	3	0	0	0	hff	
+1492	adapt_template	1	0	1	0	h	
+1493	fast_match_mg	3	0	1	1	hfI	
+1494	best_match_pre_mg	5	3	1	0	hfsii	fff
+1495	best_match_mg	5	3	1	0	hfsii	fff
+1496	fast_match	2	0	1	1	hf	
+1497	best_match_rot_mg	6	4	1	0	hfffsi	FFFF
+1498	best_match_rot	5	4	1	0	hfffs	FFFF
+1499	best_match	3	3	1	0	hfs	FFF
+1500	exhaustive_match	1	0	3	1	s	
+1501	corner_response	2	0	1	1	if	
+1502	gen_gauss_pyramid	2	0	1	1	sf	
+1503	monotony	0	0	1	1		
+1504	bandpass_image	1	0	1	1	s	
+1505	lines_color	5	0	1	1	fffss	
+1506	lines_gauss	7	0	1	1	fffssss	
+1507	lines_facet	4	0	1	1	iffs	
+1508	gen_filter_mask	4	0	0	1	Sfii	
+1509	gen_mean_filter	8	0	0	1	sfffssii	
+1510	gen_gauss_filter	7	0	0	1	fffssii	
+1511	gen_derivative_filter	6	0	0	1	sissii	
+1512	gen_std_bandpass	7	0	0	1	ffsssii	
+1513	gen_sin_bandpass	5	0	0	1	fssii	
+1514	gen_bandfilter	6	0	0	1	ffssii	
+1515	gen_bandpass	6	0	0	1	ffssii	
+1516	gen_lowpass	5	0	0	1	fssii	
+1517	gen_highpass	5	0	0	1	fssii	
+1518	power_ln	0	0	1	1		
+1519	power_real	0	0	1	1		
+1520	power_byte	0	0	1	1		
+1521	phase_deg	0	0	1	1		
+1522	phase_rad	0	0	1	1		
+1523	energy_gabor	0	0	2	1		
+1524	convol_gabor	0	0	2	2		
+1525	gen_gabor	8	0	0	1	ffffssii	
+1526	phase_correlation_fft	0	0	2	1		
+1527	correlation_fft	0	0	2	1		
+1528	convol_fft	0	0	2	1		
+1529	deserialize_fft_optimization_data	1	0	0	0	h	
+1530	serialize_fft_optimization_data	0	1	0	0		h
+1531	read_fft_optimization_data	1	0	0	0	s	
+1532	write_fft_optimization_data	1	0	0	0	s	
+1533	optimize_rft_speed	3	0	0	0	iis	
+1534	optimize_fft_speed	3	0	0	0	iis	
+1535	rft_generic	4	0	1	1	sssi	
+1536	fft_image_inv	0	0	1	1		
+1537	fft_image	0	0	1	1		
+1538	fft_generic	5	0	1	1	sisss	
+1539	shock_filter	4	0	1	1	fisf	
+1540	mean_curvature_flow	3	0	1	1	ffi	
+1541	coherence_enhancing_diff	4	0	1	1	fffi	
+1542	equ_histo_image	0	0	1	1		
+1543	illuminate	3	0	1	1	iif	
+1544	emphasize	3	0	1	1	iif	
+1545	scale_image_max	0	0	1	1		
+1546	robinson_dir	0	0	1	2		
+1547	robinson_amp	0	0	1	1		
+1548	kirsch_dir	0	0	1	2		
+1549	kirsch_amp	0	0	1	1		
+1550	frei_dir	0	0	1	2		
+1551	frei_amp	0	0	1	1		
+1552	prewitt_dir	0	0	1	2		
+1553	prewitt_amp	0	0	1	1		
+1554	sobel_amp	2	0	1	1	sI	
+1555	sobel_dir	2	0	1	2	sI	
+1556	roberts	1	0	1	1	s	
+1557	laplace	3	0	1	1	sIs	
+1558	highpass_image	2	0	1	1	ii	
+1559	info_edges	3	2	0	0	ssf	iI
+1560	edges_color_sub_pix	4	0	1	1	sfff	
+1561	edges_color	5	0	1	2	sfsii	
+1562	edges_sub_pix	4	0	1	1	sfii	
+1563	edges_image	5	0	1	2	sfsii	
+1564	derivate_gauss	2	0	1	1	Fs	
+1565	laplace_of_gauss	1	0	1	1	f	
+1566	diff_of_gauss	2	0	1	1	ff	
+1567	close_edges_length	2	0	2	1	ii	
+1568	close_edges	1	0	2	1	i	
+1569	detect_edge_segments	4	4	1	0	iiii	IIII
+1570	clear_all_color_trans_luts	0	0	0	0		
+1571	clear_color_trans_lut	1	0	0	0	h	
+1572	apply_color_trans_lut	1	0	3	3	h	
+1573	create_color_trans_lut	3	1	0	0	ssi	h
+1574	cfa_to_rgb	2	0	1	1	ss	
+1575	rgb1_to_gray	0	0	1	1		
+1576	rgb3_to_gray	0	0	3	1		
+1577	trans_from_rgb	1	0	3	3	s	
+1578	trans_to_rgb	1	0	3	3	s	
+1579	bit_mask	1	0	1	1	i	
+1580	bit_slice	1	0	1	1	i	
+1581	bit_rshift	1	0	1	1	i	
+1582	bit_lshift	1	0	1	1	i	
+1583	bit_not	0	0	1	1		
+1584	bit_xor	0	0	2	1		
+1585	bit_or	0	0	2	1		
+1586	bit_and	0	0	2	1		
+1587	gamma_image	5	0	1	1	ffffs	
+1588	pow_image	1	0	1	1	f	
+1589	exp_image	1	0	1	1	s	
+1590	log_image	1	0	1	1	s	
+1591	atan2_image	0	0	2	1		
+1592	atan_image	0	0	1	1		
+1593	acos_image	0	0	1	1		
+1594	asin_image	0	0	1	1		
+1595	tan_image	0	0	1	1		
+1596	cos_image	0	0	1	1		
+1597	sin_image	0	0	1	1		
+1598	abs_diff_image	1	0	2	1	f	
+1599	sqrt_image	0	0	1	1		
+1600	sub_image	2	0	2	1	ff	
+1601	scale_image	2	0	1	1	ff	
+1602	div_image	2	0	2	1	ff	
+1603	mult_image	2	0	2	1	ff	
+1604	add_image	2	0	2	1	ff	
+1605	abs_image	0	0	1	1		
+1606	min_image	0	0	2	1		
+1607	max_image	0	0	2	1		
+1608	invert_image	0	0	1	1		
+1609	adjust_mosaic_images	7	0	1	1	IIiFsSs	
+1610	gen_cube_map_mosaic	5	0	1	6	FFiSs	
+1611	gen_spherical_mosaic	9	0	1	1	FFfffffSs	
+1612	gen_bundle_adjusted_mosaic	3	1	1	1	FSs	F
+1613	gen_projective_mosaic	6	1	1	1	iIIFSs	F
+1614	projective_trans_image_size	5	0	1	1	Fsiis	
+1615	projective_trans_image	4	0	1	1	Fsss	
+1616	affine_trans_image_size	4	0	1	1	Fsii	
+1617	affine_trans_image	3	0	1	1	Fss	
+1618	zoom_image_factor	3	0	1	1	ffs	
+1619	zoom_image_size	3	0	1	1	iis	
+1620	mirror_image	1	0	1	1	s	
+1621	rotate_image	2	0	1	1	fs	
+1622	polar_trans_image_inv	9	0	1	1	ffffffiis	
+1623	polar_trans_image_ext	9	0	1	1	ffffffiis	
+1624	polar_trans_image	4	0	1	1	iiii	
+1625	vector_field_to_hom_mat2d	0	1	1	0		F
+1626	deserialize_xld	1	0	0	1	h	
+1627	serialize_xld	0	1	1	0		h
+1628	read_polygon_xld_dxf	3	1	0	1	sSF	S
+1629	write_polygon_xld_dxf	1	0	1	0	s	
+1630	read_contour_xld_dxf	3	1	0	1	sSF	S
+1631	write_contour_xld_dxf	1	0	1	0	s	
+1632	copy_file	2	0	0	0	ss	
+1633	set_current_dir	1	0	0	0	s	
+1634	get_current_dir	0	1	0	0		s
+1635	remove_dir	1	0	0	0	s	
+1636	make_dir	1	0	0	0	s	
+1637	list_files	2	1	0	0	sS	S
+1638	delete_file	1	0	0	0	s	
+1639	file_exists	1	1	0	0	s	i
+1640	read_object	1	0	0	1	s	
+1641	write_object	1	0	1	0	s	
+1642	deserialize_object	1	0	0	1	h	
+1643	serialize_object	0	1	1	0		h
+1644	deserialize_image	1	0	0	1	h	
+1645	serialize_image	0	1	1	0		h
+1646	deserialize_region	1	0	0	1	h	
+1647	serialize_region	0	1	1	0		h
+1648	write_region	1	0	1	0	s	
+1649	write_image	3	0	1	0	siS	
+1650	read_sequence	13	0	0	1	iiiiiiissssis	
+1651	read_region	1	0	0	1	s	
+1652	read_image	1	0	0	1	S	
+1653	open_file	2	1	0	0	sS	h
+1654	fwrite_string	2	0	0	0	hS	
+1655	fread_line	1	2	0	0	h	si
+1656	fread_string	1	2	0	0	h	si
+1657	fread_char	1	1	0	0	h	s
+1658	fnew_line	1	0	0	0	h	
+1659	close_file	1	0	0	0	H	
+1660	close_all_files	0	0	0	0		
+1661	test_closed_xld	0	1	1	0		I
+1662	get_grayval_contour_xld	1	1	2	0	s	F
+1663	moments_any_points_xld	6	1	1	0	sFFFII	F
+1664	eccentricity_points_xld	0	1	1	0		F
+1665	elliptic_axis_points_xld	0	3	1	0		FFF
+1666	orientation_points_xld	0	1	1	0		F
+1667	moments_points_xld	0	3	1	0		FFF
+1668	area_center_points_xld	0	3	1	0		FFF
+1669	test_self_intersection_xld	1	1	1	0	s	I
+1670	select_xld_point	2	0	1	1	ff	
+1671	test_xld_point	2	1	1	0	FF	I
+1672	select_shape_xld	4	0	1	1	SsFF	
+1673	orientation_xld	0	1	1	0		F
+1674	eccentricity_xld	0	3	1	0		FFF
+1675	compactness_xld	0	1	1	0		F
+1676	diameter_xld	0	5	1	0		FFFFF
+1677	convexity_xld	0	1	1	0		F
+1678	circularity_xld	0	1	1	0		F
+1679	elliptic_axis_xld	0	3	1	0		FFF
+1680	smallest_rectangle2_xld	0	5	1	0		FFFFF
+1681	smallest_rectangle1_xld	0	4	1	0		FFFF
+1682	smallest_circle_xld	0	3	1	0		FFF
+1683	shape_trans_xld	1	0	1	1	s	
+1684	length_xld	0	1	1	0		F
+1685	moments_any_xld	7	1	1	0	sSFFFII	F
+1686	moments_xld	0	3	1	0		FFF
+1687	area_center_xld	0	4	1	0		FFFS
+1688	moments_region_central_invar	0	4	1	0		FFFF
+1689	moments_region_central	0	4	1	0		FFFF
+1690	moments_region_3rd_invar	0	4	1	0		FFFF
+1691	moments_region_3rd	0	4	1	0		FFFF
+1692	smallest_rectangle2	0	5	1	0		FFFFF
+1693	smallest_rectangle1	0	4	1	0		IIII
+1694	smallest_circle	0	3	1	0		FFF
+1695	select_shape_proto	3	0	2	1	Sff	
+1696	region_features	1	1	1	0	S	F
+1697	select_shape	4	0	1	1	SsFF	
+1698	runlength_features	0	5	1	0		IFFFI
+1699	find_neighbors	1	2	2	0	i	II
+1700	moments_region_2nd_rel_invar	0	2	1	0		FF
+1701	moments_region_2nd_invar	0	3	1	0		FFF
+1702	moments_region_2nd	0	5	1	0		FFFFF
+1703	distance_rr_min	0	5	2	0		FIIII
+1704	distance_rr_min_dil	0	1	2	0		I
+1705	diameter_region	0	5	1	0		IIIIF
+1706	test_region_point	2	1	1	0	II	i
+1707	get_region_index	2	1	1	0	ii	I
+1708	select_region_point	2	0	1	1	ii	
+1709	select_shape_std	2	0	1	1	sf	
+1710	hamming_distance_norm	1	2	2	0	S	IF
+1711	hamming_distance	0	2	2	0		IF
+1712	eccentricity	0	3	1	0		FFF
+1713	euler_number	0	1	1	0		I
+1714	orientation_region	0	1	1	0		F
+1715	elliptic_axis	0	3	1	0		FFF
+1716	select_region_spatial	1	2	2	0	s	II
+1717	spatial_relation	1	4	2	0	i	IISS
+1718	convexity	0	1	1	0		F
+1719	contlength	0	1	1	0		F
+1720	connect_and_holes	0	2	1	0		II
+1721	rectangularity	0	1	1	0		F
+1722	compactness	0	1	1	0		F
+1723	circularity	0	1	1	0		F
+1724	area_holes	0	1	1	0		I
+1725	area_center	0	3	1	0		IFF
+1726	runlength_distribution	0	2	1	0		II
+1727	roundness	0	4	1	0		FFFF
+1728	inner_rectangle1	0	4	1	0		IIII
+1729	inner_circle	0	3	1	0		FFF
+1730	select_lines_longest	5	4	0	0	IIIIi	IIII
+1731	partition_lines	8	8	0	0	IIIISsSS	IIIIIIII
+1732	select_lines	8	4	0	0	IIIISsSS	IIII
+1733	line_position	4	4	0	0	FFFF	FFFF
+1734	line_orientation	4	1	0	0	FFFF	F
+1735	approx_chain_simple	2	10	0	0	II	IIFIIIIIII
+1736	approx_chain	14	10	0	0	IIfffffffiifff	IIFIIIIIII
+1737	fit_surface_first_order	3	3	2	0	sif	FFF
+1738	fit_surface_second_order	3	6	2	0	sif	FFFFFF
+1739	gen_image_surface_second_order	11	0	0	1	sffffffffii	
+1740	gen_image_surface_first_order	8	0	0	1	sfffffii	
+1741	shape_histo_point	3	2	2	0	sii	FF
+1742	shape_histo_all	1	2	2	0	s	FF
+1743	gray_features	1	1	2	0	S	F
+1744	select_gray	4	0	2	1	SsFF	
+1745	min_max_gray	1	3	2	0	f	FFF
+1746	intensity	0	2	2	0		FF
+1747	gray_histo_range	3	2	2	0	ffi	If
+1748	histo_2dim	0	0	3	1		
+1749	gray_histo_abs	1	1	2	0	f	I
+1750	gray_histo	0	2	2	0		IF
+1751	entropy_gray	0	2	2	0		FF
+1752	cooc_feature_matrix	0	4	1	0		ffff
+1753	cooc_feature_image	2	4	2	0	ii	FFFF
+1754	gen_cooc_matrix	2	0	2	1	ii	
+1755	moments_gray_plane	0	5	2	0		FFFFF
+1756	plane_deviation	0	1	2	0		F
+1757	elliptic_axis_gray	0	3	2	0		FFF
+1758	area_center_gray	0	3	2	0		FFF
+1759	gray_projections	1	2	2	0	s	FF
+1760	get_data_code_2d_objects	3	0	0	1	his	
+1761	get_data_code_2d_results	3	1	0	0	hsS	S
+1762	find_data_code_2d	3	2	1	1	hSI	IS
+1763	set_data_code_2d_param	3	0	0	0	hSS	
+1764	get_data_code_2d_param	2	1	0	0	hS	S
+1765	query_data_code_2d_params	2	1	0	0	hs	S
+1766	deserialize_data_code_2d_model	1	1	0	0	h	h
+1767	serialize_data_code_2d_model	1	1	0	0	h	h
+1768	read_data_code_2d_model	1	1	0	0	s	h
+1769	write_data_code_2d_model	2	0	0	0	hs	
+1770	clear_all_data_code_2d_models	0	0	0	0		
+1771	clear_data_code_2d_model	1	0	0	0	h	
+1772	create_data_code_2d_model	3	1	0	0	sSS	h
+1773	deserialize_class_train_data	1	1	0	0	h	h
+1774	serialize_class_train_data	1	1	0	0	h	h
+1775	read_class_train_data	1	1	0	0	s	h
+1776	write_class_train_data	2	0	0	0	hs	
+1777	select_sub_feature_class_train_data	2	1	0	0	hI	h
+1778	set_feature_lengths_class_train_data	3	0	0	0	hIS	
+1779	get_class_train_data_gmm	1	1	0	0	h	h
+1780	add_class_train_data_gmm	2	0	0	0	hh	
+1781	get_class_train_data_mlp	1	1	0	0	h	h
+1782	add_class_train_data_mlp	2	0	0	0	hh	
+1783	get_class_train_data_knn	1	1	0	0	h	h
+1784	add_class_train_data_knn	2	0	0	0	hh	
+1785	get_class_train_data_svm	1	1	0	0	h	h
+1786	add_class_train_data_svm	2	0	0	0	hh	
+1787	get_sample_num_class_train_data	1	1	0	0	h	i
+1788	get_sample_class_train_data	2	2	0	0	hi	Fi
+1789	clear_all_class_train_data	0	0	0	0		
+1790	clear_class_train_data	1	0	0	0	h	
+1791	add_sample_class_train_data	4	0	0	0	hsFI	
+1792	create_class_train_data	1	1	0	0	i	h
+1793	select_feature_set_mlp	4	3	0	0	hsSF	hSF
+1794	select_feature_set_svm	4	3	0	0	hsSF	hSF
+1795	select_feature_set_gmm	4	3	0	0	hsSF	hSF
+1796	select_feature_set_knn	4	3	0	0	hsSF	hSF
+1797	clear_all_class_knn	0	0	0	0		
+1798	clear_class_knn	1	0	0	0	h	
+1799	get_sample_num_class_knn	1	1	0	0	h	i
+1800	get_sample_class_knn	2	2	0	0	hi	FI
+1801	deserialize_class_knn	1	1	0	0	h	h
+1802	serialize_class_knn	1	1	0	0	h	h
+1803	read_class_knn	1	1	0	0	s	h
+1804	write_class_knn	2	0	0	0	hs	
+1805	get_params_class_knn	2	1	0	0	hS	I
+1806	set_params_class_knn	3	0	0	0	hSI	
+1807	classify_class_knn	2	2	0	0	hF	IF
+1808	train_class_knn	3	0	0	0	hSI	
+1809	add_sample_class_knn	3	0	0	0	hFI	
+1810	create_class_knn	1	1	0	0	I	h
+1811	clear_all_class_lut	0	0	0	0		
+1812	clear_class_lut	1	0	0	0	H	
+1813	create_class_lut_knn	3	1	0	0	hSS	h
+1814	create_class_lut_gmm	3	1	0	0	hSS	h
+1815	create_class_lut_svm	3	1	0	0	hSS	h
+1816	create_class_lut_mlp	3	1	0	0	hSS	h
+1817	clear_all_class_gmm	0	0	0	0		
+1818	clear_class_gmm	1	0	0	0	H	
+1819	clear_samples_class_gmm	1	0	0	0	H	
+1820	deserialize_class_gmm	1	1	0	0	h	h
+1821	serialize_class_gmm	1	1	0	0	h	h
+1822	read_class_gmm	1	1	0	0	s	h
+1823	write_class_gmm	2	0	0	0	hs	
+1824	read_samples_class_gmm	2	0	0	0	hs	
+1825	write_samples_class_gmm	2	0	0	0	hs	
+1826	classify_class_gmm	3	4	0	0	hFi	IFFF
+1827	evaluate_class_gmm	2	3	0	0	hF	Fff
+1828	train_class_gmm	5	2	0	0	hifsf	II
+1829	get_prep_info_class_gmm	2	2	0	0	hs	FF
+1830	get_sample_num_class_gmm	1	1	0	0	h	i
+1831	get_sample_class_gmm	2	2	0	0	hi	Fi
+1832	add_sample_class_gmm	4	0	0	0	hFif	
+1833	get_params_class_gmm	1	5	0	0	h	iiIIs
+1834	create_class_gmm	7	1	0	0	iiIssii	h
+1835	clear_all_class_svm	0	0	0	0		
+1836	clear_class_svm	1	0	0	0	H	
+1837	clear_samples_class_svm	1	0	0	0	H	
+1838	deserialize_class_svm	1	1	0	0	h	h
+1839	serialize_class_svm	1	1	0	0	h	h
+1840	read_class_svm	1	1	0	0	s	h
+1841	write_class_svm	2	0	0	0	hs	
+1842	read_samples_class_svm	2	0	0	0	hs	
+1843	write_samples_class_svm	2	0	0	0	hs	
+1844	evaluate_class_svm	2	1	0	0	hF	F
+1845	classify_class_svm	3	1	0	0	hFI	I
+1846	reduce_class_svm	4	1	0	0	hsif	h
+1847	train_class_svm	3	0	0	0	hfs	
+1848	get_prep_info_class_svm	2	2	0	0	hs	FF
+1849	get_support_vector_num_class_svm	1	2	0	0	h	iI
+1850	get_support_vector_class_svm	2	1	0	0	hi	f
+1851	get_sample_num_class_svm	1	1	0	0	h	i
+1852	get_sample_class_svm	2	2	0	0	hi	Fi
+1853	add_sample_class_svm	3	0	0	0	hFi	
+1854	get_params_class_svm	1	8	0	0	h	isffissi
+1855	create_class_svm	8	1	0	0	isffissi	h
+1856	clear_all_class_mlp	0	0	0	0		
+1857	clear_class_mlp	1	0	0	0	H	
+1858	clear_samples_class_mlp	1	0	0	0	H	
+1859	deserialize_class_mlp	1	1	0	0	h	h
+1860	serialize_class_mlp	1	1	0	0	h	h
+1861	read_class_mlp	1	1	0	0	s	h
+1862	write_class_mlp	2	0	0	0	hs	
+1863	read_samples_class_mlp	2	0	0	0	hs	
+1864	write_samples_class_mlp	2	0	0	0	hs	
+1865	classify_class_mlp	3	2	0	0	hFI	IF
+1866	evaluate_class_mlp	2	1	0	0	hF	F
+1867	train_class_mlp	4	2	0	0	hiff	fF
+1868	get_prep_info_class_mlp	2	2	0	0	hs	FF
+1869	get_sample_num_class_mlp	1	1	0	0	h	i
+1870	get_sample_class_mlp	2	2	0	0	hi	FF
+1871	get_rejection_params_class_mlp	2	1	0	0	hS	S
+1872	set_rejection_params_class_mlp	3	0	0	0	hSS	
+1873	add_sample_class_mlp	3	0	0	0	hFI	
+1874	get_regularization_params_class_mlp	2	1	0	0	hs	F
+1875	set_regularization_params_class_mlp	3	0	0	0	hsF	
+1876	get_params_class_mlp	1	6	0	0	h	iiissi
+1877	create_class_mlp	7	1	0	0	iiissii	h
+1878	deserialize_class_box	2	0	0	0	hh	
+1879	serialize_class_box	1	1	0	0	h	h
+1880	write_class_box	2	0	0	0	hs	
+1881	set_class_box_param	3	0	0	0	hsf	
+1882	read_sampset	1	1	0	0	s	h
+1883	read_class_box	2	0	0	0	hs	
+1884	learn_sampset_box	6	0	0	0	hhsifi	
+1885	learn_class_box	3	0	0	0	hFi	
+1886	get_class_box_param	2	1	0	0	hs	f
+1887	clear_sampset	1	0	0	0	h	
+1888	close_class_box	1	0	0	0	h	
+1889	create_class_box	0	1	0	0		h
+1890	descript_class_box	2	6	0	0	hi	IIIIII
+1891	test_sampset_box	2	1	0	0	hh	f
+1892	enquire_reject_class_box	2	1	0	0	hF	i
+1893	enquire_class_box	2	1	0	0	hF	i
+1894	close_all_class_box	0	0	0	0		
+1895	convert_map_type	2	0	1	1	si	
+1896	vector_to_pose	8	2	0	0	FFFFFFsS	FF
+1897	proj_hom_mat2d_to_pose	3	1	0	0	FFs	F
+1898	radial_distortion_self_calibration	7	1	1	1	iifissf	F
+1899	cam_par_to_cam_mat	1	3	0	0	F	Fii
+1900	cam_mat_to_cam_par	4	1	0	0	Ffii	F
+1901	stationary_camera_self_calibration	15	7	0	0	iiiiIIFFFFFIsSs	FFFFFFF
+1902	get_rectangle_pose	5	3	1	0	FFFsf	FFF
+1903	get_circle_pose	3	2	1	0	FFs	FF
+1904	radiometric_self_calibration	5	1	1	0	Fssfi	I
+1905	map_image	0	0	2	1		
+1906	gen_radial_distortion_map	3	0	0	1	FFs	
+1907	gen_image_to_world_plane_map	8	0	0	1	FFiiiiss	
+1908	image_to_world_plane	6	0	1	1	FFiiss	
+1909	contour_to_world_plane_xld	3	0	1	1	FFs	
+1910	image_points_to_world_plane	5	2	0	0	FFFFs	FF
+1911	set_origin_pose	4	1	0	0	Ffff	F
+1912	hand_eye_calibration	10	3	0	0	FFFFFIFFsS	FFF
+1913	get_pose_type	1	3	0	0	F	sss
+1914	convert_pose_type	4	1	0	0	Fsss	F
+1915	create_pose	9	1	0	0	ffffffsss	F
+1916	change_radial_distortion_contours_xld	2	0	1	1	FF	
+1917	change_radial_distortion_points	4	2	0	0	FFFF	FF
+1918	change_radial_distortion_image	2	0	2	1	FF	
+1919	change_radial_distortion_cam_par	3	1	0	0	sFF	F
+1920	gen_caltab	6	0	0	0	iiffss	
+1921	create_caltab	8	0	0	0	iifIIsss	
+1922	caltab_points	1	3	0	0	s	FFF
+1923	get_line_of_sight	3	6	0	0	FFF	FFFFFF
+1924	project_hom_point_hom_mat3d	5	3	0	0	FFFFF	FFF
+1925	project_point_hom_mat3d	4	2	0	0	FFFF	FF
+1926	project_3d_point	4	2	0	0	FFFF	FF
+1927	cam_par_pose_to_hom_mat3d	2	1	0	0	FF	F
+1928	hom_mat3d_to_pose	1	1	0	0	F	F
+1929	pose_to_hom_mat3d	1	1	0	0	F	F
+1930	deserialize_cam_par	1	1	0	0	h	F
+1931	serialize_cam_par	1	1	0	0	F	h
+1932	deserialize_pose	1	1	0	0	h	F
+1933	serialize_pose	1	1	0	0	F	h
+1934	read_pose	1	1	0	0	s	F
+1935	write_pose	2	0	0	0	Fs	
+1936	read_cam_par	1	1	0	0	s	F
+1937	write_cam_par	2	0	0	0	Fs	
+1938	sim_caltab	7	0	0	1	sFFiiif	
+1939	disp_caltab	5	0	0	0	hsFFf	
+1940	camera_calibration	8	3	0	0	FFFFFFFS	FFF
+1941	find_marks_and_pose	8	3	2	0	sFiiifff	FFF
+1942	find_caltab	4	0	1	1	sIIi	
+1943	clear_all_camera_setup_models	0	0	0	0		
+1944	clear_camera_setup_model	1	0	0	0	h	
+1945	serialize_camera_setup_model	1	1	0	0	h	h
+1946	deserialize_camera_setup_model	1	1	0	0	h	h
+1947	write_camera_setup_model	2	0	0	0	hs	
+1948	read_camera_setup_model	1	1	0	0	s	h
+1949	get_camera_setup_param	3	1	0	0	hIs	F
+1950	set_camera_setup_param	4	0	0	0	hIsF	
+1951	set_camera_setup_cam_param	5	0	0	0	hISFF	
+1952	create_camera_setup_model	1	1	0	0	i	h
+1953	clear_all_calib_data	0	0	0	0		
+1954	clear_calib_data	1	0	0	0	h	
+1955	deserialize_calib_data	1	1	0	0	h	h
+1956	serialize_calib_data	1	1	0	0	h	h
+1957	read_calib_data	1	1	0	0	s	h
+1958	write_calib_data	2	0	0	0	hs	
+1959	calibrate_hand_eye	1	1	0	0	h	F
+1960	calibrate_cameras	1	1	0	0	h	f
+1961	remove_calib_data	3	0	0	0	hsI	
+1962	set_calib_data	5	0	0	0	hsIsS	
+1963	find_calib_object	6	0	1	0	hiiiSS	
+1964	remove_calib_data_observ	4	0	0	0	hiii	
+1965	get_calib_data_observ_contours	5	0	0	1	hsiii	
+1966	get_calib_data_observ_pose	4	1	0	0	hiii	F
+1967	set_calib_data_observ_pose	5	0	0	0	hiiiF	
+1968	get_calib_data_observ_points	4	4	0	0	hiii	FFIF
+1969	set_calib_data_observ_points	8	0	0	0	hiiiFFIF	
+1970	query_calib_data_observ_indices	3	2	0	0	hsi	II
+1971	get_calib_data	4	1	0	0	hsIS	F
+1972	set_calib_data_calib_object	3	0	0	0	hiF	
+1973	set_calib_data_cam_param	4	0	0	0	hISF	
+1974	create_calib_data	3	1	0	0	sii	h
+1975	get_bead_inspection_param	2	1	0	0	hS	I
+1976	set_bead_inspection_param	3	0	0	0	hSS	
+1977	apply_bead_inspection_model	1	1	1	3	h	S
+1978	clear_bead_inspection_model	1	0	0	0	h	
+1979	create_bead_inspection_model	6	1	1	0	iiisSI	h
+1980	deserialize_bar_code_model	1	1	0	0	h	h
+1981	serialize_bar_code_model	1	1	0	0	h	h
+1982	read_bar_code_model	1	1	0	0	s	h
+1983	write_bar_code_model	2	0	0	0	hs	
+1984	get_bar_code_object	3	0	0	1	hss	
+1985	get_bar_code_result	3	1	0	0	hss	S
+1986	decode_bar_code_rectangle2	7	1	1	0	hSFFFFF	S
+1987	find_bar_code	2	1	1	1	hS	S
+1988	query_bar_code_params	2	1	0	0	hs	S
+1989	get_bar_code_param_specific	3	1	0	0	hSS	F
+1990	get_bar_code_param	2	1	0	0	hS	F
+1991	set_bar_code_param_specific	4	0	0	0	hSSF	
+1992	set_bar_code_param	3	0	0	0	hSF	
+1993	clear_all_bar_code_models	0	0	0	0		
+1994	clear_bar_code_model	1	0	0	0	H	
+1995	create_bar_code_model	2	1	0	0	SF	h
+1996	close_bg_esti	1	0	0	0	h	
+1997	give_bg_esti	1	0	0	1	h	
+1998	update_bg_esti	1	0	2	0	h	
+1999	run_bg_esti	1	0	1	1	h	
+2000	get_bg_esti_params	1	10	0	0	h	ffsffsfiff
+2001	set_bg_esti_params	11	0	0	0	hffsffsfiff	
+2002	create_bg_esti	10	1	1	0	ffsffsfiff	h
+2003	close_all_bg_esti	0	0	0	0		
+2004	control_io_channel	3	1	0	0	HsS	S
+2005	write_io_channel	2	1	0	0	HI	I
+2006	read_io_channel	1	2	0	0	H	II
+2007	set_io_channel_param	3	0	0	0	HSS	
+2008	get_io_channel_param	2	1	0	0	HS	S
+2009	close_io_channel	1	0	0	0	H	
+2010	open_io_channel	4	1	0	0	hSSS	H
+2011	query_io_device	3	1	0	0	hSS	S
+2012	control_io_device	3	1	0	0	hsS	S
+2013	set_io_device_param	3	0	0	0	hSS	
+2014	get_io_device_param	2	1	0	0	hS	S
+2015	close_io_device	1	0	0	0	h	
+2016	open_io_device	4	1	0	0	ssSS	h
+2017	control_io_interface	3	1	0	0	ssS	S
+2018	query_io_interface	2	1	0	0	sS	S
+2019	get_framegrabber_param	2	1	0	0	hS	S
+2020	set_framegrabber_param	3	0	0	0	hSS	
+2021	get_framegrabber_callback	2	2	0	0	hs	ii
+2022	set_framegrabber_callback	4	0	0	0	hsii	
+2023	grab_data_async	2	1	0	3	hf	S
+2024	grab_data	1	1	0	3	h	S
+2025	grab_image_async	2	0	0	1	hf	
+2026	grab_image_start	2	0	0	0	hf	
+2027	grab_image	1	0	0	1	h	
+2028	info_framegrabber	2	2	0	0	ss	sS
+2029	close_all_framegrabbers	0	0	0	0		
+2030	close_framegrabber	1	0	0	0	h	
+2031	open_framegrabber	16	1	0	0	siiiiiisISFsSSII	h
+2032	get_framegrabber_lut	1	3	0	0	h	III
+2033	set_framegrabber_lut	4	0	0	0	hIII	
+2034	add_scene_3d_label	5	1	0	0	hSFSS	i
+2035	remove_scene_3d_label	2	0	0	0	hI	
+2036	set_scene_3d_label_param	4	0	0	0	hIsS	
+2037	add_texture_inspection_model_image	1	1	1	0	h	I
+2038	apply_texture_inspection_model	1	1	1	1	h	h
+2039	bilateral_filter	4	0	2	1	ffSF	
+2040	clear_ocr_class_cnn	1	0	0	0	H	
+2041	clear_texture_inspection_model	1	0	0	0	H	
+2042	clear_texture_inspection_result	1	0	0	0	H	
+2043	convert_coordinates_image_to_window	3	2	0	0	hFF	FF
+2044	convert_coordinates_window_to_image	3	2	0	0	hFF	FF
+2045	create_texture_inspection_model	1	1	0	0	s	h
+2046	deserialize_dual_quat	1	1	0	0	h	F
+2047	deserialize_ocr_class_cnn	1	1	0	0	h	h
+2048	deserialize_texture_inspection_model	1	1	0	0	h	h
+2049	disp_text	8	0	0	0	hSsIISSS	
+2050	do_ocr_multi_class_cnn	1	2	2	0	h	SF
+2051	do_ocr_single_class_cnn	2	2	2	0	hI	SF
+2052	do_ocr_word_cnn	4	4	2	0	hsii	SFsf
+2053	dual_quat_compose	2	1	0	0	FF	F
+2054	dual_quat_conjugate	1	1	0	0	F	F
+2055	dual_quat_interpolate	3	1	0	0	FFF	F
+2056	dual_quat_normalize	1	1	0	0	F	F
+2057	dual_quat_to_hom_mat3d	1	1	0	0	F	F
+2058	dual_quat_to_pose	1	1	0	0	F	F
+2059	dual_quat_to_screw	2	8	0	0	Fs	ffffffff
+2060	dual_quat_trans_line_3d	8	6	0	0	FsFFFFFF	FFFFFF
+2061	edges_object_model_3d	4	1	0	0	hfSF	h
+2062	find_ncc_models	8	5	1	0	HFFFIFSI	FFFFI
+2063	find_surface_model_image	8	3	1	0	hhffFsSS	FFH
+2064	flush_buffer	1	0	0	0	h	
+2065	get_ncc_model_region	1	0	0	1	h	
+2066	get_params_ocr_class_cnn	2	1	0	0	hS	I
+2067	get_rgba	1	4	0	0	h	IIII
+2068	get_stereo_model_object_model_3d	2	1	0	0	hS	h
+2069	get_texture_inspection_model_image	1	0	0	1	h	
+2070	get_texture_inspection_model_param	2	1	0	0	hS	I
+2071	get_texture_inspection_result_object	2	0	0	1	hS	
+2072	guided_filter	2	0	2	1	if	
+2073	interleave_channels	3	0	1	1	ssi	
+2074	pose_to_dual_quat	1	1	0	0	F	F
+2075	query_params_ocr_class_cnn	1	1	0	0	h	S
+2076	read_ocr_class_cnn	1	1	0	0	s	h
+2077	read_texture_inspection_model	1	1	0	0	s	h
+2078	refine_surface_model_pose_image	7	3	1	0	hhFFsSS	FFH
+2079	remove_texture_inspection_model_image	2	1	0	0	HI	I
+2080	screw_to_dual_quat	9	1	0	0	sffffffff	F
+2081	segment_image_mser	6	0	1	2	sIIiSS	
+2082	send_mouse_double_click_event	4	1	0	0	hiii	s
+2083	send_mouse_down_event	4	1	0	0	hiii	s
+2084	send_mouse_drag_event	4	1	0	0	hiii	s
+2085	send_mouse_up_event	4	1	0	0	hiii	s
+2086	serialize_dual_quat	1	1	0	0	F	h
+2087	serialize_ocr_class_cnn	1	1	0	0	h	h
+2088	serialize_texture_inspection_model	1	1	0	0	h	h
+2089	set_content_update_callback	3	0	0	0	hii	
+2090	set_rgba	5	0	0	0	hIIII	
+2091	set_surface_model_param	3	0	0	0	hsF	
+2092	set_texture_inspection_model_param	3	0	0	0	hSI	
+2093	train_texture_inspection_model	1	0	0	0	h	
+2094	write_texture_inspection_model	2	0	0	0	hs	
+2095	uncalibrated_photometric_stereo	1	0	1	3	S	
+2096	apply_dl_classifier	1	1	1	0	h	h
+2097	clear_dl_classifier	1	0	0	0	H	
+2098	clear_dl_classifier_result	1	0	0	0	H	
+2099	clear_dl_classifier_train_result	1	0	0	0	H	
+2100	clear_structured_light_model	1	0	0	0	H	
+2101	create_structured_light_model	1	1	0	0	s	h
+2102	decode_structured_light_pattern	1	0	1	0	h	
+2103	deserialize_dl_classifier	1	1	0	0	h	h
+2104	deserialize_structured_light_model	1	1	0	0	h	h
+2105	distance_cc_min_points	1	5	2	0	S	FFFFF
+2106	fuse_object_model_3d	9	1	0	0	HFffffSSS	h
+2107	gen_structured_light_pattern	1	0	0	1	h	
+2108	get_dl_classifier_param	2	1	0	0	hS	I
+2109	get_dl_classifier_result	3	1	0	0	hsS	F
+2110	get_dl_classifier_train_result	2	1	0	0	hS	F
+2111	get_structured_light_model_param	2	1	0	0	hS	I
+2112	get_structured_light_object	2	0	0	1	hS	
+2113	height_width_ratio	0	3	1	0		IIF
+2114	height_width_ratio_xld	0	3	1	0		FFF
+2115	insert_obj	1	0	2	1	i	
+2116	read_dl_classifier	1	1	0	0	s	h
+2117	read_structured_light_model	1	1	0	0	s	h
+2118	remove_obj	1	0	1	1	I	
+2119	replace_obj	1	0	2	1	I	
+2120	serialize_dl_classifier	1	1	0	0	h	h
+2121	serialize_structured_light_model	1	1	0	0	h	h
+2122	set_dl_classifier_param	3	0	0	0	hSS	
+2123	set_operator_timeout	3	0	0	0	SFs	
+2124	set_structured_light_model_param	3	0	0	0	hSI	
+2125	train_dl_classifier_batch	2	1	1	0	hS	h
+2126	write_dl_classifier	2	0	0	0	hs	
+2127	write_structured_light_model	2	0	0	0	hs	
+2128	clear_handle	1	0	0	0	H	
+2129	deserialize_handle	1	1	0	0	h	h
+2130	handle_to_integer	1	1	0	0	H	I
+2131	integer_to_handle	1	1	0	0	I	H
+2132	serialize_handle	1	1	0	0	h	h
+2133	tuple_is_handle	1	1	0	0	H	i
+2134	tuple_is_handle_elem	1	1	0	0	H	I
+2135	tuple_is_serializable	1	1	0	0	H	i
+2136	tuple_is_serializable_elem	1	1	0	0	H	I
+2137	tuple_is_valid_handle	1	1	0	0	H	I
+2138	tuple_sem_type	1	1	0	0	H	s
+2139	tuple_sem_type_elem	1	1	0	0	H	S
+2140	apply_dl_model	3	1	0	0	hHS	H
+2141	clear_dl_model	1	0	0	0	H	
+2142	copy_dict	3	1	0	0	hSS	h
+2143	create_dict	0	1	0	0		h
+2144	create_dl_model_detection	3	1	0	0	sih	h
+2145	deserialize_dl_model	1	1	0	0	h	h
+2146	get_current_hthread_id	0	1	0	0		i
+2147	get_dict_object	2	0	0	1	hs	
+2148	get_dict_param	3	1	0	0	hsS	S
+2149	get_dict_tuple	2	1	0	0	hS	S
+2150	get_dl_model_param	2	1	0	0	hs	I
+2151	get_handle_object	2	0	0	1	hs	
+2152	get_handle_param	3	1	0	0	hsS	S
+2153	get_handle_tuple	2	1	0	0	hs	S
+2154	get_system_info	1	1	0	0	S	I
+2155	interrupt_operator	2	0	0	0	is	
+2156	read_dict	3	1	0	0	sSS	h
+2157	read_dl_model	1	1	0	0	s	h
+2158	read_message	3	1	0	0	sSS	h
+2159	remove_dict_key	2	0	0	0	hS	
+2160	send_key_press_event	3	0	0	0	isi	
+2161	send_key_release_event	3	0	0	0	isi	
+2162	serialize_dl_model	1	1	0	0	h	h
+2163	set_dict_object	2	0	1	0	hs	
+2164	set_dict_tuple	3	0	0	0	hSS	
+2165	set_dl_model_param	3	0	0	0	hsI	
+2166	train_dl_model_batch	2	1	0	0	hH	h
+2167	write_dict	4	0	0	0	hsSS	
+2168	write_dl_model	2	0	0	0	hs	
+2169	write_message	4	0	0	0	hsSS	
+2170	area_intersection_rectangle2	10	1	0	0	FFFFFFFFFF	F
+2171	get_contour_style	1	1	0	0	h	s
+2172	get_shape_model_clutter	2	3	0	1	hS	SFi
+2173	set_contour_style	2	0	0	0	hs	
+2174	set_shape_model_clutter	5	0	1	0	hFiSF	
+2175	find_box_3d	6	4	0	0	hFFFfh	FFHh
+2176	fread_bytes	2	2	0	0	hi	Ii
+2177	fwrite_bytes	2	1	0	0	hI	i
+2178	gen_dl_model_heatmap	5	1	0	0	hHsih	H
+2179	read_image_metadata	3	1	0	0	sss	s
+2180	rectangularity_xld	0	1	1	0		F
+2181	remove_object_model_3d_attrib	2	1	0	0	hS	h
+2182	remove_object_model_3d_attrib_mod	2	0	0	0	hS	
+2183	train_dl_model_anomaly_dataset	3	1	0	0	hHh	h
+2184	watersheds_marker	0	0	2	1		
+2185	write_image_metadata	4	0	0	0	ssss	
+2186	tuple_acosh	1	1	0	0	F	F
+2187	tuple_asinh	1	1	0	0	F	F
+2188	tuple_atanh	1	1	0	0	F	F
+2189	tuple_cbrt	1	1	0	0	F	F
+2190	tuple_erf	1	1	0	0	F	F
+2191	tuple_erfc	1	1	0	0	F	F
+2192	tuple_exp10	1	1	0	0	F	F
+2193	tuple_exp2	1	1	0	0	F	F
+2194	tuple_hypot	2	1	0	0	FF	F
+2195	tuple_lgamma	1	1	0	0	F	F
+2196	tuple_log2	1	1	0	0	F	F
+2197	tuple_tgamma	1	1	0	0	F	F
+2198	adapt_shape_model_high_noise	2	1	1	0	hS	h
+2199	add_dl_pruning_batch	3	0	0	0	hhH	
+2200	apply_deep_ocr	2	1	1	0	hs	H
+2201	create_deep_ocr	2	1	0	0	SS	h
+2202	create_dl_pruning	3	1	0	0	hsh	h
+2203	crop_rectangle2	7	0	1	1	FFFFFss	
+2204	gen_dl_pruned_model	2	1	0	0	hh	h
+2205	get_deep_ocr_param	2	1	0	0	hs	I
+2206	get_dl_device_param	2	1	0	0	hs	S
+2207	get_dl_pruning_param	2	1	0	0	hs	I
+2208	query_available_dl_devices	2	1	0	0	SS	H
+2209	read_deep_ocr	1	1	0	0	s	h
+2210	set_deep_ocr_param	3	0	0	0	hsF	
+2211	set_dl_pruning_param	3	0	0	0	hsF	
+2212	write_deep_ocr	2	0	0	0	hs	
+2213	optimize_dl_model_for_inference	5	2	0	0	hHsHh	hh
+2214	set_dl_device_param	3	0	0	0	hSS	
+2215	create_dl_layer_activation	5	1	0	0	hssSS	h
+2216	create_dl_layer_batch_normalization	7	1	0	0	hssfsSS	h
+2217	create_dl_layer_class_id_conversion	5	1	0	0	hssSS	h
+2218	create_dl_layer_concat	5	1	0	0	HssSS	h
+2219	create_dl_layer_convolution	11	1	0	0	hsIIIiiSsSS	h
+2220	create_dl_layer_dense	5	1	0	0	hsiSS	h
+2221	create_dl_layer_depth_max	5	2	0	0	hssSS	HH
+2222	create_dl_layer_dropout	5	1	0	0	hsfSS	h
+2223	create_dl_layer_elementwise	6	1	0	0	HssFSS	h
+2224	create_dl_layer_input	4	1	0	0	sISS	h
+2225	create_dl_layer_loss_cross_entropy	7	1	0	0	hhhsfSS	h
+2226	create_dl_layer_loss_ctc	7	1	0	0	hhhhsSS	h
+2227	create_dl_layer_loss_distance	8	1	0	0	hhhssfSS	h
+2228	create_dl_layer_loss_focal	11	1	0	0	hhhhsffFsSS	h
+2229	create_dl_layer_loss_huber	9	1	0	0	hhhhsffSS	h
+2230	create_dl_layer_lrn	9	1	0	0	hsifffsSS	h
+2231	create_dl_layer_pooling	8	1	0	0	hsIISsSS	h
+2232	create_dl_layer_reshape	5	1	0	0	hsISS	h
+2233	create_dl_layer_softmax	4	1	0	0	hsSS	h
+2234	create_dl_layer_transposed_convolution	9	1	0	0	hsiiiiSSS	h
+2235	create_dl_layer_zoom_factor	8	1	0	0	hsffssSS	h
+2236	create_dl_layer_zoom_size	8	1	0	0	hsiissSS	h
+2237	create_dl_layer_zoom_to_layer_size	7	1	0	0	hhsssSS	h
+2238	create_dl_model	1	1	0	0	H	h
+2239	create_generic_shape_model	0	1	0	0		h
+2240	find_generic_shape_model	1	2	1	0	H	hi
+2241	get_dl_layer_param	2	1	0	0	hs	F
+2242	get_dl_model_layer	2	1	0	0	hS	H
+2243	get_dl_model_layer_activations	2	0	0	1	hs	
+2244	get_dl_model_layer_gradients	2	0	0	1	hs	
+2245	get_dl_model_layer_param	3	1	0	0	hss	S
+2246	get_dl_model_layer_weights	3	0	0	1	hss	
+2247	get_generic_shape_model_param	2	1	0	0	hS	F
+2248	get_generic_shape_model_result	3	1	0	0	hSs	F
+2249	get_generic_shape_model_result_object	3	0	0	1	hSs	
+2250	load_dl_model_weights	2	1	0	0	hh	I
+2251	set_dl_model_layer_param	4	0	0	0	hssS	
+2252	set_dl_model_layer_weights	3	0	1	0	hss	
+2253	set_generic_shape_model_object	2	0	1	0	hS	
+2254	set_generic_shape_model_param	3	0	0	0	hSF	
+2255	train_generic_shape_model	1	0	1	0	h	
+2256	dict_to_json	3	1	0	0	HSS	S
+2257	distance_point_line	9	1	0	0	FFFFFFFFF	F
+2258	distance_point_pluecker_line	9	1	0	0	FFFFFFFFF	F
+2259	get_generic_shape_model_object	2	0	0	1	hS	
+2260	json_to_dict	3	1	0	0	SSS	H
+2261	pluecker_line_to_point_direction	6	6	0	0	FFFFFF	FFFFFF
+2262	pluecker_line_to_points	6	6	0	0	FFFFFF	FFFFFF
+2263	point_direction_to_pluecker_line	6	6	0	0	FFFFFF	FFFFFF
+2264	point_pluecker_line_to_hom_mat3d	10	1	0	0	sFFFFFFFFF	F
+2265	points_to_pluecker_line	6	6	0	0	FFFFFF	FFFFFF
+2266	set_dict_tuple_at	4	0	0	0	hsIS	
+2267	create_dl_layer_permutation	5	1	0	0	hsISS	h
+2268	dual_quat_trans_point_3d	4	3	0	0	FFFF	FFF
+2269	equ_histo_image_rect	4	0	1	1	siif	
+2270	get_measure_param	2	1	0	0	hS	F
+2271	mean_image_shape	0	0	2	1		
+2272	tuple_join	2	1	0	0	SS	S
+2273	compare_memory_block	2	1	0	0	HH	i
+2274	create_dl_layer_depth_to_space	6	1	0	0	hsisSS	h
+2275	create_dl_layer_identity	4	1	0	0	hsSS	h
+2276	create_memory_block_extern	3	1	0	0	iii	h
+2277	create_memory_block_extern_copy	2	1	0	0	ii	h
+2278	decrypt_serialized_item	2	1	0	0	hh	h
+2279	encrypt_serialized_item	2	1	0	0	hh	h
+2280	get_memory_block_ptr	1	2	0	0	h	ii
+2281	image_to_memory_block	2	1	1	0	si	h
+2282	memory_block_to_image	1	0	0	1	h	
+2283	read_encrypted_item	1	1	0	0	s	h
+2284	read_memory_block	1	1	0	0	s	h
+2285	tuple_constant	1	1	0	0	s	i
+2286	tuple_is_nan_elem	1	1	0	0	F	i
+2287	write_encrypted_item	2	0	0	0	hs	
+2288	write_memory_block	2	0	0	0	hs	
+2289	add_image_border	2	0	1	1	II	
+2290	apply_deep_counting_model	1	2	1	0	h	IH
+2291	create_deep_counting_model	2	1	0	0	SF	h
+2292	create_dl_layer_matmul	5	1	0	0	hhsSS	h
+2293	get_deep_counting_model_param	2	1	0	0	hs	f
+2294	prepare_deep_counting_model	1	0	1	0	h	
+2295	read_deep_counting_model	1	1	0	0	s	h
+2296	set_deep_counting_model_param	3	0	0	0	hSF	
+2297	write_deep_counting_model	2	0	0	0	hs	
+2298	create_dl_layer_reduce	6	1	0	0	hssISS	h
+2299	reconstruct_surface_structured_light	1	1	0	0	h	h
+2300	intersection_region_contour_xld	1	0	2	1	s	
+2301	tuple_repeat	2	1	0	0	Ii	I
+2302	tuple_repeat_elem	2	1	0	0	Ii	I
+2303	tuple_str_replace	3	1	0	0	SSS	S
+2304	apply_deep_matching_3d	1	1	1	0	h	H
+2305	fit_dl_out_of_distribution	3	0	0	0	hhh	
+2306	get_deep_matching_3d_param	2	1	0	0	hS	S
+2307	read_deep_matching_3d	1	1	0	0	s	h
+2308	set_deep_matching_3d_param	3	0	0	0	hSS	
+2309	test_region_points	2	1	1	0	II	I
+2310	tuple_str_distance	3	1	0	0	SSs	I
+2311	write_deep_matching_3d	2	0	0	0	hs	

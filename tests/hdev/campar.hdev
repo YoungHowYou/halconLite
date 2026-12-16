@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>cam_par_to_cam_mat ([0.016, 0, 7.4e-6, 7.4e-6, 320, 240, 640, 480], CM1, W1, H1)</l>
+<l>cam_par_to_cam_mat ([0.008, 0, 5e-6, 5.2e-6, 301, 205, 640, 480], CM2, W2, H2)</l>
+<l>cam_par_to_cam_mat ([0.025, 0, 6.2e-6, 9.3e-6, 411, 307, 1280, 960], CM3, W3, H3)</l>
+<l>cam_mat_to_cam_par (CM1, 0.0, 640, 480, CP1)</l>
+<l>cam_mat_to_cam_par (CM2, 0.0, 640, 480, CP2)</l>
+<l>cam_mat_to_cam_par (CM2, 0.0, 800, 600, CP3)</l>
+<l>cam_mat_to_cam_par (CM3, 0.0, 1280, 960, CP4)</l>
+<l>cam_mat_to_cam_par (CM3, 0.0, 999, 777, CP5)</l>
+<l>cam_mat_to_cam_par (CM1, 0.0, 640, 480, CP6)</l>
+</body>
+</procedure>
+</hdevelop>

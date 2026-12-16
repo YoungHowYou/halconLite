@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l></l>
+<l>* region_sort -- sort_region's seven sort modes, every combination of mode,</l>
+<l>* order and axis measured on bin/hrun.exe first.  The two regions are a tall</l>
+<l>* thin one (rows 0..10, columns 0..1) and a small one (rows 5..6, columns</l>
+<l>* 5..6) so that the modes disagree with each other.</l>
+<l>gen_rectangle1 (Tall, 0, 0, 10, 1)</l>
+<l>gen_rectangle1 (Blob, 5, 5, 6, 6)</l>
+<l>concat_obj (Tall, Blob, Rs)</l>
+<l>sort_region (Rs, S_first_point_tr, 'first_point', 'true', 'row')</l>
+<l>area_center (S_first_point_tr, AA_first_point_tr, AR_first_point_tr, AC_first_point_tr)</l>
+<l>sort_region (Rs, S_first_point_tc, 'first_point', 'true', 'column')</l>
+<l>area_center (S_first_point_tc, AA_first_point_tc, AR_first_point_tc, AC_first_point_tc)</l>
+<l>sort_region (Rs, S_first_point_fr, 'first_point', 'false', 'row')</l>
+<l>area_center (S_first_point_fr, AA_first_point_fr, AR_first_point_fr, AC_first_point_fr)</l>
+<l>sort_region (Rs, S_first_point_fc, 'first_point', 'false', 'column')</l>
+<l>area_center (S_first_point_fc, AA_first_point_fc, AR_first_point_fc, AC_first_point_fc)</l>
+<l>sort_region (Rs, S_last_point_tr, 'last_point', 'true', 'row')</l>
+<l>area_center (S_last_point_tr, AA_last_point_tr, AR_last_point_tr, AC_last_point_tr)</l>
+<l>sort_region (Rs, S_last_point_tc, 'last_point', 'true', 'column')</l>
+<l>area_center (S_last_point_tc, AA_last_point_tc, AR_last_point_tc, AC_last_point_tc)</l>
+<l>sort_region (Rs, S_last_point_fr, 'last_point', 'false', 'row')</l>
+<l>area_center (S_last_point_fr, AA_last_point_fr, AR_last_point_fr, AC_last_point_fr)</l>
+<l>sort_region (Rs, S_last_point_fc, 'last_point', 'false', 'column')</l>
+<l>area_center (S_last_point_fc, AA_last_point_fc, AR_last_point_fc, AC_last_point_fc)</l>
+<l>sort_region (Rs, S_upper_left_tr, 'upper_left', 'true', 'row')</l>
+<l>area_center (S_upper_left_tr, AA_upper_left_tr, AR_upper_left_tr, AC_upper_left_tr)</l>
+<l>sort_region (Rs, S_upper_left_tc, 'upper_left', 'true', 'column')</l>
+<l>area_center (S_upper_left_tc, AA_upper_left_tc, AR_upper_left_tc, AC_upper_left_tc)</l>
+<l>sort_region (Rs, S_upper_left_fr, 'upper_left', 'false', 'row')</l>
+<l>area_center (S_upper_left_fr, AA_upper_left_fr, AR_upper_left_fr, AC_upper_left_fr)</l>
+<l>sort_region (Rs, S_upper_left_fc, 'upper_left', 'false', 'column')</l>
+<l>area_center (S_upper_left_fc, AA_upper_left_fc, AR_upper_left_fc, AC_upper_left_fc)</l>
+<l>sort_region (Rs, S_lower_left_tr, 'lower_left', 'true', 'row')</l>
+<l>area_center (S_lower_left_tr, AA_lower_left_tr, AR_lower_left_tr, AC_lower_left_tr)</l>
+<l>sort_region (Rs, S_lower_left_tc, 'lower_left', 'true', 'column')</l>
+<l>area_center (S_lower_left_tc, AA_lower_left_tc, AR_lower_left_tc, AC_lower_left_tc)</l>
+<l>sort_region (Rs, S_lower_left_fr, 'lower_left', 'false', 'row')</l>
+<l>area_center (S_lower_left_fr, AA_lower_left_fr, AR_lower_left_fr, AC_lower_left_fr)</l>
+<l>sort_region (Rs, S_lower_left_fc, 'lower_left', 'false', 'column')</l>
+<l>area_center (S_lower_left_fc, AA_lower_left_fc, AR_lower_left_fc, AC_lower_left_fc)</l>
+<l>sort_region (Rs, S_upper_right_tr, 'upper_right', 'true', 'row')</l>
+<l>area_center (S_upper_right_tr, AA_upper_right_tr, AR_upper_right_tr, AC_upper_right_tr)</l>
+<l>sort_region (Rs, S_upper_right_tc, 'upper_right', 'true', 'column')</l>
+<l>area_center (S_upper_right_tc, AA_upper_right_tc, AR_upper_right_tc, AC_upper_right_tc)</l>
+<l>sort_region (Rs, S_upper_right_fr, 'upper_right', 'false', 'row')</l>
+<l>area_center (S_upper_right_fr, AA_upper_right_fr, AR_upper_right_fr, AC_upper_right_fr)</l>
+<l>sort_region (Rs, S_upper_right_fc, 'upper_right', 'false', 'column')</l>
+<l>area_center (S_upper_right_fc, AA_upper_right_fc, AR_upper_right_fc, AC_upper_right_fc)</l>
+<l>sort_region (Rs, S_lower_right_tr, 'lower_right', 'true', 'row')</l>
+<l>area_center (S_lower_right_tr, AA_lower_right_tr, AR_lower_right_tr, AC_lower_right_tr)</l>
+<l>sort_region (Rs, S_lower_right_tc, 'lower_right', 'true', 'column')</l>
+<l>area_center (S_lower_right_tc, AA_lower_right_tc, AR_lower_right_tc, AC_lower_right_tc)</l>
+<l>sort_region (Rs, S_lower_right_fr, 'lower_right', 'false', 'row')</l>
+<l>area_center (S_lower_right_fr, AA_lower_right_fr, AR_lower_right_fr, AC_lower_right_fr)</l>
+<l>sort_region (Rs, S_lower_right_fc, 'lower_right', 'false', 'column')</l>
+<l>area_center (S_lower_right_fc, AA_lower_right_fc, AR_lower_right_fc, AC_lower_right_fc)</l>
+<l>sort_region (Rs, S_character_tr, 'character', 'true', 'row')</l>
+<l>area_center (S_character_tr, AA_character_tr, AR_character_tr, AC_character_tr)</l>
+<l>sort_region (Rs, S_character_tc, 'character', 'true', 'column')</l>
+<l>area_center (S_character_tc, AA_character_tc, AR_character_tc, AC_character_tc)</l>
+<l>sort_region (Rs, S_character_fr, 'character', 'false', 'row')</l>
+<l>area_center (S_character_fr, AA_character_fr, AR_character_fr, AC_character_fr)</l>
+<l>sort_region (Rs, S_character_fc, 'character', 'false', 'column')</l>
+<l>area_center (S_character_fc, AA_character_fc, AR_character_fc, AC_character_fc)</l>
+<l></l>
+<l>* 'character' groups overlapping row ranges into one band and orders inside</l>
+<l>* the band by column: rows 0..1 against rows 2..3 stay ordered by row even</l>
+<l>* when the lower one starts further left, but rows 0..10 against 5..6 is</l>
+<l>* ordered by column.</l>
+<l>gen_rectangle1 (C1A, 0, 0, 10, 1)</l>
+<l>gen_rectangle1 (C2A, 5, 5, 6, 6)</l>
+<l>concat_obj (C1A, C2A, RrA)</l>
+<l>sort_region (RrA, SoA, 'character', 'true', 'row')</l>
+<l>area_center (SoA, AaA, CrA, CcA)</l>
+<l>gen_rectangle1 (C1B, 0, 5, 10, 6)</l>
+<l>gen_rectangle1 (C2B, 5, 0, 6, 1)</l>
+<l>concat_obj (C1B, C2B, RrB)</l>
+<l>sort_region (RrB, SoB, 'character', 'true', 'row')</l>
+<l>area_center (SoB, AaB, CrB, CcB)</l>
+<l>gen_rectangle1 (C1C, 0, 0, 2, 1)</l>
+<l>gen_rectangle1 (C2C, 5, 5, 7, 6)</l>
+<l>concat_obj (C1C, C2C, RrC)</l>
+<l>sort_region (RrC, SoC, 'character', 'true', 'row')</l>
+<l>area_center (SoC, AaC, CrC, CcC)</l>
+<l>gen_rectangle1 (C1D, 0, 0, 1, 10)</l>
+<l>gen_rectangle1 (C2D, 2, 0, 3, 10)</l>
+<l>concat_obj (C1D, C2D, RrD)</l>
+<l>sort_region (RrD, SoD, 'character', 'true', 'row')</l>
+<l>area_center (SoD, AaD, CrD, CcD)</l>
+<l>gen_rectangle1 (C1E, 0, 5, 1, 10)</l>
+<l>gen_rectangle1 (C2E, 2, 0, 3, 4)</l>
+<l>concat_obj (C1E, C2E, RrE)</l>
+<l>sort_region (RrE, SoE, 'character', 'true', 'row')</l>
+<l>area_center (SoE, AaE, CrE, CcE)</l>
+</body>
+</procedure>
+</hdevelop>

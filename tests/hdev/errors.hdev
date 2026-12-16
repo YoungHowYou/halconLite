@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface>
+</interface>
+<body>
+<l>D := dict{}</l>
+<l>try</l>
+<l>    get_dict_param (D, 'zzz', [], R)</l>
+<l>catch (E1)</l>
+<l>    g1 := E1</l>
+<l>endtry</l>
+<l>gen_rectangle1 (Rect, 0, 0, 3, 3)</l>
+<l>set_dict_object (Rect, D, 'k')</l>
+<l>try</l>
+<l>    dict_to_json (D, 'compact_json', 'true', J)</l>
+<l>catch (E2)</l>
+<l>    g2 := E2</l>
+<l>endtry</l>
+<l>gen_rectangle1 (R2, 0, 0, 1, 1)</l>
+<l>clear_obj (R2)</l>
+<l>try</l>
+<l>    count_obj (R2, N)</l>
+<l>catch (E3)</l>
+<l>    g3 := E3</l>
+<l>endtry</l>
+<l>gen_empty_obj (E)</l>
+<l>clear_obj (E)</l>
+<l>try</l>
+<l>    area_center (E, A, B, C)</l>
+<l>catch (E4)</l>
+<l>    g4 := E4</l>
+<l>endtry</l>
+<l>gen_empty_obj (G)</l>
+<l>area_center (G, GA, GB, GC)</l>
+<l>tuple_length (GA, glen)</l>
+<l>gen_rectangle1 (R5, 0, 0, 3, 3)</l>
+<l>clear_obj (R5)</l>
+<l>try</l>
+<l>    select_shape (R5, S5, 'area', 'and', 1, 100)</l>
+<l>catch (E5)</l>
+<l>    g5 := E5</l>
+<l>endtry</l>
+<l>gen_rectangle1 (R6, 0, 0, 3, 3)</l>
+<l>clear_obj (R6)</l>
+<l>try</l>
+<l>    connection (R6, C6)</l>
+<l>catch (E6)</l>
+<l>    g6 := E6</l>
+<l>endtry</l>
+<l>gen_rectangle1 (R7, 0, 0, 3, 3)</l>
+<l>try</l>
+<l>    select_shape (R7, S7, 'zzz_bad', 'and', 1, 100)</l>
+<l>catch (E7)</l>
+<l>    g7 := E7</l>
+<l>endtry</l>
+<l>gen_rectangle1 (R8, 0, 0, 3, 3)</l>
+<l>clear_obj (R8)</l>
+<l>try</l>
+<l>    select_shape (R8, S8, 'zzz_bad', 'and', 1, 100)</l>
+<l>catch (E8)</l>
+<l>    g8 := E8</l>
+<l>endtry</l>
+<l>count_obj (R7, N9, X9)</l>
+<l>area_center (R7, A9)</l>
+<l>no_such_operator (P9, Q9)</l>
+<l>after9 := 1</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

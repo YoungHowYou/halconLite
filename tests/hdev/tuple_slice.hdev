@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* tuple range indexing t[a:b]: both bounds inclusive, and a one element</c>
+<c>* range collapses to a scalar like t[a] does. The expected values were</c>
+<c>* measured by running this script through the shipped bin/hrun.exe.</c>
+<l>t := [0,1,2,3,4,5,6,7,8,9]</l>
+<l>a := t[0:1]</l>
+<l>b := t[7:9]</l>
+<l>c := t[5:5]</l>
+<l>d := t[0:9]</l>
+<l>e := t[0:|t| - 2]</l>
+<l>f := t[3]</l>
+<l>g := [10,20,30,40][1:2]</l>
+<l>h := t[0:|t| - 1]</l>
+<l>i := t[9:9]</l>
+<l>s := ['a','b','c']</l>
+<l>j := s[1:2]</l>
+<l>k := s[0:2]</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

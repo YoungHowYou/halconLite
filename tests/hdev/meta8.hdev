@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/meta7.txt', 'output', fh)</l>
+<l>  get_param_info ('disp_line', 'Row1', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'disp_line|Row1 num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('disp_line', 'Column1', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'disp_line|Column1 num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('disp_line', 'WindowHandle', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'disp_line|WindowHandle num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('disp_line', 'Length1', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'disp_line|Length1 num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('threshold', 'MinGray', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'threshold|MinGray num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Mode', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'open_window|Mode num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Machine', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'open_window|Machine num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Row', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'open_window|Row num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('read_image', 'FileName', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'read_image|FileName num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('set_system', 'Value', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'set_system|Value num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('count_obj', 'Number', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'count_obj|Number num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('gen_rectangle1', 'Rectangle', 'default_value', DV)</l>
+<l>  tuple_type (DV, TT)</l>
+<l>  fwrite_string (fh, 'gen_rectangle1|Rectangle num=' + (|DV|$'d'))</l>
+<l>  for k := 0 to |DV|-1 by 1</l>
+<l>    if (TT[k] == 1)</l>
+<l>      fwrite_string (fh, ' [int ' + (DV[k]$'d') + ']')</l>
+<l>    elseif (TT[k] == 2)</l>
+<l>      fwrite_string (fh, ' [real ' + (DV[k]$'f') + ']')</l>
+<l>    elseif (TT[k] == 3)</l>
+<l>      fwrite_string (fh, ' [str ' + DV[k] + ']')</l>
+<l>    else</l>
+<l>      fwrite_string (fh, ' [t' + (TT[k]$'d') + ']')</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>  fnew_line (fh)</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

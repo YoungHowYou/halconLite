@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+* Error semantics measured against bin/hrun.exe. Two rules decide everything:
+*   - a statement that cannot be compiled is dropped and the run goes on
+*   - a statement that compiles but fails at run time ends the run
+* Constant folding belongs to the first group, which is why a literal 1 / 0
+* vanishes while A / Z on variables answers 1301.
+
+* constant folding: every one of these is dropped by the shipped engine
+<l>cf_div := 1 / 0</l>
+<l>cf_mod := 1 % 0</l>
+<l>cf_real := 1.0 / 0.0</l>
+<l>cf_string := 'a' / 0</l>
+<l>cf_index := [1, 2][9]</l>
+<l>cf_mult := 2 * 'a'</l>
+<l>after_folding := 1</l>
+
+* a folded expression that succeeds still assigns
+<l>folded_ok := 2 * 3</l>
+<l>folded_format := 5$'02d'</l>
+
+* division by zero on variables is a run time error, so it must NOT be folded
+* away when only one operand is a variable
+<l>A := 1</l>
+<l>Z := 0</l>
+<l>N := A + Z</l>
+
+* negative indices are rejected by tuple_select, not counted from the end
+<l>T := [10, 20, 30]</l>
+<l>P := T[1]</l>
+<l>Q := T[2]</l>
+<l>S := T[0:2]</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

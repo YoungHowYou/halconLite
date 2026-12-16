@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>OpName := 'disp_line'</l>
+<l>get_param_names (OpName, In, Out)</l>
+<l>write_string ('IN=' + (|In|$'d'))</l>
+<l>for i := 0 to |In|-1 by 1</l>
+<l>    write_string ('  in[' + (i$'d') + ']=' + In[i])</l>
+<l>endfor</l>
+<l>write_string ('OUT=' + (|Out|$'d'))</l>
+<l>for i := 0 to |Out|-1 by 1</l>
+<l>    write_string ('  out[' + (i$'d') + ']=' + Out[i])</l>
+<l>endfor</l>
+<l>get_param_names (OpName, In2, Out2)</l>
+<l>P := In[0]</l>
+<l>get_param_info (OpName, P, 'default_type', DT)</l>
+<l>write_string (P + ' default_type=' + DT)</l>
+<l>get_param_info (OpName, P, 'modified', MO)</l>
+<l>write_string (P + ' modified=' + (MO$'d'))</l>
+<l>get_param_info (OpName, P, 'default_value', DV)</l>
+<l>write_string (P + ' dvnum=' + (|DV|$'d'))</l>
+<l>get_operator_info (OpName, 'warning', W)</l>
+<l>write_string ('warning num=' + (|W|$'d'))</l>
+</body>
+</procedure>
+</hdevelop>

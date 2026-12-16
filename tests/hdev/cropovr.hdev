@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Im, 'zeiss1')</l>
+<l>crop_rectangle1 (Im, P1, 10, 20, 600, 700)</l>
+<l>get_image_size (P1, W1, H1)</l>
+<l>get_grayval (P1, 0, 0, A1)</l>
+<l>get_grayval (P1, 546, 658, B1)</l>
+<l>get_grayval (P1, 547, 659, C1)</l>
+<l>get_grayval (P1, 590, 680, D1)</l>
+<l>get_domain (P1, Dm1)</l>
+<l>area_center (Dm1, E1, F1, G1)</l>
+<l>crop_part (Im, P2, 500, 600, 100, 100)</l>
+<l>get_image_size (P2, W2, H2)</l>
+<l>get_grayval (P2, 0, 0, A2)</l>
+<l>get_grayval (P2, 56, 78, B2)</l>
+<l>get_grayval (P2, 57, 79, C2)</l>
+<l>get_domain (P2, Dm2)</l>
+<l>area_center (Dm2, E2, F2, G2)</l>
+<l>crop_part (Im, P3, 10, 20, 0, 10)</l>
+<l>get_image_size (P3, W3, H3)</l>
+<l>get_domain (P3, Dm3)</l>
+<l>area_center (Dm3, E3, F3, G3)</l>
+<l>crop_rectangle1 (Im, P4, 10, 20, 40, 60)</l>
+<l>get_domain (P4, Dm4)</l>
+<l>area_center (Dm4, E4, F4, G4)</l>
+<l>get_image_type (P4, T4)</l>
+<l>count_obj (P4, N4)</l>
+<l>crop_rectangle1 (Im, P5, 556, 678, 556, 678)</l>
+<l>get_image_size (P5, W5, H5)</l>
+<l>get_grayval (P5, 0, 0, A5)</l>
+<l>get_grayval (Im, 556, 678, A5S)</l>
+<l>gen_rectangle1 (R6, 5, 5, 100, 120)</l>
+<l>clip_region (R6, K6, 10, 10, 60, 70)</l>
+<l>area_center (K6, E6, F6, G6)</l>
+<l>move_region (R6, M6, 3.7, -2.2)</l>
+<l>smallest_rectangle1 (M6, Q1, Q2, Q3, Q4)</l>
+</body>
+</procedure>
+</hdevelop>

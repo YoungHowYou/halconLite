@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>create_pose (1, 2, 3, 0.1, 0.2, 0.3, 'Rp+T', 'gba', 'point', P1)</l>
+<l>pose_to_hom_mat3d (P1, H1)</l>
+<l>pose_invert (P1, P2)</l>
+<l>pose_invert (P2, P3)</l>
+<l>affine_trans_point_3d (H1, 1, 2, 3, Qx, Qy, Qz)</l>
+<l>affine_trans_point_3d (H1, 0, 0, 0, Zx, Zy, Zz)</l>
+<l>affine_trans_point_3d (H1, [-1, 2.5], [0.75, 1.25], [4, -3], Ax, Ay, Az)</l>
+<l>create_pose (0.5, -1, 2.25, 37.5, 12.25, 71.75, 'Rp+T', 'gba', 'point', P4)</l>
+<l>pose_to_hom_mat3d (P4, H4)</l>
+<l>pose_invert (P4, P5)</l>
+<l>affine_trans_point_3d (H4, 2, -3, 1.5, Bx, By, Bz)</l>
+<l>create_pose (-4.25, 6.5, -0.125, -20.5, 15.75, -88.25, 'Rp+T', 'gba', 'point', P6)</l>
+<l>pose_to_hom_mat3d (P6, H6)</l>
+<l>pose_invert (P6, P7)</l>
+<l>pose_invert (P7, P8)</l>
+<l>create_pose (0, 0, 0, 0, 0, 0, 'Rp+T', 'gba', 'point', PID)</l>
+<l>pose_to_hom_mat3d (PID, HID)</l>
+<l>pose_invert (PID, PIID)</l>
+</body>
+</procedure>
+</hdevelop>

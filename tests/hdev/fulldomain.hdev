@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>read_image (Im, 'zeiss1')</l>
+<l>gen_rectangle1 (CropRoi, 5, 5, 20, 30)</l>
+<l>reduce_domain (Im, CropRoi, ImCropped)</l>
+<l>get_region_runs (ImCropped, CrRow, CrCb, CrCe)</l>
+<l>full_domain (ImCropped, ImFull)</l>
+<l>get_domain (ImFull, FullDom)</l>
+<l>get_region_runs (FullDom, FuRow, FuCb, FuCe)</l>
+<l>get_grayval (ImFull, 0, 0, FuPix)</l>
+<l>get_image_size (ImFull, FuW, FuH)</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

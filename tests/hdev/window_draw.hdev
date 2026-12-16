@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* Window raster differential test (compare with the shipped hrun through</c>
+<c>* tools/hdev_diff.py). Every block draws into a buffer window, dumps the raster</c>
+<c>* with dump_window_image and samples pixels that pin down one measured rule:</c>
+<c>* the fill colour, the margin outline, the display part transform, and the</c>
+<c>* background that clear_window restores.</c>
+<l>open_window (0, 0, 64, 48, 'root', 'buffer', '', W)</l>
+<l>set_part (W, 0, 0, 47, 63)</l>
+<c>* default paint colour is white, the untouched raster is black</c>
+<l>gen_rectangle1 (R, 10, 20, 20, 30)</l>
+<l>disp_region (R, W)</l>
+<l>dump_window_image (I1, W)</l>
+<l>count_channels (I1, NCh)</l>
+<l>get_image_size (I1, WI, HI)</l>
+<l>get_grayval (I1, 15, 25, C1_in)</l>
+<l>get_grayval (I1, 0, 0, C1_out)</l>
+<l>get_grayval (I1, 10, 20, C1_ul)</l>
+<l>get_grayval (I1, 20, 30, C1_lr)</l>
+<l>get_grayval (I1, 9, 25, C1_above)</l>
+<l>get_grayval (I1, 15, 19, C1_left)</l>
+<c>* set_color, including a hex value with an alpha channel</c>
+<l>set_color (W, 'red')</l>
+<l>disp_region (R, W)</l>
+<l>dump_window_image (I2, W)</l>
+<l>get_grayval (I2, 15, 25, C2_red)</l>
+<l>set_color (W, '#00ff00')</l>
+<l>disp_region (R, W)</l>
+<l>dump_window_image (I3, W)</l>
+<l>get_grayval (I3, 15, 25, C3_green)</l>
+<l>set_color (W, '#ff000077')</l>
+<l>disp_region (R, W)</l>
+<l>dump_window_image (I4, W)</l>
+<l>get_grayval (I4, 15, 25, C4_alpha)</l>
+<l>set_color (W, 'grey')</l>
+<l>disp_region (R, W)</l>
+<l>dump_window_image (I5, W)</l>
+<l>get_grayval (I5, 15, 25, C5_grey)</l>
+<c>* margin draws the one pixel outline of the region</c>
+<l>set_color (W, 'white')</l>
+<l>set_draw (W, 'margin')</l>
+<l>disp_region (R, W)</l>
+<l>dump_window_image (I6, W)</l>
+<l>get_grayval (I6, 10, 20, M_corner)</l>
+<l>get_grayval (I6, 10, 25, M_edge)</l>
+<l>get_grayval (I6, 15, 25, M_inside)</l>
+<l>get_grayval (I6, 15, 20, M_side)</l>
+<l>set_draw (W, 'fill')</l>
+<c>* the display part scales the region onto the window</c>
+<l>open_window (0, 0, 16, 16, 'root', 'buffer', '', W2)</l>
+<l>set_part (W2, 0, 0, 7, 7)</l>
+<l>set_color (W2, 'white')</l>
+<l>gen_rectangle1 (R2, 1, 1, 2, 2)</l>
+<l>disp_region (R2, W2)</l>
+<l>dump_window_image (I7, W2)</l>
+<l>get_grayval (I7, 1, 1, P_no)</l>
+<l>get_grayval (I7, 2, 2, P_first)</l>
+<l>get_grayval (I7, 3, 4, P_mid)</l>
+<l>get_grayval (I7, 5, 5, P_last)</l>
+<l>get_grayval (I7, 6, 6, P_after)</l>
+<c>* part offset and minification</c>
+<l>set_part (W2, 8, 8, 15, 15)</l>
+<l>gen_rectangle1 (R3, 9, 9, 11, 11)</l>
+<l>disp_region (R3, W2)</l>
+<l>dump_window_image (I8, W2)</l>
+<l>get_grayval (I8, 1, 1, N_1)</l>
+<l>get_grayval (I8, 2, 2, N_2)</l>
+<l>get_grayval (I8, 3, 3, N_3)</l>
+<l>get_grayval (I8, 4, 4, N_4)</l>
+<c>* clear_window paints background_color, and set_window_param changes it</c>
+<l>clear_window (W)</l>
+<l>dump_window_image (I9, W)</l>
+<l>get_grayval (I9, 15, 25, B_black)</l>
+<l>set_window_param (W, 'background_color', 'gray')</l>
+<l>clear_window (W)</l>
+<l>dump_window_image (I10, W)</l>
+<l>get_grayval (I10, 15, 25, B_gray)</l>
+<c>* disp_image and disp_obj copy grey values through the part</c>
+<l>open_window (0, 0, 8, 8, 'root', 'buffer', '', W3)</l>
+<l>set_part (W3, 0, 0, 7, 7)</l>
+<l>gen_image_const (G, 'byte', 8, 8)</l>
+<l>set_grayval (G, 0, 0, 100)</l>
+<l>set_grayval (G, 7, 7, 200)</l>
+<l>disp_image (G, W3)</l>
+<l>dump_window_image (I11, W3)</l>
+<l>get_grayval (I11, 0, 0, G_00)</l>
+<l>get_grayval (I11, 7, 7, G_77)</l>
+<l>disp_obj (G, W3)</l>
+<l>dump_window_image (I12, W3)</l>
+<l>get_grayval (I12, 0, 0, O_00)</l>
+<l>get_grayval (I12, 7, 7, O_77)</l>
+<l>close_window (W)</l>
+<l>close_window (W2)</l>
+<l>close_window (W3)</l>
+
+</body>
+</procedure>
+</hdevelop>

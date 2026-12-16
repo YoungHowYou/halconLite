@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_image_const (Image, 'byte', 6, 5)</l>
+<l>Rows := []</l>
+<l>Cols := []</l>
+<l>Vals := []</l>
+<l>for r := 0 to 4 by 1</l>
+<l>    for c := 0 to 5 by 1</l>
+<l>        Rows := [Rows, r]</l>
+<l>        Cols := [Cols, c]</l>
+<l>        Vals := [Vals, 10 * r + c]</l>
+<l>    endfor</l>
+<l>endfor</l>
+<l>set_grayval (Image, Rows, Cols, Vals)</l>
+<l>hom_mat2d_identity (HM)</l>
+<l>hom_mat2d_rotate (HM, 0.3, 0, 0, R03)</l>
+<l>affine_trans_image (Image, O1, R03, 'nearest_neighbor', 'true')</l>
+<l>get_image_size (O1, W1, H1)</l>
+<l>hom_mat2d_rotate (HM, 0.785398, 0, 0, R45)</l>
+<l>affine_trans_image (Image, O2, R45, 'nearest_neighbor', 'true')</l>
+<l>get_image_size (O2, W2, H2)</l>
+<l>hom_mat2d_translate (HM, 1, 2, T12)</l>
+<l>affine_trans_image (Image, O3, T12, 'nearest_neighbor', 'true')</l>
+<l>get_image_size (O3, W3, H3)</l>
+<l>get_grayval (O3, [1,2,3], [2,3,4], G3)</l>
+<l>hom_mat2d_translate (HM, -1, -2, TN)</l>
+<l>affine_trans_image (Image, O4, TN, 'nearest_neighbor', 'true')</l>
+<l>get_image_size (O4, W4, H4)</l>
+<l>get_grayval (O4, [0,1,2], [0,1,2], G4)</l>
+<l>gen_image_const (I2, 'byte', 10, 8)</l>
+<l>affine_trans_image (I2, O5, R03, 'nearest_neighbor', 'true')</l>
+<l>get_image_size (O5, W5, H5)</l>
+<l>gen_image_const (I3, 'byte', 3, 2)</l>
+<l>affine_trans_image (I3, O6, R03, 'nearest_neighbor', 'true')</l>
+<l>get_image_size (O6, W6, H6)</l>
+<l>hom_mat2d_rotate (HM, 0.1, 0, 0, R01)</l>
+<l>affine_trans_image (Image, O7, R01, 'nearest_neighbor', 'true')</l>
+<l>get_image_size (O7, W7, H7)</l>
+</body>
+</procedure>
+</hdevelop>

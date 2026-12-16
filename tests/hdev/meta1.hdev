@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>OpName := 'disp_line'</l>
+<l>get_operator_info (OpName, 'warning', W)</l>
+<l>if (|W| &gt; 0)</l>
+<l>    Warn := W[0]</l>
+<l>else</l>
+<l>    Warn := '&lt;empty&gt;'</l>
+<l>endif</l>
+<l>write_string ('warning=' + Warn)</l>
+<l>Params := ['WindowHandle','Row1','Column1','Row2','Length1','Color']</l>
+<l>for i := 0 to |Params|-1 by 1</l>
+<l>    get_param_info (OpName, Params[i], 'default_type', DT)</l>
+<l>    get_param_info (OpName, Params[i], 'modified', MO)</l>
+<l>    write_string (Params[i] + ' dt=' + DT + ' mo=' + (MO$'d'))</l>
+<l>    get_param_info (OpName, Params[i], 'default_value', DV)</l>
+<l>    write_string (Params[i] + ' dvnum=' + (|DV|$'d') + ' dv0=' + (DV[0]$'s'))</l>
+<l>endfor</l>
+</body>
+</procedure>
+</hdevelop>

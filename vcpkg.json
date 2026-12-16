@@ -1,0 +1,47 @@
+{
+  "name": "halconlite",
+  "version-string": "24.11.3.0",
+  "builtin-baseline": "b42e8ed051d17a7f95b9d2a3140c1f9296423712",
+  "description": "Third party dependencies of the HalconLite runtime, devtools and tools",
+  "dependencies": [
+    "zlib",
+    "libpng",
+    "tiff",
+    "libjpeg-turbo",
+    "jasper",
+    "pcre2",
+    "qhull",
+    "lapack-reference",
+    "fftw3",
+    "opencascade",
+    "curl",
+    "openssl",
+    "mimalloc",
+    "cjson",
+    "protobuf",
+    "onednn",
+    "onnx"
+  ],
+  "features": {
+    "devtools": {
+      "description": "HDevEngine: HDevelop parser plus LLVM JIT back end",
+      "dependencies": [
+        "llvm",
+        "thrift",
+        "libxml2",
+        "libxslt",
+        "boost-filesystem",
+        "boost-program-options",
+        "boost-thread",
+        "boost-regex",
+        "boost-property-tree",
+        "boost-uuid",
+        "boost-iostreams"
+      ]
+    },
+    "cuda": {
+      "description": "NVIDIA cuBLAS / cuDNN acceleration for deep learning operators",
+      "dependencies": [ "cuda", "cudnn" ]
+    }
+  }
+}

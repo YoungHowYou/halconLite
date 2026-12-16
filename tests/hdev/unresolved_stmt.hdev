@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+* The shipped engine drops a statement it cannot compile: the call is not part
+* of the program, its targets are never declared, and nothing is reported. Each
+* case below was measured with bin/hrun.exe; the statements around the dropped
+* one still run, which is what the marker variables check.
+<l>before := 1</l>
+
+* an operator nothing defines, as a statement and inside an expression
+<l>no_such_operator_xyz (1, 2)</l>
+<l>after_call := 1</l>
+
+* a procedure nothing defines, in both positions
+<l>no_such_procedure_xyz (3)</l>
+<l>dropped_value := no_such_procedure_xyz(4)</l>
+<l>after_procedure := 1</l>
+
+* a known operator whose argument count does not match its signature; the
+* marker below proves the run went on
+<l>read_image (Img)</l>
+<l>after_arity := 1</l>
+
+* a dropped statement keeps its target out of the dump, which is why
+* dropped_value above is absent rather than the empty tuple: the marker below
+* proves the run went on
+<l>real_value := 42</l>
+<l>after_real := 1</l>
+
+* an established operator still runs, so the drop is not a blanket skip
+<l>gen_rectangle1 (Reg, 1, 2, 3, 4)</l>
+<l>count_obj (Reg, N)</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

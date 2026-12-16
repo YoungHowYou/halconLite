@@ -1,0 +1,55 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": { "major": 3, "minor": 25, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "vs2019-x64",
+      "displayName": "Visual Studio 2019 x64 (image codecs optional, see HALCONLITE_CODECS_ROOT)",
+      "generator": "Visual Studio 16 2019",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "HALCON_CODECS_ROOT": "$env{HALCONLITE_CODECS_ROOT}"
+      }
+    },
+    {
+      "name": "vs2019-x64-vcpkg",
+      "displayName": "Visual Studio 2019 x64 + vcpkg manifest install",
+      "inherits": "vs2019-x64",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "toolchainFile": "$env{VCPKG_ROOT}/scripts/buildsystems/vcpkg.cmake",
+      "cacheVariables": {
+        "VCPKG_TARGET_TRIPLET": "x64-windows-static"
+      }
+    },
+    {
+      "name": "vs2019-x64-vcpkg-local",
+      "displayName": "Visual Studio 2019 x64 + already installed vcpkg packages",
+      "inherits": "vs2019-x64-vcpkg",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "VCPKG_MANIFEST_INSTALL": "OFF",
+        "VCPKG_INSTALLED_DIR": "$env{VCPKG_ROOT}/installed"
+      }
+    },
+    {
+      "name": "vs2026-x64",
+      "displayName": "Visual Studio 2026 x64",
+      "generator": "Visual Studio 18 2026",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/${presetName}"
+    },
+    {
+      "name": "ninja-x64",
+      "displayName": "Ninja Multi-Config x64",
+      "generator": "Ninja Multi-Config",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": { "CMAKE_CONFIGURATION_TYPES": "Debug;Release" }
+    }
+  ],
+  "buildPresets": [
+    { "name": "release",         "configurePreset": "vs2019-x64",       "configuration": "Release" },
+    { "name": "debug",           "configurePreset": "vs2019-x64",       "configuration": "Debug" },
+    { "name": "release-vcpkg",   "configurePreset": "vs2019-x64-vcpkg", "configuration": "Release" }
+  ]
+}

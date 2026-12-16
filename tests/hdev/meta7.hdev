@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/meta6.txt', 'output', fh)</l>
+<l>  get_param_info ('open_window', 'WindowHandle', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|WindowHandle|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('count_obj', 'Number', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'count_obj|Number|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('read_image', 'FileName', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'read_image|FileName|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('threshold', 'MinGray', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'threshold|MinGray|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('gen_rectangle1', 'Row1', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'gen_rectangle1|Row1|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('set_system', 'Value', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'set_system|Value|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('disp_line', 'Column2', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'disp_line|Column2|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('disp_line', 'WindowHandle', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'disp_line|WindowHandle|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('tuple_regexp_test', 'Match', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'tuple_regexp_test|Match|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Mode', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|Mode|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Machine', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|Machine|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>  get_param_info ('open_window', 'Row', 'default_type', DT)</l>
+<l>  fwrite_string (fh, 'open_window|Row|' + DT)</l>
+<l>  fnew_line (fh)</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

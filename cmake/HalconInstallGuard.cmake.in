@@ -1,0 +1,27 @@
+# Executed at install time. CMake expands the double-underscore placeholders
+# below when this file is configured; dollar-brace references stay untouched
+# so they resolve from the install context.
+#
+# Purpose: the shipped bin/ tree is the ground truth every baseline in
+# baseline/ was generated from. Writing our builds into it would silently
+# invalidate that data.
+
+if(EXISTS "${CMAKE_INSTALL_PREFIX}/bin/halcon.dll.spdx.json")
+  message(FATAL_ERROR
+    "Refusing to install into '${CMAKE_INSTALL_PREFIX}'.\n"
+    "That bin/ holds the shipped HALCON binaries (halcon.dll.spdx.json is present)\n"
+    "and is kept pristine for reverse engineering.\n"
+    "Use a dedicated prefix, for example:\n"
+    "  cmake --install <build-dir> --prefix <build-dir>/install")
+endif()
+
+get_filename_component(_hl_prefix "${CMAKE_INSTALL_PREFIX}" ABSOLUTE)
+get_filename_component(_hl_src "@HALCON_GUARD_SOURCE_DIR@" ABSOLUTE)
+string(REPLACE "\\" "/" _hl_prefix "${_hl_prefix}")
+string(REPLACE "\\" "/" _hl_src "${_hl_src}")
+
+if(_hl_prefix STREQUAL _hl_src)
+  message(FATAL_ERROR
+    "Refusing to install into the source root '${_hl_prefix}'.\n"
+    "Use a dedicated prefix such as <build-dir>/install.")
+endif()

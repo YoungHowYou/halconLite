@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_circle (C, 60, 60, 30)</l>
+<l>gen_rectangle1 (R1, 100, 100, 119, 149)</l>
+<l>gen_region_points (Pts, [200,200,230], [200,240,240])</l>
+<l>concat_obj (C, R1, T1)</l>
+<l>concat_obj (T1, Pts, Obj)</l>
+<l>select_shape_std (Obj, S1, 'max_area', 70)</l>
+<l>count_obj (S1, N1)</l>
+<l>area_center (S1, A1, B1, C1)</l>
+<l>select_shape_std (Obj, S2, 'rectangle1', 100)</l>
+<l>count_obj (S2, N2)</l>
+<l>select_shape_std (Obj, S3, 'rectangle1', 90)</l>
+<l>count_obj (S3, N3)</l>
+<l>area_center (S3, A3, B3, C3)</l>
+<l>select_shape_std (Obj, S4, 'rectangle1', 70)</l>
+<l>count_obj (S4, N4)</l>
+<l>area_center (S4, A4, B4, C4)</l>
+<l>select_shape_std (Obj, S5, 'rectangle1', 0)</l>
+<l>count_obj (S5, N5)</l>
+<l>area_center (S5, A5, B5, C5)</l>
+<l>select_shape_std (Obj, S6, 'rectangle2', 70)</l>
+<l>count_obj (S6, N6)</l>
+<l>area_center (S6, A6, B6, C6)</l>
+<l>select_shape_std (Obj, S7, 'rectangle2', 90)</l>
+<l>count_obj (S7, N7)</l>
+<l>select_shape_std (Obj, S8, 'max_area', 1)</l>
+<l>count_obj (S8, N8)</l>
+<l>area_center (S8, A8, B8, C8)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>hom_mat3d_identity (HI)</l>
+<l>hom_mat3d_translate (HI, 1, 2, 3, HT)</l>
+<l>hom_mat3d_translate_local (HI, 1, 2, 3, HTL)</l>
+<l>hom_mat3d_rotate (HI, 30, 'x', 0, 0, 0, HR)</l>
+<l>hom_mat3d_rotate (HI, 90, 'y', 0, 0, 0, HRY)</l>
+<l>hom_mat3d_rotate_local (HI, 30, 'z', HRL)</l>
+<l>hom_mat3d_scale_local (HI, 2, 3, 4, HSL)</l>
+<l>hom_mat3d_invert (HT, HTI)</l>
+<l>hom_mat3d_invert (HR, HRI)</l>
+<l>hom_mat3d_compose (HT, HR, HC)</l>
+<l>hom_mat3d_compose (HR, HT, HC2)</l>
+<l>hom_mat3d_to_pose (HR, PR)</l>
+<l>hom_mat3d_to_pose (HC, PC)</l>
+<l>create_pose (0.7, -1.3, 2.1, 15, -25, 35, 'Rp+T', 'gba', 'point', PA)</l>
+<l>create_pose (1.5, 0.5, -0.75, 10, 20, -30, 'Rp+T', 'gba', 'point', PB)</l>
+<l>pose_compose (PA, PB, PAB)</l>
+<l>project_point_hom_mat3d (HT, 1, 2, 3, Qx, Qy)</l>
+<l>project_hom_point_hom_mat3d (HT, 1, 2, 3, 1, PX, PY, PW)</l>
+<l>hom_mat3d_rotate (HI, 0.5, 'x', 0, 0, 0, HR5)</l>
+<l>hom_mat3d_translate (HR5, 1, 2, 3, HTR)</l>
+<l>hom_mat3d_translate_local (HR5, 1, 2, 3, HTRL)</l>
+<l>hom_mat3d_rotate (HI, 0.5, 'x', 1, 2, 3, HRP)</l>
+<l>hom_mat3d_rotate (HR5, 0.5, 'y', 0, 0, 0, HR2)</l>
+<l>hom_mat3d_rotate_local (HR5, 0.5, 'y', HRL2)</l>
+<l>hom_mat3d_scale_local (HR5, 2, 3, 4, HSL2)</l>
+<l>hom_mat3d_to_pose (HRP, PRP)</l>
+<l>hom_mat3d_invert (HRP, HRPI)</l>
+</body>
+</procedure>
+</hdevelop>

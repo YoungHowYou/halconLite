@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* 稳态计时：warmup 后测纯 predict 循环 vs 纯 dict 生命周期循环</c>
+<l>dev_update_off ()</l>
+<l>ImgPath := 'C:/Users/haoyu.yang/Desktop/source/MMSegmentation_young/test_data/images/0358ba237a9b4f4081862f4f2f49de68.png'</l>
+<l>read_image (Image, ImgPath)</l>
+<l>ModelPath := 'C:/Users/haoyu.yang/Desktop/source/halconLite/build/acceptance/bin/examples/extension_package/resunet34/semseg_544_int8.xml'</l>
+<l>hdict_create (HD)</l>
+<l>hdict_set_tuple (HD, '工程路径', ModelPath)</l>
+<l>hdict_set_tuple (HD, '使用设备', 'CPU')</l>
+<l>semseg_load_model (HD, ModelHandle)</l>
+<l>hdict_clear (HD)</l>
+<c>* warmup 10 次</c>
+<l>for I := 1 to 10 by 1</l>
+<l>    hdict_create (D)</l>
+<l>    hdict_set_object (Image, D, 'InputImage')</l>
+<l>    semseg_predict (ModelHandle, D)</l>
+<l>    hdict_get_object (LabelImage, D, 'LabelImage')</l>
+<l>    hdict_clear (D)</l>
+<l>endfor</l>
+<c>* 稳态 50 次全套（dict 生命周期 + predict）</c>
+<l>count_seconds (T0)</l>
+<l>for I := 1 to 50 by 1</l>
+<l>    hdict_create (D)</l>
+<l>    hdict_set_object (Image, D, 'InputImage')</l>
+<l>    semseg_predict (ModelHandle, D)</l>
+<l>    hdict_get_object (LabelImage, D, 'LabelImage')</l>
+<l>    hdict_clear (D)</l>
+<l>endfor</l>
+<l>count_seconds (T1)</l>
+<c>* 稳态 200 次纯 dict 生命周期（无 predict）</c>
+<l>count_seconds (T2)</l>
+<l>for I := 1 to 200 by 1</l>
+<l>    hdict_create (D)</l>
+<l>    hdict_set_object (Image, D, 'InputImage')</l>
+<l>    hdict_set_tuple (D, 'x', I)</l>
+<l>    hdict_get_tuple (D, 'x', V)</l>
+<l>    hdict_clear (D)</l>
+<l>endfor</l>
+<l>count_seconds (T3)</l>
+<l>R := 'steady_pred_per=' + ((T1-T0)/50.0) + ' dictcycle_per=' + ((T3-T2)/200.0)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>ext_flat (1, FlatOut, FlatN)</l>
+<l>ext_deep (2, DeepOut, DeepN)</l>
+<l>ext_lib_a (3, LibAOut)</l>
+<l>ext_lib_b (4, LibBOut)</l>
+<l>ext_caller (5, CallerOut)</l>
+<l>ext_broken (6, BrokenOut)</l>
+<l>no_such_procedure (7, NoOut)</l>
+<l>after := 1</l>
+</body>
+</procedure>
+</hdevelop>

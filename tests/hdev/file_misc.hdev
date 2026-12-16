@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>* fread_char @0xDD2BC0, IOFNewLine @0xDD4C80, HMkDir @0x845600, HRmDir @0x845700,</l>
+<l>* plus copy_file. Every expected value was measured on the shipped hrun:</l>
+<l>* fread_char answers the three letter word 'eof' at end of file (and keeps</l>
+<l>* answering it), fnew_line on a binary stream is 5280, make_dir on an</l>
+<l>* existing directory is 5282, remove_dir on a non directory is 5283 and</l>
+<l>* copy_file on either an unreadable source or an unwritable destination</l>
+<l>* is 5215.  fread_bytes / fwrite_bytes / close_all_files are disabled in</l>
+<l>* the shipped build, so they are not offered here either.</l>
+<l>* What looks odd below is what the shipped engine really does: copying a</l>
+<l>* file onto itself keeps its content.</l>
+<l>PT := 'hl_misc.txt'</l>
+<l>PC := 'hl_misc_copy.txt'</l>
+<l>PD := 'hl_misc_dir'</l>
+<l>open_file (PT, 'output', T)</l>
+<l>fwrite_string (T, 'abc')</l>
+<l>close_file (T)</l>
+<l>open_file (PT, 'input', U)</l>
+<l>fread_char (U, C1)</l>
+<l>fread_char (U, C2)</l>
+<l>fread_char (U, C3)</l>
+<l>fread_char (U, C4)</l>
+<l>fread_char (U, C5)</l>
+<l>close_file (U)</l>
+<l>open_file (PT, 'output', V)</l>
+<l>fnew_line (V)</l>
+<l>fwrite_string (V, 'x')</l>
+<l>fnew_line (V)</l>
+<l>close_file (V)</l>
+<l>open_file (PT, 'input', W)</l>
+<l>fread_line (W, L1, E1)</l>
+<l>fread_line (W, L2, E2)</l>
+<l>fread_line (W, L3, E3)</l>
+<l>close_file (W)</l>
+<l>open_file (PT, 'output_binary', VB)</l>
+<l>try</l>
+<l>fnew_line (VB)</l>
+<l>catch (En)</l>
+<l>mn := 'ERR'</l>
+<l>endtry</l>
+<l>close_file (VB)</l>
+<l>open_file (PT, 'output', CN)</l>
+<l>fwrite_string (CN, '中文A')</l>
+<l>close_file (CN)</l>
+<l>open_file (PT, 'input', CU)</l>
+<l>fread_char (CU, Z1)</l>
+<l>fread_char (CU, Z2)</l>
+<l>fread_char (CU, Z3)</l>
+<l>close_file (CU)</l>
+<l>* copy_file</l>
+<l>copy_file (PT, PC)</l>
+<l>file_exists (PC, ce1)</l>
+<l>open_file (PC, 'input', PR)</l>
+<l>fread_line (PR, PL, PB)</l>
+<l>close_file (PR)</l>
+<l>try</l>
+<l>copy_file ('hl_misc_missing.txt', 'hl_misc_out.txt')</l>
+<l>catch (Ec1)</l>
+<l>mc1 := 'ERR'</l>
+<l>endtry</l>
+<l>try</l>
+<l>copy_file (PT, 'hl_misc_no_dir/x.txt')</l>
+<l>catch (Ec2)</l>
+<l>mc2 := 'ERR'</l>
+<l>endtry</l>
+<l>try</l>
+<l>copy_file (PT, PT)</l>
+<l>catch (Ec3)</l>
+<l>mc3 := 'ERR'</l>
+<l>endtry</l>
+<l>open_file (PT, 'input', SR)</l>
+<l>fread_line (SR, SL, SB)</l>
+<l>close_file (SR)</l>
+<l>* make_dir / remove_dir</l>
+<l>try</l>
+<l>make_dir (PD)</l>
+<l>catch (Em)</l>
+<l>mm := 'ERR'</l>
+<l>endtry</l>
+<l>file_exists (PD, de1)</l>
+<l>try</l>
+<l>make_dir (PD)</l>
+<l>catch (Em2)</l>
+<l>mm2 := 'ERR'</l>
+<l>endtry</l>
+<l>try</l>
+<l>remove_dir (PD)</l>
+<l>catch (Er)</l>
+<l>mr := 'ERR'</l>
+<l>endtry</l>
+<l>file_exists (PD, de2)</l>
+<l>try</l>
+<l>remove_dir (PD)</l>
+<l>catch (Er2)</l>
+<l>mr2 := 'ERR'</l>
+<l>endtry</l>
+<l>try</l>
+<l>remove_dir (PT)</l>
+<l>catch (Er3)</l>
+<l>mr3 := 'ERR'</l>
+<l>endtry</l>
+<l>file_exists (PT, de3)</l>
+<l>delete_file (PT)</l>
+<l>delete_file (PC)</l>
+</body>
+</procedure>
+</hdevelop>

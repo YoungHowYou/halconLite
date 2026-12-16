@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>* open_window (0, 0, 640,512,  0, 'visible', '', WindowHandle)</l>
+<l as_id="image_acquisition" as_name="Image Acquisition 01" as_grp="[1,2]" as_ord="1">list_files ('C:/Program Files/MVTec/HALCON-24.11-Progress-Steady/examples/images/halogen_bulb', ['files','follow_links','recursive'], ImageFiles)</l>
+<l as_id="image_acquisition" as_name="Image Acquisition 01" as_grp="[1,3]" as_ord="1">tuple_regexp_select (ImageFiles, ['\\.(tif|tiff|gif|bmp|jpg|jpeg|jp2|png|pcx|pgm|ppm|pbm|xwd|ima|hobj)$','ignore_case'], ImageFiles)</l>
+<c></c>
+<l>tuple_regexp_select (ImageFiles, 'good', ImageFilesGood)</l>
+<l>read_image (Image, ImageFilesGood[0])</l>
+<c></c>
+<c></c>
+<l>gen_rectangle1 (Rectangle, 400, 300, 900, 1000)</l>
+<l>reduce_domain (Image, Rectangle, ImageReduced)</l>
+<l>create_shape_model (ImageReduced, 'auto', -0.39, 0.78, 'auto', 'auto', 'use_polarity', 'auto', 'auto', ModelID)</l>
+<l>get_shape_model_contours (ModelContours, ModelID, 1)</l>
+<c></c>
+<l>area_center (Rectangle, Area, Row, Column)</l>
+<c></c>
+<l>for Index := 0 to |ImageFiles| - 1 by 1</l>
+<l>    if (regexp_match(ImageFiles[Index],'none') == 'none')</l>
+<l>        continue</l>
+<l>    endif</l>
+<l>    read_image (Image, ImageFiles[Index])</l>
+<l>    count_seconds (Seconds1)</l>
+<l>    find_shape_model (Image, ModelID, -0.39, 0.78, 0.7, 1, 0.5, 'least_squares', [0, -1], 0.9, Row, Column, Angle, Score)</l>
+<l>    gen_rectangle2 (ROI_0, Row, Column, Angle, 150, 150)</l>
+<c></c>
+<l>    count_seconds (Seconds2)</l>
+<l>    get_image_size (Image, Width, Height)</l>
+<l>    dev_set_part ( 0, 0, Height-1, Width-1)</l>
+<l>    dev_set_draw ( 'margin')</l>
+<l>    dev_set_color ( 'red')</l>
+<l>    dev_display (Image)</l>
+<l>    dev_display (ROI_0)</l>
+<c></c>
+<l>endfor</l>
+<c></c>
+<c></c>
+<l>create_data_code_2d_model ('Data Matrix ECC 200', 'default_parameters', 'enhanced_recognition', DataCodeHandle)</l>
+<l>read_image (BottomMultiChannelImage, 'C:/Users/haoyu.yang/Desktop/BottomMultiChannelImage.png')</l>
+<l>decompose3 (BottomMultiChannelImage, Image1, Image2, Image3)</l>
+<c></c>
+<c></c>
+<c>****算法开始</c>
+<l>emphasize (BottomMultiChannelImage, ImageEnh, 7, 7, 1.0)</l>
+<l>find_data_code_2d (ImageEnh, SymbolXLDs, DataCodeHandle, [], [], ResultHandles, DecodedDataStrings)</l>
+<c></c>
+<l>smallest_rectangle2_xld (SymbolXLDs, Row, Column, Phi, Length1, Length2)</l>
+<l>* dev_disp_text (DecodedDataStrings, 'image', Row, Column, 'black', [], [])</l>
+<l>*  gen_circle_contour_xld (ROI_0, Row+moveR, Column+moveC, moveradius, 0, 6.28318, 'positive', 1)</l>
+<c></c>
+<l> moveR:=-250</l>
+<l> moveC:=-230</l>
+<l> moveradius:=130</l>
+<l>Measure_circle (Image2, Row+moveR, Column+moveC, moveradius, Parameter1)</l>
+<l>gen_circle_contour_xld (ROI_0, Parameter1[0], Parameter1[1], Parameter1[2], 0, 6.28318, 'positive', 1)</l>
+<l> moveR:=215</l>
+<l> moveC:=4460</l>
+<l> moveradius:=30</l>
+<l>Measure_circle (Image1, Row+moveR, Column+moveC, moveradius, Parameter2)</l>
+<l>gen_circle_contour_xld (ROI_1, Parameter2[0], Parameter2[1], Parameter2[2], 0, 6.28318, 'positive', 1)</l>
+<l>moveR:=-1285</l>
+<l>moveC:=4551</l>
+<l>moveradius:=15</l>
+<l>Measure_circle (Image1, Row+moveR, Column+moveC, moveradius, Parameter3)</l>
+<l>gen_circle_contour_xld (ROI_2, Parameter3[0], Parameter3[1], Parameter3[2], 0, 6.28318, 'positive', 1)</l>
+<c></c>
+<l>Row1 := [Parameter1[0], Parameter2[0], Parameter3[0]]</l>
+<l>Col1 := [Parameter1[1],Parameter2[1],  Parameter3[1]]</l>
+<c></c>
+<l>Row2 := [Parameter1[0]+65, Parameter2[0]+67, Parameter3[0]+66]</l>
+<l>Col2 := [Parameter1[1]+66,Parameter2[1]+65,  Parameter3[1]+67]</l>
+<c></c>
+<l>vector_to_rigid (Row1, Col1, Row2, Col2, HomMat2D)</l>
+<l>affine_trans_image (BottomMultiChannelImage, ImageAffineTrans, HomMat2D, 'constant', 'false')</l>
+<c></c>
+<l>decompose3 (ImageAffineTrans, Image1, Image2, Image3)</l>
+<l>emphasize (ImageAffineTrans, ImageEnh, 7, 7, 1.0)</l>
+<l>find_data_code_2d (ImageEnh, SymbolXLDs, DataCodeHandle, [], [], ResultHandles, DecodedDataStrings)</l>
+<c></c>
+<l>smallest_rectangle2_xld (SymbolXLDs, Row, Column, Phi, Length1, Length2)</l>
+<l>* dev_disp_text (DecodedDataStrings, 'image', Row, Column, 'black', [], [])</l>
+<c></c>
+<l> moveR:=-250</l>
+<l> moveC:=-230</l>
+<l> moveradius:=130</l>
+<l>Measure_circle (Image2, Row+moveR, Column+moveC, moveradius, Parameter11)</l>
+<l>gen_circle_contour_xld (ROI_0, Parameter11[0], Parameter11[1], Parameter11[2], 0, 6.28318, 'positive', 1)</l>
+<l> moveR:=215</l>
+<l> moveC:=4460</l>
+<l> moveradius:=30</l>
+<l>Measure_circle (Image1, Row+moveR, Column+moveC, moveradius, Parameter22)</l>
+<l>gen_circle_contour_xld (ROI_1, Parameter22[0], Parameter22[1], Parameter22[2], 0, 6.28318, 'positive', 1)</l>
+<l>moveR:=-1285</l>
+<l>moveC:=4551</l>
+<l>moveradius:=15</l>
+<l>Measure_circle (Image1, Row+moveR, Column+moveC, moveradius, Parameter33)</l>
+<l>gen_circle_contour_xld (ROI_2, Parameter33[0], Parameter33[1], Parameter33[2], 0, 6.28318, 'positive', 1)</l>
+<c></c>
+<l>Row1 := [Parameter1[0], Parameter2[0], Parameter3[0]]</l>
+<l>Col1 := [Parameter1[1],Parameter2[1],  Parameter3[1]]</l>
+<c></c>
+<l>Row2 := [Parameter11[0], Parameter22[0], Parameter33[0]]</l>
+<l>Col2 := [Parameter11[1],Parameter22[1],  Parameter33[1]]</l>
+<c></c>
+<l>vector_to_rigid (Row1, Col1, Row2, Col2, HomMat2D2)</l>
+<c></c>
+<l>get_image_size (Image1, Width, Height)</l>
+<c></c>
+<c></c>
+<c></c>
+<c></c>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="Measure_circle">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+</io>
+<ic>
+<par name="Row" base_type="ctrl" dimension="0"/>
+<par name="Column" base_type="ctrl" dimension="0"/>
+<par name="Radius" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Parameter" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c></c>
+<c></c>
+<c>* 1. 创建计量模型</c>
+<l>create_metrology_model (MetrologyHandle)</l>
+<c></c>
+<c>* 2. 设置图像尺寸（必须）</c>
+<l>get_image_size (Image, Width, Height)</l>
+<l>set_metrology_model_image_size (MetrologyHandle, Width, Height)</l>
+<c></c>
+<c>* 3. 提供圆的初始估计参数（可通过 draw_circle 交互获取）</c>
+<c></c>
+<c>* 4. 向模型中添加圆形测量对象，并配置卡尺参数</c>
+<c>* MeasureLength1: 卡尺在法向（径向）的搜索长度（半高）</c>
+<c>* MeasureLength2: 卡尺在切向的宽度</c>
+<c>* MeasureSigma: 高斯平滑系数</c>
+<c>* MeasureThreshold: 边缘梯度阈值</c>
+<l>add_metrology_object_circle_measure (MetrologyHandle, Row, Column, Radius, 20, 5, 1, 30, [], [], Index)</l>
+<c>* 5. 可选：显示卡尺的分布轮廓，用于调试</c>
+<l>get_metrology_object_measures (Contours, MetrologyHandle, 'all', 'all', RowEdge, ColumnEdge)</l>
+<c>* Contours 中包含所有卡尺的矩形轮廓</c>
+<c>* 6. 执行测量</c>
+<l>apply_metrology_model (Image, MetrologyHandle)</l>
+<c></c>
+<c>* 7. 获取拟合结果（圆心 Row、Column，半径 Radius）</c>
+<l>get_metrology_object_result (MetrologyHandle, Index, 'all', 'result_type', 'all_param', Parameter)</l>
+<c>* 8. 清理</c>
+<l>clear_metrology_model (MetrologyHandle)</l>
+<l>return ()</l>
+</body>
+<docu id="Measure_circle">
+<parameters>
+<parameter id="Column"/>
+<parameter id="Image"/>
+<parameter id="Parameter"/>
+<parameter id="Radius"/>
+<parameter id="Row"/>
+</parameters>
+</docu>
+</procedure>
+</hdevelop>

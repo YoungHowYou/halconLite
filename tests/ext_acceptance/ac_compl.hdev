@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_rectangle1 (R1, 5, 10, 40, 60)</l>
+<l>complement (R1, CR)</l>
+<l>area_center (CR, A, R, C)</l>
+<l>gen_image_const (Img, 'byte', 120, 90)</l>
+<l>reduce_domain (Img, CR, RdC)</l>
+<l>get_domain (RdC, D)</l>
+<l>area_center (D, AD, RD, CD)</l>
+<l>intersection (CR, R1, I1)</l>
+<l>area_center (I1, AI, RI, CI)</l>
+<l>[A, R, C]</l>
+<l>[AD, RD, CD]</l>
+<l>[AI, RI, CI]</l>
+</body>
+</procedure>
+</hdevelop>

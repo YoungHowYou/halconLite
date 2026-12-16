@@ -1,0 +1,743 @@
+arma_makima_interp1<- Carma_makima_interp1[imageX,imageY,imageXI:imageYI::]
+short.german
+  Eindimensionale Modified-Akima-Interpolation (Hermite-Kubik) auf realen Bildvektoren.;
+
+short.english
+  Modified Akima (makima) 一维三次 Hermite 插值，逐值对齐 C++ MakimaInterpolant：段斜率两端二次外推各 2 个虚拟点（仅 1 段时平坦延伸），修正 Akima 权重求节点导数，查询点夹取在 [X[0],X[N-1]] 内求值、不外推。输入 X/Y/XI 均为 real 单通道向量图（1×N 或 N×1，行优先），X 须严格递增且 N≥2；输出 imageYI 为与 XI 等长的 real 图（float 存储）。错误码：30001 非 real 单通道；30002 X/Y 长度不一致或 N<2；30003 X 非严格递增。;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Interp1, Makima, ModifiedAkima, Interpolation;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageX:            input_object;
+  description.english: 锚点 X 坐标（real 单通道，1×N 或 N×1），须严格递增且 N≥2;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  imageY:            input_object;
+  description.english: 锚点 Y 值（real 单通道），元素数与 imageX 相同;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  imageXI:           input_object;
+  description.english: 查询点 X 坐标（real 单通道，1×M），单调递增;
+  sem_type:           image;
+  multivalue:         false;
+
+parameter
+  imageYI:           output_object;
+  description.english: 插值结果（real 单通道，1×M，float 存储；超出锚点范围夹取到首末段）;
+  sem_type:           image;
+  multivalue:         false;
+
+cv_lm_create<- CHcv_lm_create[::Expressions,ParamNames,XNames:ModelHandle]
+short.english
+  构建 LM 非线性拟合模型：一次性校验并编译表达式（muparser 整个生命周期只解析这一次），返回可复用的拟合模型句柄。配合 cv_lm_fit 反复拟合、cv_fit_clear 释放。;
+
+short.german
+  Create a reusable Levenberg-Marquardt non-linear fitting model handle (expressions are parsed only once).;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Fitting, Lm, NonLinear, Math;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  Expressions:        input_control;
+  description.english: 输出表达式元组（1~K 个，共享同一组参数，如畸变场 [dx模型,dy模型]）;
+  default_type:       string;
+  multivalue:         true;
+  sem_type:           string;
+  type_list:          string;
+parameter
+  ParamNames:         input_control;
+  description.english: 共享参数名元组（建模时做查重/冲突校验）;
+  default_type:       string;
+  multivalue:         true;
+  sem_type:           string;
+  type_list:          string;
+parameter
+  XNames:             input_control;
+  description.english: 自变量名元组（1~M 个，M=1 即一维拟合）;
+  default_type:       string;
+  multivalue:         true;
+  sem_type:           string;
+  type_list:          string;
+parameter
+  ModelHandle:        output_control;
+  description.english: 拟合模型句柄（cv_lm_fit 输入，cv_fit_clear 释放）;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+cv_lm_fit<- CHcv_lm_fit[::ModelHandle,X,Y,Z,InitialValues,MaxIter,Eps:ParamValues,RSS,Iterations,Status,StatusMessage]
+short.english
+  用 cv_lm_create 构建的模型句柄做 LM 非线性最小二乘拟合（零表达式解析开销）。单输出(K=1)：M=1 传 X+Y、M=2 传 X,Y+Z；多输出(K>1)：X=自变量拉平(点数×M)、Y=观测拉平(点数×K)、Z 传空。;
+
+short.german
+  Fit data with a Levenberg-Marquardt model handle previously created by cv_lm_create (no expression parsing overhead).;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Fitting, Lm, NonLinear, Math;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  ModelHandle:        input_control;
+  description.english: cv_lm_create 生成的模型句柄;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+parameter
+  X:                  input_control;
+  description.english: 自变量数据（K=1,M=1 时为自变量；K>1 时为自变量拉平 点数×M）;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           real;
+  type_list:          real,integer;
+parameter
+  Y:                  input_control;
+  description.english: 观测数据（K=1,M=1 时为观测；K=1,M=2 时为第 2 自变量；K>1 时为观测拉平 点数×K）;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           real;
+  type_list:          real,integer;
+parameter
+  Z:                  input_control;
+  description.english: 观测数据（仅 K=1,M=2 时使用；其余模式传空元组）;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           real;
+  type_list:          real,integer;
+parameter
+  InitialValues:      input_control;
+  description.english: 参数初值元组（长度=参数数）;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           real;
+  type_list:          real,integer;
+parameter
+  MaxIter:            input_control;
+  description.english: 最大函数求值次数（<=0 取 400*(n+1)）;
+  default_type:       integer;
+  sem_type:           integer;
+  type_list:          integer;
+  multivalue:         false;
+parameter
+  Eps:                input_control;
+  description.english: 数值微分步长（<=0 由 Eigen 自动选取）;
+  default_type:       real;
+  sem_type:           real;
+  type_list:          real;
+  multivalue:         false;
+parameter
+  ParamValues:        output_control;
+  description.english: 拟合后的参数值元组;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           real;
+  type_list:          real;
+parameter
+  RSS:                output_control;
+  description.english: 残差平方和（表达式出错时为 -1）;
+  default_type:       real;
+  sem_type:           real;
+  type_list:          real;
+  multivalue:         false;
+parameter
+  Iterations:         output_control;
+  description.english: LM 迭代次数;
+  default_type:       integer;
+  sem_type:           integer;
+  type_list:          integer;
+  multivalue:         false;
+parameter
+  Status:             output_control;
+  description.english: Eigen LM 状态码;
+  default_type:       integer;
+  sem_type:           integer;
+  type_list:          integer;
+  multivalue:         false;
+parameter
+  StatusMessage:      output_control;
+  description.english: 状态描述文本;
+  default_type:       string;
+  sem_type:           string;
+  type_list:          string;
+  multivalue:         false;
+cv_linear_create<- CHcv_linear_create[::Expression,ParamNames,XNames:ModelHandle]
+short.english
+  构建线性最小二乘拟合模型：一次性校验并编译表达式（只解析一次），返回可复用句柄。XNames 1 个=一维、2 个=二维。配合 cv_linear_fit、cv_fit_clear。;
+
+short.german
+  Create a reusable linear least-squares fitting model handle (expressions are parsed only once).;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Fitting, Linear, LeastSquares, Math;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  Expression:         input_control;
+  description.english: 模型表达式（单输出，对参数必须线性，自变量可非线性）;
+  default_type:       string;
+  sem_type:           string;
+  type_list:          string;
+  multivalue:         false;
+parameter
+  ParamNames:         input_control;
+  description.english: 参数名元组（建模时做查重/冲突校验）;
+  default_type:       string;
+  multivalue:         true;
+  sem_type:           string;
+  type_list:          string;
+parameter
+  XNames:             input_control;
+  description.english: 自变量名元组（1~2 个）;
+  default_type:       string;
+  multivalue:         true;
+  sem_type:           string;
+  type_list:          string;
+parameter
+  ModelHandle:        output_control;
+  description.english: 拟合模型句柄（cv_linear_fit 输入，cv_fit_clear 释放）;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+cv_linear_fit<- CHcv_linear_fit[::ModelHandle,X,Y,Z,Tolerance:Coefficients,RSS,Rank,Success,Message]
+short.english
+  用 cv_linear_create 构建的模型句柄做线性最小二乘拟合（列主元 QR + 对参数线性校验，零解析开销）。一维传 X,Y（Z 空）；二维传 X,Y,Z。;
+
+short.german
+  Fit data with a linear least-squares model handle previously created by cv_linear_create (also validates linearity in the parameters).;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Fitting, Linear, LeastSquares, Math;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  ModelHandle:        input_control;
+  description.english: cv_linear_create 生成的模型句柄;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+parameter
+  X:                  input_control;
+  description.english: 自变量数据（一维时唯一的自变量；二维时第 1 自变量）;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           real;
+  type_list:          real,integer;
+parameter
+  Y:                  input_control;
+  description.english: 一维时为观测数据，二维时为第 2 自变量;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           real;
+  type_list:          real,integer;
+parameter
+  Z:                  input_control;
+  description.english: 二维时的观测数据（一维传空元组）;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           real;
+  type_list:          real,integer;
+parameter
+  Tolerance:          input_control;
+  description.english: 线性校验容差（<=0 取 1e-10）;
+  default_type:       real;
+  sem_type:           real;
+  type_list:          real;
+  multivalue:         false;
+parameter
+  Coefficients:       output_control;
+  description.english: 拟合系数元组（与 ParamNames 同序）;
+  default_type:       real;
+  multivalue:         true;
+  sem_type:           real;
+  type_list:          real;
+parameter
+  RSS:                output_control;
+  description.english: 残差平方和（失败为 -1）;
+  default_type:       real;
+  sem_type:           real;
+  type_list:          real;
+  multivalue:         false;
+parameter
+  Rank:               output_control;
+  description.english: 设计矩阵数值秩;
+  default_type:       integer;
+  sem_type:           integer;
+  type_list:          integer;
+  multivalue:         false;
+parameter
+  Success:            output_control;
+  description.english: 拟合成功标志（1/0）;
+  default_type:       integer;
+  sem_type:           integer;
+  type_list:          integer;
+  multivalue:         false;
+parameter
+  Message:            output_control;
+  description.english: 结果描述文本;
+  default_type:       string;
+  sem_type:           string;
+  type_list:          string;
+  multivalue:         false;
+cv_fit_clear<- CHcv_fit_clear[::ModelHandle:]
+short.english
+  显式释放拟合模型句柄占用的原生资源（表达式编译产物等）。句柄随后不可再用于拟合；模型内存立即释放，句柄壳由 HALCON 句柄 GC 回收。;
+
+short.german
+  Release the native resources (compiled expressions etc.) held by a fitting model handle (do not use the handle for fitting afterwards).;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Fitting, Handle, Math;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  ModelHandle:        input_control;
+  description.english: cv_lm_create / cv_linear_create / cv_geom_create 生成的句柄;
+  sem_type:           handle;
+  type_list:          handle;
+  default_type:       handle;
+  multivalue:         false;
+/*=============================================================================
+ * Halcon_Math.def — HALCON 数学/矩阵扩展算子定义
+ *===========================================================================*/
+
+std_nth_element<- Cstd_nth_element[image::nIndex:value]
+short.german
+  Find the n-th smallest element using std::nth_element.;
+
+short.english
+  Find the n-th smallest element (flattened, 0-based) using std::nth_element.;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Sort, NthElement, Std;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.german:  Eingabebild (real, einkanalig).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  nIndex:            input_control;
+  description.german:  Index des gesuchten Elementes (0-basiert, nach dem Flachlegen).;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+
+parameter
+  value:             output_control;
+  description.german:  Wert des n-ten Elementes.;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+
+
+std_sort<- Cstd_sort[image:imageOut:descending:]
+short.german
+  Sort image elements using std::sort.;
+
+short.english
+  Sort image elements (flattened) using std::sort.;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Sort, Std;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.german:  Eingabebild (real, einkanalig).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageOut:          output_object;
+  description.german:  Sortiertes Bild, gleiche Groesse wie das Eingabebild.;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  descending:        input_control;
+  description.german:  Sortierrichtung: 0 = aufsteigend, 1 = absteigend.;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+  default_value:     0;
+
+
+std_lower_bound<- Cstd_lower_bound[image::value:index]
+short.german
+  Binary search lower bound using std::lower_bound.;
+
+short.english
+  Binary search lower bound (input must be sorted ascending) using std::lower_bound.;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, BinarySearch, LowerBound, Std;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  image:             input_object;
+  description.german:  Aufsteigend sortiertes Eingabebild (real, einkanalig).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  value:             input_control;
+  description.german:  Suchwert.;
+  default_type:      real;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         real;
+  default_value:     0.0;
+
+parameter
+  index:             output_control;
+  description.german:  Index des ersten Elementes groesser oder gleich Value.;
+  default_type:      integer;
+  multivalue:        false;
+  sem_type:          number;
+  type_list:         integer;
+
+
+eigen_svd<- Ceigen_svd[imageA:imageU,imageS,imageV::]
+short.german
+  Singular value decomposition using Eigen (JacobiSVD).;
+
+short.english
+  Singular value decomposition (JacobiSVD) using Eigen.;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, SVD, Eigen;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.german:  Eingabematrix A (real, Hoehe = Zeilen, Breite = Spalten).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageU:            output_object;
+  description.german:  Linke Singulaervektormatrix U (m x m).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageS:            output_object;
+  description.german:  Singulaerwerte als Zeilenvektor (1 x min(m,n)), absteigend.;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageV:            output_object;
+  description.german:  Rechte Singulaervektormatrix V (n x n).;
+  sem_type:           image;
+  multivalue:         optional;
+
+
+eigen_ldlt<- Ceigen_ldlt[imageA,imageB:imageX::]
+short.german
+  Solve symmetric linear equations using Eigen (LDLT).;
+
+short.english
+  Solve symmetric linear equations A*x=b using Eigen LDLT.;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, LDLT, Linear, Eigen;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.german:  Symmetrische Eingabematrix A (real, quadratisch).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.german:  Rechte Seite b (real, Hoehe = Zeilen von A, Breite = 1).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageX:            output_object;
+  description.german:  Loesungsvektor x (real).;
+  sem_type:           image;
+  multivalue:         optional;
+
+
+eigen_llt<- Ceigen_llt[imageA,imageB:imageX::]
+short.german
+  Solve positive-definite linear equations using Eigen (LLT).;
+
+short.english
+  Solve positive-definite linear equations A*x=b using Eigen LLT.;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, LLT, Linear, Eigen;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageA:            input_object;
+  description.german:  Positiv definite Eingabematrix A (real, quadratisch).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageB:            input_object;
+  description.german:  Rechte Seite b (real, Hoehe = Zeilen von A, Breite = 1).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageX:            output_object;
+  description.german:  Loesungsvektor x (real).;
+  sem_type:           image;
+  multivalue:         optional;
+
+
+arma_interp1<- Carma_interp1[imageX,imageY,imageXI:imageYI:interpMethod:]
+short.german
+  One-dimensional interpolation using Armadillo (interp1).;
+
+short.english
+  One-dimensional interpolation using Armadillo interp1.;
+
+module
+  foundation;
+
+chapter.german
+  BenutzerErweiterungen;
+
+chapter.english
+  UserExtensions;
+
+keywords.english
+  UserExtensions, Interp1, Interpolation, Armadillo;
+
+parallelization
+  process_exclusively: false;
+  process_locally:     false;
+  process_mutual:      false;
+  method:              none;
+
+parameter
+  imageX:            input_object;
+  description.german:  Stuetzstellen X (real, 1 x N oder N x 1), aufsteigend.;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageY:            input_object;
+  description.german:  Stuetzwerte Y (real, gleiche Laenge wie X).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageXI:           input_object;
+  description.german:  Abfragepunkte XI (real, 1 x M oder M x 1).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  imageYI:           output_object;
+  description.german:  Interpolierte Werte YI (real, gleiche Laenge wie XI).;
+  sem_type:           image;
+  multivalue:         optional;
+
+parameter
+  interpMethod:      input_control;
+  description.german:  Interpolationsverfahren: linear oder nearest (nur der erste Buchstabe wird ausgewertet). Ein fuehrendes Sternchen setzt monotone X und XI voraus.;
+  default_type:      string;
+  multivalue:        false;
+  sem_type:          string;
+  type_list:         string;
+  default_value:     "linear";
+
+
+
+
+
+
+
+

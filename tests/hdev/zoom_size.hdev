@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_image_const (Image, 'byte', 6, 5)</l>
+<l>Rows := []</l>
+<l>Cols := []</l>
+<l>Vals := []</l>
+<l>for r := 0 to 4 by 1</l>
+<l>    for c := 0 to 5 by 1</l>
+<l>        Rows := [Rows, r]</l>
+<l>        Cols := [Cols, c]</l>
+<l>        Vals := [Vals, 10 * r + c]</l>
+<l>    endfor</l>
+<l>endfor</l>
+<l>set_grayval (Image, Rows, Cols, Vals)</l>
+<l>zoom_image_size (Image, S1, 12, 10, 'nearest_neighbor')</l>
+<l>get_image_size (S1, WS1, HS1)</l>
+<l>get_grayval (S1, [0,2,4], [0,2,4], GS1)</l>
+<l>zoom_image_size (Image, S2, 3, 3, 'nearest_neighbor')</l>
+<l>get_grayval (S2, [0,0,0,1,1,1,2,2,2], [0,1,2,0,1,2,0,1,2], GS2)</l>
+<l>zoom_image_size (Image, S3, 12, 10, 'bilinear')</l>
+<l>get_grayval (S3, [0,2,4], [0,2,4], GS3)</l>
+<l>zoom_image_size (Image, S4, 3, 3, 'bilinear')</l>
+<l>get_grayval (S4, [0,1,2], [0,1,2], GS4)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_rectangle2_contour_xld (Q, 100, 200, 0.5, 40, 20)</l>
+<l>get_contour_xld (Q, QR, QC)</l>
+<l>length_xld (Q, QL)</l>
+<l>gen_rectangle2_contour_xld (Q2, 50, 60, 0, 30, 10)</l>
+<l>get_contour_xld (Q2, R2, C2)</l>
+<l>length_xld (Q2, L2)</l>
+<l>gen_rectangle2_contour_xld (Q3, 200, 150, -1.2, 5, 45)</l>
+<l>get_contour_xld (Q3, R3, C3)</l>
+<l>length_xld (Q3, L3)</l>
+<l>gen_contour_polygon_xld (P, [0,0,10], [0,10,10])</l>
+<l>close_contours_xld (P, Cl)</l>
+<l>get_contour_xld (Cl, CR, CC)</l>
+<l>length_xld (Cl, CL)</l>
+<l>gen_contour_polygon_xld (P2, [0,0,10,0], [0,10,10,0])</l>
+<l>close_contours_xld (P2, C2o)</l>
+<l>get_contour_xld (C2o, D1, D2)</l>
+<l>length_xld (C2o, DL)</l>
+<l>gen_cross_contour_xld (X, 100, 200, 20, 0)</l>
+<l>concat_obj (Cl, C2o, Both)</l>
+<l>concat_obj (Both, X, All)</l>
+<l>close_contours_xld (All, CloseAll)</l>
+<l>count_obj (CloseAll, NAll)</l>
+</body>
+</procedure>
+</hdevelop>

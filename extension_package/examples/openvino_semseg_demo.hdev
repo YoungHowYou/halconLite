@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* ============================================================</c>
+<c>* OpenVINO 语义分割例程（VisionExt 扩展包）</c>
+<c>* 算子：semseg_load_model / semseg_predict（ResUNet34 多类分割 IR）</c>
+<c>* 运行前把 ModelPath 改成你的 .xml 路径（.bin 与其同目录同名）。</c>
+<c>* 没有模型也能跑：会走 catch 分支演示错误路径（错误码 31000）。</c>
+<c>* ============================================================</c>
+<l>ModelPath := 'C:/path/to/your/model.xml'</l>
+<l>Device := 'CPU'</l>
+<c>* 读入测试图：优先 HALCON 例图，失败则合成噪声图，保证脚本一定能跑</c>
+<l>try</l>
+<l>    read_image (InputImage, 'printer_chip/printer_chip_01')</l>
+<l>catch (ReadError)</l>
+<l>    gen_image_const (InputImage, 'byte', 640, 480)</l>
+<l>    add_noise_white (InputImage, InputImage, 30)</l>
+<l>endtry</l>
+<c>* ---------------- 加载模型 ----------------</c>
+<l>create_dict (Param)</l>
+<l>set_dict_tuple (Param, '工程路径', ModelPath)</l>
+<l>set_dict_tuple (Param, '使用设备', Device)</l>
+<l>LoadOK := 1</l>
+<l>try</l>
+<l>    semseg_load_model (Param, SegHandle)</l>
+<l>catch (LoadError)</l>
+<l>    LoadOK := 0</l>
+<l>    ErrorMessage := 'semseg_load_model 失败（请把 ModelPath 改成真实模型路径后重跑）'</l>
+<l>endtry</l>
+<l>if (LoadOK == 0)</l>
+<l>    return ()</l>
+<l>endif</l>
+<c>* 加载成功：字典被写回模型信息</c>
+<l>get_dict_tuple (Param, '宽', InW)</l>
+<l>get_dict_tuple (Param, '高', InH)</l>
+<l>get_dict_tuple (Param, '类别名', ClassNames)</l>
+<l>ModelInfo := [InW, InH, |ClassNames|]</l>
+<c>* ---------------- 推理 ----------------</c>
+<l>set_dict_tuple (Param, 'InputImage', InputImage)</l>
+<l>semseg_predict (SegHandle, Param)</l>
+<l>get_dict_tuple (Param, 'LabelImage', LabelImage)</l>
+<c>* 结果统计：LabelImage 为 uint2 标签图，像素值=类号（0=背景）</c>
+<l>min_max_gray (LabelImage, LabelImage, 0, LabMin, LabMax, LabRange)</l>
+<l>count_obj (LabelImage, LabNum)</l>
+<l>LabelStats := [LabMin, LabMax]</l>
+<c>* 提取前景区域看面积</c>
+<l>get_dict_tuple (Param, '类号', ClassIds)</l>
+<l>threshold (LabelImage, Foreground, 1, 255)</l>
+<l>area_center (Foreground, FGArea, FGR, FGC)</l>
+<c>* 句柄随程序结束自动释放（推理句柄析构会销毁 OpenVINO 模型）</c>
+</body>
+</procedure>
+</hdevelop>

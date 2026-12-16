@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_rectangle1 (R, 10, 20, 40, 60)</l>
+<l>smallest_rectangle2 (R, RR1, CC1, PP1, L11, L21)</l>
+<l>gen_rectangle2 (Q, 25, 40, 0.5, 20, 15)</l>
+<l>smallest_rectangle2 (Q, RR2, CC2, PP2, L12, L22)</l>
+<l>gen_circle (C, 60, 60, 30)</l>
+<l>smallest_rectangle2 (C, RR3, CC3, PP3, L13, L23)</l>
+<l>gen_rectangle1 (R2, 0, 0, 5, 5)</l>
+<l>smallest_rectangle2 (R2, RR4, CC4, PP4, L14, L24)</l>
+<l>gen_region_points (P, [50], [70])</l>
+<l>smallest_rectangle2 (P, RR5, CC5, PP5, L15, L25)</l>
+<l>gen_region_line (L, 10, 10, 40, 100)</l>
+<l>smallest_rectangle2 (L, RR6, CC6, PP6, L16, L26)</l>
+<l>gen_rectangle2 (Q2, 100, 100, -1.2, 30, 8)</l>
+<l>smallest_rectangle2 (Q2, RR7, CC7, PP7, L17, L27)</l>
+<l>gen_rectangle2 (Q3, 200, 200, 1.5707963, 12, 30)</l>
+<l>smallest_rectangle2 (Q3, RR8, CC8, PP8, L18, L28)</l>
+</body>
+</procedure>
+</hdevelop>

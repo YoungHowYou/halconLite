@@ -1,0 +1,3582 @@
+# error text table of the shipped runtime, as HErrText reads it
+# source: bin/halcon.dll, rva 0x3FC7240, 3578 entries
+# layout: u32 lang (0 English, 1 German), u32 code, char* utf8 text
+# columns: lang<TAB>code<TAB>text
+1	8310	OCR: Interner Fehler 1
+0	8310	OCR: internal error 1
+1	8311	OCR: Interner Fehler 2
+0	8311	OCR: internal error 2
+1	8312	Falsches OCR Tool (nicht 'box' oder 'net')
+0	8312	Wrong type of OCR tool (no 'box' or 'net')
+1	8300	Maximale Anzahl von Fonts überschritten
+0	8300	Maximum number of fonts exceeded
+1	8301	Falsche ID (Nummer) für Font
+0	8301	Wrong ID (Number) for font
+1	8302	OCR interner Fehler: falsche ID
+0	8302	OCR internal error: wrong ID
+1	8303	OCR nicht initialisiert: kein Font eingelesen
+0	8303	OCR not initialized: no font was read in
+1	8304	Kein Font aktiviert
+0	8304	No font activated
+1	8305	OCR interner Fehler: Falsche Schwelle bei Winkelbestimmung
+0	8305	OCR internal error: wrong threshold in angle determination 
+1	8306	OCR interner Fehler: Falsches Merkmal
+0	8306	OCR internal error: wrong attribute
+1	8307	Die Version des OCR-Klassifikators wird nicht unterstützt
+0	8307	The version of the OCR classifier is not supported
+1	8308	OCR Datei: Inkonsistente Anzahl Knoten
+0	8308	OCR File: inconsistent number of nodes
+1	8309	OCR Datei: Datei zu kurz
+0	8309	OCR File: File too short
+1	8318	Serialisiertes Element enthält keinen gültigen OCR-Klassifikator
+0	8318	Serialized item does not contain a valid OCR classifier
+1	8313	Die Version der OCR-Trainingszeichen wird nicht unterstützt
+0	8313	The version of the OCR training characters is not supported
+1	8314	Bild zu groß für Trainingsdatei
+0	8314	Image too large for training file
+1	8315	Region zu groß für Trainingsdatei
+0	8315	Region too large for training file
+1	8316	Geschützte Trainingsdatei
+0	8316	Protected training file
+1	8317	Falsches Passwort für geschützte Trainingsdatei
+0	8317	Wrong password for protected training file
+1	8319	Verknüpfung von OCR-Trainingsdateien fehlgeschlagen: gleiche Ein- und Ausgabedatei
+0	8319	OCR training file concatenation failed: identical input and output files
+1	8320	Ungültiges Dateiformat für MLP-Klassifikator
+0	8320	Invalid file format for MLP classifier
+1	8321	Die Version des MLP-Klassifikators wird nicht unterstützt
+0	8321	The version of the MLP classifier is not supported
+1	8322	Serialisiertes Element enthält keinen gültigen MLP-Klassifikator
+0	8322	Serialized item does not contain a valid MLP classifier
+1	8330	Ungültiges Dateiformat für SVM-Klassifikator
+0	8330	Invalid file format for SVM classifier
+1	8331	Die Version des SVM-Klassifikators wird nicht unterstützt
+0	8331	The version of the SVM classifier is not supported
+1	8332	Serialisiertes Element enthält keinen gültigen SVM-Klassifikator
+0	8332	Serialized item does not contain a valid SVM classifier
+1	8333	Ungültiges Dateiformat für k-NN-Klassifikator
+0	8333	Invalid file format for k-NN classifier
+1	8334	Serialisiertes Element enthält keinen gültigen k-NN-Klassifikator
+0	8334	Serialized item does not contain a valid k-NN classifier
+1	8335	Ungültiges Dateiformat für CNN-Klassifikator
+0	8335	Invalid file format for CNN classifier
+1	8336	Die Version des CNN-Klassifikators wird nicht unterstützt
+0	8336	The version of the CNN classifier is not supported
+1	8337	Serialisiertes Element enthält keinen gültigen CNN-Klassifikator
+0	8337	Serialized item does not contain a valid CNN classifier
+1	8338	Das Resultat ist für die gewählte Methode der Textsegmentierung nicht verfügbar
+0	8338	The result is not available for the selected text segmentation method
+1	8500	Ungültiges Dateiformat für Template
+0	8500	Invalid file format for template
+1	8501	Die Version des Templates wird nicht unterstützt
+0	8501	The version of the template is not supported
+1	8502	Fehler beim Wechseln des Dateimodus (t/b)
+0	8502	Error during changing the file mode (t/b)
+1	8503	Inkonsistente Datei: Koordinaten außerhalb des gültigen Bereichs
+0	8503	Inconsistent match file: coordinates out of range
+1	8505	Das Bild (die Bilder) ist keine Pyramide (falsches zooming?)
+0	8505	The image(s) is not a pyramid (wrong zooming factor?)
+1	8506	Anzahl der Template-Punkte zu klein
+0	8506	Number of template points too small
+1	8507	Die Templatedaten können nur von HALCON XL gelesen werden
+0	8507	Template data can only be read by HALCON XL
+1	8508	Serialisiertes Element enthält kein gültiges NCC-Modell
+0	8508	Serialized item does not contain a valid NCC model
+1	8509	Serialisiertes Element enthält kein gültiges Template
+0	8509	Serialized item does not contain a valid template
+1	8510	Anzahl der Punkte des Formmodells zu klein
+0	8510	Number of shape model points too small
+1	8511	Grauwertbasierte und farbbasierte Formmodelle können nicht gleichzeitig gesucht werden
+0	8511	Gray-value-based and color-based shape models cannot be searched simultaneously
+1	8512	Die Formmodelldaten können nur von HALCON XL gelesen werden
+0	8512	Shape model data can only be read by HALCON XL
+1	8513	Das Formmodell wurde nicht aus XLDs erzeugt
+0	8513	Shape model was not created from XLDs
+1	8514	Serialisiertes Element enthält kein gültiges Formmodell
+0	8514	Serialized item does not contain a valid shape model
+1	8515	Formmodellkontur zu nahe an Störregion
+0	8515	Shape model contour too near to clutter region
+1	8516	Formmodell enthält keine Störinformation
+0	8516	Shape model does not contain clutter parameters
+1	8517	Aktivierungsstatus für die Nutzung der Störparameter ist nicht für alle Formmodelle identisch
+0	8517	Activation status for the usage of clutter parameters is not identical for all shape models
+1	8518	Formmodell hat ungültigen Störkontrast
+0	8518	Shape model has an invalid clutter contrast
+1	8519	Störregion enthält negative Koordinaten
+0	8519	Clutter region contains negative coordinates
+1	8520	Box Finder: Generischer Parameter wird nicht unterstützt
+0	8520	Box Finder: Unsupported generic parameter
+1	8530	Initiale Komponenten haben unterschiedliche Regionen-Typen
+0	8530	Initial components have different region types
+1	8531	Lösung der mehrdeutigen Matches fehlgeschlagen
+0	8531	Solution of ambiguous matches failed
+1	8532	Berechnung der unvollständigen Gamma-Funktion nicht konvergiert
+0	8532	Computation of the incomplete gamma function not converged
+1	8533	Zu viele Knoten während der Berechnung der spannenden Arboreszenz minimalen Gewichts
+0	8533	Too many nodes while computing the minimum spanning arborescence
+1	8534	Die Daten der Trainingskomponenten können nur von HALCON XL gelesen
+0	8534	Component training data can only be read by HALCON XL
+1	8535	Die Daten des Komponentenmodells können nur von HALCON XL gelesen werden
+0	8535	Component model data can only be read by HALCON XL
+1	8536	Serialisiertes Element enthält kein gültiges Komponentenmodell
+0	8536	Serialized item does not contain a valid component model
+1	8537	Serialisiertes Element enthält kein gültiges Komponenten-Trainingsergebnis
+0	8537	Serialized item does not contain a valid component training result
+1	8540	Größe des Trainingsbildes und des Modells sind verschieden
+0	8540	Size of the training image and the variation model differ
+1	8541	Variationsmodells nicht zum Vergleich vorbereitet
+0	8541	Variation model has not been prepared for segmentation
+1	8542	Falscher Trainingsmodus des Variationsmodells
+0	8542	Invalid variation model training mode
+1	8543	Ungültiges Dateiformat für Variationsmodell
+0	8543	Invalid file format for variation model
+1	8544	Die Version des Variationsmodells wird nicht unterstützt
+0	8544	The version of the variation model is not supported
+1	8545	Trainingsdaten wurden bereits gelöscht
+0	8545	Training data has already been cleared
+1	8546	Serialisiertes Element enthält kein gültiges Variationsmodell
+0	8546	Serialized item does not contain a valid variation model
+1	8550	Kein Messobjekt mehr verfügbar
+0	8550	No more measure objects available
+1	8551	Messobjekt ist nicht initialisiert
+0	8551	Measure object is not initialized
+1	8552	Ungültiges Messobjekt
+0	8552	Invalid measure object
+1	8553	Messobjekt ist NULL
+0	8553	Measure object is NULL
+1	8554	Messobjekt hat falsche Bildgröße
+0	8554	Measure object has wrong image size
+1	8555	Ungültiges Dateiformat für Messobjekt
+0	8555	Invalid file format for measure object
+1	8556	Die Version des Messobjekts wird nicht unterstützt
+0	8556	The version of the measure object is not supported
+1	8557	Die Daten des Messobjekts können nur von HALCON XL gelesen werden
+0	8557	Measure object data can only be read by HALCON XL
+1	8558	Serialisiertes Element enthält kein gültiges Messobjekt
+0	8558	Serialized item does not contain a valid measure object
+1	8570	Messmodell ist nicht initialisiert
+0	8570	Metrology model is not initialized
+1	8572	Ungültiges Messobjekt
+0	8572	Invalid metrology object
+1	8573	Nicht genug gültige Messungen zur Anpassung des Messobjekt
+0	8573	Not enough valid measures for fitting the metrology object
+1	8575	Ungültiges Dateiformat für Messmodell
+0	8575	Invalid file format for metrology model
+1	8576	Die Version des Messmodells wird nicht unterstützt
+0	8576	The version of the metrology model is not supported
+1	8577	Fuzzy-Funktion ist nicht gesetzt
+0	8577	Fuzzy function is not set
+1	8578	Serialisiertes Element enthält kein gültiges Messmodell
+0	8578	Serialized item does not contain a valid metrology model
+1	8579	Kameraparameter sind nicht gesetzt
+0	8579	Camera parameters are not set
+1	8580	Pose der Messebene ist nicht gesetzt
+0	8580	Pose of the measurement plane is not set
+1	8581	Modus des Messmodells kann nicht gesetzt werden, da bereits ein Objekt hinzugefügt wurde
+0	8581	Mode of metrology model cannot be set since an object has already been added
+1	8582	Wenn die Pose für dieses Messobjekt mehrfach gesetzt wurde, ist dieser Operator nicht mehr erlaubt
+0	8582	If the pose of the metrology object has been set several times, the operator is not longer allowed
+1	8583	Alle Objekte eines Metrologymodells müssen die gleiche Pose und Kameraparameter haben
+0	8583	All objects of a metrology model must have the same world pose and camera parameters
+1	8584	Der Inputtyp stimmt nicht mit dem Inputtyp des Messmodells überein
+0	8584	The input type does not correspond to the input type set for the metrology model
+1	8600	Dynamische Bibliothek konnte nicht geöffnet werden
+0	8600	Dynamic library could not be opened
+1	8601	Dynamische Bibliothek konnte nicht geschlossen werden
+0	8601	Dynamic library could not be closed
+1	8602	Symbol nicht in dynamischer Bibliothek enthalten
+0	8602	Symbol not found in dynamic library
+1	8650	Nicht genügend Information für eine radiometrische Kalibrierung
+0	8650	Not enough information for radiometric calibration
+1	8670	Die Version des formbasierten Matchingergebnisses wird nicht unterstützt
+0	8670	The version of the shape model result is not supported
+1	8671	Restrict-Skalierungsparameter ist außerhalb des trainierten Bereiches
+0	8671	Restrict scale parameter outside the trained range
+1	8672	Winkelparameter ist außerhalb des trainierten Bereiches
+0	8672	Angle parameter outside the trained range
+1	8673	Formmodell benötigt Training
+0	8673	Shape model needs training
+1	8674	contrast_high darf nicht kleiner als contrast_low sein
+0	8674	contrast_high cannot be smaller than contrast_low
+1	8675	Weder contrast_low noch contrast_high dürfen kleiner als min_contrast sein
+0	8675	Neither contrast_low nor contrast_high can be smaller than min_contrast
+1	8676	iso_scale_max darf nicht kleiner als iso_scale_min sein
+0	8676	iso_scale_max cannot be smaller than iso_scale_min
+1	8677	scale_row_max darf nicht kleiner als scale_row_min sein
+0	8677	scale_row_max cannot be smaller than scale_row_min
+1	8678	scale_column_max darf nicht kleiner als scale_column_min sein
+0	8678	scale_column_max cannot be smaller than scale_column_min
+1	8679	Isotrope Skalierung nicht gesetzt
+0	8679	Isotropic scaling not set
+1	8680	Anisotrope Skalierung nicht gesetzt
+0	8680	Anisotropic scaling not set
+1	8681	Keine Kantenrichtung verfügbar, um die Metrik für formbasiertes Matching zu ändern
+0	8681	No edge direction available to change shape matching metric
+1	8682	Formmodelle mit gleichem Identifier können nicht gleichzeitig gesucht werden
+0	8682	Shape models with the same identifier cannot be searched simultaneously
+1	8683	Gesetzte Parameter sind nicht mit den geschätzten 'per_level'-Werten nutzbar
+0	8683	Set parameters are inconsistent with estimated 'per_level' values
+1	8684	Erweiterte Parameter Schätzung des Formmodells fehlgeschlagen
+0	8684	Extended parameter estimation failed for the shape model
+1	5600	Socket kann nicht blockierend gesetzt werden
+0	5600	Socket can not be set to block
+1	5601	Socket kann nicht entsperrt gesetzt werden
+0	5601	Socket can not be set to unblock
+1	5602	Empfangenes Datum ist kein Tupel
+0	5602	Received data is no tuple
+1	5603	Empfangenes Datum ist kein Bild
+0	5603	Received data is no image
+1	5604	Empfangenes Datum ist keine Region
+0	5604	Received data is no region
+1	5605	Empfangenes Datum ist kein XLD-Objekt
+0	5605	Received data is no xld object
+1	5606	Fehler beim Lesen vom Socket
+0	5606	Error while reading from socket
+1	5607	Fehler beim Schreiben auf Socket
+0	5607	Error while writing to socket
+1	5608	Illegale Anzahl Bytes bei get_rl
+0	5608	Illegal number of bytes with get_rl
+1	5609	Puffer-Überlauf in read_data
+0	5609	Buffer overflow in read_data
+1	5610	Socket nicht erzeugbar
+0	5610	Socket can not be created
+1	5611	Bind auf Socket fehlgeschlagen
+0	5611	Bind on socket failed
+1	5612	Socket-Informationen nicht verfügbar
+0	5612	Socket information is not available
+1	5613	Socket kann nicht auf ankommende Verbindungen lauschen
+0	5613	Socket cannot listen for incoming connections
+1	5614	Verbindung konnte nicht akzeptiert werden
+0	5614	Connection could not be accepted
+1	5615	Verbindungsaufbau fehlgeschlagen
+0	5615	Connection request failed
+1	5616	Hostname konnte nicht aufgelöst werden
+0	5616	Hostname could not be resolved
+1	5618	Unbekannter Tupeltyp am Socket
+0	5618	Unknown tuple type on socket
+1	5619	Timeout am Socket aufgetreten
+0	5619	Timeout occurred on socket
+1	5620	Kein Socket mehr verfügbar
+0	5620	No more sockets available
+1	5621	Socket ist nicht initialisiert
+0	5621	Socket is not initialized
+1	5622	Ungültige Socket
+0	5622	Invalid socket
+1	5623	Socket ist NULL
+0	5623	Socket is NULL
+1	5624	Empfangener Datentyp ist zu groß
+0	5624	Received data type is too large
+1	5625	Falsches Socket-Protokoll
+0	5625	Wrong socket protocol
+1	5626	Empfangenes Datum enthält keine gepackten Daten
+0	5626	Received data does not contain packed data
+1	5627	Fehler bei der Parameterbehandlung
+0	5627	Error when handling the parameter
+1	5628	Formatangabe und Daten passen nicht zusammen
+0	5628	Format specification does not match the data
+1	5629	Ungültige Formatangabe
+0	5629	Invalid format specification
+1	5630	Empfangene Daten sind kein serialisiertes Element
+0	5630	Received data is no serialized item
+1	5631	TLS-Bibliothek konnte nicht initialisiert werden
+0	5631	Could not initialize TLS library
+1	5632	Ungültiges TLS Zertifikat oder Schlüssel
+0	5632	Invalid TLS Certificate or private Key
+1	5633	TLS-Handshake fehlgeschlagen
+0	5633	TLS handshake failed
+1	5700	Zu viele Konturen/Polygone für dieses Dateiformat
+0	5700	Too many contours/polygons for this file format
+1	5750	Die Version der Quaternion wird nicht unterstützt
+0	5750	The version of the quaternion is not supported
+1	5751	Serialisiertes Element enthält keine gültige Quaternion
+0	5751	Serialized item does not contain a valid quaternion
+1	5752	Die Version der homogenen Matrix wird nicht unterstützt
+0	5752	The version of the homogeneous matrix is not supported
+1	5753	Serialisiertes Element enthält keine gültige homogene Matrix
+0	5753	Serialized item does not contain a valid homogeneous matrix
+1	5754	Die Version der homogenen 3D-Matrix wird nicht unterstützt
+0	5754	The version of the homogeneous 3D matrix is not supported
+1	5755	Serialisiertes Element enthält keine gültige homogene 3D-Matrix
+0	5755	Serialized item does not contain a valid homogeneous 3D matrix
+1	5756	Die Version des Tupels wird nicht unterstützt
+0	5756	The version of the tuple is not supported
+1	5757	Serialisiertes Element enthält kein gültiges Tupel
+0	5757	Serialized item does not contain a valid tuple
+1	5758	Zu große Zahl für eine String-zu-Zahl-Konvertierung (overflow)
+0	5758	Number too big for a string to number conversion (overflow)
+1	5759	Die Version der Kameraparameter (Pose) wird nicht unterstützt
+0	5759	The version of the camera parameters (pose) is not supported
+1	5760	Serialisiertes Element enthält keine gültigen Kameraparameter (Pose)
+0	5760	Serialized item does not contain valid camera parameters (pose)
+1	5761	Die Version der internen Kameraparameter wird nicht unterstützt
+0	5761	The version of the internal camera parameters is not supported
+1	5762	Serialisiertes Element enthält keine gültigen internen Kameraparameter
+0	5762	Serialized item does not contain valid internal camera parameters
+1	5763	Die Version der dualen Quaternion wird nicht unterstützt
+0	5763	The version of the dual quaternion is not supported
+1	5764	Serialisiertes Element enthält keine gültige duale Quaternion
+0	5764	Serialized item does not contain a valid dual quaternion
+1	3148	Region nicht kompakt oder nicht zusammenhängend
+0	3148	Region not compact or not connected
+1	3147	Falscher Interpolationsmodus
+0	3147	Wrong interpolation mode
+1	5400	Bildtyp wird nicht unterstützt
+0	5400	Image type is not supported
+1	5401	Ungültiges Pixelformat
+0	5401	Invalid pixel format
+1	5402	Interner JPEG-XR Fehler
+0	5402	Internal JPEG-XR error
+1	5403	Ungültiger Formatstring
+0	5403	Invalid format string
+1	5404	Maximale Anzahl an Kanälen wurde überschritten
+0	5404	Maximum number of channels exceeded
+1	5405	Unspezifizierter Fehler in der JPEG-XR Bibliothek
+0	5405	Unspecified error in JPEG-XR library
+1	5406	Falsche Magic Number in der JPEG-XR Bibliothek
+0	5406	Bad magic number in JPEG-XR library
+1	5407	Die JPEG-XR Bibliothek unterstützt dieses Feature nicht
+0	5407	Feature not implemented in JPEG-XR library
+1	5408	Schreib-/Lesefehler in der JPEG-XR Bibliothek
+0	5408	File read/write error in JPEG-XR library
+1	5409	Ungültiges Dateiformat in der JPEG-XR Bibliothek
+0	5409	Invalid file format in JPEG-XR library
+1	5500	Fehler beim Schließen der Bilddatei
+0	5500	Error while closing the image file
+1	5501	Fehler beim Öffnen der Bilddatei
+0	5501	Error while opening the image file
+1	5502	Vorzeitiges Ende der Bilddatei
+0	5502	Premature end of the image file
+1	5503	Bildabmessungen zu groß für dieses Dateiformat
+0	5503	Image dimensions too large for this file format
+1	5504	Bild zu groß für diese HALCON-Version
+0	5504	Image too large for this HALCON version
+1	5505	Zu viele ikonische Objekte für dieses Dateiformat
+0	5505	Too many iconic objects for this file format
+1	5506	Dateiformat ist nicht unterstützt 
+0	5506	File format is unsupported 
+1	5507	Alle Kanäle müssen die gleichen Dimensionen haben
+0	5507	All channels must have equal dimensions
+1	5510	Datei kein PCX-File
+0	5510	File is no PCX-File
+1	5511	PCX: unbekannte Kodierung
+0	5511	PCX: unknown encoding
+1	5512	PCX: Mehr als 4 Bildebenen
+0	5512	PCX: More than 4 image plains
+1	5513	PCX: Falsches Magic bei Farbtabelle
+0	5513	PCX: Wrong magic in color table
+1	5514	PCX: Falsche Anzahl Bytes in Spanne
+0	5514	PCX: Wrong number of bytes in span
+1	5515	PCX: Falsche Anzahl Bits/Pixel
+0	5515	PCX: Wrong number of bits/pixels
+1	5516	PCX: Falsche Anzahl Ebenen
+0	5516	PCX: Wrong number of plains
+1	5520	Datei kein GIF-File
+0	5520	File is no GIF-File
+1	5521	GIF: Falsche Version (nicht 87a/89a)
+0	5521	GIF: Wrong version (not 87a/89a)
+1	5522	GIF: Falscher Descriptor
+0	5522	GIF: Wrong descriptor
+1	5523	GIF: Falsche Farbtabelle
+0	5523	GIF: Wrong color table
+1	5524	GIF: Vorzeitiges Dateiende
+0	5524	GIF: Premature end of file
+1	5525	GIF: Falsche Anzahl Images ';'
+0	5525	GIF: Wrong number of images ';'
+1	5526	GIF: Falsche Bilderweiterung '!'
+0	5526	GIF: Wrong image extension '!'
+1	5527	GIF: Falsche linke obere Höhe
+0	5527	GIF: Wrong left top width
+1	5528	GIF: Zyklischer Tabelleneintrag
+0	5528	GIF: Cyclic index of table
+1	5529	GIF: Falsche Bilddaten
+0	5529	GIF: Wrong image data
+1	5530	Datei kein Sun-Raster-File
+0	5530	File is no Sun-Raster-File
+1	5531	SUN-Raster: Falscher Header
+0	5531	SUN-Raster: Wrong header
+1	5532	SUN-Raster: Falsche Bildbreite
+0	5532	SUN-Raster: Wrong image width
+1	5533	SUN-Raster: Falsche Bildhöhe
+0	5533	SUN-Raster: Wrong image height
+1	5534	SUN-Raster: Falscher Colormap
+0	5534	SUN-Raster: Wrong color map
+1	5535	SUN-Raster: Falsche Bilddaten
+0	5535	SUN-Raster: Wrong image data
+1	5536	SUN-Raster: Falscher Pixeltyp
+0	5536	SUN-Raster: Wrong type of pixel
+1	5540	XWD: Falsche Pixeltypen
+0	5540	XWD: Wrong type of pixel
+1	5541	XWD: Falsche Visuelle Klasse
+0	5541	XWD: Wrong visual class
+1	5542	XWD: Falscher X10 Header
+0	5542	XWD: Wrong X10 header
+1	5543	XWD: Falscher X11 Header
+0	5543	XWD: Wrong X11 header
+1	5544	XWD: Falsche X10 Farbtabelle
+0	5544	XWD: Wrong X10 colormap
+1	5545	XWD: Falsche X11 Farbtabelle
+0	5545	XWD: Wrong X11 colormap
+1	5546	XWD: Falsche Pixmap
+0	5546	XWD: Wrong pixmap
+1	5547	XWD: unbekannte Version
+0	5547	XWD: unknown version
+1	5548	XWD: Fehler beim Bildeinlesen
+0	5548	XWD: Error while reading an image
+1	5550	TIFF: Fehler beim Lesen der Datei
+0	5550	TIFF: Error while reading a file
+1	5551	TIFF: Falsche Farbtabelle
+0	5551	TIFF: Wrong colormap
+1	5552	TIFF: Zu viel Farben
+0	5552	TIFF: Too many colors
+1	5553	TIFF: Falsche photometrische Interpretation
+0	5553	TIFF: Wrong photometric interpretation
+1	5554	TIFF: Falsche photometrische Tiefe
+0	5554	TIFF: Wrong photometric depth
+1	5555	TIFF: Bild ist kein Binärbild
+0	5555	TIFF: Image is no binary file
+1	5556	TIFF: Bildformat wird von HALCON nicht unterstützt
+0	5556	TIFF: Image format not supported by HALCON
+1	5557	TIFF: Falsche Spezifikation des TIFF-Formats
+0	5557	TIFF: Wrong specification of the TIFF file format
+1	5558	TIFF: TIFF-Datei ist korrupt
+0	5558	TIFF: TIFF file is corrupt
+1	5559	TIFF: Ein vorgeschriebenes TIFF-Tag fehlt in der TIFF-Datei
+0	5559	TIFF: A required TIFF tag is missing in the TIFF file
+1	5589	TIFF: Angefordertes TIFF-Tag wird von HALCON nicht unterstützt
+0	5589	TIFF: Requested TIFF tag not supported by HALCON
+1	5588	TIFF: Falscher Datentyp für angegebenes TIFF-Tag
+0	5588	TIFF: Wrong datatype for specified TIFF tag
+1	5587	TIFF: Fehler beim Zugriff vom TIFF-Tag
+0	5587	TIFF: Error accessing a TIFF tag
+1	5560	Datei kein BMP-File
+0	5560	File is no BMP-File
+1	5561	BMP: Vorzeitiges Dateiende
+0	5561	BMP: Premature end of file
+1	5562	BMP: Unvollständiger Header
+0	5562	BMP: Incomplete header
+1	5563	BMP: Unbekanntes Bitmap-Format
+0	5563	BMP: Unknown bitmap format
+1	5564	BMP: Unbekanntes Kompressionsformat
+0	5564	BMP: Unknown compression format
+1	5565	BMP: Falsche Farbtabelle
+0	5565	BMP: Wrong color table
+1	5566	BMP: Fehler beim Schreiben
+0	5566	BMP: Write error on output
+1	5567	BMP: Datei enthält kein Binärbild
+0	5567	BMP: File does not contain a binary image
+1	5570	JPEG: Bild mit falscher Komponentenzahl
+0	5570	JPEG: wrong number of components in image
+1	5571	JPEG: unbekannter Fehler libjpeg
+0	5571	JPEG: unknown error from libjpeg
+1	5572	JPEG: nicht implementiertes Merkmal in libjpeg
+0	5572	JPEG: no implemented feature in libjpeg
+1	5573	JPEG: Fehler beim Dateizugriff in libjpeg
+0	5573	JPEG: file access error in libjpeg
+1	5574	JPEG: Fehler beim Zugriff auf temporäre Datei in libjpeg
+0	5574	JPEG: tmp file access error in libjpeg
+1	5575	JPEG: Speicherfehler in libjpeg
+0	5575	JPEG: memory error in libjpeg
+1	5576	JPEG: Fehlerhaftes Eingabebild
+0	5576	JPEG: Error in input image
+1	5580	PNG: Datei ist keine PNG-Datei
+0	5580	PNG: File is not a PNG file
+1	5581	PNG: Unbekannter Interlace-Typ
+0	5581	PNG: Unknown interlace type
+1	5582	PNG: Nicht unterstützter Farb-Typ
+0	5582	PNG: Unsupported color type
+1	5583	PNG: Bild ist kein Binärbild
+0	5583	PNG: Image is no binary file
+1	5584	PNG: Maximale Bildgröße überschritten
+0	5584	PNG: Maximal image size exceeded
+1	5590	JPEG-2000: Datei korrupt
+0	5590	JPEG-2000: File corrupt
+1	5591	JPEG-2000: Bild hat mehr als 28 signifikante Bits
+0	5591	JPEG-2000: Image has more than 28 significant bits
+1	5592	JPEG-2000: Enkodierfehler
+0	5592	JPEG-2000: Error while encoding
+1	5593	JPEG-2000: Maximale Bildgröße überschritten
+0	5593	JPEG-2000: Maximal image size exceeded
+1	5594	JPEG-2000: Bibliothek konnte nicht initialisiert werden
+0	5594	JPEG-2000: Could not initialize library
+1	5599	HOBJ: Die Datei enthält nicht nur Bilder
+0	5599	HOBJ: File does not contain only images
+1	3800	Das Texturmodell hat den falschen Typ
+0	3800	Texture inspection model has the wrong type
+1	3801	Das Texturmodell ist nicht trainiert
+0	3801	Texture inspection model is not trained
+1	3802	Das Texturmodell hat keine Trainingsdaten
+0	3802	Texture inspection model has no training data
+1	3803	Ungültiges Dateiformat für ein Texturmodell
+0	3803	Invalid file format for a texture inspection model
+1	3804	Die Version des Texturmodells wird nicht unterstützt
+0	3804	The version of the texture inspection model is not supported
+1	3805	Ungültiges Dateiformat von den Trainingsdaten
+0	3805	Invalid file format for the training samples
+1	3806	Die Version der Trainingsdaten wird nicht unterstützt
+0	3806	The version of the training sample file is not supported
+1	3807	Mindestens eines der Bilder im Texturmodell ist zu klein
+0	3807	At least one of the images within the texture inspection model is too small
+1	3808	Die eingelesenen Samples passen nicht zum angelegten Texturmodell
+0	3808	The read samples do not match the current texture model
+1	3809	Das Texturmodell enthält keine Bilder
+0	3809	The texture model does not contain any images
+1	3850	Die Position der Lichtquellen ist linear abhängig
+0	3850	The light source positions are linearly dependent
+1	3851	Zu wenig Bilder angegeben
+0	3851	No sufficient image indication
+1	3852	Interner Fehler: Funktion hat gleiches Vorzeichen in HZBrent
+0	3852	Internal error: Function has equal signs in HZBrent
+1	3950	Eigenschaft oder Operation wird nur im 'persistent'-Modus unterstützt
+0	3950	Feature or operation available only in 'persistent' mode
+1	3951	'min_stripe_width' ist zu groß für die gewählte 'pattern_width' und/oder 'pattern_height'
+0	3951	'min_stripe_width' is too large for the selected 'pattern_width' and/or 'pattern_height'
+1	3952	'single_stripe_width' ist zu groß für die gewählte 'pattern_width' und/oder 'pattern_height'
+0	3952	'single_stripe_width' is too large for the selected 'pattern_width' and/or 'pattern_height'
+1	3953	'min_stripe_width' muss kleiner oder gleich 'single_stripe_width' sein
+0	3953	'min_stripe_width' has to be smaller or equal 'single_stripe_width'
+1	3954	'single_stripe_width' ist zu klein für die gewählte 'min_stripe_width'
+0	3954	'single_stripe_width' is too small for the selected 'min_stripe_width'
+1	3955	Das Modell für strukturiertes Licht kann erst nach einem Aufruf von 'gen_structured_light_pattern' dekodiert werden
+0	3955	The structured light model can only be decoded after calling 'gen_structured_light_pattern'
+1	3956	Das Modell für strukturiertes Licht enthält das abgefragte Objekt nicht
+0	3956	The structured light model does not contain the queried object
+1	3957	Die Version des Modells für strukturiertes Licht wird nicht unterstützt
+0	3957	The version of the structured light model is not supported
+1	3958	Ungültiges Dateiformat für ein Modell für strukturiertes Licht
+0	3958	Invalid file format for a structured light model
+1	3959	Parameter passt nicht zu gesetztem 'pattern_type'
+0	3959	Parameter does not match the set 'pattern_type'
+1	3960	'defect_image' kann erst nach einem Aufruf von 'decode_structured_light_pattern' berechnet werden
+0	3960	'defect_image' can only be computed after calling 'decode_structured_light_pattern'
+1	3961	Das Modell für strukturiertes Licht hat den falschen Typ
+0	3961	The structured light model has the wrong type
+1	3962	Das Kamerasetup-Modell muss zwei Sätze an Kameraparametern beinhalten
+0	3962	The camera setup model has to contain two sets of camera parameters
+1	3963	'pattern_width' und 'pattern_height' passen nicht zu den Projektorparametern des gesetzten 'camera_setup_model'
+0	3963	'pattern_width' and 'pattern_height' do not match the projector parameters in the set 'camera_setup_model'
+1	3964	Kameratyp wird vom Modell für strukturiertes Licht nicht unterstützt
+0	3964	Camera type not supported by the structured light model
+1	3965	Projektortyp wird vom Modell für strukturiertes Licht nicht unterstützt
+0	3965	Projector type not supported by the structured light model
+1	3966	Das Modell für strukturiertes Licht enthält kein Kamerasetup-Modell
+0	3966	The structured light model does not contain a camera setup model
+1	3967	'pattern_orientation' enthält keine vertikale Orientierung
+0	3967	'pattern_orientation' does not contain vertical orientation
+1	3968	'reconstruct_surface_structured_light' kann erst nach 'decode_structured_light_pattern' aufgerufen werden
+0	3968	'reconstruct_surface_structured_light' can only be called after 'decode_structured_light_pattern'
+1	3969	Größe der Korrespondenzbilder passt nicht zu den Kameraparametern des gesetzten 'camera_setup_model'
+0	3969	Size of correspondence image does not match the camera parameters in the set 'camera_setup_model'
+1	3900	Kalman: Dimension n,m oder p hat unerlaubten Wert
+0	3900	Kalman: Dimension n,m or p has got a undefined value
+1	3901	Kalman: Datei existiert nicht
+0	3901	Kalman: File does not exist
+1	3902	Kalman: Fehler in Datei (Dimensionszeile)
+0	3902	Kalman: Error in file (row of dimension)
+1	3903	Kalman: Fehler in Datei (Markierungszeile)
+0	3903	Kalman: Error in file (row of marking)
+1	3904	Kalman: Fehler in Datei (Wert nicht float)
+0	3904	Kalman: Error in file (value is no float)
+1	3905	Kalman: In Datei fehlt Matrix A
+0	3905	Kalman: Matrix A is missing in file
+1	3906	Kalman: In Datei fehlt Matrix C
+0	3906	Kalman: Matrix C is missing in file
+1	3907	Kalman: In Datei fehlt Matrix Q
+0	3907	Kalman: Matrix Q is missing in file
+1	3908	Kalman: In Datei fehlt Matrix R
+0	3908	Kalman: Matrix R is missing in file
+1	3909	Kalman: In Datei fehlt G oder u
+0	3909	Kalman: G or u is missing in file
+1	3910	Kalman: Kovarianzmatrix ist nicht symmetrisch
+0	3910	Kalman: Covariant matrix is not symmetric
+1	3911	Kalman: Gleichungssystem singulär
+0	3911	Kalman: Equation system is singular
+1	5174	Negative Höhe des Ausschnittes (oder 0)
+0	5174	Negative height of area (or 0)
+1	5175	Negative Breite des Ausschnittes (oder 0)
+0	5175	Negative width of area (or 0)
+1	5179	Es wurden keine Tiefendaten bei diesem Fenster gespeichert
+0	5179	Depth was not stored with window
+1	5182	Es wurden keine Objektindices bei diesem Fenster gespeichert
+0	5182	Object index was not stored with window
+1	5183	Dieser Operator unterstützt keine Primitiven ohne Punktkoordinaten
+0	5183	Operator does not support primitives without point coordinates
+1	5184	Maximale Bildgröße für Windows Remote Desktop überschritten
+0	5184	Maximum image size for Windows Remote Desktop exceeded
+1	5185	Kein OpenGL verfügbar
+0	5185	No OpenGL support available
+1	5186	Kein Tiefeninformation verfügbar
+0	5186	No depth information available
+1	5187	Ein OpenGL-Fehler ist aufgetreten
+0	5187	OpenGL error occurred
+1	5188	Benötigtes Framebuffer Objekt wird nicht unterstützt
+0	5188	Required framebuffer object is unsupported
+1	5189	OpenGL beschleunigte Verdeckungsberechnung nicht verfügbar
+0	5189	OpenGL accelerated hidden surface removal not supported on this machine
+1	5190	Ungültiger Fensterparameter
+0	5190	Invalid window parameter
+1	5191	Ungültiger Wert des Fensterparameters
+0	5191	Invalid value for window parameter
+1	5192	Unbekannter Modus
+0	5192	Unknown mode
+1	5193	Kein Bild wurde vorher am Fenster angehängt
+0	5193	No image has been previously attached to window
+1	5195	Ungültiger Wert des Navigationsmodus
+0	5195	Invalid value of navigation mode
+1	5176	Fenster nicht komplett sichtbar
+0	5176	Window not completely visible
+1	6000	Zugriff auf undefinierten Speicherbereich
+0	6000	Access to undefined memory area
+1	6001	Nicht genügend Speicher vorhanden
+0	6001	Not enough memory available
+1	6021	Nicht genügend Grafikspeicher vorhanden
+0	6021	Not enough video memory available
+1	6041	Speicherblock nicht zuletzt allokiert
+0	6041	No memory block allocated at last
+1	6002	Speicherbereich auf Heap überschrieben
+0	6002	Memory partition on heap has been overwritten
+1	6003	HAlloc: 0 Byte angefordert
+0	6003	HAlloc: 0 bytes requested
+1	6004	Tmp-Speicherverwaltung: Aufruf Freigabe obwohl nichts allokiert
+0	6004	Tmp-memory management: Call freeing memory although nothing had been allocated
+1	6005	Tmp-Speicherverwaltung: Null-Pointer bei Freigabe
+0	6005	Tmp-memory management: Null pointer while freeing
+1	6006	Tmp-Speicherverwaltung: Speicherelement nicht gefunden
+0	6006	Tmp-memory management: could not find memory element
+1	6007	Speicherverwaltung: Falscher Speichertyp allokiert
+0	6007	Memory management: wrong memory type allocated
+1	2036	Lizenzdatei konnte nicht gefunden werden
+0	2036	could not find license file
+1	2008	Plattform wird von Herstellerschlüssel nicht unterstützt
+0	2008	Vendor keys do not support this platform
+1	2009	Herstellerschlüssel fehlerhaft
+0	2009	Bad vendor keys
+1	2021	Systemuhr wurde zurückgesetzt. Dieser Fehler kann nur auftreten falls die Zeile FEATURE ein Ablaufdatum aufweist
+0	2021	System clock has been set back. This error can only occur when the FEATURE line contains an expiration date
+1	2022	Invalid format for version argument
+0	2022	Invalid format for version argument
+1	2024	Es konnte keine Verbindung zu den Lizenzservern hergestellt werden
+0	2024	Cannot establish a connection with a license server
+1	2028	Maximale Anzahl von Sessions erreicht
+0	2028	Maximum session limit reached
+1	2029	Alle Lizenzen im Einsatz
+0	2029	All licenses in use
+1	2030	Kein Server für Floating-Lizenz angegeben
+0	2030	No license server specified for floating license
+1	2031	Feature in Lizenzdatei nicht gefunden
+0	2031	Can not find feature in the license file
+1	2033	Lizenzfile ist zu alt für die aktuelle Version
+0	2033	License file does not support a version this new
+1	2034	Plattform wird nicht von Lizenz autorisiert - aktuelle Plattform nicht in Liste PLATFORMS enthalten
+0	2034	This platform not authorized by license - running on platform not included in PLATFORMS list
+1	2035	Lizenzserver ausgelastet - die Anfrage sollte wiederholt werden (Ausnahmefall)
+0	2035	License server busy - the request should be retried (this is a rare occurrence)
+1	2037	Syntax der Lizenzdatei ungültig
+0	2037	Invalid license file syntax
+1	2038	Keine Verbindung zu einem Lizenzserver möglich
+0	2038	Cannot connect to a license server
+1	2041	Host ungültig
+0	2041	Invalid host
+1	2042	Feature abgelaufen
+0	2042	Feature has expired
+1	2043	Ungültiges Datumsformat in Lizenzdatei
+0	2043	Invalid date format in license file
+1	2044	Ungültige Daten vom Lizenzserver zurückgegeben
+0	2044	Invalid returned data from license server
+1	2045	Servername kann nicht aufgelöst werden
+0	2045	Cannot resolve server name
+1	2047	Daten können nicht auf Lizenzserver geschrieben werden
+0	2047	Cannot write data to license server
+1	2051	Der Lizenzserver unterstützt diese Version des Features nicht
+0	2051	License server does not support this version of this feature
+1	2052	Antrag auf mehr Lizenzen als dieses Feature unterstützt
+0	2052	Request for more licenses than this feature supports
+1	2055	Ethernet-Schnittstelle nicht gefunden
+0	2055	Cannot find ethernet device
+1	2056	Lizenzdatei kann nicht gelesen werden
+0	2056	Cannot read license file
+1	2067	Datum zu spät für Binärformat
+0	2067	Date too late for binary format
+1	2069	Server antwortet nicht auf die Nachricht
+0	2069	Server did not respond to message
+1	2075	setsockopt() fehlgeschlagen
+0	2075	setsockopt() failed
+1	2076	Prüfsumme der Lizenzdatei ungültig
+0	2076	Message checksum failure
+1	2082	Interner Lizenzierungsfehler
+0	2082	Internal licensing error
+1	2087	Server unterstützt diese Anfrage nicht
+0	2087	Server does not support this request
+1	2091	Feature ist in einem anderen Lizenzpool verfügbar
+0	2091	This feature is available in a different license pool
+1	2300	Dongle nicht angeschlossen/lesbar
+0	2300	Dongle not attached, or can't read dongle
+1	2301	Dongle Treiber fehlt
+0	2301	Missing Dongle Driver
+1	2318	Timeout
+0	2318	Timeout
+1	2321	Zertifikat des Lizenzservers ungültig
+0	2321	License server certificate invalid
+1	2335	SSL/TLS Zertifikat des Lizenzservers ungültig
+0	2335	License server SSL/TLS certificate invalid
+1	2339	Ungültige Aktivierungsanfrage erhalten
+0	2339	Invalid activation request received
+1	2345	Angegebene Operation ist nicht erlaubt
+0	2345	Specified operation is not allowed
+1	2348	Aktivierungsfehler
+0	2348	Activation error
+1	2379	Kein CodeMeter Runtime installiert (Version 6.30 oder neuer benötigt)
+0	2379	No CodeMeter Runtime installed (version 6.30 or later required)
+1	2380	Installierte Version von CodeMeter Runtime zu alt (Version 6.30 oder neuer benötigt)
+0	2380	Installed version of CodeMeter Runtime is too old (version 6.30 or later required)
+1	2381	Lizenz ist für falsche Edition von HALCON
+0	2381	License is for wrong edition of HALCON
+1	2382	Lizenz enthält unbekannte FLAGS
+0	2382	License contains unknown FLAGS
+1	2383	HALCON Preview-Version ist abgelaufen
+0	2383	HALCON preview version expired
+1	2384	Lizenzfile ist zu neu für die aktuelle Version
+0	2384	License file does not support a version this old
+1	3010	Region außerhalb des Definitionsbereiches des Bildes
+0	3010	Region completely outside of the image domain
+1	3011	Region (teilweise) außerhalb des Definitionsbereiches des Bildes
+0	3011	Region (partially) outside of the definition range of the image
+1	3012	Durchschnitt Definitionsbereich Region / Bild leer
+0	3012	Intersected definition range region / image empty
+1	3013	Bild mit leerem Definitionsbereich (=> keine Grauwerte)
+0	3013	Image with empty definition range (=> no gray values)
+1	3014	Die Zwei Bilder haben keinen Bildpunkt gemeinsam
+0	3014	No common image point of two images
+1	3016	Falsche Region für Bild (Spalte in letzter Zeile >= Bildbreite)
+0	3016	Wrong region for image (column in last row >= image width)
+1	3015	Falsche Region für Bild (erste Zeile < 0)
+0	3015	Wrong region for image (first row < 0)
+1	3017	Ungleiche Anzahl von Bildern in den Eingabeparametern
+0	3017	Number of images unequal in input parameters
+1	3018	Bildhöhe zu klein
+0	3018	Image height too small
+1	3019	Bildbreite zu klein
+0	3019	Image width too small
+1	3020	Interner Fehler: Mehrfachaufruf von HRLInitSeg()
+0	3020	Internal error: multiple call of HRLInitSeg()
+1	3021	Interner Fehler: HRLSeg() nicht initialisiert
+0	3021	Internal error: HRLSeg() not initialized
+1	3022	Falsche Filtergröße für Gauss
+0	3022	Wrong size of filter for Gauss
+1	3033	Filtergröße übertrifft Bildgröße
+0	3033	Filter size exceeds image size
+1	3034	Filtergröße muss ungerade sein
+0	3034	Filter size have to be odd
+1	3035	Filter zu groß
+0	3035	Filter is too big
+1	3036	Eingaberegion ist leer
+0	3036	Input region is empty
+1	3037	Definitionsbereiche der Eingabebilder unterscheiden sich
+0	3037	Domains of the input images differ
+1	3510	Maximale Anzahl von Lauflängen bei automatischer Erweiterung überschritten
+0	3510	Exceeding the maximum number of run lengths while automatical expansion
+1	3511	Interner Fehler: Region->compl weder true noch false
+0	3511	Internal error: Region->compl neither true/false
+1	3514	Operator kann nicht für Komplementregionen implementiert werden;\ndie Region muss mit einer endlichen Region geschnitten werden oder clip_region mit set_system auf true gesetzt werden
+0	3514	Operator cannot be implemented for complemented regions;\nintersect the region with a finite region or set clip_region to true with set_system
+1	3512	Interner Fehler: Region->max_num < Region->num
+0	3512	Internal error: Region->max_num < Region->num
+1	3550	Zu viele Segmente
+0	3550	Too many segments
+1	3551	'int8' Bilder sind nur auf 64 Bit Systemen verfügbar
+0	3551	'int8' images are available on 64 bit systems only
+1	3600	Unendlich ferner Punkt kann nicht zu euklidischem Punkt konvertiert werden
+0	3600	Point at infinity cannot be converted to a Euclidean point
+1	3601	Kovarianzmatrix konnte nicht bestimmt werden
+0	3601	Covariance matrix could not be determined
+1	3602	RANSAC-Verfahren hat nicht genügend Punktkorrespondenzen gefunden
+0	3602	RANSAC algorithm didn't find enough point correspondences
+1	3603	RANSAC-Verfahren hat nicht genügend Punktkorrespondenzen gefunden
+0	3603	RANSAC algorithm didn't find enough point correspondences
+1	3604	Interne Diagnose: Fallback-Methode musste benutzt werden
+0	3604	Internal diagnosis: fallback method had to be used
+1	3605	Projektive Transformation ist singulär
+0	3605	Projective transformation is singular
+1	3606	Mosaik ist unterbestimmt
+0	3606	Mosaic is under-determined
+1	3607	Eingegebene Kovarianzmatrix ist nicht positiv definit
+0	3607	Input covariance matrix is not positive definite
+1	3608	Anzahl an Eingabepunkten zu groß
+0	3608	Number of input points too large
+1	3620	Inkonsistente Anzahl von Punktkorrespondenzen
+0	3620	Inconsistent number of point correspondences
+1	3621	Mindestens ein Bild kann nicht vom Referenzbild aus erreicht werden
+0	3621	At least one image cannot be reached from the reference image
+1	3622	Das Bild mit dem spezifizierten Index existiert nicht
+0	3622	The image with specified index does not exist
+1	3623	Die Matrix ist keine Kameramatrix
+0	3623	Matrix is not a camera matrix
+1	3624	Der Skew ist nicht Null
+0	3624	Skew is not zero
+1	3625	Illegale Brennweite
+0	3625	Illegal focal length
+1	3626	Verzeichnung ist nicht Null
+0	3626	Distortion is not zero
+1	3627	Es ist nicht möglich, alle Kameraparameter bei variablen Kameraparametern zu bestimmen
+0	3627	It is not possible to determine all parameters for variable camera parameters
+1	3628	Keine gültige Implementierung gewählt
+0	3628	No valid implementation selected
+1	3629	Kappa kann nur mit dem gold-standard Verfahren bestimmt werden
+0	3629	Kappa can only be determined with the gold-standard method
+1	3640	Unzulässige Kombination von Modus und zu bestimmenden Parametern
+0	3640	Illegal combination of estimation method and parameters to be determined
+1	3631	Projektionsfehler: Punkt liegt in keiner Cube Map
+0	3631	Error in projection: Point not in any cube map
+1	3632	Keine Lösung gefunden
+0	3632	No solution found
+1	3633	Schwenkwinkel ist nicht Null
+0	3633	Tilt is not zero
+1	3630	Konflikt zwischen Anzahl der Bilder und Projektionsmodus
+0	3630	Conflicting number of images and projection mode
+1	3660	Keine geeigneten Konturen für die Selbstkalibrierung gefunden
+0	3660	No contours suitable for self-calibration found
+1	3661	Keine stabile Lösung gefunden: bitte Schwelle für Inlier ändern oder Konturen manuell selektieren
+0	3661	No stable solution found: please change the inlier threshold or select contours manually
+1	3662	Instabile Lösung: bitte mehr oder andere Konturen verwenden
+0	3662	Unstable solution: please choose more or different contours
+1	3663	Nicht genügend Konturen für die Kalibrierung: bitte Konturen manuell auswählen
+0	3663	Not enough contours for calibration: please select contours manually
+1	3650	Ungültiges Dateiformat für FFT-Optimierungsdaten
+0	3650	Invalid file format for FFT optimization data
+1	3651	Die Version der FFT-Optimierungsdaten wird nicht unterstützt
+0	3651	The version of the FFT optimization data is not supported
+1	3652	Optimierungsdaten wurden mit einer anderen HALCON-Variante erzeugt (Sequential HALCON / Parallel HALCON)
+0	3652	Optimization data was created with a different HALCON variant (Sequential HALCON / Parallel HALCON)
+1	3653	Abspeichern der Optimierungsdaten fehlgeschlagen
+0	3653	Storing of the optimization data failed
+1	3654	Serialisiertes Element enthält keine gültigen FFT-Optimierungsdaten
+0	3654	Serialized item does not contain valid FFT optimization data
+1	3690	Der Disparitätsbereich übersteigt den maximal erlaubten Bereich
+0	3690	Disparity range exceeds the maximum permitted
+1	3700	Epipole liegen im Bildbereich: Keine Rektifizierung möglich
+0	3700	Epipoles are within the image domain: no rectification possible
+1	3701	Die Gesichtsfelder beider Kameras schneiden sich nicht
+0	3701	Fields of view of both cameras do not intersect each other
+1	3702	Die Stereo-Rektifizierung ist unmöglich
+0	3702	The stereo rectification is impossible
+1	3710	Falscher Typ des Parameters target_thickness
+0	3710	Wrong type of parameter target_thickness
+1	3711	Falscher Typ des Parameters thickness_tolerance
+0	3711	Wrong type of parameter thickness_tolerance
+1	3712	Falscher Typ des Parameters position_tolerance
+0	3712	Wrong type of parameter position_tolerance
+1	3713	Falscher Typ des Parameters sigma
+0	3713	Wrong type of parameter sigma
+1	3715	Falscher Typ des Parameters threshold
+0	3715	Wrong type of parameter threshold
+1	3720	Falscher Typ des Parameters refinement
+0	3720	Wrong type of parameter refinement
+1	3722	Falscher Typ des Parameters resolution
+0	3722	Wrong type of parameter resolution
+1	3716	Falscher Wert des Parameters target_thickness
+0	3716	Wrong value of parameter target_thickness
+1	3717	Falscher Wert des Parameters thickness_tolerance
+0	3717	Wrong value of parameter thickness_tolerance
+1	3718	Falscher Wert des Parameters position_tolerance
+0	3718	Wrong value of parameter position_tolerance
+1	3714	Falscher Wert des Parameters sigma
+0	3714	Wrong value of parameter sigma
+1	3719	Falscher Wert des Parameters threshold
+0	3719	Wrong value of parameter threshold
+1	3721	Falscher Wert des Parameters refinement
+0	3721	Wrong value of parameter refinement
+1	3723	Falscher Wert des Parameters resolution
+0	3723	Wrong value of parameter resolution
+1	3725	Falscher Wert des Parameters polarity
+0	3725	Wrong value of parameter polarity
+1	3724	Falscher Typ des Parameters polarity
+0	3724	Wrong type of parameter polarity
+1	3751	Kein Lichtschnitt-Modell verfügbar
+0	3751	No sheet-of-light model available
+1	3752	Falsche Eingabedimension (width)
+0	3752	Wrong input image size (width)
+1	3753	Falsche Eingabedimension (height)
+0	3753	Wrong input image size (height)
+1	3754	Die Bounding-Box um die Profil-Region passt nicht zum Definitionsbereich des Eingabebildes
+0	3754	The bounding-box around the profile region does not fit the domain of definition of the input image
+1	3755	Der Umfang der Kalibrierung wurde nicht gesetzt
+0	3755	Calibration extend not set
+1	3756	Undefiniertes Disparitätsbild
+0	3756	Undefined disparity image
+1	3757	Undefinierter Definitionsbereich für das Disparitätsbild
+0	3757	Undefined domain for disparity image
+1	3758	Undefinierte Kameraparameter
+0	3758	Undefined camera parameter
+1	3759	Undefinierte Pose der Lichtebene
+0	3759	Undefined pose of the light plane
+1	3760	Undefinierte Pose des Kamerakoordinatensystems
+0	3760	Undefined pose of the camera coordinate system
+1	3761	Undefinierte Transformation vom Kamerakoordinatensystem in das Koordinatensystem der Lichtebene
+0	3761	Undefined transformation from the coordinate system of the camera to the coordinate system of the light plane
+1	3762	Undefinierte Pose der Objektbewegung für die xyz-Kalibrierung
+0	3762	Undefined movement pose for xyz calibration
+1	3763	Falscher Wert des Parameters scale
+0	3763	Wrong value of scale parameter
+1	3764	Falscher Parametername
+0	3764	Wrong parameter name
+1	3765	Falscher Typ des Parameters method
+0	3765	Wrong type of parameter method
+1	3766	Falscher Typ des Parameters ambiguity
+0	3766	Wrong type of parameter ambiguity
+1	3767	Falscher Typ des Parameters score
+0	3767	Wrong type of parameter score
+1	3768	Falscher Typ des Parameters calibration
+0	3768	Wrong type of parameter calibration
+1	3769	Falscher Typ des Parameters number_profiles
+0	3769	Wrong type of parameter number_profiles
+1	3770	Falscher Typ eines Elements im Parameter camera_parameter
+0	3770	Wrong type of element in parameter camera_parameter
+1	3771	Falscher Typ eines Elements in einer Pose
+0	3771	Wrong type of element in pose
+1	3772	Falscher Wert des Parameters method
+0	3772	Wrong value of parameter method
+1	3773	Falscher Typ des Parameters min_gray
+0	3773	Wrong type of parameter min_gray
+1	3775	Falscher Wert des Parameters score_type
+0	3775	Wrong value of parameter score_type
+1	3774	Falscher Wert des Parameters ambiguity
+0	3774	Wrong value of parameter ambiguity
+1	3776	Falscher Wert des Parameters calibration
+0	3776	Wrong value of parameter calibration
+1	3777	Falscher Wert des Parameters number_profiles
+0	3777	Wrong value of parameter number_profiles
+1	3778	Falscher Kameratyp
+0	3778	Wrong type of camera
+1	3779	Falsche Anzahl von Werten des Parameters camera_parameter
+0	3779	Wrong number of values of parameter camera_parameter
+1	3780	Falsche Anzahl von Werten des Parameters pose
+0	3780	Wrong number of values of parameter pose
+1	3781	Kalibrierkörper wurde nicht gefunden
+0	3781	Calibration target not found
+1	3782	Die Kalibrierung hat keine gültige Lösung gefunden
+0	3782	The calibration algorithm failed to find a valid solution
+1	3783	Falscher Typ des Parameters calibration_object
+0	3783	Wrong type of parameter calibration_object
+1	3784	Ungültiges Kalibrierobjekt
+0	3784	Invalid calibration object
+1	3785	Kein Kalibrierobjekt gesetzt
+0	3785	No calibration object set
+1	3786	Ungültiges Dateiformat für Lichtschnitt-Modell
+0	3786	Invalid file format for sheet-of-light model
+1	3787	Die Version des Lichtschnitt-Modells wird nicht unterstützt
+0	3787	The version of the sheet-of-light model is not supported
+1	3788	Kameratyp wird von calibrate_sheet_of_light nicht unterstützt
+0	3788	Camera type not supported by calibrate_sheet_of_light_model
+1	3790	Parameter passt nicht zu gesetzter 'calibration'
+0	3790	Parameter does not match the set 'calibration'
+1	3791	Die Grauwerte des Disparitätsbilds, welche Zeilen im Kamerabild angeben, passen nicht zur Höhe der Kamera
+0	3791	The gray values of the disparity image, which specify rows in the camera image, do not fit the height of the camera
+1	3500	Falsche Anzahl Lauflängen-Zeilen (Sehnen): kleiner 0
+0	3500	Wrong number of run length rows (chords): smaller than 0
+1	3501	Anzahl Sehnen zu groß. Erhöhe 'current_runlength_number' mit set_system!
+0	3501	Number of chords too big. Increase 'current_runlength_number' using set_system!
+1	3513	Interner Fehler: Anzahl Sehnen zu groß für num_max
+0	3513	Internal error: number of chords too big for num_max
+1	3502	Lauflängenzeile mit negativer Länge
+0	3502	Run length row with negative length
+1	3504	Lauflängenzeile < 0
+0	3504	Run length row < 0
+1	3503	Lauflängenzeile >= Bildhöhe
+0	3503	Run length row >= image height
+1	3506	Lauflängenspalte < 0
+0	3506	Run length column < 0
+1	3505	Lauflängenspalte >= Bildbreite
+0	3505	Run length column >= image width
+1	3507	Für CHORD_TYPE: Zeilennummer zu groß
+0	3507	For CHORD_TYPE: Number of row too big
+1	3508	Für CHORD_TYPE: Zeilennummer zu klein
+0	3508	For CHORD_TYPE: Number of row too small
+1	3509	Für CHORD_TYPE: Spaltennummer zu groß
+0	3509	For CHORD_TYPE: Number of column too big
+1	3040	Zeilenwert einer Koordinate > 2^15-1
+0	3040	Row value of a coordinate > 2^15-1
+1	3041	Zeilenwert einer Koordinate < -2^15+1
+0	3041	Row value of a coordinate < -2^15+1
+1	3042	Spaltenwert einer Koordinate > 2^15-1
+0	3042	Column value of a coordinate > 2^15-1
+1	3043	Spaltenwert einer Koordinate < -2^15+1
+0	3043	Column value of a coordinate < -2^15+1
+1	3524	Bildbreite <= 0
+0	3524	Image width <= 0
+1	3520	Bildbreite muss positiv sein
+0	3520	Image width must be positive
+1	3521	Bildbreite > MAX_FORMAT
+0	3521	Image width > MAX_FORMAT
+1	3525	Bildhöhe <= 0
+0	3525	Image height <= 0
+1	3522	Bildhöhe muss positiv sein
+0	3522	Image height must be positive
+1	3523	Bildhöhe > MAX_FORMAT
+0	3523	Image height > MAX_FORMAT
+1	4050	Bilddatenverwaltung: Objekt ist ein Objekttupel
+0	4050	Image data management: object is an object tuple
+1	4051	Bilddatenverwaltung: Objekt wurde bereits gelöscht
+0	4051	Image data management: object has been deleted already
+1	4052	Bilddatenverwaltung: falsche Objekt-ID
+0	4052	Image data management: wrong object-ID
+1	4053	Bilddatenverwaltung: Objekttupel wurde bereits gelöscht
+0	4053	Image data management: object tuple has been deleted already
+1	4054	Bilddatenverwaltung:  falsche Objekttupel-ID
+0	4054	Image data management:  wrong object tuple-ID
+1	4055	Bilddatenverwaltung: Objekttupel ist ein Objekt
+0	4055	Image data management: object tuple is an object
+1	4056	Bilddatenverwaltung: Objekt-ID ist NULL (0)
+0	4056	Image data management: object-ID is NULL (0)
+1	4057	Bilddatenverwaltung: Objekt-ID außerhalb des gültigen Bereiches
+0	4057	Image data management: object-ID outside the valid range
+1	4058	Bilddatenverwaltung: Zugriff auf gelöschtes Bild
+0	4058	Image data management: access to deleted image
+1	4059	Bilddatenverwaltung: Zugriff auf Bild mit falschem Schlüssel
+0	4059	Image data management: access to image with wrong key
+1	4060	Bilddatenverwaltung: Zugriff auf gelöschte Region
+0	4060	Image data management: access to deleted region
+1	4061	Bilddatenverwaltung: Zugriff auf Region mit falschem Schlüssel
+0	4061	Image data management: access to region with wrong key
+1	4062	Bilddatenverwaltung: Falscher Wert für Bildkanal
+0	4062	Image data management: wrong value for image channel
+1	4063	Bilddatenverwaltung: Index zu groß
+0	4063	Image data management: index too big
+1	4064	Bilddatenverwaltung: Index undefiniert
+0	4064	Image data management: index not defined
+1	4100	OpenCL ist nicht verfügbar
+0	4100	No OpenCL available
+1	4101	Ein OpenCL Fehler ist aufgetreten
+0	4101	OpenCL Error occurred
+1	4102	Keine Compute Devices verfügbar
+0	4102	No compute device available
+1	4103	Keine Device Implementierung für diesen Parameter
+0	4103	No device implementation for this parameter
+1	4104	Kein Speicher auf Compute Device verfügbar
+0	4104	Out of compute device memory
+1	4105	Ungültige Work Group Dimensionen
+0	4105	Invalid work group shape
+1	4106	Ungültiges Compute Device
+0	4106	Invalid compute device
+1	4200	Ein CUDA Fehler ist aufgetreten
+0	4200	CUDA Error occurred
+1	4201	Ein cuDNN Fehler ist aufgetreten
+0	4201	cuDNN Error occurred
+1	4202	Ein cuBLAS Fehler ist aufgetreten
+0	4202	cuBLAS Error occurred
+1	4203	Das Setzen der Batch-Größe wird auf CPUs nicht unterstützt. Details zu dem Parameter können in der Dokumentation gefunden werden
+0	4203	Setting the batch size on CPUs is not supported. For more information, please read the documentation of the parameter
+1	4204	CUDA Implementierungen stehen nicht zur Verfügung
+0	4204	CUDA implementations are not available
+1	4207	Der Treiber der Grafikkarte unterstützt die benötigte CUDA Version nicht. Ein Update des Grafikkartentreibers ist erforderlich!
+0	4207	Your graphics driver does not support the required CUDA version. Please update your graphics driver!
+1	4205	Nicht unterstützte Version von cuDNN
+0	4205	Unsupported version of cuDNN
+1	4206	Die aktuelle Konfiguration erfordert eine von cuDNN nicht unterstützte Funktionalität. Verwenden Sie eine geänderte Eingabe- oder Batch-Größe!
+0	4206	Current configuration requests a feature not supported by cuDNN. Use different input size and/or the batch size!
+1	4301	Die ausgewählte Runtime unterstützt kein Training.
+0	4301	Training is unsupported with the selected runtime.
+1	4302	Auf dieser Plattform wird keine CPU basierte Inferenz unterstützt
+0	4302	CPU based inference is not supported on this platform
+1	4303	Ein Fehler ist in der DNNL Bibliothek aufgetreten
+0	4303	Error occurred in DNNL library
+1	4320	Ein Fehler ist in einem AI Accelerator Interface aufgetreten
+0	4320	Error occurred in an AI Accelerator Interface
+1	4321	Ungültiger Parameter für ein AI Accelerator Interface
+0	4321	Invalid parameter for AI Accelerator Interface
+1	4400	Ein Fehler ist in der ACL Bibliothek aufgetreten
+0	4400	Error occurred in ACL library
+1	7200	Falsche Anzahl Ausgabe-Objektparameter
+0	7200	Wrong number of output object parameter
+1	2200	Inkonsistente Datenbankdaten (Typisierung)
+0	2200	Inconsistent data of data base (typing)
+1	2100	Falscher Index für Ausgabe-Objektparameter
+0	2100	Wrong index for output object parameter
+1	2101	Falscher Index für Eingabe-Objektparameter
+0	2101	Wrong index for input object parameter
+1	2201	Falscher Index für Eingabe-Steuerparameter
+0	2201	Wrong index for input control parameter
+1	7000	Falscher Index für Ausgabe-Steuerparameter
+0	7000	Wrong index for output control parameter
+1	2102	Falscher Index für Bildobjekt (zu groß oder zu klein)
+0	2102	Wrong index for image object (too big or too small)
+1	2103	Falsche Nummer Region/Bildkomponente (siehe: HGetComp)
+0	2103	Wrong number region/image component (see: HGetComp)
+1	2104	Falscher Relationenname
+0	2104	Wrong relation name
+1	2105	Zugriff auf undefinierte Grauwertkomponente
+0	2105	Access to undefined gray value component
+1	2106	Falsche Bildbreite
+0	2106	Wrong image width
+1	2107	Falsche Bildhöhe
+0	2107	Wrong image height
+1	2108	Undefinierte Grauwertkomponente
+0	2108	Undefined gray value component
+1	2202	Datenbankdaten undefiniert (interner Fehler)
+0	2202	Data of data base not defined (internal error)
+1	2203	Anzahl eingebundener Operatoren zu groß
+0	2203	Number of operators too big
+1	2205	User Erweiterung nicht korrekt installiert
+0	2205	User extension not properly installed
+1	2206	Anzahl eingebundener Pakete zu groß
+0	2206	Number of packages too large
+1	2207	Paket nicht installiert
+0	2207	No such package installed
+1	2211	Unvereinbare HALCON Versionen
+0	2211	Incompatible HALCON versions
+1	2212	Unvereinbare Operator Schnittstellen
+0	2212	Incompatible operator interface
+1	2220	Falsche Extension-Package-Id
+0	2220	Wrong extension package id
+1	2221	Falsche Operator-Id
+0	2221	Wrong operator id
+1	2222	Falsche Operator-Informations-Id
+0	2222	Wrong operator information id
+1	2403	Nicht unterstützte Dateiversion
+0	2403	Unsupported file version
+1	2404	Falscher Handletyp
+0	2404	Invalid handle type
+1	2400	Falscher Hctuple Element-Typ
+0	2400	Wrong Hctuple element type
+1	2401	Falscher Hcpar Parameter-Typ
+0	2401	Wrong Hcpar parameter type
+1	2402	Falscher Hctuple Index
+0	2402	Wrong Hctuple index
+1	2410	Falscher Vektor-Typ
+0	2410	Wrong vector type
+1	2411	Falsche Vektor-Dimension
+0	2411	Wrong vector dimension
+1	2450	Falscher (unbekannter) HALCON handle
+0	2450	Wrong (unknown) HALCON handle
+1	2451	Falsche HALCON Id, es sind keine Daten hinterlegt
+0	2451	Wrong HALCON id, no data available
+1	2452	HALCON Id liegt außerhalb des gültigen Bereichs
+0	2452	HALCON id out of range
+1	2453	HALCON handle ist NULL
+0	2453	HALCON handle is NULL
+1	2454	HALCON handle ist bereits freigegeben
+0	2454	HALCON handle was already cleared
+1	2455	HALCON handle dieses Typs kann nicht serialisiert werden
+0	2455	HALCON handle of this type cannot be serialized
+1	2456	Zyklische Referenzen von Handles entdeckt
+0	2456	Cyclic references of handles were detected
+1	2460	Typfehler: Steuerparameter erwartet, ikonisches Objekt erhalten
+0	2460	Type mismatch: expected control value, got iconic value
+1	2461	Typfehler: ikonisches Objekt erwartet, Steuerparameter erhalten
+0	2461	Type mismatch: expected iconic value, got control value
+1	2500	Init Funktion einer mit hlibxpi Interface gebauten HALCON-Extension wurde nicht aufgerufen (hlibxpi-Export überprüfen)
+0	2500	Init function of an HALCON extension that was build with the hlibxpi interface was not called (check for correct hlibxpi export)
+1	2501	Init-Funktion der angeforderte HALCON Extension konnte nicht gefunden werden (altes Interface ohne hlibxpi support oder hlibxpi-Export fehlgeschlagen)
+0	2501	Init function of the required HALCON extension was not found (old interface without hlibxpi support or the hlibxpi export failed)
+1	2502	Funktionsaufruf in HALCON Extension konnte nicht via hlibxpi aufgelöst werden
+0	2502	Function call in HALCON extension couldn't be resolved via hlibxpi
+1	2503	Die Version der HALCON Bibliothek ist zu alt für die angeforderte HALCON Extension
+0	2503	The version of the HALCON library is too old for the required HALCON extension
+1	2504	Die angeforderte HALCON-Extension benutzt eine hlibxpi-Version, die von der aktuellen HALCON Version nicht mehr unterstützt wird
+0	2504	The required HALCON extension uses an hlibxpi version that is no longer supported by the current HALCON version
+1	2505	Die von der aktuellen HALCON Version verwendete hlibxpi Version wird von der angeforderten HALCON Erweiterung nicht unterstützt (Major  Versionsnummer zu klein)
+0	2505	The current HALCON version uses an hlibxpi version that is not supported by the required HALCON extension (major number too small)
+1	2506	Die von der aktuellen HALCON Version verwendete hlibxpi Version wird von der angeforderten HALCON Erweiterung nicht unterstützt (Minor  Versionsnummer zu klein)
+0	2506	The current HALCON version uses an hlibxpi version that is not supported by the required HALCON extension (minor number too small)
+1	2507	Interner Fehler: Falsche Versionsnummer in der hlibxpi Symbol Liste
+0	2507	Internal error: wrong version number in hlibxpi symbol list
+1	2508	hlibxpi kann sich nicht mit hhib verbinden: unbekannte hlib Version
+0	2508	hlibxpi cannot connect to hlib: unknown hlib version
+1	2001	HALCON initialisieren: reset_obj_db(Width,Height,Komponenten)
+0	2001	Initialize HALCON: reset_obj_db(Width,Height,Components)
+1	2002	Verwendete Anzahl symbolische Objektnamen zu groß
+0	2002	Used number of symbolic object names too big
+1	7105	Unbekannter symbolischer Objektschlüssel (Eingabe Objekte)
+0	7105	Unknown symbolic object key (input objects)
+1	2000	Falsche Parameterspezifikation (Fehler in Datei: xxx.def)
+0	2000	Wrong specification of parameter (error in file: xxx.def)
+1	2003	Keine Lizenz gefunden
+0	2003	No license found
+1	2005	Keine Module in der Lizenz angegeben (ungültiger VENDOR_STRING)
+0	2005	No modules in license (invalid VENDOR_STRING)
+1	2006	Keine Lizenz für diesen Operator vorhanden
+0	2006	No license for this operator
+1	7001	Falsche Anzahl von Werten: Ausgabesteuerparameter (siehe: HPut*Par)
+0	7001	Wrong number of values: output control parameter (see: HPut*Par)
+1	7002	Falscher Typ: Ausgabe-Steuerparameter (siehe: HPut*Par)
+0	7002	Wrong type: output control parameter (see: HPut*Par)
+1	2860	Falscher Typ: HALCON-Scheduling-Ressource
+0	2860	Wrong type: HALCON scheduling resource
+1	2861	Ungültiger Zustand: HALCON-Scheduling-Ressource
+0	2861	Wrong state: HALCON scheduling resource
+1	2862	Unbekannter Parametertyp: HALCON-Scheduling-Ressource
+0	2862	Unknown parameter type: HALCON scheduling resource
+1	2863	Unbekannter Parameterwert: HALCON-Scheduling-Ressource
+0	2863	Unknown parameter value: HALCON scheduling resource
+1	2864	Falsche Nachbearbeitungsstrategie für Ausgabesteuerparameter
+0	2864	Wrong post processing of control parameter
+1	2867	Fehler bei Zeitabfrage
+0	2867	Error while trying to get time (time query)
+1	2868	Fehler bei Abfrage der Prozessoranzahl
+0	2868	Error while trying to get the number of processors
+1	2869	Fehler beim Zugriff auf temporäre Datei
+0	2869	Error while accessing temporary file
+1	2900	Fehler beim Kontext Wechsel
+0	2900	Error while forcing a context switch
+1	2901	Fehler beim Lesen der CPU Affinität
+0	2901	Error while accessing the CPU affinity
+1	2902	Fehler beim Setzen der CPU Affinität
+0	2902	Error while setting the CPU affinity
+1	3100	Falsche Segmentationsschwellen
+0	3100	Wrong segmentation threshold
+1	3101	Unbekanntes Merkmal
+0	3101	Unknown feature
+1	3102	Unbekanntes Grauwertmerkmal
+0	3102	Unknown gray value feature
+1	3103	Interner Fehler in HContCut
+0	3103	Internal error in HContCut
+1	3104	Fehler in HContToPol: Abstand der Punkte zu groß
+0	3104	Error in HContToPol: distance of points too big
+1	3105	Fehler in HContToPol: Kontur zu lang
+0	3105	Error in HContToPol: contour too long
+1	3106	Zu viele Zeilen (IPImageTransform)
+0	3106	Too many rows (IPImageTransform)
+1	3107	Skalierungsfaktor = 0.0 (IPImageScale)
+0	3107	Scaling factor = 0.0 (IPImageScale)
+1	3108	Falscher Wertebereich in Transformationsmatrix
+0	3108	Wrong range in transformation matrix
+1	3109	Interner Fehler in IPvvf: Kein Element frei
+0	3109	Internal error in IPvvf: no element free
+1	3110	Anzahl der Eingabeobjekte ist Null
+0	3110	Number of input objects is zero
+1	3111	Mindestens ein Eingabeobjekt hat eine leere Region
+0	3111	At least one input object has an empty region
+1	9023	Draw-Operator wurde abgebrochen
+0	9023	Draw operator has been canceled
+1	9024	Fehler beim Matchen eines regulären Ausdrucks
+0	9024	Error during regular expression matching
+1	3112	Operation nur für rechteckige 2**n Bilder erlaubt
+0	3112	Operation allowed for rectangular images 2**n only
+1	3113	Zu viele relevante Punkte (IPHysterese)
+0	3113	Too many relevant points (IPHysterese)
+1	3114	Anzahl der Label im Bild zu groß
+0	3114	Number of labels in image too big
+1	3115	Keine Label mit negativen Werten erlaubt
+0	3115	No labels with negative values allowed
+1	3116	Falsche Filtergröße (zu klein?)
+0	3116	Wrong filter size (too small?)
+1	3117	Bilder mit unterschiedlicher Bildgröße
+0	3117	Images with different image size
+1	3146	Zielbild hat falsche Höhe (nicht groß genug)
+0	3146	Target image has got wrong height (not big enough)
+1	3122	Anzahl Kanäle in den Eingabeparametern unterschiedlich
+0	3122	Number of channels in the input parameters are different
+1	3123	Falscher Farbmosaik-Filtertyp
+0	3123	Wrong color filter array type
+1	3124	Falsche Farbmosaik-Interpolation
+0	3124	 Wrong color filter array interpolation
+1	3125	Homogene Matrix beschreibt keine affine Transformation
+0	3125	Homogeneous matrix does not represent an affine transformation
+1	3126	Inpainting-Region zu nahe am Bildrand
+0	3126	Inpainting region too close to the image border
+1	3127	Quelle und Ziel besitzen unterschiedliche Größen
+0	3127	Source and destination differ in size
+1	3128	Zu viele Merkmale
+0	3128	To many Features
+1	3129	Spiegelungsachse undefiniert
+0	3129	Reflection axis undefined
+1	3118	Zielbild zu breit oder zu weit rechts
+0	3118	Target image too wide or too far on the right
+1	3119	Zielbild zu schmal oder zu weit links
+0	3119	Target image too narrow or too far on the left
+1	3120	Zielbild zu hoch oder zu weit unten
+0	3120	Target image too high or too far down
+1	3121	Zielbild zu niedrig oder zu weit oben
+0	3121	Target image too low or too far up
+1	3131	Coocurrence-Matrix: zu wenig Spalten für Quantisierung
+0	3131	Coocurrence matrix: too little columns for quantization
+1	3132	Coocurrence-Matrix: zu wenig Zeilen für Quantisierung
+0	3132	Coocurrence matrix: too little rows for quantization
+1	3133	Spaltenzahl falsch
+0	3133	Wrong number of columns
+1	3134	Zeilenzahl falsch
+0	3134	Wrong number of rows
+1	3135	Zahl hat zu viele Ziffern
+0	3135	Number has too many digits
+1	3136	Matrix ist nicht symmetrisch
+0	3136	Matrix is not symmetric
+1	3137	Matrix ist zu groß
+0	3137	Matrix is too big
+1	3138	Aufbau des Files falsch
+0	3138	Wrong structure of file
+1	3139	Weniger als 2 Matrizen
+0	3139	Lesser than 2 matrices
+1	3141	Kann das File nicht lesen
+0	3141	Can not read the file
+1	3142	Kann das File nicht zum Schreiben öffnen
+0	3142	Can not open file for writing
+1	3143	Zu viele Lookup-Table-Farben
+0	3143	Too many lookup table colors
+1	3145	Zu viele Hough-Punkte (Geraden)
+0	3145	Too many Hough points (lines)
+1	3140	Nicht mehr genügend Speicher
+0	3140	Not enough memory
+1	3170	Falscher Filterindex für Filtergröße 3
+0	3170	Wrong filter index for filter size 3
+1	3171	Falscher Filterindex für Filtergröße 5
+0	3171	Wrong filter index for filter size 5
+1	3172	Falscher Filterindex für Filtergröße 7
+0	3172	Wrong filter index for filter size 7
+1	3173	Falsche Filtergröße; nur 3/5/7
+0	3173	Wrong filter size; only 3/5/7
+1	3175	Anzahl der geeigneten Pixel zu gering, um das Rauschen zuverlässig zu schätzen
+0	3175	Number of suitable pixels too small to reliably estimate the noise
+1	3200	Unterschiedliche Anzahl von Entries/Exits in HContCut
+0	3200	Different number of entries/exits in HContCut
+1	3201	Referenz zur Kontur ist nicht vorhanden
+0	3201	Reference to the underlying contour is missing
+1	3250	Falscher XLD-Typ
+0	3250	Wrong XLD type
+1	3252	Interner Fehler: Randpunkt auf FG gesetzt
+0	3252	Internal error: border point is set to FG
+1	3253	Interner Fehler: maximale Konturlänge überschritten
+0	3253	Internal error: maximum contour length exceeded
+1	3254	Interner Fehler: maximale Anzahl Konturen überschritten
+0	3254	Internal error: maximum number of contours exceeded
+1	3255	Kontur zu kurz für Operator
+0	3255	Contour too short for operator
+1	3256	Regressionsparameter der Konturen bereits eingetragen
+0	3256	Regression parameters of contours already computed
+1	3257	Regressionsparameter der Konturen sind noch nicht eingetragen! Bitte mit regress_cont_xld berechnen
+0	3257	Regression parameters of contours not yet entered! Please compute them by calling regress_cont_xld
+1	3260	Interner Fehler: Falsche Anzahl von Konturpunkten allokiert
+0	3260	Internal error: wrong number of contour points allocated
+1	3261	Kontur-Attribut nicht definiert
+0	3261	Contour attribute not defined
+1	3262	Ellipsenanpassung gescheitert
+0	3262	Ellipse fitting failed
+1	3263	Kreisanpassung gescheitert
+0	3263	Circle fitting failed
+1	3265	Viereckanpassung gescheitert
+0	3265	Quadrangle fitting failed
+1	3264	Alle Punkte als Ausreißer klassifiziert (ClippingFactor zu klein oder benutzte Punkte nicht ähnlich zu Primitiv)
+0	3264	All points classified as outliers (ClippingFactor too small or used points not similar to primitive)
+1	3274	Nicht genug gültige Punkte zur Modellanpassung
+0	3274	Not enough valid points for fitting the model
+1	3266	Keine Punkte für mindestens eine Seite des Rechtecks gefunden
+0	3266	No points found for at least one side of the rectangle
+1	3267	Ein Konturpunkt liegt außerhalb des Bildes
+0	3267	A contour point lies outside of the image
+1	3275	Kein ARC/INFO World File
+0	3275	No ARC/INFO world file
+1	3276	Keine ARC/INFO-Generate-Datei
+0	3276	No ARC/INFO generate file
+0	3278	Unexpected end of file while reading DXF file
+1	3278	Unerwartetes Dateiende beim Lesen der DXF-Datei
+0	3279	Cannot read DXF-group code from file
+1	3279	DXF-Gruppencode kann nicht gelesen werden
+0	3280	Inconsistent number of attributes per point in DXF file
+1	3280	Die Anzahl der Attribute pro Punkt ist in der DXF-Datei inkonsistent
+0	3281	Inconsistent number of attributes and names in DXF file
+1	3281	Die Anzahl von Attributen und Namen ist in der DXF-Datei inkonsistent
+0	3282	Inconsistent number of global attributes and names in DXF file
+1	3282	Die Anzahl von globalen Attributen und Namen ist in der DXF-Datei inkonsistent
+0	3283	Cannot read attributes from DXF file
+1	3283	Die Attribute können nicht aus der DXF-Datei gelesen werden
+0	3284	Cannot read global attributes from DXF file
+1	3284	Die globalen Attribute können nicht aus der DXF-Datei gelesen werden
+0	3285	Cannot read attribute names from DXF file
+1	3285	Die Namen der Attribute können nicht aus der DXF-Datei gelesen werden
+1	3286	Falscher Name für generischen Parameter angegeben
+0	3286	Wrong generic parameter name
+0	3289	Internal DXF I/O error: Wrong data type
+1	3289	Interner DXF I/O Fehler: Falscher Datentyp
+1	3290	Einzelner Punkt beim Konturmerging
+0	3290	Isolated point while contour merging
+1	3291	Bedingungen (MaxError/MaxDistance) können nicht erfüllt werden
+0	3291	Constraints (MaxError/MaxDistance) cannot be fulfilled
+1	3292	Kein Segment in der Kontur
+0	3292	No segment in contour
+1	3293	Kein oder nur ein Punkt in Kontur
+0	3293	Only one or no point in template contour
+1	9054	Typ des Objektes wird nicht unterstützt
+0	9054	Type of the object is not supported
+1	9055	Operator ist deaktiviert
+0	9055	Operator is disabled
+1	3258	Datenbank: XLD-Objekt ist gelöscht
+0	3258	Data base: XLD object has been deleted
+1	3259	Datenbank: Objekt hat keine XLD-ID
+0	3259	Data base: object has no XLD-ID
+1	7003	Falscher Datentyp für Objektschlüssel (Eingabe Objekte)
+0	7003	Wrong data type for object key (input objects)
+1	7400	Systemfehler: Ausgabetyp <string> erwartet
+0	7400	System error: output type <string> expected
+1	7401	Systemfehler: Ausgabetyp <long> erwartet
+0	7401	System error: output type <long> expected
+1	7402	Systemfehler: Ausgabetyp <float> erwartet
+0	7402	System error: output type <float> expected
+1	7403	Objektparameter ist Null-Pointer ('_' nicht erlaubt)
+0	7403	Object parameter is a zero pointer ('_' not allowed)
+1	7404	Tupel wurde gelöscht; Werte nicht mehr gültig
+0	7404	Tuple had been deleted; values are not valid any more
+1	7701	CNN: Interner Datenfehler
+0	7701	CNN: Internal data error
+1	7702	CNN: Ungültiger Speichertyp
+0	7702	CNN: Invalid memory type
+1	7703	CNN: Ungültige Serialisierung der Daten
+0	7703	CNN: Invalid data serialization
+1	7740	CNN: Ungültige Serialisierung des Layer Typs
+0	7740	CNN: Invalid layer type serialization
+1	7741	CNN: Inference ist fehlgeschlagen. Eine mögliche Ursache sind schlechte Gewichte erzeugt durch schlecht gewählte Hyperparameter während des Trainings
+0	7741	CNN: Inference failed. This might be caused by bad weights created by unsuitable hyperparameters during the training
+1	7742	CNN: Runtime wird für diese Maschine nicht unterstützt
+0	7742	CNN: Runtime unsupported on this machine
+1	7704	CNN: Implementierung nicht verfügbar
+0	7704	CNN: Implementation not available
+1	7705	Falsche Anzahl von Eingabedaten
+0	7705	Wrong number of input data
+1	7734	Falsche Anzahl von Ausgabedaten
+0	7734	Wrong number of output data
+1	7735	CNN: Falsche Input Dimensionen
+0	7735	CNN: Invalid shape of input
+1	7736	CNN: Falsche Eingabedaten
+0	7736	CNN: Invalid input data
+1	7737	CNN: Bei unterschiedlich großen Eingabe Längen (input_lengths) wird eine cuDNN Version >= 7.6.3 verlangt. Ansonsten werden Gradienten nicht korrekt berechnet. Bitte erneuern Sie die verwendete cuDNN Version oder verwenden Sie keine variablen Eingabe-Längen.
+0	7737	CNN: For variable input lengths the ctc loss layer only computes correct gradients if the used cuDNN version is >= 7.6.3. Please upgrade cuDNN or do not use variable input lengths.
+1	7738	CNN: Ungültiges Padding
+0	7738	CNN: Invalid padding
+1	7706	CNN: Ungültiger Implementierungstyp gewählt
+0	7706	CNN: Invalid implementation type selected
+1	7707	CNN: Training wird in der aktuellen Umgebung nicht unterstützt
+0	7707	CNN: Training is not supported by the current environment
+0	7708	For this operation a GPU with certain minimal hardware specifications is required (See installation guide)
+1	7708	Für diese Operation ist eine GPU mit bestimmten Hardware-Mindestanforderungen erforderlich (Siehe Installationsanleitung)
+0	7709	For this operation a suitable GPU and the corresponding CUDA libraries need to be available (See installation guide)
+1	7709	Für diese Operation müssen eine geeignete GPU und die zugehörigen CUDA Bibliotheken vorhanden sein (Siehe Installationsanleitung)
+0	7717	For this operation the cuBLAS library needs to be available (See installation guide)
+1	7717	Für diese Operation muss die cuBLAS Bibliothek vorhanden sein (Siehe Installationsanleitung)
+0	7718	For this operation the cuDNN library needs to be available (See installation guide)
+1	7718	Für diese Operation muss die cuDNN Bibliothek vorhanden sein (Siehe Installationsanleitung)
+1	7710	OCR File: Fehler beim Lesen des Klassifikators
+0	7710	OCR File: Error while reading classifier
+1	7711	Falscher Name für generischen Parameter angegeben
+0	7711	Wrong generic parameter name
+1	7712	Ein generischer Parameter enthält mehrere Werte und muss daher exklusiv verwendet werden
+0	7712	One of the generic parameters returns several values and has to be used exclusively
+1	7715	OCR File: Falsche Dateiversion
+0	7715	OCR File: Wrong file version
+1	7713	Falscher Name für generischen Parameter angegeben
+0	7713	Wrong generic parameter name
+1	7714	Ungültiges Label
+0	7714	Invalid label
+1	7716	Ungültige Klassen: Mindestens eine Klasse tritt mehrmals auf
+0	7716	Invalid classes: At least one class occurs twice
+1	7721	Gewichte des vortrainierten Netzwerks wurden bereits überschrieben und können nicht mehr wiederhergestellt werden
+0	7721	Weights of the pretrained network have been overwritten and cannot be restored
+1	7723	Die angeforderten Resultate sind für dieses Netzwerk nicht verfügbar
+0	7723	The requested results are not available for this network
+1	7722	Eine oder mehrere Größen des Eingangsbildes sind zu klein für das Netzwerk
+0	7722	One or more input dimensions are too small for the network
+1	7724	Die Anzahl der Kanäle des Eingangsbildes muss 1 oder 3 sein
+0	7724	The number of channels of the input image must be either 1 or 3
+1	7730	Die Größe des Eingabebildes für das Modell ist ungültig. Höhe und Breite müssen bis zur letzten Ebene der Merkmalspyramide teilbar sein
+0	7730	The size of input image for the model is invalid. Width and height must be divisible through the level of the last backbone layer
+1	7731	Der Parameterwert ist für diesen Graph Node nicht gültig.
+0	7731	The parameter value is invalid for this graph node.
+1	7732	Die Anzahl der Parameter ist für diesen Graph Node nicht gültig.
+0	7732	The number of parameters is invalid for this graph node.
+1	7733	Der Typ des Parameters für diesen Graph Node nicht gültig.
+0	7733	The parameter type is invalid for this graph node.
+1	7725	Die Anzahl der Kanäle des Eingangsbildes kann nicht gesetzt werden
+0	7725	The number of channels of the input image cannot be set
+1	7726	Batchgröße kleiner als Unterbatchgröße
+0	7726	Batch size smaller than subbatch size
+1	7728	Interne Grenze in der Speicherverwaltung überschritten
+0	7728	Internal memory management limit exceeded
+1	7729	Der benötigte Speicher überschreitet interne Grenzen. Dies kann durch sehr hohe Batch-Größen verursacht werden
+0	7729	The required memory exceeds internal limits. This can be caused by very high values of batch size
+1	7727	Ungültige Spezifikation des Parameters
+0	7727	Invalid parameter specification
+1	7719	Datei 'find_text_support.hotc' nicht gefunden. Bitte legen Sie diese Datei im ocr Unterverzeichnis des Hauptverzeichnisses der HALCON-Installation oder im aktuell verwendeten Verzeichnis ab
+0	7719	File 'find_text_support.hotc' not found. Please place this file in the ocr subdirectory of the root directory of the HALCON installation or in the current working directory
+1	7720	Trainingsschritt ist fehlgeschlagen. Eine mögliche Ursache sind schlecht gewählte Hyperparameter
+0	7720	Training step failed. This might be caused by unsuitable hyperparameters
+1	7751	Graph: Interner Fehler
+0	7751	Graph: Internal error
+1	7752	Graph: Ungültige Serialisierung der Daten
+0	7752	Graph: Invalid data serialization
+1	7753	Graph: Ungültiger Index
+0	7753	Graph: Invalid index
+1	7760	CNN-Graph: Interner Fehler
+0	7760	CNN graph: Internal error
+1	7761	CNN-Graph: Ungültige Serialisierung der Daten
+0	7761	CNN graph: Invalid data serialization
+1	7762	CNN-Graph: Ungültige Layerspezifikation
+0	7762	CNN graph: Invalid layer specification
+1	7763	CNN-Graph: Graph nicht korrekt initialisiert
+0	7763	CNN graph: Graph not initialized properly
+1	7764	CNN-Graph: Ungültiger Speichertyp
+0	7764	CNN graph: Invalid memory type
+1	7765	CNN-Graph: Ungültige Anzahl von Layern
+0	7765	CNN graph: Invalid number of layers
+1	7766	CNN-Graph: Ungültiger index
+0	7766	CNN graph: Invalid index
+1	7767	CNN-Graph: Ungültiger Zustand der Spezifikation
+0	7767	CNN graph: Invalid specification state
+1	7768	CNN-Graph: Der Graph darf nach seiner Initialisierung nicht verändert werden
+0	7768	CNN graph: Graph is not allowed to be changed after initialization
+1	7771	CNN-Graph: Ungültige Ausgabegröße
+0	7771	CNN graph: Invalid output shape
+1	7772	CNN-Graph: Ungültige Spezifikation
+0	7772	CNN graph: Invalid specification
+1	7773	CNN-Graph: Ungültige Definition des Graphs
+0	7773	CNN graph: Invalid graph definition
+1	7774	CNN-Graph: Architektur nicht geeignet für die Anpassung der Anzahl der Ausgabeklassen
+0	7774	CNN-Graph: Architecture not suitable for the adaption of the number of output classes
+1	7775	CNN-Graph: Architektur nicht geeignet für die Anpassung der Bildgröße
+0	7775	CNN-Graph: Architecture not suitable for the adaption of the image size
+1	7776	CNN-Graph: Zusätzlicher Ausgabenindex ist außerhalb des erlaubten Bereichs.
+0	7776	CNN-Graph: Auxiliary output index out of bounds.
+1	7777	CNN-Graph: Ungültige Spezifikation. Wahrscheinlich fehlen entsprechende Ausgabelayer (SelectAux) für die zusätzlichen Ausgaben eines Layers oder mindestens einer der zusätzlichen Ausgaben wurde nicht während der Modellerzeugung angegeben (create_dl_model Aufruf).
+0	7777	CNN-Graph: Invalid graph definition. Probably the auxiliary outputs of a layer have not been connected with corresponding aux selection layers (SelectAux) or at least one aux output has not been specified during model creation (create_dl_model call).
+1	7778	CNN-Graph: Mindestens ein Layer wird für die gewählte Runtime oder Operation nicht unterstützt
+0	7778	CNN-Graph: At least one layer is unsupported for the selected runtime or operation
+1	7769	CNN-Graph: Fehlende Vorverarbeitung
+0	7769	CNN graph: Missing preprocessing
+1	7770	CNN-Graph: Ungültiger Knotengrad
+0	7770	CNN graph: Invalid vertex degree
+1	7779	DL: Interner Fehler
+0	7779	DL: Internal Error
+1	7780	DL: Fehler beim Lesen der Datei
+0	7780	DL: Error while reading file
+1	7781	DL: Fehler beim Schreiben der Datei
+0	7781	DL: Error while writing file
+1	7782	DL: Falsche Dateiversion
+0	7782	DL: Wrong file version
+1	7783	DL: Eingaben fehlen in Eingabe Dict
+0	7783	DL: Inputs missing in input dict
+1	7784	DL: Eingaben haben die falsche Batch-Größe
+0	7784	DL: Inputs have incorrect batch size
+1	7785	DL: Ungültiger Layer Name
+0	7785	DL: Invalid layer name
+1	7786	DL: Doppelter Layer Name
+0	7786	DL: Duplicate layer name
+1	7787	DL: Ungültiger Ausgabe Layer
+0	7787	DL: Invalid output layer
+1	7788	DL: Parameter ist für dieses Modell nicht verfügbar
+0	7788	DL: Parameter is not available for this model
+1	7789	DL: Tupel in der Eingabe haben die falsche Länge
+0	7789	DL: Tuple inputs have incorrect length
+1	7790	DL: Falscher Tupel-Typ in den Eingaben
+0	7790	DL: Tuple inputs have incorrect type
+1	7791	DL: Manche Eingaben haben falsche Werte
+0	7791	DL: Some inputs have incorrect values
+1	7792	DL: Manche Klassen-IDs sind nicht eindeutig
+0	7792	DL: Some class ids are not unique
+1	7793	DL: Manche Klassen-IDs haben den falschen Wertebereich. Der erlaubte Wertebereich ist [0, 65534]
+0	7793	DL: Some class ids have incorrect values.The expected value range is [0, 65534]
+1	7794	DL: Fehlerhafte Eingabedaten zur Klassen-ID Konvertierung
+0	7794	DL: Input data of class id conversion is invalid
+1	7795	DL: Typ ist bereits definiert und kann daher nicht geändert werden
+0	7795	DL: Type is already defined so it cannot be changed
+1	7796	DL: Es können keine Eingabeknoten für die Inferenz identifiziert werden
+0	7796	DL: Cannot identify inference inputs
+1	7797	DL: Klassen-IDs dürfen sich nicht mit Ignore-Klassen-IDs überlappen
+0	7797	DL: Class ids must not overlap with ignore class ids
+1	7802	DL: Modell hat keine Klassen-IDs
+0	7802	DL: Model has no class ids
+1	7798	DL: Tupel von Ausgabelayern hat ungültige Länge
+0	7798	DL: Tuple of output layers has incorrect length
+1	7799	DL: Multiplikator für die Batch-Größe muss größer als 0 sein
+0	7799	DL: Batch size multiplier needs to be greater than 0
+1	7800	DL: Eingaben haben die falsche Batch-Größe. Die Anzahl der benötigten Eingaben ist gegeben durch batch_size * batch_size_multiplier
+0	7800	DL: Inputs have incorrect batch size. The number of needed inputs is defined by batch_size * batch_size_multiplier
+1	7801	Fehler beim Einlesen eines ONNX Modells
+0	7801	Error occurred while reading an ONNX model
+1	7803	Fehler beim Schreiben eines ONNX Modells
+0	7803	Error occurred while writing an ONNX model
+1	7804	Libprotobuf für ONNX kann nicht geladen werden
+0	7804	Libprotobuf for ONNX could not be loaded
+1	7810	DL: min_level oder max_level sind mit Backbone nicht kompatibel
+0	7810	DL: min_level or max_level not compatible with backbone
+1	7811	DL: Backbone nicht für FPN Erzeugung geeignet
+0	7811	DL: Backbone unusable for FPN creation
+1	7812	DL: Bildgröße nicht kompatibel mit Backbone
+0	7812	DL: Image size not compatible with backbone
+1	7813	DL: Ungültige FPN-Level.
+0	7813	DL: Invalid FPN-levels.
+1	7820	DL: Interner Fehler mit Anchors
+0	7820	DL: Internal error with anchors
+1	7821	DL: Ungültiger Parameter für Detektor
+0	7821	DL: Invalid detector parameter
+1	7822	DL: Ungültiger Parameter Wert für Detektor
+0	7822	DL: Invalid detector parameter value
+1	7823	DL: Ungültige Namen für backbone docking Layer
+0	7823	DL: Invalid backbone docking layer names
+1	7824	DL: Ungültiger Instanz-Typ
+0	7824	DL: Invalid instance type
+1	7830	DL-Node: Fehlender generischer Parameter 'name'. Bitte geben Sie dem Knoten einen Namen.
+0	7830	DL-Node: Missing generic parameter 'name'. Please specify a layer name.
+1	7831	DL-Node: Es ist kein generischer Parameter 'name' für diesen Knoten erlaubt.
+0	7831	DL-Node: No generic parameter 'name' allowed for this node.
+1	7832	DL-Node: Ungültige Layer-Spezifikation.
+0	7832	DL-Node: Invalid layer specification.
+1	7833	DL-Node: Zwischen zwei Layern kann nur eine direkte Verbindung bestehen.
+0	7833	DL-Node: There can only be one direct connection between two layers.
+1	7840	DL: Ungültiger Solver Typ
+0	7840	DL: Invalid solver type.
+1	7841	DL: Ungültige Solverupdateformel
+0	7841	DL: Invalid solver update formula.
+1	7850	DL: Die ausgewählte Runtime unterstützt keine Heatmap
+0	7850	DL: The heatmap is unsupported with the selected runtime
+1	7851	DL: Die Heatmap ist für den gewählten Modeltyp nicht verfügbar
+0	7851	DL: The heatmap is not available for the selected model type
+1	7852	DL: Die gewählte Heatmap Methode wird nicht unterstützt
+0	7852	DL: The selected heatmap method is not supported
+1	7853	DL: Die gewählte Zielklasse ist nicht verfügbar. Bitte geben sie eine gültige Klassen-ID an.
+0	7853	DL: The selected target class is not available. Please choose a valid class id.
+1	7870	DL: Das gewählte GC Anomalieerkennungsmodell ist nicht verfügbar.
+0	7870	DL: GC anomaly detection model network is not available.
+1	7880	DL: Anomalieerkennungsmodell interner Fehler.
+0	7880	DL: Anomaly detection model internal error.
+1	7881	DL: Anomalieerkennungsmodell ist nocht nicht trainiert.
+0	7881	DL: Anomaly detection model is not yet trained.
+1	7882	DL: Training des Anomalieerkennungsmodells fehlgeschlagen.
+0	7882	DL: Training of anomaly detection model failed.
+1	7883	DL: Setzen des Parameters in einem trainierten Anomalieerkennungsmodell nicht möglich.
+0	7883	DL: Unable to set parameter in a trained anomaly detection model.
+1	7884	DL: Änderung der Modelleingabegröße für den angegebenen Parameterwert fehlgeschlagen.
+0	7884	DL: Changing the model input size failed for the specified parameter value.
+1	7885	DL: Modelleingabetiefe wird nicht unterstützt.
+0	7885	DL: Model input depth is not supported.
+1	7886	DL: Der Definitionsbereich des Eingabebildes ist leer.
+0	7886	DL: The domain of the input image is empty.
+1	7890	Interner Fehler bei Deep OCR.
+0	7890	Deep OCR internal error.
+1	7891	Kein Eintrag im Alphabet darf einen String mit einer Länge größer als eins enthalten.
+0	7891	Alphabet cannot contain items with a string length greater than one.
+1	7892	Eine Indizierung des Alphabets liegt außerhalb der Schranken.
+0	7892	Out of bounds indexing into alphabet.
+1	7893	Der Typ der gegebenen Deep OCR-Modell-Komponente ist nicht erlaubt.
+0	7893	The type of the given Deep OCR model component is not allowed.
+1	7894	Die Deep OCR-Modell-Komponente ist nicht verfügbar.
+0	7894	The Deep OCR model component is not available.
+1	7895	Es ist nicht möglich eine Abbildung für das Alphabet zu definieren wenn noch kein Alphabet gesetzt ist.
+0	7895	It is not possible to specify a mapping because there is no internal alphabet specified.
+1	7896	Die Abbildung enthält eine Indizierung des internen Alphabets welche außerhalb der Schranken liegt.
+0	7896	Out of bounds index into internal alphabet given in mapping.
+1	7897	Die Länge der Abbildung und die Länge des internen Alphabets müssen übereinstimmen.
+0	7897	The length of the mapping and the length of the internal alphabet need to be the same.
+1	7898	Die Deep OCR Modell Datei konnte nicht gefunden werden. Deep OCR benötigt die Installation von Deep Learning. Bitte stellen Sie sicher, dass es korrekt installiert ist (siehe Installationsanleitung).
+0	7898	The Deep OCR model file could not be found. Deep OCR requires the installation of Deep Learning. Please make sure it is installed correctly (see Installation Guide).
+1	7899	Ein Buchstabe ist nicht Teil des internen Alphabets.
+0	7899	Some character is not part of the internal alphabet.
+1	7900	Die gegebene Wortlänge ist ungültig.
+0	7900	The given word length is invalid.
+1	7901	Das übergebene Alphabet ist keine eindeutige Liste von Buchstaben
+0	7901	The given alphabet is not a unique list of characters
+1	7910	DL: Die Modell-Architektur lässt nicht zu, Default-Outputs anzugeben
+0	7910	DL: The model architecture does not allow to specify default outputs
+1	7911	DL: Generischer Parameter wird nicht unterstützt
+0	7911	DL: Unsupported generic parameter
+1	7912	DL: Das Modell wird von dem Operator nicht unterstützt
+0	7912	DL: Operator does not support the model type
+1	7913	DL: Gewählte Runtime kann nicht gesetzt werden
+0	7913	DL: Requested runtime cannot be set
+1	7914	DL: Generischer Parameter Wert wird nicht unterstützt
+0	7914	DL: Unsupported generic parameter value
+1	7915	DL: Ungültige Anzahl an Daten
+0	7915	DL: Invalid number of samples
+1	7916	Ungültiger Parameter für konvertiertes Modell
+0	7916	DL: Parameter unsupported for converted model
+1	7917	DL: Operation auf konvertiertem Modell nicht unterstützt
+0	7917	DL: Unsupported operation on converted model
+1	7925	DL: Der übergebene Datensatz ist fehlerhaft
+0	7925	DL: The given dataset is incorrect
+1	7926	DL: Ungültiger Sample index.
+0	7926	DL: Invalid sample index
+1	7940	Das Deep Counting-Modell ist nicht zur Anwendung auf Bilder vorbereitet
+0	7940	The Deep Counting model is not prepared for applying on images
+1	7941	Der Typ des Backbones für ein Deep Counting-Modell muss vom Modelltyp counting sein
+0	7941	The type of the backbone for Deep Counting model must be of the model type counting
+1	7942	Die Anwendung der Vorbereitung des Deep Counting-Modells ist in diesem Zusammenhang nicht unterstützt
+0	7942	The usage of preparing a Deep Counting model is not supported in this context
+1	7943	Das Deep Counting-Modell besitzt kein Backbone
+0	7943	Deep Counting model has no backbone
+1	7960	DL: Genauigkeit wird von der Hardware-Einheit nicht unterstützt
+0	7960	DL: Unsupported device precision
+1	7980	DL: Die gegebenen Pruningdaten und das Modell sind inkompatibel
+0	7980	DL: Given pruning data and model are not compatible
+1	7981	DL: Die Modell-Architektur unterstützt kein Pruning
+0	7981	DL: The model architecture does not support pruning
+1	7985	DL: Ungültiger Model-Type für Out-of-Distribution Detection
+0	7985	DL: Invalid model type for out-of-distribution detection
+1	7986	DL: Unzureichend unterschiedliche Samples für die Anpassung von Out-of-Distribution Detection
+0	7986	DL: Insufficient diverse samples for fitting out-of-distribution detection
+1	7990	DL: Das DL Modul (libhalcondl.so/halcondl.dll) konnte nicht geladen werden
+0	7990	DL: The DL module (libhalcondl.so/halcondl.dll) could not be loaded
+1	8000	Unbekannter Operatorname
+0	8000	Unknown operator name
+1	8001	register_comp_used ist nicht aktiviert (siehe set_system)
+0	8001	register_comp_used is not activated (see set_system)
+1	8002	Unbekannte Operatorklasse
+0	8002	Unknown operator class
+1	1201	Falscher Typ des Steuerparameters 1
+0	1201	Wrong type of control parameter 1
+1	1202	Falscher Typ des Steuerparameters 2
+0	1202	Wrong type of control parameter 2
+1	1203	Falscher Typ des Steuerparameters 3
+0	1203	Wrong type of control parameter 3
+1	1204	Falscher Typ des Steuerparameters 4
+0	1204	Wrong type of control parameter 4
+1	1205	Falscher Typ des Steuerparameters 5
+0	1205	Wrong type of control parameter 5
+1	1206	Falscher Typ des Steuerparameters 6
+0	1206	Wrong type of control parameter 6
+1	1207	Falscher Typ des Steuerparameters 7
+0	1207	Wrong type of control parameter 7
+1	1208	Falscher Typ des Steuerparameters 8
+0	1208	Wrong type of control parameter 8
+1	1209	Falscher Typ des Steuerparameters 9
+0	1209	Wrong type of control parameter 9
+1	1210	Falscher Typ des Steuerparameters 10
+0	1210	Wrong type of control parameter 10
+1	1211	Falscher Typ des Steuerparameters 11
+0	1211	Wrong type of control parameter 11
+1	1212	Falscher Typ des Steuerparameters 12
+0	1212	Wrong type of control parameter 12
+1	1213	Falscher Typ des Steuerparameters 13
+0	1213	Wrong type of control parameter 13
+1	1214	Falscher Typ des Steuerparameters 14
+0	1214	Wrong type of control parameter 14
+1	1215	Falscher Typ des Steuerparameters 15
+0	1215	Wrong type of control parameter 15
+1	1216	Falscher Typ des Steuerparameters 16
+0	1216	Wrong type of control parameter 16
+1	1217	Falscher Typ des Steuerparameters 17
+0	1217	Wrong type of control parameter 17
+1	1218	Falscher Typ des Steuerparameters 18
+0	1218	Wrong type of control parameter 18
+1	1219	Falscher Typ des Steuerparameters 19
+0	1219	Wrong type of control parameter 19
+1	1220	Falscher Typ des Steuerparameters 20
+0	1220	Wrong type of control parameter 20
+1	1301	Falscher Wert des Steuerparameters 1
+0	1301	Wrong value of control parameter 1
+1	1302	Falscher Wert des Steuerparameters 2
+0	1302	Wrong value of control parameter 2
+1	1303	Falscher Wert des Steuerparameters 3
+0	1303	Wrong value of control parameter 3
+1	1304	Falscher Wert des Steuerparameters 4
+0	1304	Wrong value of control parameter 4
+1	1305	Falscher Wert des Steuerparameters 5
+0	1305	Wrong value of control parameter 5
+1	1306	Falscher Wert des Steuerparameters 6
+0	1306	Wrong value of control parameter 6
+1	1307	Falscher Wert des Steuerparameters 7
+0	1307	Wrong value of control parameter 7
+1	1308	Falscher Wert des Steuerparameters 8
+0	1308	Wrong value of control parameter 8
+1	1309	Falscher Wert des Steuerparameters 9
+0	1309	Wrong value of control parameter 9
+1	1310	Falscher Wert des Steuerparameters 10
+0	1310	Wrong value of control parameter 10
+1	1311	Falscher Wert des Steuerparameters 11
+0	1311	Wrong value of control parameter 11
+1	1312	Falscher Wert des Steuerparameters 12
+0	1312	Wrong value of control parameter 12
+1	1313	Falscher Wert des Steuerparameters 13
+0	1313	Wrong value of control parameter 13
+1	1314	Falscher Wert des Steuerparameters 14
+0	1314	Wrong value of control parameter 14
+1	1315	Falscher Wert des Steuerparameters 15
+0	1315	Wrong value of control parameter 15
+1	1316	Falscher Wert des Steuerparameters 16
+0	1316	Wrong value of control parameter 16
+1	1317	Falscher Wert des Steuerparameters 17
+0	1317	Wrong value of control parameter 17
+1	1318	Falscher Wert des Steuerparameters 18
+0	1318	Wrong value of control parameter 18
+1	1319	Falscher Wert des Steuerparameters 19
+0	1319	Wrong value of control parameter 19
+1	1320	Falscher Wert des Steuerparameters 20
+0	1320	Wrong value of control parameter 20
+1	1350	Falscher Wert für Komponente (siehe reset_obj_db())
+0	1350	Wrong value of component (see reset_obj_db())
+1	1351	Falscher Wert für Grauwertkomponente (siehe reset_obj_db())
+0	1351	Wrong value of gray value component (see reset_obj_db())
+1	1401	Falsche Anzahl von Werten des Steuerparameters 1
+0	1401	Wrong number of values of control parameter 1
+1	1402	Falsche Anzahl von Werten des Steuerparameters 2
+0	1402	Wrong number of values of control parameter 2
+1	1403	Falsche Anzahl von Werten des Steuerparameters 3
+0	1403	Wrong number of values of control parameter 3
+1	1404	Falsche Anzahl von Werten des Steuerparameters 4
+0	1404	Wrong number of values of control parameter 4
+1	1405	Falsche Anzahl von Werten des Steuerparameters 5
+0	1405	Wrong number of values of control parameter 5
+1	1406	Falsche Anzahl von Werten des Steuerparameters 6
+0	1406	Wrong number of values of control parameter 6
+1	1407	Falsche Anzahl von Werten des Steuerparameters 7
+0	1407	Wrong number of values of control parameter 7
+1	1408	Falsche Anzahl von Werten des Steuerparameters 8
+0	1408	Wrong number of values of control parameter 8
+1	1409	Falsche Anzahl von Werten des Steuerparameters 9
+0	1409	Wrong number of values of control parameter 9
+1	1410	Falsche Anzahl von Werten des Steuerparameters 10
+0	1410	Wrong number of values of control parameter 10
+1	1411	Falsche Anzahl von Werten des Steuerparameters 11
+0	1411	Wrong number of values of control parameter 11
+1	1412	Falsche Anzahl von Werten des Steuerparameters 12
+0	1412	Wrong number of values of control parameter 12
+1	1413	Falsche Anzahl von Werten des Steuerparameters 13
+0	1413	Wrong number of values of control parameter 13
+1	1414	Falsche Anzahl von Werten des Steuerparameters 14
+0	1414	Wrong number of values of control parameter 14
+1	1415	Falsche Anzahl von Werten des Steuerparameters 15
+0	1415	Wrong number of values of control parameter 15
+1	1416	Falsche Anzahl von Werten des Steuerparameters 16
+0	1416	Wrong number of values of control parameter 16
+1	1417	Falsche Anzahl von Werten des Steuerparameters 17
+0	1417	Wrong number of values of control parameter 17
+1	1418	Falsche Anzahl von Werten des Steuerparameters 18
+0	1418	Wrong number of values of control parameter 18
+1	1419	Falsche Anzahl von Werten des Steuerparameters 19
+0	1419	Wrong number of values of control parameter 19
+1	1420	Falsche Anzahl von Werten des Steuerparameters 20
+0	1420	Wrong number of values of control parameter 20
+1	1510	Anzahl von Ausgabeobjekten zu groß
+0	1510	Number of output objects too big
+1	1500	Anzahl von Eingabeobjekten zu groß
+0	1500	Number of input objects too big
+1	1501	Falsche Anzahl von Werten des Objektparameters 1
+0	1501	Wrong number of values of object parameter 1
+1	1502	Falsche Anzahl von Werten des Objektparameters 2
+0	1502	Wrong number of values of object parameter 2
+1	1503	Falsche Anzahl von Werten des Objektparameters 3
+0	1503	Wrong number of values of object parameter 3
+1	1504	Falsche Anzahl von Werten des Objektparameters 4
+0	1504	Wrong number of values of object parameter 4
+1	1505	Falsche Anzahl von Werten des Objektparameters 5
+0	1505	Wrong number of values of object parameter 5
+1	1506	Falsche Anzahl von Werten des Objektparameters 6
+0	1506	Wrong number of values of object parameter 6
+1	1507	Falsche Anzahl von Werten des Objektparameters 7
+0	1507	Wrong number of values of object parameter 7
+1	1508	Falsche Anzahl von Werten des Objektparameters 8
+0	1508	Wrong number of values of object parameter 8
+1	1509	Falsche Anzahl von Werten des Objektparameters 9
+0	1509	Wrong number of values of object parameter 9
+1	9001	Zu bearbeitendes Bild hat falschen Grauwerttyp
+0	9001	Image to process has wrong gray value type
+1	9007	Falscher Pixel-Typ für diese Operation
+0	9007	Wrong pixel type for this operation
+1	9008	Operation für diesen Pixeltyp noch nicht realisiert
+0	9008	Operation not realized yet for this pixel type
+1	9009	Das Bild ist kein Farbbild mit drei Kanälen
+0	9009	Image is no color image with three channels
+1	9010	Bildeinzugsgeräte werden in der Demoversion nicht unterstützt
+0	9010	Image acquisition devices are not supported in the demo version
+1	9011	Packages werden in der Demoversion nicht unterstützt
+0	9011	Packages are not supported in the demo version
+1	9020	Interner Fehler: Unbekannter Wert
+0	9020	Internal error: Unknown value
+1	9021	Falsche Parameter für diese Operation
+0	9021	Wrong parameter for this operation
+1	9022	Der Bildbereich ist zu klein
+0	9022	Image domain too small
+1	9050	Operator ist in dieser eingeschränkten Version von HALCON nicht verfügbar
+0	9050	Operator is not available in this restricted version of HALCON
+1	9051	Packages sind in dieser eingeschränkten Version von HALCON nicht verfügbar
+0	9051	Packages are not available in this restricted version of HALCON
+1	9052	Die gewünschte Bildeinzugsschnittstelle ist in dieser eingeschränkten Version von HALCON nicht verfügbar
+0	9052	The selected image acquisition interface is not available in this restricted version of HALCON
+1	9053	Keine Datenpunkte verfügbar
+0	9053	No data points available
+1	4500	Interner Visualisierungs Fehler
+0	4500	Internal visualization error
+1	4501	Unerwarteter Farbtyp
+0	4501	Unexpected color type
+1	4502	Anzahl möglicher Farben überschritten
+0	4502	Number of color settings exceeded
+1	5100	Falsche (logische) Fensternummer
+0	5100	Wrong (logical) window number
+1	5101	Fehler beim Öffnen des Fensters
+0	5101	Error while opening the window
+1	5102	Falsche Fensterkoordinaten
+0	5102	Wrong window coordinates
+1	5172	Falscher Typ für Fensterattribut
+0	5172	Wrong type for window attribute
+1	5173	Falscher Name für Fensterattribut
+0	5173	Wrong name for window attribute
+1	5103	Es kann kein weiteres Fenster geöffnet werden
+0	5103	It is not possible to open another window
+1	5104	Gerät bzw. Operator nicht verfügbar
+0	5104	Device or operator not available
+1	5105	Unbekannte Farbe
+0	5105	Unknown color
+1	5106	Kein Fenster für gewünschte Aktion geöffnet
+0	5106	No window has been opened for desired action
+1	9002	Falsche Bildkomponente (siehe: get_system(obj_images,H))
+0	9002	Wrong image component (see: get_system(obj_images,H))
+1	5107	Falscher Füllmodus für Regionen (fill oder margin)
+0	5107	Wrong filling mode for regions (fill or margin)
+1	5108	Falscher Grauwert (0..255)
+0	5108	Wrong gray value (0..255)
+1	5109	Falscher Pixelwert (nur Wert von get_pixel(P) verwenden)
+0	5109	Wrong pixel value (use value of get_pixel(P) only)
+1	5110	Falsche Linienbreite (siehe: query_line_width(Min,Max))
+0	5110	Wrong line width (see: query_line_width(Min,Max))
+1	5155	Falsches Muster für Linie
+0	5155	Wrong line pattern
+1	5156	Falsche Anzahl von Parametern für Linienmuster
+0	5156	Wrong number of parameters for line pattern
+1	5157	Falsche Anzahl Farben
+0	5157	Wrong number of colors
+1	5158	Falscher Wert für Art der Ausschnittsbildung (0,1,2)
+0	5158	Wrong value for mode of area creation (0,1,2)
+1	5159	Spy Fenster nicht gesetzt (set_spy)
+0	5159	Spy window is not set (set_spy)
+1	5160	Keine Datei für spy gesetzt (set_spy)
+0	5160	No file for spy has been set (set_spy)
+1	5161	Falsche Parameter-Ausgabetiefe (set_spy)
+0	5161	Wrong parameter output depth (set_spy)
+1	5162	Falsche Fenstergröße für Window-Dump
+0	5162	Wrong window size for window dump
+1	5111	Falscher Cursorname
+0	5111	Wrong name of cursor
+1	5112	Falsche Farbtabelle (siehe: query_lut(Name)
+0	5112	Wrong color table (see: query_lut(Name)
+1	5164	Falsche Farbtabelle: leerer String?
+0	5164	Wrong color table: empty string?
+1	5163	Falsche Farbtabelle: falscher Dateiname oder query_lut()
+0	5163	Wrong color table: wrong file name or query_lut()
+1	5165	Bei dieser Hardware ist nur set_lut('default') erlaubt
+0	5165	Using this hardware set_lut('default') is allowed only
+1	5166	Fehler beim Aufruf der Online-Hilfe
+0	5166	Error while calling online help
+1	5167	Zeile kann nicht projiziert werden
+0	5167	Row can not be projected
+1	5168	Operation bei Rechner mit fester Farbtabelle nicht geeignet
+0	5168	Operation is unsuitable using a computer with fixed color table
+1	5169	Rechner kann nur Graustufen (keine Farben) darstellen
+0	5169	Computer represents gray scales only (no colors)
+1	5170	LUT dieses Displays ist voll
+0	5170	LUT of this display is full
+1	5171	Interner Fehler: falscher Farbcode
+0	5171	Internal error: wrong color code
+1	5180	Interner Fehler: only RGB-Mode
+0	5180	Internal error: only RGB-Mode
+1	5181	Keine weiteren (image-)Fenster verfügbar
+0	5181	No more (image-)windows available
+1	5113	Falscher Darstellungsmodus (siehe: query_insert(Mode))
+0	5113	Wrong representation mode (see: query_insert(Mode))
+1	5114	Falsche Darstellungsfarbe (siehe: query_color(List))
+0	5114	Wrong representation color (see: query_color(List))
+1	5115	Falsche Dither-Matrix (Binärbilddarstellung)
+0	5115	Wrong dither matrix (binary image representation)
+1	5116	Falsche Bildtransformation (Namen oder Bildformat)
+0	5116	Wrong image transformation (name or image size)
+1	5117	Für Bildtransformation unpassender Bildtyp
+0	5117	Unsuitable image type for image transformation
+1	5118	Falscher Zoomfaktor für Bildtransformation
+0	5118	Wrong zooming factor for image transformation
+1	5119	Falsche Darstellungsart
+0	5119	Wrong representation mode
+1	5120	Falscher Gerätecode
+0	5120	Wrong code of device
+1	5121	Falsche Nummer für Vaterfenster
+0	5121	Wrong number for father window
+1	5125	Falsche Farbkombination oder Wertebereich (RGB)
+0	5125	Wrong color combination or range (RGB)
+1	5126	Falsche Anzahl Pixel gesetzt
+0	5126	Wrong number of pixels set
+1	5127	Falscher Wert für die Behandlung der Bildmatrix bei der Ausgabe (object oder image)
+0	5127	Wrong value for comprise (object or image)
+1	5128	set_fix bei 1/4 Bildebenen und static nicht zulässig
+0	5128	set_fix with 1/4 image levels and static not valid
+1	5129	set_lut nicht bei Kinder-Fenstern zulässig
+0	5129	set_lut not valid in child windows
+1	5130	Anzahl gleichzeitig verwendete Farbtabellen zu groß
+0	5130	Number of concurrent used color tables is too big
+1	5131	Falsches Gerät für Fenster-Dump
+0	5131	Wrong device for window dump
+1	5132	Falsche Fenstergröße für Fenster-Dump
+0	5132	Wrong window size for window dump
+1	5133	Systemvariable DISPLAY (setenv) nicht definiert
+0	5133	System variable DISPLAY (setenv) not defined
+1	5134	Falsche Dicke für Fensterrand
+0	5134	Wrong thickness for window margin
+1	5135	Systemvariable DISPLAY falsch gesetzt (<host>:0.0)
+0	5135	System variable DISPLAY has been set wrong (<host>:0.0)
+1	5153	Falsche Anzahl Farbtabelleneinträge für set_lut
+0	5153	Wrong number of entries in color table for set_lut
+1	5154	Falsche Werte für Bildausschnitt
+0	5154	Wrong values for image area
+1	9000	Funktion auf dieser Maschine nicht implementiert
+0	9000	Function not implemented on this machine
+1	5136	Zu viele Fonts geladen
+0	5136	Too many fonts loaded
+1	5137	Falscher Fontname
+0	5137	Wrong font name
+1	5138	Unzulässige Cursorposition
+0	5138	No valid cursor position
+1	5139	Fenster ist kein Textfenster
+0	5139	Window is not a textual window
+1	5140	Fenster ist kein Bildfenster
+0	5140	Window is not a image window
+1	5141	String zu lang oder zu hoch
+0	5141	String too long or too high
+1	5142	Nach rechts zu wenig Platz im Fenster
+0	5142	Too little space in the window rightwards
+1	5143	Fenster nicht für Maus geeignet
+0	5143	Window is not suitable for the mouse
+1	5144	Hier nur Windows auf gleicher Maschine erlaubt
+0	5144	Here Windows on a equal machine is permitted only
+1	5145	Falscher Modus beim Fenster-Öffnen
+0	5145	Wrong mode while opening a window
+1	5122	Falsche Fenstergröße
+0	5122	Wrong window size
+1	5123	Falsche Fensterart
+0	5123	Wrong window type
+1	5124	Kein aktuelles Fenster gesetzt
+0	5124	No current window has been set
+1	5146	Falscher Fenster-Modus für Operation
+0	5146	Wrong window mode for operation
+1	5147	Operation mit fixiertem Pixel nicht möglich
+0	5147	Operation not possible with fixed pixel
+1	5148	Farbtabellen nur für 8 Bildebenen
+0	5148	Color tables for 8 image levels only
+1	5149	Falscher Modus für pseudo Echtfarben
+0	5149	Wrong mode for pseudo real colors
+1	5150	Falscher Pixelwerte für LUT
+0	5150	Wrong pixel value for LUT
+1	5151	Falsche Bildgröße für pseudo Echtfarben
+0	5151	Wrong image size for pseudo real colors
+1	5152	Fehler in Prozedur HRLUT
+0	5152	Error in procedure HRLUT
+1	5177	Schriftart nicht erlaubt für diese Operation
+0	5177	Font not allowed for this operation
+1	5178	Operation nicht möglich (Fenster wurde in einem anderen Thread erzeugt)
+0	5178	Operation not possible (window was created in different thread)
+1	5194	Das Zeichenobjekt wurde bereits an einem anderen Fenster angehängt
+0	5194	The drawing object has already been attached to another window
+1	5214	Falscher Dateiname
+0	5214	Wrong file name
+1	5215	Fehler beim Öffnen der Datei
+0	5215	Error while opening the file
+1	5216	Falscher Dateimodus
+0	5216	Wrong file mode
+1	5244	Ungültiges Textdatei-Encoding
+0	5244	Invalid text file encoding
+1	5249	Setzen des Encodings wird für Binärdateien nicht unterstützt
+0	5249	Setting the encoding is not supported for binary files
+1	5209	Datei <standard_input> kann nicht geschlossen werden
+0	5209	File <standard_input> can not be closed
+1	5210	<standard_output/error> können nicht geschlossen werden
+0	5210	<standard_output/error> can not be closed
+1	5211	Datei konnte nicht geschlossen werden
+0	5211	File can not be closed
+1	5212	Fehler beim Schreiben auf Datei
+0	5212	Error while writing to file
+1	5213	Maximale Anzahl von Dateien überschritten
+0	5213	Exceeding of maximum number of files
+1	5217	Falscher Type für Pixel (z.B. byte)
+0	5217	Wrong type for pixel (e.g. byte)
+1	5218	Falsche Bildbreite (zu groß?)
+0	5218	Wrong image width (too big?)
+1	5219	Falsche Bildhöhe (zu groß?)
+0	5219	Wrong image height (too big?)
+1	5220	Datei vor Lesen des Bildes bereits erschöpft
+0	5220	File already exhausted before reading an image
+1	5221	Datei vor Ende des Bildes erschöpft
+0	5221	File exhausted before terminating the image
+1	5222	Falscher Wert für Auflösung (dpi)
+0	5222	Wrong value for resolution (dpi)
+1	5223	Falsche Ausgabe-Bildgröße (Breite)
+0	5223	Wrong output image size (width)
+1	5224	Falsche Ausgabe-Bildgröße (Höhe)
+0	5224	Wrong output image size (height)
+1	5225	Falsche Anzahl Parameterwerte: Formatbeschreibung
+0	5225	Wrong number of parameter values: format description
+1	5226	Falscher Parametername für Operator
+0	5226	Wrong parameter name for operator
+1	5227	Falscher Slotname für Parameter
+0	5227	Wrong slot name for parameter
+1	5228	Operatorklasse fehlt in der Hilfedatei
+0	5228	Operator class is missing in help file
+1	5229	Falsche oder inkonsistente help/*.idx oder help/*.sta
+0	5229	Wrong or inconsistent help/*.idx or help/*.sta
+1	5230	Datei help/*.idx nicht gefunden (setenv HALCONROOT <HALCON-Homedirectory>)
+0	5230	File help/*.idx not found (setenv HALCONROOT <HALCON-Homedirectory>)
+1	5231	Datei help/*.sta nicht gefunden (setenv HALCONROOT <HALCON-Homedirectory>)
+0	5231	File help/*.sta not found (setenv HALCONROOT <HALCON-Homedirectory>)
+1	5232	Inkonsistente Datei help/*.sta
+0	5232	Inconsistent file help/*.sta
+1	5233	Keine Erklärungsdatei (.exp) gefunden
+0	5233	No explication file (.exp) found
+1	5234	Keine Datei in bekanntem Grafikformat gefunden
+0	5234	No file found in known graphic format
+1	5235	Falsches Grafikformat
+0	5235	Wrong graphic format
+1	5236	Inkonsistente Datei halcon.num
+0	5236	Inconsistent file halcon.num
+1	5237	Datei ist keine TIFF-Datei
+0	5237	File not a TIFF file
+1	5238	Falsches Dateiformat
+0	5238	Wrong file format
+1	5242	Kein PNM-Format
+0	5242	No PNM format
+1	5245	Datei nicht offen
+0	5245	File not open
+1	5246	Es wurden bisher keine Dateien geöffnet
+0	5246	No files in use so far (none opened)
+1	5247	Ungültiges Dateiformat für Regionen
+0	5247	Invalid file format for regions
+1	5248	Fehler beim lesen der Region: das Format der Region ist zu groß
+0	5248	Error while reading region data: Format of region too big
+1	5250	Fehler beim Lesen aus Datei
+0	5250	Error while reading from file
+1	5251	Serielle Verbindung nicht geöffnet
+0	5251	Serial port not open
+1	5252	Keine serielle Verbindung mehr verfügbar
+0	5252	No serial port available
+1	5253	Serielle Verbindung konnte nicht geöffnet werden
+0	5253	Could not open serial port
+1	5254	Serielle Verbindung konnte nicht geschlossen werden
+0	5254	Could not close serial port
+1	5255	Attribute der seriellen Verbindung konnten nicht gelesen werden
+0	5255	Could not get serial port attributes
+1	5256	Attribute der seriellen Verbindung konnten nicht gesetzt werden
+0	5256	Could not set serial port attributes
+1	5257	Falsche Baudrate für serielle Verbindung
+0	5257	Wrong baud rate for serial connection
+1	5258	Falsche Anzahl Datenbits für serielle Verbindung
+0	5258	Wrong number of data bits for serial connection
+1	5259	Falsche Datenflusskontrolle für serielle Verbindung
+0	5259	Wrong flow control for serial connection
+1	5260	Serielle Verbindung konnte nicht geleert werden
+0	5260	Could not flush serial port
+1	5261	Fehler beim Schreiben auf die serielle Verbindung
+0	5261	Error during write to serial port
+1	5262	Fehler beim Lesen von der seriellen Verbindung
+0	5262	Error during read from serial port
+1	5270	Serialisiertes Element enthält keine gültigen Regionen
+0	5270	Serialized item does not contain valid regions
+1	5271	Die Version der Regionen wird nicht unterstützt
+0	5271	The version of the regions is not supported
+1	5272	Serialisiertes Element enthält keine gültigen Bilder
+0	5272	Serialized item does not contain valid images
+1	5273	Die Version der Bilder wird nicht unterstützt
+0	5273	The version of the images is not supported
+1	5274	Serialisiertes Element enthält keine gültigen XLD-Objekts
+0	5274	Serialized item does not contain valid XLD objects
+1	5275	Die Version der XLD-Objekte wird nicht unterstützt
+0	5275	The version of the XLD objects is not supported
+1	5276	Serialisiertes Element enthält keine gültigen Objekte
+0	5276	Serialized item does not contain valid objects
+1	5277	Die Version der Objekte wird nicht unterstützt
+0	5277	The version of the objects is not supported
+0	5678	XLD object data can only be read by HALCON XL
+1	5678	XLD Objektdaten können nur von HALCON XL gelesen werden
+1	5280	Datei ist nicht im Textformat geöffnet worden
+0	5280	File has not been opened in text format
+1	5281	Datei ist nicht im Binärdateiformat geöffnet worden
+0	5281	File has not been opened in binary file format
+1	5282	Verzeichnis kann nicht angelegt werden
+0	5282	Cannot create directory
+1	5283	Verzeichnis kann nicht gelöscht werden
+0	5283	Cannot remove directory
+1	5284	Aktuelles Verzeichnis kann nicht bestimmt werden
+0	5284	Cannot determine current directory
+1	5285	Aktuelles Verzeichnis kann nicht gesetzt werden
+0	5285	Cannot set current directory
+1	5286	Fehlender XInitThreads Aufruf: Nebenläufigkeit für X11 muss aktiviert werden
+0	5286	Missing call to XInitThreads: multithreading support for X11 required
+1	5279	Unerwartetes Objekt bemerkt
+0	5279	Unexpected object detected 
+1	5243	Inkonsistente oder alte Help-Datei ($HALCONROOT/help)
+0	5243	Inconsistent or old help file ($HALCONROOT/help)
+1	5300	Kein Bildeinzugsgerät geöffnet
+0	5300	No image acquisition device opened
+1	5301	Bildeinzug: falsche Farbtiefe
+0	5301	Image acquisition: wrong color depth
+1	5302	Bildeinzug: falsches Device
+0	5302	Image acquisition: wrong device
+1	5303	Bildeinzug: Videoformat nicht bestimmbar
+0	5303	Image acquisition: determination of video format not possible
+1	5304	Bildeinzug: kein Videosignal
+0	5304	Image acquisition: no video signal
+1	5305	Unbekanntes Bildeinzugsgerät
+0	5305	Unknown image acquisition device
+1	5306	Bildeinzug: Bildeinzug gescheitert
+0	5306	Image acquisition: failed grabbing of an image
+1	5307	Bildeinzug: falsche Auflösung gewählt
+0	5307	Image acquisition: wrong resolution chosen
+1	5308	Bildeinzug: falscher Bildausschnitt gewählt
+0	5308	Image acquisition: wrong image part chosen
+1	5309	Bildeinzug: falsches Pixelratio gewählt
+0	5309	Image acquisition: wrong pixel ratio chosen
+1	5310	Bildeinzug: ungültiger Handle
+0	5310	Image acquisition: handle not valid
+1	5311	Bildeinzug: Instanz nicht gültig (schon geschlossen?)
+0	5311	Image acquisition: instance not valid (already closed?)
+1	5312	Bildeinzug: Gerät kann nicht initialisiert werden
+0	5312	Image acquisition: device cannot be initialized
+1	5313	Bildeinzug: externe Triggerung nicht unterstützt
+0	5313	Image acquisition: external triggering not supported
+1	5314	Bildeinzug: falscher Kameraeingang (Multiplexer)
+0	5314	Image acquisition: wrong camera input line (multiplex)
+1	5315	Bildeinzug: falscher Farbraum
+0	5315	Image acquisition: wrong color space
+1	5316	Bildeinzug: falscher Port
+0	5316	Image acquisition: wrong port
+1	5317	Bildeinzug: falscher Kameratyp
+0	5317	Image acquisition: wrong camera type
+1	5318	Bildeinzug: maximale Anzahl unterschiedlicher Bildeinzugsgeräte überschritten
+0	5318	Image acquisition: maximum number of acquisition device classes exceeded
+1	5319	Bildeinzug: Device blockiert
+0	5319	Image acquisition: device busy
+1	5320	Bildeinzug: asynchroner Bildeinzug nicht unterstützt
+0	5320	Image acquisition: asynchronous grab not supported
+1	5321	Bildeinzug: Parameter nicht unterstützt
+0	5321	Image acquisition: unsupported parameter
+1	5322	Bildeinzug: Timeout
+0	5322	Image acquisition: timeout
+1	5323	Bildeinzug: ungültige Videoverstärkung
+0	5323	Image acquisition: invalid gain
+1	5324	Bildeinzug: falscher Wert für field
+0	5324	Image acquisition: invalid field
+1	5325	Bildeinzug: falscher Parametertyp
+0	5325	Image acquisition: invalid parameter type
+1	5326	Bildeinzug: falscher Parameterwert
+0	5326	Image acquisition: invalid parameter value
+1	5327	Bildeinzug: Funktion wird nicht unterstützt
+0	5327	Image acquisition: function not supported
+1	5328	Bildeinzug: inkompatible Interface-Versionsnummer
+0	5328	Image acquisition: incompatible interface version
+1	5329	Bildeinzug: Fehler beim Setzen von Parametern
+0	5329	Image acquisition: could not set parameter value
+1	5330	Bildeinzug: Fehler beim Auslesen von Parametern
+0	5330	Image acquisition: could not query parameter setting
+1	5331	Bildeinzug: Parameter in aktueller Konfiguration nicht verfügbar
+0	5331	Image acquisition: parameter not available in current configuration
+1	5332	Bildeinzug: Device kann nicht geschlossen werden
+0	5332	Image acquisition: device could not be closed properly
+1	5333	Bildeinzug: Kamerakonfigurationsdatei konnte nicht geöffnet werden
+0	5333	Image acquisition: camera configuration file could not be opened
+1	5334	Bildeinzug: Callback-Typ wird nicht unterstützt
+0	5334	Image acquisition: callback type not supported
+1	5335	Bildeinzug: Device nicht mehr verbunden
+0	5335	Image acquisition: device lost
+1	5336	Bildeinzug: Abgebrochen
+0	5336	Image acquisition: aborted
+1	5350	IO: Timeout
+0	5350	IO: timeout
+1	5351	IO: Inkompatible Interface-Versionsnummer
+0	5351	IO: incompatible interface version
+1	5352	IO: Ungültiger Handle
+0	5352	IO: handle not valid
+1	5353	IO: Gerät blockiert
+0	5353	IO: device busy
+1	5354	IO: Benutzerrechte sind nicht ausreichend
+0	5354	IO: insufficient user rights
+1	5355	IO: Gerät oder Kanal nicht gefunden
+0	5355	IO: device or channel not found
+1	5356	IO: Falscher Parametertyp
+0	5356	IO: invalid parameter type
+1	5357	IO: Falscher Parameterwert
+0	5357	IO: invalid parameter value
+1	5358	IO: Falsche Anzahl an Parametern
+0	5358	IO: invalid number of parameters
+1	5359	IO: Parameter nicht unterstützt
+0	5359	IO: unsupported parameter
+1	5360	IO: Parameter in der aktuellen Konfiguration nicht verfügbar
+0	5360	IO: parameter not available in current configuration
+1	5361	IO: Funktion wird nicht unterstützt
+0	5361	IO: function not supported
+1	5362	IO: Maximale Anzahl an Geräten oder Kanälen überschritten
+0	5362	IO: maximum number of IO devices or channels exceeded
+1	5363	IO: Treiber für IO Gerät nicht vorhanden
+0	5363	IO: driver of IO device not available
+1	5364	IO: Abgebrochen
+0	5364	IO: aborted
+1	5365	IO: Falscher Datentyp
+0	5365	IO: invalid data type
+1	5366	IO: Device nicht mehr verbunden
+0	5366	IO: device lost
+1	5367	IO: Fehler beim Setzen von Parametern
+0	5367	IO: could not set parameter value
+1	5368	IO: Fehler beim Auslesen von Parametern
+0	5368	IO: could not query parameter value
+1	5369	IO: Gerät konnte nicht geschlossen werden
+0	5369	IO: device could not be closed properly
+1	8603	Interface Bibliothek nicht vorhanden. Prüfe www.mvtec.com/download für eine Nachinstallation
+0	8603	Interface library not available. Check www.mvtec.com/download for additional interfaces
+1	5196	Interner Datei Fehler
+0	5196	Internal file error
+1	5197	Fehler während der Datei Synchronisation
+0	5197	Error while file synchronization
+1	5198	Ungenügende Dateirechte
+0	5198	Insufficient rights on file
+1	5199	Fehlerhafter Filedeskriptor
+0	5199	Bad file descriptor
+1	5200	Datei nicht gefunden
+0	5200	File not found
+1	5207	Helpdatei nicht gefunden (setenv HALCONROOT <HALCON-Homedirectory>)
+0	5207	Help file not found (setenv HALCONROOT <HALCON-Homedirectory>)
+1	5208	Helpindex nicht gefunden (setenv HALCONROOT <HALCON-Homedirectory>)
+0	5208	Help index not found (setenv HALCONROOT <HALCON-Homedirectory>)
+1	5201	Fehler bei Bilddatenschreiben (genügend Plattenplatz?)
+0	5201	Error while writing image data (sufficient memory?)
+1	5202	Fehler beim Schreiben der Bildbeschreibungsdatei (genügend Plattenplatz?)
+0	5202	Error while writing image descriptor (sufficient memory?)
+1	5203	Fehler bei Bilddatenlesen (Format des Bildes zu klein?)
+0	5203	Error while reading image data (format of image too small?)
+1	5204	Fehler bei Bilddatenlesen (Format des Bildes zu groß?)
+0	5204	Error while reading image data (format of image too big?)
+1	5205	Fehler beim Lesen der Bildbeschreibungsdatei: Datei zu klein 
+0	5205	Error while reading image descriptor: file too small
+1	5206	Bildmatrizen sind verschieden
+0	5206	Image matrices are different
+1	9003	Undefinierte Grauwerte
+0	9003	Undefined gray values
+1	9004	Falsches Bildformat für Operation (zu groß oder zu klein)
+0	9004	Wrong image format for operation (too big or too small)
+1	9005	Falsche Anzahl Bildkomponenten für Bildausgabe
+0	9005	Wrong number of image components for image output
+1	8101	convol/Maske: Fehler beim Öffnen der Datei
+0	8101	convol/mask: error while opening the file
+1	8102	convol/Maske: vorzeitiges Dateiende
+0	8102	convol/mask: premature end of file
+1	8103	convol/Maske: Konvertierungsfehler
+0	8103	convol/mask: conversion error
+1	8104	convol/Maske: falsche Zeilen-/Spalten Zahl
+0	8104	convol/mask: wrong row-/column number
+1	8105	convol/Maske: Maskengrößen Überlauf
+0	8105	convol/mask: mask size overflow
+1	8106	convol/Maske: zu viele Elemente eingeben
+0	8106	convol/mask: too many elements entered
+1	8107	convol: falsche Randart
+0	8107	convol: wrong margin type
+1	8108	convol: kein Maskenobjekt hat leere Region
+0	8108	convol: no mask object has got empty region
+1	8110	convol: Gewichtungsfaktor ist 0
+0	8110	convol: Weight factor is 0
+1	8111	convol: inkonsistente Anzahl Gewichte
+0	8111	convol: inconsistent number of weights
+1	8112	rank: falscher Rangwert
+0	8112	rank: wrong rank value
+1	8113	convol/rank: Fehler bei Randbehandlung
+0	8113	convol/rank: error while handling margin
+1	8114	Fehler beim Parsen der Filter Maske
+0	8114	Error while parsing filter mask file
+1	8120	Falsche Anzahl Koeffizienten für Faltung (sigma zu groß?)
+0	8120	Wrong number of coefficients for convolution (sigma too big?)
+1	6040	Inkonsistenter Systemparameter für Speicherallokierung
+0	6040	System parameter for memory-allocation inconsistent
+1	6042	Ungültiges Alignment
+0	6042	Invalid alignment
+1	6043	Funktion wurde mit NULL Zeiger aufgerufen
+0	6043	Function was given a NULL pointer as input
+1	6500	Das Erzeugen des Prozesses sit fehlgeschlagen
+0	6500	Process creation failed
+1	7004	Wertebereich für Integer überschritten
+0	7004	Range for integer had been passed
+1	7005	Inkonsistente HALCON-Version
+0	7005	Inconsistent HALCON version
+1	7006	Nicht genügend Speicher für Strings angelegt
+0	7006	Not enough memory for strings allocated
+1	7007	Interner Fehler: Proc ist NULL
+0	7007	Internal error: Proc is NULL
+1	9006	Zeichenreihe ist zu lang (max. 1024 Zeichen) 
+0	9006	String is too long (max. 1024 characters)
+1	9100	Zu viele Unbekannte im linearen Gleichungssystem
+0	9100	Too many unknown variables in linear equation
+1	9101	Keine (eindeutige) Lösung für das lineare Gleichungssystem
+0	9101	No (unique) solution for the linear equation
+1	9102	Zu wenig Gleichungen im linearen Gleichungssystem
+0	9102	Too little equations in linear equation
+1	9150	Die Punkte definieren keine Gerade
+0	9150	Points do not define a line
+1	9200	Matrix nicht invertierbar
+0	9200	Matrix is not invertible
+1	9201	Singuläre-Werte-Zerlegung konvergierte nicht
+0	9201	Singular value decomposition did not converge
+1	9202	Matrix hat zu wenige Zeilen für Singuläre-Werte-Zerlegung
+0	9202	Matrix has too few rows for singular value partition
+1	9203	Eigenwertberechnung konvergierte nicht
+0	9203	Eigenvalue computation did not converge
+1	9204	Eigenwertberechnung konvergierte nicht
+0	9204	Eigenvalue computation did not converge
+1	9205	Matrix singulär
+0	9205	Matrix is singular
+1	9206	Funktions-Matching ist nicht konvergiert
+0	9206	Function matching did not converge
+1	9207	Eingabematrix undefiniert
+0	9207	Input matrix undefined
+1	9208	Eingabematrix hat falsche Dimension
+0	9208	Input matrix with wrong dimension
+1	9209	Eingabematrix ist nicht quadratisch
+0	9209	Input matrix is not quadratic
+1	9210	Matrixoperation gescheitert
+0	9210	Matrix operation failed
+1	9211	Matrix ist nicht positiv definit
+0	9211	Matrix is not positive definite
+1	9213	Matrix ist keine obere Dreiecksmatrix
+0	9213	Matrix is not an upper triangular matrix
+1	9214	Matrix ist keine untere Dreiecksmatrix
+0	9214	Matrix is not a lower triangular matrix
+1	9212	Ein Element der Matrix ist Null: Division durch Null
+0	9212	One element of the matrix is zero: Division by zero
+1	9215	Ein Element der Matrix ist negativ
+0	9215	One element of the matrix is negative
+1	9216	Matrixdatei: Ungültiges Zeichen
+0	9216	Matrix file: Invalid character
+1	9217	Matrixdatei: Matrix unvollständig
+0	9217	Matrix file: Matrix incomplete
+1	9218	Ungültiges Dateiformat für Matrix
+0	9218	Invalid file format for matrix
+1	9219	Ergebnismatrix hat komplexe Werte
+0	9219	Resulting matrix has complex values
+0	9220	Wrong value in matrix of exponents
+1	9220	Falscher Wert in der Matrix der Exponenten
+1	9221	Die Version der Matrix wird nicht unterstützt
+0	9221	The version of the matrix is not supported
+1	9222	Serialisiertes Element enthält keine gültige Matrix
+0	9222	Serialized item does not contain a valid matrix
+1	9230	Interner Fehler: falscher Knoten
+0	9230	Internal error: wrong Node
+1	9231	Inkonsistenter Rot Schwarz Baum
+0	9231	Inconsistent red black tree
+1	9250	Interner Fehler: Falscher LAPACK-Parameter
+0	9250	Internal error: Wrong LAPACK parameter
+1	9260	Anzahl Punkte zu klein für sphärische Triangulierung
+0	9260	Number of points too small for spherical triangulation
+1	9261	Die drei ersten Punkte in der sphärische Triangulierung sind kollinear
+0	9261	First three points are collinear in spherical triangulation
+1	9262	Sphärische Triangulierung enthält identische Eingabepunkte
+0	9262	Spherical triangulation contains identical input points
+1	9263	Interner Fehler: Array nicht groß genug angelegt für sphärische Triangulierung
+0	9263	Internal error: array not allocated large enough for spherical triangulation
+1	9264	Sphärisches Voronoi-Diagramm enthält degeneriertes Dreieck
+0	9264	Spherical Voronoi diagram contains degenerate triangle
+1	9265	Interner Fehler: Inkonsistente sphärische Triangulierung
+0	9265	Internal error: inconsistent spherical triangulation
+1	9266	Sphärisches Voronoi-Diagramm enthält ein sich selbst schneidendes Polygon
+0	9266	Spherical Voronoi diagram contains self-intersecting polygon
+1	9267	Interner Fehler: Inkonsistente Daten für sphärische Polygone
+0	9267	Internal error: inconsistent spherical polygon data
+1	9268	Interner Fehler: Mehrdeutiger Großkreisbogenschnitt
+0	9268	Internal error: Ambiguous great circle arc intersection
+1	9269	Interner Fehler: Mehrdeutiger Großkreisbogen
+0	9269	Internal error: Ambiguous great circle arc
+1	9270	Interner Fehler: Ungültiger Parameter
+0	9270	Internal error: Illegal parameter
+1	9280	Zu wenig Punkte für die ebene Dreiecksvermaschung
+0	9280	Not enough points for planar triangular meshing
+1	9281	Die ersten drei Punkte der Dreiecksvermaschung sind kollinear
+0	9281	The first three points of the triangular meshing are collinear
+1	9282	Ebene Dreiecksvermaschung enthält identische Eingabepunkte
+0	9282	Planar triangular meshing contains identical input points
+1	9283	Ungültige Punkte für ebene Dreiecksvermaschung
+0	9283	Invalid points for planar triangular meshing
+1	9284	Interner Fehler: Angelegtes Array zu klein für ebene Dreiecksvermaschung
+0	9284	Internal error: allocated array too small for planar triangular meshing
+1	9285	Interner Fehler: ebene Dreiecksvermaschung inkonsistent
+0	9285	Internal error: planar triangular meshing inconsistent
+1	9286	Knotenindex nicht in der Dreiecksvermaschung
+0	9286	Node index outside triangulation range
+1	9290	Lokale Inkonsistenzen in allen gültigen Nachbarschaften (Parameter lassen nur wenige Nachbarschaften zu oder Punktwolke nicht gesampled)
+0	9290	Local inconsistencies in all valid neighborhoods (parameters only allow few valid neighborhoods or point cloud not subsampled)
+1	9300	Standpunkt und Blickpunkt fallen zusammen
+0	9300	Eye point and reference point coincide
+1	9310	Realteil der dualen Quaternion hat Länge 0
+0	9310	Real part of the dual quaternion has length 0
+1	3300	Syntaxfehler in der Trainingsdatei
+0	3300	Syntax error in file for training
+1	3301	Maximale Anzahl Merkmale pro Beispiel überschritten
+0	3301	Maximum number of attributes per example exceeded
+1	3302	Konnte Trainingsdatei nicht öffnen
+0	3302	Not possible to open file for training
+1	3303	Zu viele Trainigsdatensätze geladen
+0	3303	Too many data sets for training
+1	3305	Zu viele Beispiele für einen Trainingsdatensatz
+0	3305	Too many examples for one data set for training
+1	3306	Zu viele Klassen
+0	3306	Too many classes
+1	3307	Maximale Anzahl Quader überschritten
+0	3307	Maximum number of cuboids exceeded
+1	3308	Konnte Klassifikatordatei nicht öffnen
+0	3308	Not possible to open classificator's file
+1	3309	Fehler beim Sichern des Klassifikators
+0	3309	Error while saving the classificator
+1	3310	Konnte Protokollfile nicht öffnen
+0	3310	Not possible to open protocol file
+1	3311	Klassifikator mit diesem Namen gibt es schon
+0	3311	Classificator with this name is already existent
+1	3312	Maximale Anzahl an Klassifikatoren überschritten
+0	3312	Maximum number of classificators exceeded
+1	3313	Name des Klassifikators zu lang, >= 20
+0	3313	Name of classificator is too long, >= 20
+1	3314	Klassifikator mit diesem Namen gibt es nicht
+0	3314	Classificator with this name is not existent
+1	3315	Aktueller Klassifikator nicht definiert
+0	3315	Current classificator is not defined
+1	3316	Falsche ID in Klassifikatordatei
+0	3316	Wrong id in classification file
+1	3317	Die Version des Klassifikators wird nicht unterstützt
+0	3317	The version of the classifier is not supported
+1	3318	Serialisiertes Element enthält keinen gültigen Klassifikator
+0	3318	Serialized item does not contain a valid classifier
+1	3319	Textmodell enthält noch keinen Klassifikator (set_text_model_param verwenden)
+0	3319	Text model does not contain a classifier yet (use set_text_model_param)
+1	3320	Das Hinzufügen von Merkmalen ist nicht mehr möglich, weil der Datensatz bereits während der Trainingsphase normalisiert wurde. Bitte erzeugen Sie einen neuen Klassifikator, dem Sie alle Trainingsdaten hinzufügen, oder deaktivieren Sie die Normalisierung beim Training
+0	3320	Adding new features is not possible, because the dataset has been normalized during training. Please create a new classfier and add all training data again or disable normalization during training
+1	3330	Ungültiges Dateiformat für GMM-Trainingsmuster
+0	3330	Invalid file format for GMM training samples
+1	3331	Die Version der GMM-Trainingsmuster wird nicht unterstützt
+0	3331	The version of the GMM training samples is not supported
+1	3332	Falsches Trainingsmuster-Format
+0	3332	Wrong training sample format
+1	3333	Ungültiges Dateiformat für Gaussian Mixture Model (GMM)
+0	3333	Invalid file format for Gaussian Mixture Model (GMM)
+1	3334	Die Version des Gaussian Mixture Models (GMM) wird nicht unterstützt
+0	3334	The version of the Gaussian Mixture Model (GMM) is not supported
+1	3335	Interner Fehler beim Trainieren des GMM
+0	3335	Internal error while training the GMM
+1	3336	Kovarianzmatrix singulär
+0	3336	Singular covariance matrix
+1	3337	Keine Trainingsmuster für mindestens eine Klasse
+0	3337	No samples for at least one class
+1	3338	Zu wenig Trainingsmuster für mindestens eine Klasse
+0	3338	Too few samples for at least one class
+1	3340	GMM ist noch nicht trainiert worden
+0	3340	GMM has not been trained yet
+1	3341	Keine Trainingsmuster im Klassifikator gespeichert
+0	3341	No training samples stored in the classifier
+1	3342	Serialisiertes Element enthält kein gültiges Gaussian Mixture Model (GMM)
+0	3342	Serialized item does not contain a valid Gaussian Mixture Model (GMM)
+1	3350	Unbekannte Ausgabefunktion
+0	3350	Unknown output function
+1	3351	Zielvektor nicht in 0-1-Kodierung
+0	3351	Target vector not in 0-1 encoding
+1	3352	Keine Trainingsmuster im Klassifikator gespeichert
+0	3352	No training samples stored in the classifier
+1	3353	Ungültiges Dateiformat für MLP-Trainingsmuster
+0	3353	Invalid file format for MLP training samples
+1	3354	Die Version der MLP-Trainingsmuster wird nicht unterstützt
+0	3354	The version of the MLP training samples is not supported
+1	3355	Falsches Trainingsmuster-Format
+0	3355	Wrong training sample format
+1	3356	MLP ist kein Klassifikator; verwenden Sie OutputFunction = 'softmax' in create_class_mlp
+0	3356	MLP is not a classifier; use OutputFunction = 'softmax' in create_class_mlp
+1	3357	Ungültiges Dateiformat für mehrschichtiges Perzeptron (MLP)
+0	3357	Invalid file format for multilayer perceptron (MLP)
+1	3358	Die Version des mehrschichtigen Perzeptrons (MLP) wird nicht unterstützt
+0	3358	The version of the multilayer perceptron (MLP) is not supported
+1	3359	Falsche Anzahl von Bildkanälen
+0	3359	Wrong number of image channels
+1	3360	Anzahl von MLP-Parametern zu groß
+0	3360	Number of MLP parameters too large
+1	3361	Serialisiertes Element enthält kein gültiges mehrschichtiges Perzeptrons (MLP)
+0	3361	Serialized item does not contain a valid multilayer perceptron (MLP)
+1	3370	Die Anzahl der Bildkanäle stimmt nicht mit der Anzahl der Dimensionen der Look-Up-Table überein
+0	3370	The number of image channels and the number of dimensions of the look-up table do not match
+1	3371	Die Look-Up-Table kann nur für 2- oder 3-kanalige Klassifikatoren erzeugt werden
+0	3371	A look-up table can be build only for a 2 or 3 channel classifier
+1	3372	Eine Look-Up-Table konnte nicht erzeugt werden. Bitte wählen Sie einen größeren 'bit_depth' Wert oder wählen Sie 'fast' für 'class_selection' aus
+0	3372	Cannot create a look-up table. Please choose a larger 'bit_depth' or select 'fast' for 'class_selection'
+1	3380	Keine Trainingsmuster im Klassifikator gespeichert
+0	3380	No training samples stored in the classifier
+1	3381	Ungültiges Dateiformat für SVM-Trainingsmuster
+0	3381	Invalid file format for SVM training samples
+1	3382	Die Version der SVM-Trainingsmuster wird nicht unterstützt
+0	3382	The version of the SVM training samples is not supported
+1	3383	Falsches Trainingsmuster-Format
+0	3383	Wrong training sample format
+1	3384	Ungültiges Dateiformat für Support-Vektor-Maschine (SVM)
+0	3384	Invalid file format for support vector machine (SVM)
+1	3385	Die Version der Support-Vektor-Maschine (SVM) wird nicht unterstützt
+0	3385	The version of the support vector machine (SVM) is not supported
+1	3386	Falsche Anzahl von Klassen
+0	3386	Wrong number of classes
+1	3387	Nu wurde zu groß gewählt
+0	3387	Nu was chosen too big
+1	3388	SVM-Training fehlgeschlagen
+0	3388	SVM training failed
+1	3389	Altes und neues SVM passen nicht zueinander
+0	3389	Old SVM and new SVM do not match
+1	3390	SVM enthält keine trainierten Support-Vektoren
+0	3390	SVM contains no trained support vectors
+1	3391	Kernel ist kein RBF-Kernel
+0	3391	Kernel is not an RBF kernel
+1	3392	Die Trainingsdaten enthalten nicht alle Klassen
+0	3392	Train data does not contain all classes
+1	3393	SVM nicht trainiert
+0	3393	SVM not trained
+1	3394	Klassifikator nicht trainiert
+0	3394	Classifier not trained
+1	3395	Serialisiertes Element enthält keine gültige Support-Vektor-Maschine (SVM)
+0	3395	Serialized item does not contain a valid support vector machine (SVM)
+1	3401	Falsche Rotationsnummer
+0	3401	Wrong rotation number
+1	3402	Falscher Buchstabe für Golay-Element
+0	3402	Wrong letter for Golay element
+1	3403	Falscher Bezugspunkt
+0	3403	Wrong reference point
+1	3404	Falsche Anzahl Iterationen
+0	3404	Wrong number of iterations
+1	3405	Morphologie: Systemfehler
+0	3405	Morphology: system error
+1	3406	Art von Boundary falsch
+0	3406	Wrong type of boundary
+1	3407	Morphologie: Anzahl Eingabeobjekte falsch
+0	3407	Morphology: wrong number of input objects
+1	3408	Morphologie: Anzahl Ausgabeobjekte falsch
+0	3408	Morphology: wrong number of output objects
+1	3409	Morphologie: Anzahl Eingabesteuerparameter falsch
+0	3409	Morphology: wrong number of input control parameter
+1	3410	Morphologie: Anzahl Ausgabesteuerparameter falsch
+0	3410	Morphology: wrong number of output control parameter
+1	3411	Morphologie: strukturierendes Element ist unendlich
+0	3411	Morphology: structuring element is infinite
+1	3412	Morphologie: Falscher Name für strukturierendes Element
+0	3412	Morphology: wrong name for structuring element
+1	8200	Ungültige ID für Datensatz
+0	8200	No valid ID for data set
+1	8201	Kein Datensatz aktiv (set_bg_esti)
+0	8201	No data set active (set_bg_esti)
+1	8202	ID für Datensatz bereits verwendet (kann nicht sein)
+0	8202	ID already used for data set (is not possible)
+1	8204	Kein Datensatz angelegt (create_bg_esti)
+0	8204	No data set created (create_bg_esti)
+1	8205	Es ist nicht möglich eine Objektliste zu übergeben
+0	8205	Not possible to pass an object list
+1	8206	Bild hat andere Größe als Hintergrundbild im Datensatz
+0	8206	Image has other size than the background image in data set
+1	8207	Up-date-Region ist größer als Hintergrundbild
+0	8207	Up-date-region is bigger than background image
+1	8208	Anzahl der statistischen Datensätze zu klein
+0	8208	Number of statistic data sets is too small
+1	8209	Falscher Wert für Adapt-Mode
+0	8209	Wrong value for adapt mode
+1	8210	Falscher Wert für Frame-Mode
+0	8210	Wrong value for frame mode
+1	8250	Anzahl Punktkorrespondenzen zu klein
+0	8250	Number of point correspondences too small
+1	8251	Ungültiger Lageschätzungsalgorithmus
+0	8251	Invalid pose estimation method
+1	8370	Falsche Anzahl Punkte für Funktion
+0	8370	Wrong number of function points
+1	8371	Die Werte stellen keine Funktion dar
+0	8371	List of values is not a function
+1	8372	Falsche Sortierreihenfolge (nicht aufsteigend)
+0	8372	Wrong ordering of values (not ascending)
+1	8373	Falscher Abstand zwischen Stützpunkten der Funktion
+0	8373	Illegal distance of function points
+1	8374	Funktion ist nicht monoton
+0	8374	Function is not monotonic
+1	8375	Falscher Funktionstyp
+0	8375	Wrong function type
+1	8376	Die Funktion hat mehrere Punkte mit unterschiedlichen x-Werten, die nach der Konversion von double zu float im gleichen Wert resultieren.
+0	8376	The function contains multiple points with different x-values, that match the same value after the conversion from double to float.
+1	8350	OCV wurde nicht initialisiert
+0	8350	OCV system not initialized
+1	8351	Die Version des OCV-Tools wird nicht unterstützt
+0	8351	The version of the OCV tool is not supported
+1	8353	Falscher Name für OCV Objekt
+0	8353	Wrong name for an OCV object
+1	8354	Das Objekt wurde bereits trainiert
+0	8354	Training has already been applied
+1	8355	Das Objekt wurde noch nicht trainiert
+0	8355	No training has been applied to the character
+1	8356	Serialisiertes Element enthält kein gültiges OCV-Tool
+0	8356	Serialized item does not contain a valid OCV tool
+1	8701	Falsche Anzahl von Modulen
+0	8701	Wrong number of modules
+1	8702	Falsche Anzahl von Elementen
+0	8702	Wrong number of elements
+1	8703	Unbekanntes Zeichen (für diesen Code)
+0	8703	Unknown character (for this code)
+1	8705	Falscher Name für Attribut in Barcode Beschreibung
+0	8705	Wrong name for attribute in barcode descriptor
+1	8706	Falsche Dicke von Elementen
+0	8706	Wrong thickness of element
+1	8707	Keine Region gefunden
+0	8707	No region found
+1	8708	Falscher Barcode-Typen
+0	8708	Wrong type of bar code
+1	8709	Interner Fehler im Barcode-Leser
+0	8709	Internal error in bar code reader
+1	8710	Keine dekodierte Scanlinie im Barcode-Kandidaten enthalten
+0	8710	Bar code candidate does not contain a decoded scanline
+1	8721	Keine Barcode-Modelle in Liste
+0	8721	List of bar code models is empty
+1	8722	Training kann nicht für mehrere Barcode-Typen durchgeführt werden
+0	8722	Training cannot be done for multiple bar code types
+1	8723	Kann keinen barcodespezifischen Parameter mit get_bar_code_param einlesen. Benutze get_bar_code_param_specific
+0	8723	Cannot get bar code type specific parameter with get_bar_code_param. Use get_bar_code_param_specific
+1	8724	Kann dieses Objekt nicht für mehrere Barcode-Typen auslesen. Mit einzelnem Barcode-Typ erneut versuchen
+0	8724	Cannot get this object for multiple bar code types. Try again with single bar code type
+1	8725	Ungültiges Dateiformat für Barcode-Modell
+0	8725	Invalid file format for bar code model
+1	8726	Die Version des Barcode-Modells wird nicht unterstützt
+0	8726	The version of the bar code model is not supported
+1	8727	Eigenschaft oder Operation wird nur in 'persistent'-Modus unterstützt
+0	8727	Feature or operation available only in 'persistent' mode
+1	8728	Falsch Index-Aufruf der Scanlinien Grauwerte
+0	8728	Incorrect index of scanline's gray values
+1	8729	Weder find_bar_code noch decode_bar_code_rectangle2 wurden auf diesem Modell im persistenten Modus ausgeführt'
+0	8729	Neither find_bar_code nor decode_bar_code_rectanlge2 have been called in persistent mode on this model
+1	8730	Der zoomed Barcode Algorithmus musste abgebrochen werden
+0	8730	The  zoomed barcode algorithm has been aborted
+1	8731	zoomed Barcode: Ungültige Eingabedaten.
+0	8731	zoomed barcode: Invalid input data.
+1	8740	Barcode: Ungültige Eingabeparameter für NCC
+0	8740	Barcode: Invalid inputs for NCC
+1	8741	Barcode: Zu viele ungültige Zeilen während der NCC
+0	8741	Barcode: Too many invalid rows during NCC
+1	8742	Barcode: Keine Korrelation gefunden während der NCC
+0	8742	Barcode: No correlation found during NCC
+1	8743	Ungültiges GS1 Application Identifier Syntax Dictionary
+0	8743	Invalid GS1 Application Identifier Syntax Dictionary
+1	8800	Angegebener Barcodetyp wird nicht unterstützt
+0	8800	Specified code type is not supported
+1	8801	Falscher Vordergrund angegeben
+0	8801	Wrong foreground specified
+1	8802	Falsche Maskengröße angegeben
+0	8802	Wrong matrix size specified
+1	8803	Falsche Symbolform angegeben
+0	8803	Wrong symbol shape specified
+1	8804	Falscher Name für generischen Parameter angegeben
+0	8804	Wrong generic parameter name
+1	8805	Falscher Wert für generischen Parameter angegeben
+0	8805	Wrong generic parameter value
+1	8806	Falscher Modus für den Symboldruck angegeben
+0	8806	Wrong symbol printing mode
+1	8807	Symbol zu nahe am Bildrand
+0	8807	Symbol region too near to image border
+1	8808	Keine rechteckige Modulumrandung gefunden
+0	8808	No rectangular modul boundaries found
+1	8809	Symbolfinder nicht gefunden
+0	8809	Couldn't identify symbol finder
+1	8810	Symbol besitzt keine gültige Dimension
+0	8810	Symbol region with wrong dimension
+1	8811	Keine eindeutige Klassifikation möglich
+0	8811	Classification failed
+1	8812	Dekodierung fehlgeschlagen
+0	8812	Decoding failed
+1	8813	Benutzerdefinierter 'Readercode' im Symbol wird nicht unterstützt
+0	8813	Reader programming not supported
+1	8820	Allgemeiner 2D-Datacode-Fehler
+0	8820	General 2d data code error
+1	8821	Signatur des 2D-Datacode-Handles beschädigt
+0	8821	Corrupt signature of 2d data code handle
+1	8822	Ungültiger 2D-Datacode-Handle
+0	8822	Invalid 2d data code handle
+1	8823	Keine 2D-Datacode-Modelle in Liste
+0	8823	List of 2d data code models is empty
+1	8824	Zugriff auf uninitialisierte (bzw. nicht persistente) interne Daten
+0	8824	Access to uninitialized (or not persistent) internal data
+1	8825	Ungültiger 'Candidate'-Parameter
+0	8825	Invalid 'Candidate' parameter
+1	8826	Mehr als ein Parameter ist für Kandidatengruppe nicht möglich
+0	8826	It's not possible to return more than one parameter for several candidates
+1	8827	Ein Parameter enthält mehrere Werte und muss daher exklusiv für einen Kandidaten verwendet werden
+0	8827	One of the parameters returns several values and has to be used exclusively for a single candidate
+1	8828	Default Einstellungen müssen als erstes in Parameterliste übergeben werden
+0	8828	Parameter for default settings must be the first in the parameter list
+1	8829	Unerwarteter 2D-Datacode-Fehler
+0	8829	Unexpected 2d data code error
+1	8830	Ungültiger Parameterwert
+0	8830	Invalid parameter value
+1	8831	Unbekannter Parametername
+0	8831	Unknown parameter name
+1	8832	Ungültiger Wert für Polarität
+0	8832	Invalid value for 'polarity'
+1	8833	Ungültiger Wert für Symbolform
+0	8833	Invalid value for 'symbol_shape'
+1	8834	Ungültige Symbolgröße
+0	8834	Invalid symbol size
+1	8835	Ungültige Modulgröße
+0	8835	Invalid module size
+1	8836	Ungültiger Wert für die Modulform
+0	8836	Invalid value for 'module_shape'
+1	8837	Ungültiger Wert für die Orientierung
+0	8837	Invalid value for 'orientation'
+1	8838	Ungültiger Wert für den minimalen Kontrast
+0	8838	Invalid value for 'contrast_min'
+1	8839	Ungültiger Wert für 'measure_thresh'
+0	8839	Invalid value for 'measure_thresh'
+1	8840	Ungültiger Wert für 'alt_measure_red'
+0	8840	Invalid value for 'alt_measure_red'
+1	8841	Ungültiger Wert für 'slant_max'
+0	8841	Invalid value for 'slant_max'
+1	8842	Ungültiger Wert für 'L_dist_max'
+0	8842	Invalid value for 'L_dist_max'
+1	8843	Ungültiger Wert für 'L_length_min'
+0	8843	Invalid value for 'L_length_min'
+1	8844	Ungültiger Wert für Module-Gap
+0	8844	Invalid module gap
+1	8845	Ungültiger Wert für 'default_parameters'
+0	8845	Invalid value for 'default_parameters'
+1	8846	Ungültiger Wert für 'back_texture'
+0	8846	Invalid value for 'back_texture'
+1	8847	Ungültiger Wert für 'mirrored'
+0	8847	Invalid value for 'mirrored'
+1	8848	Ungültiger Wert für 'classificator'
+0	8848	Invalid value for 'classificator'
+1	8849	Ungültiger Wert für 'persistence'
+0	8849	Invalid value for 'persistence'
+1	8850	Ungültiger Model-Type
+0	8850	Invalid model type
+1	8851	Ungültiger Wert für 'module_roi_part'
+0	8851	Invalid value for 'module_roi_part'
+1	8852	Ungültiger Wert für 'finder_pattern_tolerance'
+0	8852	Invalid value for 'finder_pattern_tolerance'
+1	8853	Ungültiger Wert für 'mod_aspect_max'
+0	8853	Invalid value for 'mod_aspect_max'
+1	8854	Ungültiger Wert für 'small_modules_robustness'
+0	8854	Invalid value for 'small_modules_robustness'
+1	8855	Ungültige Kontrast-Toleranz
+0	8855	Invalid 'contrast_tolerance'
+1	8856	Ungültiger Wert für 'alternating_pattern_tolerance'
+0	8856	Invalid value for 'alternating_pattern_tolerance'
+1	8860	Ungültiger Header in 2D-Datacode-Model-Datei
+0	8860	Invalid header in 2d data code model file
+1	8861	Ungültige Codesignatur in 2D-Datacode-Model-Datei
+0	8861	Invalid code signature in 2d data code model file
+1	8862	Ungültige Zeile in 2D-Datacode-Model-Datei
+0	8862	Corrupted line in 2d data code model file
+1	8863	Ungültiger Wert für Modulseitenverhältnis
+0	8863	Invalid module aspect ratio
+1	8864	Ungültiger Wert für die Anzahl der Layer
+0	8864	Invalid layer num
+1	8865	Falsche 2d-Datacode-Model Dateiversion
+0	8865	Wrong data code model file version
+1	8866	Serialisiertes Element enthält kein gültiges 2D-Datacode-Modell
+0	8866	Serialized item does not contain a valid 2D data code model
+1	9400	Zeitüberschreitung aufgetreten
+0	9400	Timeout occurred
+1	9401	Ungültiger Wert für Zeitüberschreitung
+0	9401	Invalid value for timeout
+1	8867	Ungültiges Dateiformat für Datacode-Modell
+0	8867	Invalid file format for data code model
+1	8900	Unbekannter Parametername
+0	8900	Unknown parameter name
+1	8901	Ungültiger Wert für 'num_levels'
+0	8901	Invalid value for 'num_levels'
+1	8902	Ungültiger Wert für 'optimization'
+0	8902	Invalid value for 'optimization'
+1	8903	Ungültiger Wert für 'metric'
+0	8903	Invalid value for 'metric'
+1	8904	Ungültiger Wert für 'min_face_angle'
+0	8904	Invalid value for 'min_face_angle'
+1	8905	Ungültiger Wert für 'min_size'
+0	8905	Invalid value for 'min_size'
+1	8906	Ungültiger Wert für 'model_tolerance'
+0	8906	Invalid value for 'model_tolerance'
+1	8907	Ungültiger Wert für 'fast_pose_refinement'
+0	8907	Invalid value for 'fast_pose_refinement'
+1	8908	Ungültiger Wert für 'lowest_model_level'
+0	8908	Invalid value for 'lowest_model_level'
+1	8909	Ungültiger Wert für 'part_size'
+0	8909	Invalid value for 'part_size'
+1	8910	Das projizierte Modell ist zu groß(der Wert für DistMin oder die Bildgröße in CamParam ist zu klein)
+0	8910	The projected model is too large (the value for DistMin or the image size in CamParam is too small)
+1	8920	Ungültiger Wert für 'longitude_min'
+0	8920	Invalid value for 'longitude_min'
+1	8921	Ungültiger Wert für 'longitude_max'
+0	8921	Invalid value for 'longitude_max'
+1	8922	Ungültiger Wert für 'latitude_min'
+0	8922	Invalid value for 'latitude_min'
+1	8923	Ungültiger Wert für 'latitude_max'
+0	8923	Invalid value for 'latitude_max'
+1	8924	Ungültiger Wert für 'cam_roll_min'
+0	8924	Invalid value for 'cam_roll_min'
+1	8925	Ungültiger Wert für 'cam_roll_max'
+0	8925	Invalid value for 'cam_roll_max'
+1	8926	Ungültiger Wert für 'dist_min'
+0	8926	Invalid value for 'dist_min'
+1	8927	Ungültiger Wert für 'dist_max'
+0	8927	Invalid value for 'dist_max'
+1	8928	Ungültiger Wert für 'num_matches'
+0	8928	Invalid value for 'num_matches'
+1	8929	Ungültiger Wert für 'max_overlap'
+0	8929	Invalid value for 'max_overlap'
+1	8930	Ungültiger Wert für 'pose_refinement'
+0	8930	Invalid value for 'pose_refinement'
+1	8931	Ungültiger Wert für 'cov_pose_mode'
+0	8931	Invalid value for 'cov_pose_mode'
+1	8932	Ungültiger Wert für 'outlier_suppression'
+0	8932	Invalid value for 'outlier_suppression'
+1	8933	Ungültiger Wert für 'border_model'
+0	8933	Invalid value for 'border_model'
+1	8940	3D-Lage ist nicht eindeutig definiert
+0	8940	Pose is not well-defined
+1	8941	Ungültiges Dateiformat für 3D-Formmodell
+0	8941	Invalid file format for 3D shape model
+1	8942	Die Version des 3D-Formmodells wird nicht unterstützt
+0	8942	The version of the 3D shape model is not supported
+1	8943	Die 3D-Formmodell-Daten können nur von HALCON XL gelesen werden
+0	8943	3D shape model data can only be read by HALCON XL
+1	8944	Das 3D-Objektmodell enthält keine Flächen
+0	8944	3D object model does not contain any faces
+1	8911	Ungültiger Wert für 'opengl_accuracy'
+0	8911	Invalid value for 'opengl_accuracy'
+1	8913	Ungültiger Wert für 'recompute_score'
+0	8913	Invalid value for 'recompute_score'
+1	8945	Serialisiertes Element enthält kein gültiges 3D-Formmodell
+0	8945	Serialized item does not contain a valid 3D shape model
+1	8946	Ungültiger Wert für 'union_adjacent_contours'
+0	8946	Invalid value for 'union_adjacent_contours'
+1	8960	Ungültiges Dateiformat für Deskriptormodell
+0	8960	Invalid file format for descriptor model
+1	8961	Die Version des Deskriptormodells wird nicht unterstützt
+0	8961	The version of the descriptor model is not supported
+1	8962	Ungültiger Wert für 'radius'
+0	8962	Invalid value for 'radius'
+1	8963	Ungültiger Wert für 'check_neighbor'
+0	8963	Invalid value for 'check_neighbor'
+1	8964	Ungültiger Wert für 'min_check_neighbor_diff'
+0	8964	Invalid value for 'min_check_neighbor_diff'
+1	8965	Ungültiger Wert für 'min_score'
+0	8965	Invalid value for 'min_score'
+1	8966	Ungültiger Wert für 'sigma_grad'
+0	8966	Invalid value for 'sigma_grad'
+1	8967	Ungültiger Wert für 'sigma_smooth'
+0	8967	Invalid value for 'sigma_smooth'
+1	8968	Ungültiger Wert für 'alpha'
+0	8968	Invalid value for 'alpha'
+1	8969	Ungültiger Wert für 'threshold'
+0	8969	Invalid value for 'threshold'
+1	8970	Ungültiger Wert für 'depth'
+0	8970	Invalid value for 'depth'
+1	8971	Ungültiger Wert für 'number_trees'
+0	8971	Invalid value for 'number_trees'
+1	8972	Ungültiger Wert für 'min_score_descr'
+0	8972	Invalid value for 'min_score_descr'
+1	8973	Ungültiger Wert für 'patch_size'
+0	8973	Invalid value for 'patch_size'
+1	8974	Ungültiger Wert für 'tilt'
+0	8974	Invalid value for 'tilt'
+1	8975	Ungültiger Wert für 'guided_matching'
+0	8975	Invalid value for 'guided_matching'
+1	8976	Ungültiger Wert für 'subpix'
+0	8976	Invalid value for 'subpix'
+1	8977	Es können zu wenige Merkmalspunkte gefunden werden
+0	8977	Too few feature points can be found
+1	8978	Ungültiger Wert für 'min_rot'
+0	8978	Invalid value for 'min_rot'
+1	8979	Ungültiger Wert für 'max_rot'
+0	8979	Invalid value for 'max_rot'
+1	8980	Ungültiger Wert für 'min_scale'
+0	8980	Invalid value for 'min_scale'
+1	8981	Ungültiger Wert für 'max_scale'
+0	8981	Invalid value for 'max_scale'
+1	8982	Ungültiger Wert für 'mask_size_grd'
+0	8982	Invalid value for 'mask_size_grd'
+1	8983	Ungültiger Wert für 'mask_size_smooth'
+0	8983	Invalid value for 'mask_size_smooth'
+1	8984	Modell beschädigt
+0	8984	Model broken
+1	8985	Ungültiger Wert für 'descriptor_type'
+0	8985	Invalid value for 'descriptor_type'
+1	8986	Ungültiger Wert für 'matcher'
+0	8986	Invalid value for 'matcher'
+1	8987	Zu viele Punktklassen - Speichern in einer Datei ist unmöglich
+0	8987	Too many point classes - model storing in a file is not possible
+1	8988	Serialisiertes Element enthält kein gültiges Deskriptormodell
+0	8988	Serialized item does not contain a valid descriptor model
+0	9450	Invalid value for 'part_size'
+1	9450	Ungültiger Wert für 'part_size'
+0	9451	Invalid value for 'min_size'
+1	9451	Ungültiger Wert für 'min_size'
+0	9452	Invalid number of least-squares iterations
+1	9452	Ungültige Anzahl von Least-squares Iterationen
+0	9453	Invalid value for 'angle_step'
+1	9453	Ungültiger Wert für 'angle_step'
+0	9454	Invalid value for 'scale_r_step'
+1	9454	Ungültiger Wert für 'scale_r_step'
+0	9455	Invalid value for 'scale_c_step'
+1	9455	Ungültiger Wert für 'scale_c_step'
+0	9456	Invalid value for 'max_angle_distortion'
+1	9456	Ungültiger Wert für 'max_angle_distortion'
+0	9457	Invalid value for 'max_aniso_scale_distortion'
+1	9457	Ungültiger Wert für 'max_aniso_scale_distortion'
+0	9458	Invalid value for 'min_size'
+1	9458	Ungültiger Wert für 'min_size'
+0	9459	Invalid value for 'cov_pose_mode'
+1	9459	Ungültiger Wert für for 'cov_pose_mode'
+0	9460	Model contains no calibration information
+1	9460	Das Modell enthält keine Kalibrierinformationen
+0	9461	Generic parameter name does not exist
+1	9461	Der Generische Parameter existiert nicht
+0	9462	Provided camera parameters have different resolution than image
+1	9462	Die Kameraparameter haben eine andere Auflösung als das Bild
+0	9463	Invalid file format for deformable model
+1	9463	Ungültiges Dateiformat für deformierbares Modell
+0	9464	The version of the deformable model is not supported
+1	9464	Die Version des deformierbaren Modells wird nicht unterstützt
+0	9465	Invalid 'deformation_smoothness'
+1	9465	Ungültiger Wert für 'deformation_smoothness'
+0	9466	Invalid 'expand_border'
+1	9466	Ungültiger Wert für 'expand_border'
+0	9467	Model origin outside of axis-aligned bounding rectangle of template region
+1	9467	Der Ursprung des Modells ist außerhalb des achsenparallelen umschließenden Rechtecks der Modellregion
+0	9468	Serialized item does not contain a valid deformable model
+1	9468	Serialisiertes Element enthält kein gültiges deformierbares Modell
+0	9499	Estimation of viewpose failed
+1	9499	Schätzen der Blickrichtung fehlgeschlagen
+0	9500	3D Object Model has no points
+1	9500	Das 3D Objekt Modell hat keine Punkte
+0	9501	3D Object Model has no faces
+1	9501	Das 3D Objekt Modell hat keine Seiten
+0	9502	3D Object Model has no normals
+1	9502	Das 3D-Objektmodell hat keine Normalen
+0	9503	3D surface model not trained for calculating view-based score
+1	9503	3D-Oberflächenmodell nicht trainiert für die Berechnung der ansichtsbasierten Bewertung
+0	9504	3D surface model not trained for edge-supported matching
+1	9504	3D-Oberflächenmodell nicht trainiert für die kantenunterstützte Objekterkennung
+0	9506	Invalid file format for 3D surface model
+1	9506	Ungültiges Dateiformat für 3D-Oberflächenmodell
+0	9507	The version of the 3D surface model is not supported
+1	9507	Die Version des 3D-Oberflächenmodells wird nicht unterstützt
+0	9508	Serialized item does not contain a valid 3D surface model
+1	9508	Serialisiertes Element enthält kein gültiges 3D-Oberflächenmodell
+0	9509	Given symmetry poses generate too many symmetric poses
+1	9509	Die angegebenen Posen erzeugen zu viele symmetrische Posen
+0	9510	Invalid 3D file
+1	9510	Fehlerhafte 3D Datei
+0	9511	Invalid 3D object model
+1	9511	Fehlerhaftes 3D-Objektmodell
+0	9512	Unknown file type
+1	9512	Unbekannter Dateityp
+0	9513	The version of the 3D object model is not supported
+1	9513	Die Version des 3D-Objektmodells wird nicht unterstützt
+0	9514	Required attribute missing in 3D object model
+1	9514	Notwendiges Attribut im 3D-Objektmodell nicht vorhanden
+0	9515	Required points missing in 3D object model
+1	9515	Notwendige Punkte im 3D-Objektmodell nicht vorhanden
+0	9516	Required normals missing in 3D object model
+1	9516	Notwendige Normalen im 3D-Objektmodell nicht vorhanden
+0	9517	Required triangulation missing in 3D object model
+1	9517	Notwendige Triangulierung im 3D-Objektmodell nicht vorhanden
+0	9518	Required polylines missing in 3D object model
+1	9518	Notwendige Polygonzüge im 3D-Objektmodell nicht vorhanden
+0	9519	Required triangle neighborhood missing in 3D object model
+1	9519	Notwendige Dreiecknachbarschaft im 3D-Objektmodell nicht vorhanden
+0	9520	Required polygons missing in 3D object model
+1	9520	Notwendige Polygone im 3D-Objektmodell nicht vorhanden
+0	9521	Required 2D mapping missing in 3D object model
+1	9521	Notwendige 2D Abbildung im 3D-Objektmodell nicht vorhanden
+0	9522	Required primitive missing in 3D object model
+1	9522	Notwendiges Primitiv im 3D-Objektmodell nicht vorhanden
+0	9523	Required 3D shape model missing in 3D object model
+1	9523	Notwendiges 3D-Formmodells im 3D-Objektmodell nicht vorhanden
+0	9524	Required extended attribute missing in 3D object model
+1	9524	Notwendiges erweitertes Attribut im 3D-Objektmodell nicht vorhanden
+0	9525	Serialized item does not contain a valid 3D object model
+1	9525	Serialisiertes Element enthält kein gültiges 3D-Objektmodell
+0	9526	Primitive in 3D object model has no extended data
+1	9526	Primitiv im 3D-Objektmodell hat keine erweiterten Daten
+0	9527	Operation invalid, 3D object model already contains triangles
+1	9527	Operation unzulässig, 3D-Objektmodell enthält bereits Oberflächendreiecke
+0	9528	Operation invalid, 3D object model already contains lines
+1	9528	Operation unzulässig, 3D-Objektmodell enthält bereits Linienzüge
+0	9529	Operation invalid, 3D object model already contains faces or polygons
+1	9529	Operation unzulässig, 3D-Objektmodell enthält bereits Oberflächen oder Polygone
+0	9530	For at least one input 3D object model no neighbor with sufficient surface overlap is available
+1	9530	Für mindestens ein Eingabe-3D-Objektmodell ist kein Nachbar mit ausreichender Oberflächenüberlappung verfügbar
+0	9531	All components of points must be set at once
+1	9531	Alle Komponenten der Punkte müssen gleichzeitig gesetzt werden
+0	9532	All components of normals must be set at once
+1	9532	Alle Komponenten der Normalen müssen gleichzeitig gesetzt werden
+0	9533	Number of values does not correspond to number of already existing points
+1	9533	Anzahl der Werte passt nicht zur Anzahl vorhandener Punkte
+0	9534	Number of values does not correspond to number of already existing normals
+1	9534	Anzahl der Werte passt nicht zur Anzahl vorhandener Normalen
+0	9535	Number of values does not correspond to already existing triangulation
+1	9535	Anzahl der Werte passt nicht zur vorhandenen Triangulierung
+0	9536	Number of values does not correspond to length of already existing polygons
+1	9536	Anzahl der Werte passt nicht zur Länge der vorhandenen Polygone
+0	9537	Number of values does not correspond to length of already existing polylines
+1	9537	Anzahl der Werte passt nicht zur Länge der vorhandenen Polygonzüge
+0	9538	Number of values does not correspond to already existing 2D mapping
+1	9538	Anzahl der Werte passt nicht zur vorhandenen 2D Abbildung
+0	9539	Number of values does not correspond to already existing extended attribute
+1	9539	Anzahl der Werte passt nicht zum vorhandenen erweiterten Attribut
+0	9540	Per-face intensity is used with attribute 'points'
+1	9540	Dreiecks/Polygon Intensität wird mit Attribut 'points' verwendet
+0	9541	At least one attribute is not supported
+1	9541	Mindestens eines der Attribute wird nicht unterstützt
+0	9542	No point within bounding box
+1	9542	Kein Punkt liegt innerhalb der Bounding Box
+0	9543	distance_in_front is smaller than the 'Resolution'
+1	9543	distance_in_front ist kleiner als die 'Resolution'
+0	9544	The minimum thickness is smaller than the surface tolerance
+1	9544	Die minimale Objektdicke ist kleiner als die Oberflächentoleranz
+0	9545	Input width or height does not match the number of points in 3D object model
+1	9545	Angegebene Bildgröße (Höhe oder Breite) passt nicht zur Anzahl der Punkte im 3D-Objektmodell
+0	9546	Image width or height must be set to compute the XYZ-mapping
+1	9546	Höhe oder Breite des Bildes muss gesetzt sein, um das XYZ-Mapping zu berechnen
+0	9550	Triangles of the 3D object model are not suitable for this operator
+1	9550	Oberflächendreiecke des 3D-Objektmodells sind für diesen Operator nicht geeignet
+0	9551	Too few suitable 3D points in the 3D object model
+1	9551	Zu wenige geeignete 3D-Punkte im 3D-Objektmodell
+0	9580	Invalid file format for serialized items
+1	9580	Ungültiges Dateiformat für serialisierte Elemente
+0	9581	Serialized item: premature end of file
+1	9581	Serialisiertes Element: vorzeitiges Dateiende
+0	9800	Invalid file format for encrypted items
+1	9800	Ungültiges Dateiformat für verschlüsselte Elemente
+0	9801	Wrong password
+1	9801	Falsches Passwort
+0	9802	Encryption failed
+1	9802	Verschlüsselung fehlgeschlagen
+0	9803	Decryption failed
+1	9803	Entschlüsselung fehlgeschlagen
+0	9600	Invalid value for 'image_resize_method'
+1	9600	Ungültiger Wert für 'image_resize_method'
+0	9601	Invalid value for 'image_resize_value'
+1	9601	Ungültiger Wert für 'image_resize_value'
+0	9602	Invalid value for 'rating_method'
+1	9602	Ungültiger Wert für 'rating_method'
+0	9603	At least one type of image information must be added
+1	9603	Mindestens eine Art von Bildinformation muss hinzugefügt werden
+0	9604	Sample identifier does not contain color information
+1	9604	Sample-Identifikator enthält keine Farbinformation
+0	9605	Sample identifier does not contain texture information
+1	9605	Sample-Identifikator enthält keine Texturinformation
+0	9606	Sample image does not contain enough information
+1	9606	Sample-Bild enthält nicht genügend Information
+0	9607	Sample identifier does not contain unprepared data (use add_sample_identifier_preparation_data)
+1	9607	Sample-Identifikator enthält keine unvorbereiteten Daten (siehe add_sample_identifier_preparation_data)
+0	9608	Sample identifier has not been prepared yet (use prepare_sample_identifier)
+1	9608	Sample-Identifikator wurde noch nicht vorbereitet (siehe prepare_sample_identifier)
+0	9609	Sample identifier does not contain untrained data (use add_sample_identifier_training_data)
+1	9609	Sample-Identifikator enthält keine untrainierten Daten (siehe add_sample_identifier_training_data)
+0	9610	Sample identifier has not been trained yet (use train_sample_identifier)
+1	9610	Sample-Identifikator wurde noch nicht trainiert (siehe train_sample_identifier)
+0	9611	Sample identifier does not contain result data
+1	9611	Sample-Identifikator enthält keine Ergebnisdaten
+0	9612	Sample identifier must contain at least two training objects (use add_sample_identifier_training_data)
+1	9612	Sample-Identifikator muss mindestens zwei Trainingsobjekte enthalten (siehe add_sample_identifier_training_data)
+1	8390	Die Eingabepunkte konnten nicht in einem regelmäßigen Gitter angeordnet werden
+0	8390	The input points could not be arranged in a regular grid
+1	8391	Fehler beim Erzeugen der Ausgabe-Map
+0	8391	Error while creating the output map
+1	8392	Autorotation ist fehlgeschlagen
+0	8392	Auto rotation failed
+1	8393	Keine gemeinsamen Kameraparameter
+0	8393	No common camera parameters
+1	8394	Vy muss > 0 sein
+0	8394	Vy must be > 0
+1	8395	Gleiches Suchmuster mehrmals gefunden
+0	8395	Same finder pattern found multiple times
+1	8396	Funktion für Zeilenkameras mit perspektivischen Objektiven nicht verfügbar
+0	8396	Function not available for line scan cameras with perspective lenses
+1	8397	Die Segmentierung der Kalibrierplattenmarken schlug fehl
+0	8397	Segmentation of the calibration marks failed
+1	8398	Extraktion der Markenkonturen fehlgeschlagen
+0	8398	Extraction of the mark contours failed
+1	8399	Kein Suchmuster gefunden
+0	8399	No finder pattern could be found
+1	8400	Es müssen mindestens 3 Kalibrierpunkte angegeben werden
+0	8400	You have to indicate at least 3 calibration points
+1	8401	Inkonsistente Positionen der Suchmuster (Gespiegeltes Bild?)
+0	8401	Inconsistent finder pattern positions (image mirrored?)
+1	8402	Keine Kalibrierplatte gefunden
+0	8402	No calibration table found
+1	8403	Fehler beim Lesen der Kalibrierplattenbeschreibungsdatei
+0	8403	Error while reading calibration table description file
+1	8404	Minimaler Schwellwert bei Ellipsensuche unterschritten
+0	8404	Minimum threshold while searching for ellipses
+1	8405	Lesefehler / Formatfehler in Kalibrierplattenbeschreibungsdatei
+0	8405	Read error / format error in calibration table description file
+1	8406	Punkt kann nicht projiziert werden
+0	8406	Point cannot be projected
+1	8407	Fehler in inverser Projektion
+0	8407	Error in inverse projection
+1	8408	Kameraparameter-Datei konnte nicht geöffnet werden
+0	8408	Not possible to open camera parameter file
+1	8409	Formatfehler in Datei: kein Doppelpunkt
+0	8409	Format error in file: no colon
+1	8410	Formatfehler in Datei: 2. Doppelpunkt fehlt
+0	8410	Format error in file: 2. colon is missing
+1	8411	Formatfehler in Datei: Semiocolon fehlt
+0	8411	Format error in file: semicolon is missing
+1	8412	Kameraparameter(Pose)-Datei konnte nicht geöffnet werden
+0	8412	Not possible to open camera parameter (pose) file
+1	8413	Formatfehler in Kameraparameter(Pose)-Datei
+0	8413	Format error in camera parameter (pose) file
+1	8414	Kalibrierkörperbeschreibungsdatei konnte nicht geöffnet werden
+0	8414	Not possible to open calibration target description file
+1	8415	Postscript-File des Kalibrierkörpers konnte nicht geöffnet werden
+0	8415	Not possible to open postscript file of calibration target
+1	8416	Fehler bei der Vektornormierung
+0	8416	Error while normalizing the vector
+1	8417	Kalibrierkörperausgleich gescheitert
+0	8417	Fitting of calibration target failed
+1	8418	Keine nächste Marke gefunden
+0	8418	No next mark found
+1	8419	Normalgleichungssystem ist nicht zu lösen
+0	8419	Normal equation system is not solvable
+1	8420	Mittlerer quadratischer Fehler zu groß bei 3D-Markenposition
+0	8420	Average quadratic error is too big for 3D position of mark
+1	8421	Keine Ellipse bei Ausgleichsrechnung
+0	8421	Non elliptic contour
+1	8422	Falscher Parameterwert slvand()
+0	8422	Wrong parameter value slvand()
+1	8423	Falsche Funktionsergebnisse slvand()
+0	8423	Wrong function results slvand()
+1	8424	Markenabstand in Kalibrierkörperbeschreibungsdatei unmöglich
+0	8424	Distance of marks in calibration target description file is not possible
+1	8425	Angegebenes Flag für Freiheitsgrad ungültig
+0	8425	Specified flag for degree of freedom not valid
+1	8426	Minimaler Fehler wurde nicht unterschritten
+0	8426	Minimum error did not fall below
+1	8427	Falscher Typ in Pose (Rotation / Translation)
+0	8427	Wrong type in Pose (rotation / translation)
+1	8428	Bildgröße passt nicht zur Größenangabe in Kameraparametern)
+0	8428	Image size does not match the measurement in camera parameters
+1	8429	Punkt konnte nicht in das Zeilenkamerabild projiziert werden
+0	8429	Point could not be projected into linescan image
+1	8430	Durchmesser der Marken konnte nicht bestimmt werden
+0	8430	Diameter of calibration marks could not be determined
+1	8431	Orientierung der Kalibrierplatte konnte nicht bestimmt werden
+0	8431	Orientation of calibration plate could not be determined
+1	8432	Kalibrierplatte liegt nicht vollständig im Bild
+0	8432	Calibration plate does not lie completely inside the image
+1	8433	Anzahl der extrahierten Kalibriermarken ist nicht korrekt
+0	8433	Wrong number of calibration marks extracted
+1	8434	Unbekannter Parametergruppenname
+0	8434	Unknown name of parameter group
+1	8435	Brennweite darf nicht negativ sein
+0	8435	Focal length must be non-negative
+1	8436	Funktion für Kameras mit telezentrischem Objektiv nicht verfügbar
+0	8436	Function not available for cameras with telecentric lenses
+1	8437	Funktion für Zeilenkameras nicht verfügbar
+0	8437	Function not available for line scan cameras
+1	8438	Ellipse ist zum Punkt degeneriert
+0	8438	Ellipse is degenerated to a point
+1	8439	Es wurde keine Orientierungsmarkierung gefunden
+0	8439	No orientation mark found
+1	8440	Kamerakalibrierung ist nicht konvergiert
+0	8440	Camera calibration did not converge
+1	8441	Funktion für Kameras mit hyperzentrischem Objektiv nicht verfügbar
+0	8441	Function not available for cameras with hypercentric lenses
+1	8442	Punkt kann nicht verzeichnet werden
+0	8442	Point cannot be distorted
+1	8443	Falscher Kantenfilter für die Markenextraktion
+0	8443	Wrong edge filter for the mark extraction
+1	8495	Mehrdeutige Kalibrierung: Bitte mit verbesserten Eingabedaten neu kalibrieren!
+0	8495	Ambiguous calibration: Please, recalibrate with improved input data!
+1	8496	Pose des Kalibrierkörpers konnte nicht bestimmt werden!
+0	8496	Pose of calibration plate could not be determined!
+1	8497	Die Kalibrierung schlug fehl: Bitte überprüfen Sie die Eingabedaten und führen Sie die Kalibrierung erneut durch!
+0	8497	Calibration failed: Please check your input data and calibrate again!
+1	8498	Keine Beobachtungsdaten übergeben!
+0	8498	No observation data supplied!
+1	8499	Bei weniger als 4 Kameras muss das Kalibrierobjekt mindestens in einer Aufnahme von allen Kameras aufgenommen worden sein
+0	8499	The calibration object has to be seen at least once by every camera, if less than four cameras are used
+1	8444	Pixelgröße muss positiv sein
+0	8444	Pixel size must be positive
+1	8445	Tilt darf nicht außerhalb von 0° und 90° liegen
+0	8445	Tilt must be within the range of 0° and 90°
+1	8446	Rot darf nicht außerhalb von 0° und 360° liegen
+0	8446	Rot must be within the range of 0° and 360°
+1	8447	Ungültige Kameraparameter
+0	8447	Invalid camera parameters
+1	8448	Brennweite muss positiv sein
+0	8448	Focal length must be positive
+1	8449	Vergrößerungsmaßstab muss positiv sein
+0	8449	Magnification must be positive
+1	8450	Ungültiger Bildebenenabstand
+0	8450	Illegal image plane distance
+1	8451	Modell noch nicht optimiert - keine Ergebnisse abfragbar
+0	8451	Model not optimized yet - no results can be queried
+1	8452	Modell noch nicht nachbearbeitet - keine Zusatzergebnisse abfragbar
+0	8452	Model not postprocessed yet - no auxiliary results can be queried
+1	8453	Kalibrieraufbau: Sichtfelder überschneiden sich nicht
+0	8453	Calibration setup: fields of view do not intersect
+1	8454	Kameratyp und Kameraparameter inkompatibel
+0	8454	Camera type and camera parameters incompatible
+1	8455	Kalibrieraufbau: Kameratypen inkompatibel
+0	8455	Calibration setup: incompatible camera types
+1	8456	Kameratyp nicht unterstützt
+0	8456	Camera type not supported
+1	8457	Ungültiger Kamera-Index
+0	8457	Invalid camera index
+1	8458	Ungültiger Kalibrierobjekt-Index
+0	8458	Invalid calibration object index
+1	8459	Ungültiger Kalibrierobjekt-Pose-Index
+0	8459	Invalid calibration object pose index
+1	8460	Undefinierte Kamera
+0	8460	Undefined camera
+1	8461	Indices: mehrdeutige Beobachtungszuordnung
+0	8461	Indices: ambiguous observation index
+1	8462	Undefiniertes Kalibrierobjekt
+0	8462	Undefined calibration object
+1	8463	Ungültiges Dateiformat für Kalibrierdaten-Modell
+0	8463	Invalid file format for calibration data model
+1	8464	Die Version des Kalibrierdaten-Modells wird nicht unterstützt
+0	8464	The version of the calibration data model is not supported
+1	8465	Nullbewegung in Zeilenkameraparametern
+0	8465	Zero-motion in line scan camera parameters
+1	8466	Kalibrieraufbau: mehrere Kameras und/oder Kalibrierkörper nicht für Kameratyp unterstützt
+0	8466	Calibration setup: multiple cameras and/or calibration objects not supported for camera type
+1	8467	Unvollständige Beobachtungsdaten
+0	8467	Incomplete observation data
+1	8468	Ungültiges Dateiformat für Kamerasetup-Modell
+0	8468	Invalid file format for camera setup model
+1	8469	Die Version des Kamerasetup-Modells wird nicht unterstützt
+0	8469	The version of the camera setup model is not supported
+1	8470	Vollständige Beschreibung einer HALCON-Kalibrierplatte notwendig
+0	8470	Full HALCON calibration plate description required
+1	8471	Ungültiger Beobachtungs-Index
+0	8471	Invalid observation index
+1	8472	Serialisiertes Element enthält kein gültiges Kamerasetup-Modell
+0	8472	Serialized item does not contain a valid camera setup model
+1	8473	Serialisiertes Element enthält kein gültiges Kalibrierdaten-Modell
+0	8473	Serialized item does not contain a valid calibration data model
+1	8474	Ungültiger Tool-Pose-Index
+0	8474	Invalid tool pose index
+1	8475	Undefinierte Tool-Pose
+0	8475	Undefined tool pose
+1	8476	Eigenschaft oder Operation nicht unterstützt für diesen Kalibrierdaten-Modelltyp
+0	8476	Feature or operation not supported for current calibration data model type
+1	8477	Das Kamerasetup-Modell enthält eine uninitialisierte Kamera
+0	8477	The camera setup model contains an uninitialized camera
+1	8478	Die Hand-Auge Kalibrierung hat keine gültige Lösung gefunden
+0	8478	The hand-eye algorithm failed to find a valid solution
+1	8479	Ungültige Beobachtungs-Pose: set_calib_data_observ_pose kann nur mit Modellen für Kalibrierdaten aufgerufen werden, die für die Hand-Auge-Kalibrierung konfiguriert worden sind; bitte verwenden Sie find_calib_object oder set_calib_data_observ_points
+0	8479	Invalid observation pose: set_calib_data_observ_pose can only be called with calibration data models that have been configured for hand-eye-calibration; please use find_calib_object or set_calib_data_observ_points
+1	8480	Nicht genügend Kalibrierobjekt-Posen: Für die Hand-Auge-Kalibrierung sind mindestens drei Kalibrierobjekt-Posen notwendig
+0	8480	Not enough calibration object poses: For the hand-eye-calibration at least three calibration object poses are necessary
+1	8481	Undefinierter Kameratyp
+0	8481	Undefined camera type
+1	8482	Anzahl der Bildpaare ungleich Anzahl der Disparitätswerte
+0	8482	Number of image pairs does not correspond to the number of disparity values
+1	8483	Falscher Wert der Stereo-Model Parameter 'min_disparity' oder 'max_disparity'
+0	8483	Wrong value of stereo model parameter 'min_disparity' or 'max_disparity'
+1	8484	Kein Kamerapaar gesetzt mit set_stereo_model_image_pairs
+0	8484	No camera pair set by set_stereo_model_image_pairs
+1	8485	Kein rekonstruierter Punkt ist sichtbar mit Farbinformation
+0	8485	No reconstructed point is visible for coloring
+1	8486	Kein Kamerapaar liefert rekonstruierte Punkte (Bitte Parameter der Disparitätsmethode und Bounding Box überprüfen)
+0	8486	No camera pair yields reconstructed points (please check parameters of disparity method or bounding box)
+1	8487	Unterteilung der Bounding Box zu fein (Bitte den Parameter 'resolution' oder die Bounding Box anpassen)
+0	8487	Partitioning of bounding box is too fine (please adapt the parameter 'resolution' or the bounding box)
+1	8488	Der aus der Bounding Box und dem Parameter 'rectif_sub_sampling' berechnete Disparitätsbereich übersteigt den maximal zulässigen Bereich
+0	8488	Disparity range as calculated by the bounding box and the parameter 'rectif_sub_sampling' exceeds the maximum permitted
+1	8489	Der gesetzte Parameter wird von der ausgewählten Disparitätsmethode nicht unterstützt
+0	8489	The parameter to be set is not supported by the chosen disparity method
+1	8490	Eigenschaft oder Operation nicht unterstützt für diesen Stereomodelltyp
+0	8490	Feature or operation not supported for current stereo model type
+1	8491	Eigenschaft oder Operation wird nur in 'persistent'-Modus unterstützt
+0	8491	Feature or operation available only in 'persistent' mode
+1	8492	Ungültiger umschließender Quader
+0	8492	Invalid bounding box
+1	8493	Bildgrößen müssen mit den entsprechenden Kameraparametern aus dem Kalibrieraufbau übereinstimmen
+0	8493	Image sizes must be identical with the corresponding camera parameters from the camera setup
+1	8494	Umschließender Quader liegt teilweise oder komplett hinter (für hyperzentrische Objektive: vor) der Basislinie mindestens eines Kamerapaars
+0	8494	Bounding box lies partially or completely behind (for hypercentric lenses: in front of) the base line of at least one camera pair
+1	2800	Falsches Hardware-Informations-Dateiformat
+0	2800	Wrong hardware knowledge file format
+1	2801	Falsche Hardware-Informations-Dateiversion
+0	2801	Wrong hardware knowledge file version
+1	2802	Fehler beim Lesen der Hardware Information
+0	2802	Error while reading the hardware knowledge
+1	2803	Fehler beim Schreiben der Hardware Information
+0	2803	Error while writing the hardware knowledge
+1	2804	Tag in der Hardware-Informations-Datei nicht gefunden
+0	2804	Tag in hardware knowledge file not found
+1	2805	Keine CPU-Information in der Hardware Informations Datei gefunden
+0	2805	No CPU information in hardware knowledge file found
+1	2806	Keine AOP-Information in der Hardware Informations Datei gefunden
+0	2806	No aop information in hardware knowledge file found
+1	2807	Keine AOP-Information für diese HALCON Variante gefunden
+0	2807	No aop information for this HALCON variant found
+1	2808	Keine AOP-Information für diese HALCON Architektur gefunden
+0	2808	No aop information for this HALCON architecture found
+1	2809	Keine AOP-Information für gegebenen Operator gefunden
+0	2809	No aop information for specified Operator found
+1	2810	Unbekanntes AOP_Model
+0	2810	Unknown aop model
+1	2811	Falsche Tag Version in Hardware Informations Datei
+0	2811	Wrong tag derivate in hardware knowledge file
+1	2812	Interner Fehler in der Hardware Informationsbehandlung
+0	2812	Internal error while processing hardware knowledge
+1	2813	AOP Optimierung wurde abgebrochen
+0	2813	Optimizing aop was canceled
+1	2830	Unerlaubte Zugriffsart auf globale Variable
+0	2830	Wrong access to global variable
+1	2831	Verwendete globale Variable existiert nicht
+0	2831	Used global variable does not exist
+1	2832	Zugriff auf verwendete globale Variable über GLOBAL_ID nicht erlaubt
+0	2832	Used global variable not accessible via GLOBAL_ID
+1	2835	Zu terminierender HALCON-Server bearbeitet noch Auftrag
+0	2835	HALCON server to terminate is still working on a job
+1	2838	Hardware-Check zur Parallelisierung nicht möglich auf einem Ein-Prozessor-Rechner
+0	2838	Hardware check for parallelization not possible on a single-processor machine
+1	2839	Hardware-Check zur Parallelisierung nicht möglich mit Sequential HALCON (stattdessen muss Parallel HALCON verwendet werden)
+0	2839	Sequential HALCON does not support parallel hardware check (use Parallel HALCON instead)
+1	2837	Gesuchter HALCON-Software-Agent existiert nicht
+0	2837	No such HALCON software agent
+1	2840	Initialisierung des Agenten gescheitert
+0	2840	Initialization of agent failed
+1	2841	Terminierung des Agenten gescheitert
+0	2841	Termination of agent failed
+1	2842	Inkonsistente Hardware-Beschreibungsdatei
+0	2842	Inconsistent hardware description file
+1	2843	Inkonsistente Agenteninformationsdatei
+0	2843	Inconsistent agent information file
+1	2844	Inkonsistenz in Datei für Agentenwissen
+0	2844	Inconsistent agent knowledge file
+1	2845	Die Parallelisierungsinformation wurden nicht für die verwendete HALCON Version/Revision abgespeichert
+0	2845	The file with the parallelization information does not match to the currently HALCON version/revision
+1	2846	Kein Eintrag für den verwendeten Rechner in der Informationsdatei zur Parallelisierung gefunden
+0	2846	The file with the parallelization information does not match to the currently used machine
+1	2847	Inkonsistenz in Wissensbasis von HALCON-Software-Agenten
+0	2847	Inconsistent knowledge base of HALCON software agent
+1	2848	Unbekannter Kommunikationstyp
+0	2848	Unknown communication type
+1	2849	Unbekannter Nachrichtentyp für HALCON-Software-Agenten
+0	2849	Unknown message type for HALCON software agent
+1	2850	Fehler beim Abspeichern der Parallelisierungsinformation
+0	2850	Error while saving the parallelization knowledge
+1	2851	Falscher Typ bei Auftragsbeschreibung
+0	2851	Wrong type of work information
+1	2852	Falscher Typ bei Anwendungsbeschreibung
+0	2852	Wrong type of application information
+1	2853	Falscher Typ bei Erfahrungswert
+0	2853	Wrong type of experience information
+1	2854	Unbekannter Name für HALCON-Software-Agenten
+0	2854	Unknown name of HALCON software agent
+1	2855	Unbekannter Name und Kommunikationsadresse für HALCON-Software-Agenten
+0	2855	Unknown name and communication address of HALCON software agent
+1	2856	CPU-Vertreter (HALCON-Software-Agent) nicht erreichbar
+0	2856	CPU representative (HALCON software agent) not reachable
+1	2857	CPU verweigert Arbeit
+0	2857	CPU refuses work
+1	2858	Beschreibung einer Scheduling-Ressource nicht gefunden
+0	2858	Description of scheduling resource not found
+1	2859	Nicht verfügbare Funktion bei HALCON-Software-Agenten
+0	2859	Not accessible function of HALCON software agent
+1	2950	Falsches Synchronisationsobjekt
+0	2950	Wrong synchronization object
+1	2952	Falsches Threadobjekt
+0	2952	Wrong thread object
+1	2953	Eingabeobjekt Parameter ist nicht initialisiert
+0	2953	Input Object was not initialized
+1	2954	Eingabecontrol Parameter ist nicht initialisiert
+0	2954	Input control parameter is not initialized
+1	2955	Ausgabeobjekt Parameter ist nicht initialisiert
+0	2955	Output Object parameter is not initialized
+1	2956	Ausgabecontrol Parameter ist nicht initialisiert
+0	2956	Output control parameter is not initialized
+1	2890	Warteoperation für Message-Queue abgebrochen
+0	2890	Message queue wait operation canceled
+1	2891	Message-Queue overflow
+0	2891	Message queue overflow
+1	2892	Message-Queue wird während des Versuchs diese aufzuräumen noch in anderen Threads verwendet
+0	2892	Threads still wait on message queue while clearing it
+1	2893	Ungültiges Dateiformat für eine Nachricht
+0	2893	Invalid file format for a message
+1	2894	Key nicht in Dictionary enthalten
+0	2894	Dictionary does not contain requested key
+1	2895	Tupel in Dictionary hat die falsche Länge
+0	2895	Tuple in dictionary has incorrect length
+1	2896	Tupel in Dictionary hat den falschen Typ
+0	2896	Tuple in dictionary is of incorrect type
+1	2897	Invalider Index für Tupel in Dictionary
+0	2897	Invalid index for dict tuple
+1	2970	pThread-Erzeugung gescheitert
+0	2970	creation of pthread failed
+1	2971	pThread-detach gescheitert
+0	2971	pthread-detach failed
+1	2972	pThread-join gescheitert
+0	2972	pthread-join failed
+1	2973	Initialisierung einer Mutex-Variable gescheitert
+0	2973	Initialization of mutex variable failed
+1	2974	Löschen einer Mutex-Variable gescheitert
+0	2974	Deletion of mutex variable failed
+1	2975	Sperren einer Mutex-Variable gescheitert
+0	2975	Lock of mutex variable failed
+1	2976	Freigeben einer Mutex-Variable gescheitert
+0	2976	Unlock of mutex variable failed
+1	2977	Signalisieren einer Pthread-Condition-Variable gescheitert
+0	2977	Failed to signal pthread condition variable
+1	2978	Warten auf Pthread-Condition-Variable gescheitert
+0	2978	Failed to wait for pthread condition variable
+1	2979	Initialisieren einer Pthread-Condition-Variable gescheitert
+0	2979	Failed to init pthread condition variable
+1	2980	Freigeben einer Pthread-Condition-Variable gescheitert
+0	2980	Failed to destroy pthread condition variable
+1	2981	Signalisieren eines Events gescheitert
+0	2981	Failed to signal event
+1	2982	Warten auf einen Event gescheitert
+0	2982	Failed to wait for an event
+1	2983	Initialisieren eines Events gescheitert
+0	2983	Failed to init an event
+1	2984	Freigeben eines Events gescheitert
+0	2984	Failed to destroy an event
+1	2989	Warten an einer Barriere abgebrochen
+0	2989	Aborted waiting at a barrier
+1	2994	Initialisieren eines Barriers gescheitert
+0	2994	Failed to init a barrier
+1	2995	Warten an einer Barrier gescheitert
+0	2995	Failed to wait at a barrier
+1	2996	Freigeben eines Barriers gescheitert
+0	2996	Failed to destroy a barrier
+1	2985	Erzeugen eines TSD Schlüssels gescheitert
+0	2985	Failed to create a tsd key
+1	2986	Setzen eines TSD Schlüssels gescheitert
+0	2986	Failed to set a tsd key
+1	2987	Erfragen eines TSD Schlüssels gescheitert
+0	2987	Failed to get a tsd key
+1	2988	Löschen eines TSD Schlüssels gescheitert
+0	2988	Failed to free a tsd key
+1	9700	Es verwenden noch mehr als ein User-Thread HALCON Ressourcen während des Entladens der HALCON Bibliothek
+0	9700	More than one user thread still uses HALCON resources during finalization
+1	2991	Kommunikationspartner nicht angemeldet
+0	2991	Communication partner not checked in
+1	2992	Neustart des Kommunikationssystems nicht möglich solange es arbeitet
+0	2992	You can not start the communication system while running it
+1	2993	Kommunikationspartner nicht angemeldet
+0	2993	Communication partner not checked in
+1	2990	'Freiliste' leer beim Scheduling
+0	2990	'Free list' is empty while scheduling
+1	20	Operator abgebrochen durch Benutzer
+0	20	Operator canceled by user
+1	21	Operator abgebrochen
+0	21	Operator canceled
+1	22	Operator abgebrochen durch interrupt_operator
+0	22	Operator canceled by interrupt_operator
+1	23	Operator abgebrochen durch benutzerdefiniertes Timeout
+0	23	Operator canceled by userset timeout
+1	5	Operator fehlgeschlagen (FAIL)
+0	5	Operator failed (FAIL)
+1	2	Operator erfolgreich (H_MSG_OK)
+0	2	Operator successful (H_MSG_OK)
+1	2	Operatorergebnis: true
+0	2	Operator result: true
+1	3	Operatorergebnis: false
+0	3	Operator result: false
+1	4	Operatorergebnis: VOID
+0	4	Operator result: VOID
+1	6	Sehnen nicht sortiert
+0	6	Chords not sorted
+1	7	Sehnen nicht gepackt
+0	7	Chords not packed
+1	8	Datenbank: Ende der Relation erreicht
+0	8	Data base: end of relation reached
+1	9	Datenbank: Ende der Sequenz erreicht
+0	9	Data base: end of sequence reached
+1	10	Mauszeiger ist außerhalb des Fensters
+0	10	Mouse pointer outside the window
+1	11	Lauflängenkodierung nicht sortiert
+0	11	Run length coding not sorted
+1	12	Lauflängenkodierung nicht gepackt
+0	12	Run length coding not packed
+1	3325	Fehler bei der Cluster-Initialisierung des K-Means-Algorithmus
+0	3325	Error in cluster initialization of the K-Mean algorithm
+1	7987	Interner Fehler bei der Berechnung der Out-of-Distribution Detection
+0	7987	Internal error in the calculation of the out-of-distribution detection
+1	7988	Operation macht Out-of-Distribution Detection ungültig.
+0	7988	Operation invalidates out-of-distribution detection.

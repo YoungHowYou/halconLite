@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface>
+</interface>
+<body>
+<l>t := [10,20,30]</l>
+<l>t[1] := 99</l>
+<l>t[5] := 7</l>
+<l>s := ['a','b']</l>
+<l>s[4] := 'z'</l>
+<l>u := []</l>
+<l>u[0] := 1</l>
+<l>v := [1,2,3]</l>
+<l>v[[0,2]] := [7,8]</l>
+<l>w := [1,2,3,4]</l>
+<l>w[1:2] := 0</l>
+<l>k := 2</l>
+<l>vi := [10,20,30]</l>
+<l>vi[k] := 55</l>
+<l>d := [1,2,3]</l>
+<l>d[1] := 1.5</l>
+<l>sc := 5</l>
+<l>sc[0] := 1</l>
+<l>grow := [1.5,2.5]</l>
+<l>grow[3] := 1</l>
+<l>multi := [1,2,3]</l>
+<l>multi[[0,2]] := 9</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

@@ -1,0 +1,842 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c></c>
+<c></c>
+<l>param_create (ParmDict)</l>
+<l>* read_dict ('C:/Users/njsc/Desktop/新建文本文档.json', [], [], ParmDict)</l>
+<c></c>
+<l>Detection_init (ParmDict, ResourceDictHandle, ParmDict, Exception)</l>
+<c></c>
+<l>read_image (Bottom1, './testimages/bottom1-50.png')</l>
+<l>read_image (Bottom2, './testimages/bottom2-500.png')</l>
+<l>read_image (Bottom3, './testimages/bottom3-50.png')</l>
+<l>read_image (Top1, './testimages/top1-100.png')</l>
+<l>read_image (Top2, './testimages/top2-500.png')</l>
+<l>read_image (Top3, './testimages/top3-300.png')</l>
+<c></c>
+<c></c>
+<c></c>
+<l>concat_obj (Bottom1, Bottom2, ObjectsConcat)</l>
+<l>concat_obj (ObjectsConcat, Bottom3, Bottom)</l>
+<c></c>
+<c></c>
+<l>concat_obj (Top1, Top2, ObjectsConcat)</l>
+<l>concat_obj (ObjectsConcat, Top3, Top)</l>
+<l>concat_obj (Top, Bottom, ObjectsConcat)</l>
+<l>* decompose3 (Image, Image, Image2, Image3)</l>
+<l>IDTime:='123456'</l>
+<l>for Index := 1 to 5 by 1</l>
+<c>    </c>
+<l>* convert_image_type (ObjectsConcat, ObjectsConcat, 'uint2')</l>
+<l>Detection_process (ObjectsConcat, SaveImage, DispImage, IDTime, ParmDict, ResourceDictHandle, AllQuality, OutParmDict, Exception)</l>
+<l>endfor</l>
+<l>param_to_json (ParmDict, Json)</l>
+<l>parm_ui_show (Json, 3, JsonOut, Cancelled)</l>
+<l>json_to_param (JsonOut, ParmDict)</l>
+<c></c>
+<c></c>
+<c></c>
+<l>* write_dict (AllQuality, 'D:/desk/source/划伤/结果.json', [], [])</l>
+<l>* write_dict (ParmDict, 'D:/desk/source/划伤/参数.json', [], [])</l>
+<c></c>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="LogException">
+<interface>
+<ic>
+<par name="Exception" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Ex" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<l>        Ex:=Exception[0]+' '+Exception[2]+'在'+Exception[7] + '函数的'+Exception[5]+'算子'+Exception[4]+'行'//导出c#时请使用下面的代码</l>
+<c>        *hv_Ex = new HTuple();</c>
+<c>        *hv_Ex.Dispose();</c>
+<c>        *using (HDevDisposeHelper dh = new HDevDisposeHelper())</c>
+<c>        *{</c>
+<c>        *    hv_Ex = hv_Exception.OArr[1].ToString();</c>
+<c>        *}</c>
+<l>return ()</l>
+</body>
+<docu id="LogException">
+<parameters>
+<parameter id="Ex"/>
+<parameter id="Exception"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="analyse_Shape_Class_Dll">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+</io>
+<ic>
+<par name="G_ParmDict" base_type="ctrl" dimension="0"/>
+<par name="AllQualitys" base_type="ctrl" dimension="0"/>
+<par name="IDTime" base_type="ctrl" dimension="0"/>
+<par name="RegionDictHandle" base_type="ctrl" dimension="0"/>
+<par name="Grade" base_type="ctrl" dimension="0"/>
+</ic>
+</interface>
+<body>
+<l>get_dict_param (RegionDictHandle, 'keys', [], XidiName)</l>
+<l>for xidiIndex := 0 to |XidiName|-1 by 1</l>
+<l>    get_dict_object(Region,RegionDictHandle, XidiName[xidiIndex])</l>
+<l>    connection (Region, ConnectedRegions)</l>
+<l>    LoadParams (G_ParmDict, ['Check parameters', XidiName[xidiIndex]+Grade, 'Area filter'], 0, 1000, 3, 'int', [0,25000000], AreaVal)</l>
+<c></c>
+<c>    </c>
+<l>    select_shape (ConnectedRegions, SelectedRegions, 'area', 'and', AreaVal, 25000000)</l>
+<l>    union1 (SelectedRegions, RegionUnion)</l>
+<l>    connection (RegionUnion, ConnectedRegions1)</l>
+<l>    region_features (ConnectedRegions1, 'area', AreaValue)</l>
+<l>    LoadParams (G_ParmDict, ['Check parameters', XidiName[xidiIndex]+Grade, 'Maximum allowed area'], 0, 1000, 1, 'int', [0,25000000], MaxAreaVal)</l>
+<l>    LoadParams (G_ParmDict, ['Check parameters', XidiName[xidiIndex]+Grade, 'Allowed total area'], 0, 1000, 1, 'int', [0,25000000], SumAreaVal)</l>
+<l>    LoadParams (G_ParmDict, ['Check parameters', XidiName[xidiIndex]+Grade, 'Allowed number'], 0, 1000, 1, 'int', [0,25000000], NumVal)</l>
+<l>    LoadParams (G_ParmDict, ['Check parameters', XidiName[xidiIndex]+Grade, 'Maximum allowed length'], 0, 1000, 1, 'int', [0,25000000], outer_radiusVal)</l>
+<l>    region_features (ConnectedRegions1, 'outer_radius', outer_radiusValue)</l>
+<l>    OKorNG := 1</l>
+<l>    try</l>
+<l>        if (max(AreaValue)&gt;MaxAreaVal               or \
+            sum(AreaValue)&gt;SumAreaVal               or \
+            max(outer_radiusValue)&gt;outer_radiusVal or \
+            |AreaValue|-1&gt;NumVal)</l>
+<c></c>
+<l>            OKorNG := 0</l>
+<l>        endif</l>
+<l>    catch (Exception)</l>
+<l>        AreaValue := 0</l>
+<l>        outer_radiusValue:=0</l>
+<l>    endtry</l>
+<l>    Set_Quality_Dll (Image, SelectedRegions, IDTime, OKorNG, ['Num','Max area','total area','Max Length'], \
+                [|AreaValue|-1,max(AreaValue),sum(AreaValue),max(outer_radiusValue)], \
+                Quality)</l>
+<l>    set_dict_tuple (AllQualitys, XidiName[xidiIndex]+Grade, Quality)</l>
+<l>endfor</l>
+<l>return ()  </l>
+</body>
+<docu id="analyse_Shape_Class_Dll">
+<parameters>
+<parameter id="AllQualitys"/>
+<parameter id="G_ParmDict"/>
+<parameter id="Grade"/>
+<parameter id="IDTime"/>
+<parameter id="Image"/>
+<parameter id="RegionDictHandle"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="Set_Quality_Dll">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+<par name="SelectedRegions" base_type="iconic" dimension="0"/>
+</io>
+<ic>
+<par name="TimeID" base_type="ctrl" dimension="0"/>
+<par name="OKorNG" base_type="ctrl" dimension="0"/>
+<par name="Names" base_type="ctrl" dimension="0"/>
+<par name="Vals" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Quality" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c></c>
+<l>create_dict (Quality)</l>
+<l>set_dict_tuple (Quality, 'Quality', OKorNG)</l>
+<l>create_dict (AllRegionDict)</l>
+<l>try</l>
+<l>    region_features (SelectedRegions, 'area', area)</l>
+<l>    if(area!=0)</l>
+<l>        connection (SelectedRegions, ConnectedRegions)</l>
+<l>        count_obj (ConnectedRegions, Number)</l>
+<l>        for n:=1 to Number by 1</l>
+<l>            create_dict (RegionDict)</l>
+<l>            select_obj (ConnectedRegions, ObjectSelected, n)</l>
+<l>            region_features (ObjectSelected, ['row','column','outer_radius'], Value)</l>
+<l>            set_dict_tuple (RegionDict, 'Y', Value[0])</l>
+<l>            set_dict_tuple (RegionDict, 'X', Value[1])</l>
+<l>            set_dict_tuple (RegionDict, 'R', Value[2])</l>
+<l>            set_dict_tuple (AllRegionDict, 'Region'+n, RegionDict)</l>
+<l>        endfor</l>
+<l>    else</l>
+<c>        </c>
+<c>       </c>
+<l>    endif</l>
+<l>catch (Exception)</l>
+<c>    </c>
+<l>endtry</l>
+<c></c>
+<l>for Index := 0 to |Names|-1 by 1</l>
+<l>    set_dict_tuple (Quality, Names[Index], Vals[Index])</l>
+<l>endfor</l>
+<l>    set_dict_tuple (Quality, 'AllRegion', AllRegionDict)</l>
+<c></c>
+<l>return ()</l>
+</body>
+<docu id="Set_Quality_Dll">
+<parameters>
+<parameter id="Image">
+<description lang="zh_CN">检测的图像</description>
+<multichannel>optional</multichannel>
+<multivalue>false</multivalue>
+<sem_type>image</sem_type>
+<type_list>
+<item>byte</item>
+<item>int1</item>
+<item>int2</item>
+<item>uint2</item>
+<item>int4</item>
+<item>int8</item>
+<item>real</item>
+<item>cyclic</item>
+<item>direction</item>
+<item>complex</item>
+<item>vector_field</item>
+</type_list>
+</parameter>
+<parameter id="Names">
+<default_type>string</default_type>
+<description lang="zh_CN">缺陷属性名</description>
+<mixed_type>false</mixed_type>
+<multivalue>optional</multivalue>
+<sem_type>string</sem_type>
+<type_list>
+<item>string</item>
+</type_list>
+</parameter>
+<parameter id="OKorNG">
+<default_type>integer</default_type>
+<description lang="zh_CN">1为good,2为NG，要分级的话以此类推</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>integer</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+<value_max>0</value_max>
+</parameter>
+<parameter id="Quality"/>
+<parameter id="SelectedRegions">
+<description lang="zh_CN">检测出的缺陷</description>
+<multivalue>false</multivalue>
+<sem_type>region</sem_type>
+</parameter>
+<parameter id="TimeID">
+<default_type>integer</default_type>
+<description lang="zh_CN">数据库的ID</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>integer</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+</parameter>
+<parameter id="Vals">
+<description lang="zh_CN">缺陷属性值</description>
+<sem_type>any</sem_type>
+</parameter>
+</parameters>
+</docu>
+</procedure>
+<procedure name="Detection_process">
+<interface>
+<io>
+<par name="Image" base_type="iconic" dimension="0"/>
+</io>
+<oo>
+<par name="SaveImage" base_type="iconic" dimension="0"/>
+<par name="DispImage" base_type="iconic" dimension="0"/>
+</oo>
+<ic>
+<par name="IDTime" base_type="ctrl" dimension="0"/>
+<par name="ParmDict" base_type="ctrl" dimension="0"/>
+<par name="ResourceDictHandle" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="AllQuality" base_type="ctrl" dimension="0"/>
+<par name="OutParmDict" base_type="ctrl" dimension="0"/>
+<par name="Ex" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<l>try</l>
+<c></c>
+<l>    Ex:=[]</l>
+<c></c>
+<l>    get_dict_tuple (ResourceDictHandle,'DictHandleCPU', DictHandleCPU)</l>
+<l>    get_dict_tuple (ResourceDictHandle,'ModelHandleCPU', ModelHandleCPU)</l>
+<l>    get_dict_tuple (ResourceDictHandle,'ModelHandleGPU', ModelHandleGPU)</l>
+<l>    get_dict_tuple (ResourceDictHandle,'DictHandleGPU', DictHandleGPU)</l>
+<c></c>
+<l>    create_dict (AllQualitys)</l>
+<l>    set_dict_tuple (AllQualitys, 'ID', IDTime)//准备好ID</l>
+<l>    create_dict (RegionDict)</l>
+<c></c>
+<c>    </c>
+<c>    </c>
+<c>    </c>
+<c>    **********准备检测************</c>
+<l>    select_obj (Image,TOP1, 1)//输入的是一个图像数组，这边要按opencv的方式改</l>
+<l>    select_obj (Image, TOP2, 2)//输入的是一个图像数组，这边要按opencv的方式改</l>
+<l>    select_obj (Image, TOP3, 3)//输入的是一个图像数组，这边要按opencv的方式改</l>
+<l>    compose3 (TOP1, TOP2, TOP3, TOP)</l>
+<l>    select_obj (Image,Bottom1, 4)//输入的是一个图像数组，这边要按opencv的方式改</l>
+<l>    select_obj (Image, Bottom2, 5)//输入的是一个图像数组，这边要按opencv的方式改</l>
+<l>    select_obj (Image, Bottom3, 6)//输入的是一个图像数组，这边要按opencv的方式改</l>
+<l>    compose3 (Bottom1, Bottom2, Bottom3, Bottom)</l>
+<c>   </c>
+<l>    set_dict_object (TOP, DictHandleCPU, 'InputImage')</l>
+<l>    set_dict_object (Bottom, DictHandleGPU, 'InputImage')</l>
+<l>    par_start&lt;ThreadIDGPU&gt; : yolo_seg_detect (ModelHandleGPU,DictHandleGPU)</l>
+<l>    par_start&lt;ThreadIDCPU&gt; :yolo_seg_detect (ModelHandleCPU, DictHandleCPU)</l>
+<l>    par_join ([ThreadIDCPU,ThreadIDGPU])</l>
+<c>    </c>
+<l>    Get_Rgion (BottombinImage, DictHandleGPU)</l>
+<l>    Get_Rgion (TOPbinImage, DictHandleCPU)</l>
+<c></c>
+<c>    </c>
+<l>    blob (TOPbinImage, TOPbinImage, TOPbinImage, ImageAligned1, RegionUnion1, [], 'front', RegionDict)</l>
+<c> </c>
+<c>    </c>
+<l>    blob (BottombinImage, BottombinImage, BottombinImage, ImageAligned2, RegionUnion2, [], 'back', RegionDict)</l>
+<c></c>
+<l>    analyse_Shape_Class_Dll (Bottom, ParmDict, AllQualitys, IDTime, RegionDict, '')</l>
+<c></c>
+<c>    </c>
+<c>    </c>
+<l>    Draw_Image (TOP, RegionUnion1, Image1)//给缺陷绘制位置，用opencv配合cvr库实现</l>
+<l>    Draw_Image (Bottom, RegionUnion2, Image2)//给缺陷绘制位置，用opencv配合cvr库实现</l>
+<c>    **两张图合并这部分用opencv实现</c>
+<l>    concat_obj (Image1, Image2, ObjectsConcat)</l>
+<l>    tile_images (ObjectsConcat, TiledImage, 1, 'vertical')</l>
+<c>    **两张图合并这部分用opencv实现</c>
+<c></c>
+<l>    OutParmDict:=ParmDict</l>
+<c>    </c>
+<c>    </c>
+<c>    </c>
+<c>    </c>
+<l>    AllQuality:=AllQualitys</l>
+<l>    SaveImage:=Image</l>
+<l>    DispImage:=TiledImage</l>
+<c></c>
+<l>catch (Exception)</l>
+<l>    LogException (Exception, Ex)</l>
+<c></c>
+<l>endtry</l>
+<l>return ()</l>
+</body>
+<docu id="Detection_process">
+<parameters>
+<parameter id="AllQuality"/>
+<parameter id="DispImage"/>
+<parameter id="Ex"/>
+<parameter id="IDTime"/>
+<parameter id="Image"/>
+<parameter id="OutParmDict"/>
+<parameter id="ParmDict"/>
+<parameter id="ResourceDictHandle"/>
+<parameter id="SaveImage"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="Detection_init">
+<interface>
+<ic>
+<par name="ParmDict" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="ResourceDictHandle" base_type="ctrl" dimension="0"/>
+<par name="outJson" base_type="ctrl" dimension="0"/>
+<par name="Ex" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c></c>
+<l>try  </l>
+<c></c>
+<l>    create_dict (ResourceDictHandle)</l>
+<c> </c>
+<c>    * 模型参数（键名与 C++ 侧 Model 参数树一致）</c>
+<l>    LoadParams (ParmDict, ['Model', 'Path'], 0, './config/AlgConfig/task1_best.xml', 3, 'string', [], ModelPath)</l>
+<l>    LoadParams (ParmDict, ['Model', 'Confidence threshold'], 0, 0.65, 3, 'float', [0,1], ConfThreshold)</l>
+<l>    LoadParams (ParmDict, ['Model', 'Mask threshold'], 0, 0.65, 3, 'float', [0,1], MaskThreshold)</l>
+<l>    LoadParams (ParmDict, ['Model', 'NMS threshold'], 0, 0.45, 3, 'float', [0,1], NMSThreshold)</l>
+<c>    </c>
+<l>    create_dict (DictHandleCPU)</l>
+<l>    set_dict_tuple (DictHandleCPU, '工程路径', ModelPath)</l>
+<l>    Device := 'CPU'  // CPU / GPU / NPU</l>
+<c></c>
+<l>    set_dict_tuple (DictHandleCPU, '使用设备', Device)</l>
+<l>    set_dict_tuple (DictHandleCPU, 'ConfThreshold', ConfThreshold)</l>
+<l>    set_dict_tuple (DictHandleCPU, 'MaskThreshold', MaskThreshold)</l>
+<l>    set_dict_tuple (DictHandleCPU, 'NMSThreshold', NMSThreshold) // 仅 raw（end2end=False）模型需要</l>
+<l>    OpenvinoLoadModel (DictHandleCPU, ModelHandleCPU)</l>
+<l>    set_dict_tuple (ResourceDictHandle,'DictHandleCPU', DictHandleCPU)</l>
+<l>    set_dict_tuple (ResourceDictHandle,'ModelHandleCPU', ModelHandleCPU)</l>
+<c>    </c>
+<l>     create_dict (DictHandleGPU)</l>
+<l>    set_dict_tuple (DictHandleGPU, '工程路径', ModelPath)</l>
+<l>    Device := 'GPU'  // CPU / GPU / NPU</l>
+<c></c>
+<l>    set_dict_tuple (DictHandleGPU, '使用设备', Device)</l>
+<l>    set_dict_tuple (DictHandleGPU, 'ConfThreshold', ConfThreshold)</l>
+<l>    set_dict_tuple (DictHandleGPU, 'MaskThreshold', MaskThreshold)</l>
+<l>    set_dict_tuple (DictHandleGPU, 'NMSThreshold', NMSThreshold) // 仅 raw（end2end=False）模型需要</l>
+<l>    OpenvinoLoadModel (DictHandleGPU, ModelHandleGPU)</l>
+<l>    set_dict_tuple (ResourceDictHandle,'ModelHandleGPU', ModelHandleGPU)</l>
+<l>    set_dict_tuple (ResourceDictHandle,'DictHandleGPU', DictHandleGPU)</l>
+<c></c>
+<l>    outJson:=ParmDict</l>
+<l>catch (Exception)</l>
+<l>    LogException (Exception, Ex)//这个函数你不用复现就是用来输出报错的你不用按halcon的来</l>
+<c></c>
+<l>endtry</l>
+<l>return ()</l>
+</body>
+<docu id="Detection_init">
+<parameters>
+<parameter id="Ex"/>
+<parameter id="ParmDict"/>
+<parameter id="ResourceDictHandle"/>
+<parameter id="outJson"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="LoadParams">
+<interface>
+<ic>
+<par name="Parmsetting" base_type="ctrl" dimension="0"/>
+<par name="level" base_type="ctrl" dimension="0"/>
+<par name="n" base_type="ctrl" dimension="0"/>
+<par name="DefaultValue" base_type="ctrl" dimension="0"/>
+<par name="Competence" base_type="ctrl" dimension="0"/>
+<par name="Type" base_type="ctrl" dimension="0"/>
+<par name="Limit" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="Value" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<l>global tuple G_ParmDict</l>
+<c></c>
+<c></c>
+<l>if (n&lt;|level|)</l>
+<l>    get_dict_param (Parmsetting, 'key_exists', level[n], IsModelDictExists)</l>
+<l>    if (IsModelDictExists=0)</l>
+<l>        create_dict (model)</l>
+<l>        set_dict_tuple (Parmsetting, level[n], model)</l>
+<l>        LoadParams (model, level, n+1, DefaultValue, Competence, Type, Limit, Value)</l>
+<l>    else</l>
+<l>        get_dict_tuple (Parmsetting, level[n], model)</l>
+<l>        LoadParams (model, level, n+1, DefaultValue, Competence, Type, Limit, Value)</l>
+<l>    endif</l>
+<l>else</l>
+<l>    get_dict_param (Parmsetting, 'key_exists', 'Value', IsModelDictExists)</l>
+<c>    </c>
+<l>    if (IsModelDictExists=0)</l>
+<c>        </c>
+<l>        set_dict_tuple (Parmsetting, 'Competence', Competence)</l>
+<l>        set_dict_tuple (Parmsetting, 'Type', Type)</l>
+<l>        set_dict_tuple (Parmsetting, 'Limit', Limit)</l>
+<c>        *判断布尔类型********************************************************************</c>
+<l>        if(Type='bool' )</l>
+<l>            if( DefaultValue='FALSE' or DefaultValue='TRUE')</l>
+<c>        </c>
+<l>            else</l>
+<l>                DefaultValue:='TRUE'</l>
+<l>            endif</l>
+<l>        endif</l>
+<c>        *********************************************************************</c>
+<l>        set_dict_tuple (Parmsetting, 'Value', DefaultValue)</l>
+<l>        get_dict_tuple (Parmsetting, 'Value', Value)</l>
+<l>    else</l>
+<l>        get_dict_tuple (Parmsetting, 'Value', Value)</l>
+<l>    endif</l>
+<c>    *判断数组类型********************************************************************</c>
+<l>    if(Type='int[]' or Type='float[]'or  Type= 'string[]')</l>
+<c>        </c>
+<l>        tuple_type (Value, ValueType)</l>
+<l>        if(ValueType=4)</l>
+<l>            tuple_split (Value, '[,]', Value)</l>
+<l>            if(Type='int[]' or Type='float[]')</l>
+<l>                tuple_number (Value, Value)</l>
+<l>            endif</l>
+<l>        elseif(ValueType=16)</l>
+<l>            get_dict_param (Value, 'keys', [], GenParamValue)</l>
+<l>            Values:=[]</l>
+<l>            for Index := 0 to |GenParamValue|-1 by 1</l>
+<l>                get_dict_tuple (Value, GenParamValue[Index], Tuple)</l>
+<l>                Values:=[Values,Tuple]</l>
+<l>            endfor</l>
+<l>           Value:=Values</l>
+<l>        endif</l>
+<c></c>
+<l>    endif</l>
+<c>    *********************************************************************</c>
+<c></c>
+<c>    </c>
+<l>endif</l>
+<c></c>
+<l>return ()</l>
+</body>
+<docu id="LoadParams">
+<parameters>
+<parameter id="Competence">
+<default_type>integer</default_type>
+<default_value>1</default_value>
+<description lang="zh_CN">管理权限，这个权限有三级，”操作员”（1），”工程师”（2），”厂商”（3）,拥有不同密码，密码在config文件下明码修改，输入对应密码后显示对应参数。</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>integer</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+<value_list>
+<item>1</item>
+<item>2</item>
+<item>3</item>
+</value_list>
+<value_max>3</value_max>
+<value_min>1</value_min>
+</parameter>
+<parameter id="DefaultValue">
+<description lang="zh_CN">没有参数时输出的默认值</description>
+<sem_type>any</sem_type>
+</parameter>
+<parameter id="Limit">
+<description lang="zh_CN">参数限制，在参数类型是数字类时做大小限制的限制，是一个数组，第 一位最小值，第二位是最大值，参数类型是枚举时该参数为被枚举所有元 素</description>
+<multivalue>optional</multivalue>
+<sem_type>any</sem_type>
+</parameter>
+<parameter id="Parmsetting">
+<mixed_type>false</mixed_type>
+<sem_type>dict</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+</parameter>
+<parameter id="Type">
+<default_type>string</default_type>
+<default_value>int</default_value>
+<description lang="zh_CN">当你解析好界面上的参数["Value"]以什么数据类型 输出，详见附录“数据类型与控件对应”</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>string</sem_type>
+<type_list>
+<item>string</item>
+</type_list>
+<value_list>
+<item>'int'</item>
+<item>'float'</item>
+<item>'bool'</item>
+<item>'int[]'</item>
+<item>'float[]'</item>
+<item>'string'</item>
+<item>'string[]'</item>
+<item>'string_enum'</item>
+<item>'int_enum'</item>
+<item>'float_enum'</item>
+<item>'path'</item>
+<item>'directory'</item>
+</value_list>
+</parameter>
+<parameter id="Value"/>
+<parameter id="level">
+<default_type>string</default_type>
+<default_value>['检测参数','隐裂','面积筛子']</default_value>
+<description lang="zh_CN">多级目录，数组表示只能用字符串数组</description>
+<mixed_type>false</mixed_type>
+<multivalue>optional</multivalue>
+<sem_type>string</sem_type>
+<type_list>
+<item>string</item>
+</type_list>
+</parameter>
+<parameter id="n">
+<default_type>integer</default_type>
+<default_value>0</default_value>
+<description lang="zh_CN">递归参数，不可变只能0</description>
+<mixed_type>false</mixed_type>
+<multivalue>false</multivalue>
+<sem_type>integer</sem_type>
+<type_list>
+<item>integer</item>
+</type_list>
+<value_list>
+<item>0</item>
+</value_list>
+</parameter>
+</parameters>
+</docu>
+</procedure>
+<procedure name="feature_create">
+<interface>
+<io>
+<par name="ImageRef" base_type="iconic" dimension="0"/>
+</io>
+<ic>
+<par name="Detector" base_type="ctrl" dimension="0"/>
+<par name="NFeatures" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="DictRef" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c>* 制作模板：模板图做特征检测，关键点与描述子写进字典 DictRef</c>
+<c>*   Detector = 'orb' / 'akaze' / 'sift'</c>
+<c>*   NFeatures 只对 orb / sift 有效；Threshold 只对 akaze 有效</c>
+<l>create_dict (DictRef)</l>
+<c></c>
+<l>set_dict_object (ImageRef, DictRef, 'InputImage')</l>
+<l>set_dict_tuple (DictRef, 'NFeatures', NFeatures)</l>
+<l>set_dict_tuple (DictRef, 'Threshold', 0.003)</l>
+<l>if (Detector == 'orb')</l>
+<l>    cv_orb_detect (DictRef)</l>
+<l>elseif (Detector == 'akaze')</l>
+<l>    cv_akaze_detect (DictRef)</l>
+<l>else</l>
+<l>    cv_sift_detect (DictRef)</l>
+<l>endif</l>
+<l>return ()</l>
+</body>
+<docu id="feature_create">
+<parameters>
+<parameter id="Detector"/>
+<parameter id="DictRef"/>
+<parameter id="ImageRef"/>
+<parameter id="NFeatures"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="feature_find">
+<interface>
+<io>
+<par name="ImageTarget" base_type="iconic" dimension="0"/>
+</io>
+<ic>
+<par name="DictRef" base_type="ctrl" dimension="0"/>
+<par name="Detector" base_type="ctrl" dimension="0"/>
+<par name="RatioThresh" base_type="ctrl" dimension="0"/>
+<par name="RansacThreshold" base_type="ctrl" dimension="0"/>
+</ic>
+<oc>
+<par name="HomMat2D" base_type="ctrl" dimension="0"/>
+<par name="NumGoodMatches" base_type="ctrl" dimension="0"/>
+<par name="InlierCount" base_type="ctrl" dimension="0"/>
+</oc>
+</interface>
+<body>
+<c>* 匹配：目标图特征检测 -&gt; BF 匹配（Lowe 比值测试）-&gt; RANSAC 部分仿射估计</c>
+<c>*   返回 HomMat2D（目标图 -&gt; 模板图），可直接喂 cv_affine_trans_image / affine_trans_image</c>
+<c>* 模板字典里的关键点与描述子</c>
+<l>get_dict_tuple(DictRef, 'KeypointsRow', RefRow)</l>
+<l>get_dict_tuple (DictRef, 'KeypointsCol', RefCol)</l>
+<l>get_dict_object (DescRef, DictRef, 'Descriptors')</l>
+<c>* 目标图检测（检测参数与模板保持一致）</c>
+<l>get_dict_tuple (DictRef, 'NFeatures', NFeatures)</l>
+<l>get_dict_tuple (DictRef, 'Threshold', Threshold)</l>
+<c></c>
+<l>create_dict(DictTarget)</l>
+<l>set_dict_object (ImageTarget, DictTarget, 'InputImage')</l>
+<l>set_dict_tuple (DictTarget, 'NFeatures', NFeatures)</l>
+<l>set_dict_tuple (DictTarget, 'Threshold', Threshold)</l>
+<l>if (Detector == 'orb')</l>
+<l>    cv_orb_detect (DictTarget)</l>
+<l>elseif (Detector == 'akaze')</l>
+<l>    cv_akaze_detect (DictTarget)</l>
+<l>else</l>
+<l>    cv_sift_detect (DictTarget)</l>
+<l>endif</l>
+<l>get_dict_tuple (DictTarget, 'KeypointsRow', TargetRow)</l>
+<l>get_dict_tuple (DictTarget, 'KeypointsCol', TargetCol)</l>
+<l>get_dict_object (DescTarget, DictTarget, 'Descriptors')</l>
+<c>* 描述子宽度：ORB 固定 32；AKAZE / SIFT 由算子写回 DescWidth</c>
+<l>if (Detector == 'orb')</l>
+<l>    DescWidth := 32</l>
+<l>else</l>
+<l>    get_dict_tuple (DictRef, 'DescWidth', DescWidth)</l>
+<l>endif</l>
+<c></c>
+<c>* BF 暴力匹配 + Lowe 比值测试</c>
+<l>create_dict (DictMatch)</l>
+<l>set_dict_object (DescRef, DictMatch, 'DescriptorsRef')</l>
+<l>set_dict_object (DescTarget, DictMatch, 'DescriptorsTarget')</l>
+<l>set_dict_tuple (DictMatch, 'DescWidth', DescWidth)</l>
+<l>set_dict_tuple (DictMatch, 'RatioThresh', RatioThresh)</l>
+<l>cv_bf_knn_match (DictMatch)</l>
+<l>get_dict_tuple (DictMatch, 'NumGoodMatches', NumGoodMatches)</l>
+<l>if (NumGoodMatches &lt; 4)</l>
+<l>    throw ('匹配点不足 4 个，无法估计仿射变换')</l>
+<l>endif</l>
+<l>get_dict_tuple (DictMatch, 'MatchIdxRef', MatchIdxRef)</l>
+<l>get_dict_tuple (DictMatch, 'MatchIdxTarget', MatchIdxTarget)</l>
+<c>* 按匹配索引取出点对</c>
+<l>tuple_select (RefRow, MatchIdxRef, MatchedRefRow)</l>
+<l>tuple_select (RefCol, MatchIdxRef, MatchedRefCol)</l>
+<l>tuple_select (TargetRow, MatchIdxTarget, MatchedTargetRow)</l>
+<l>tuple_select (TargetCol, MatchIdxTarget, MatchedTargetCol)</l>
+<c></c>
+<c>* 部分仿射估计（RANSAC）：目标图 -&gt; 模板图</c>
+<l>create_dict (DictAffine)</l>
+<l>set_dict_tuple (DictAffine, 'SrcRow', MatchedTargetRow)</l>
+<l>set_dict_tuple (DictAffine, 'SrcCol', MatchedTargetCol)</l>
+<l>set_dict_tuple (DictAffine, 'DstRow', MatchedRefRow)</l>
+<l>set_dict_tuple (DictAffine, 'DstCol', MatchedRefCol)</l>
+<l>set_dict_tuple (DictAffine, 'RansacThreshold', RansacThreshold)</l>
+<l>cv_estimate_affine_partial2d (DictAffine)</l>
+<l>get_dict_tuple (DictAffine, 'Success', Success)</l>
+<l>if (Success == 0)</l>
+<l>    throw ('部分仿射估计失败')</l>
+<l>endif</l>
+<l>get_dict_tuple (DictAffine, 'HomMat2D', HomMat2D)</l>
+<l>get_dict_tuple (DictAffine, 'InlierCount', InlierCount)</l>
+<l>return ()</l>
+</body>
+<docu id="feature_find">
+<parameters>
+<parameter id="Detector"/>
+<parameter id="DictRef"/>
+<parameter id="HomMat2D"/>
+<parameter id="ImageTarget"/>
+<parameter id="InlierCount"/>
+<parameter id="NumGoodMatches"/>
+<parameter id="RansacThreshold"/>
+<parameter id="RatioThresh"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="Draw_Image">
+<interface>
+<io>
+<par name="ImageAligned" base_type="iconic" dimension="0"/>
+<par name="RegionUnion" base_type="iconic" dimension="0"/>
+</io>
+<oo>
+<par name="Image1" base_type="iconic" dimension="0"/>
+</oo>
+</interface>
+<body>
+<l>    get_image_size (ImageAligned, Width, Height)</l>
+<l>    open_window (0, 0, Width, Height, 0, 'buffer', '', WindowHandle)</l>
+<l>    set_draw (WindowHandle, 'margin')</l>
+<l>    set_part (WindowHandle, 0, 0,Height -1, Width-1)</l>
+<l>    disp_obj (ImageAligned, WindowHandle)</l>
+<l>    set_color (WindowHandle, 'red')</l>
+<l>    disp_obj (RegionUnion, WindowHandle)</l>
+<l>    dump_window_image (Image1, WindowHandle)</l>
+<l>return ()</l>
+</body>
+<docu id="Draw_Image">
+<parameters>
+<parameter id="Image1"/>
+<parameter id="ImageAligned"/>
+<parameter id="RegionUnion"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="blob">
+<interface>
+<io>
+<par name="ObjectSelected" base_type="iconic" dimension="0"/>
+<par name="ImageT" base_type="iconic" dimension="0"/>
+<par name="MaskRegion" base_type="iconic" dimension="0"/>
+</io>
+<oo>
+<par name="ImageAligned" base_type="iconic" dimension="0"/>
+<par name="RegionUnion" base_type="iconic" dimension="0"/>
+</oo>
+<ic>
+<par name="DictRef" base_type="ctrl" dimension="0"/>
+<par name="clase" base_type="ctrl" dimension="0"/>
+<par name="RegionDict" base_type="ctrl" dimension="0"/>
+</ic>
+</interface>
+<body>
+<l>*     gen_empty_obj (EmptyObject)</l>
+<l>*     set_dict_object(EmptyObject,RegionDict, clase+'scratch')</l>
+<c></c>
+<c>    *************检测开始*****************************************************************************************************</c>
+<l>*     try</l>
+<c>        </c>
+<c></c>
+<l>*         feature_find (ObjectSelected, DictRef, 'orb', 0.75, 3.0, HomMat2D, Matches1, Inliers1)</l>
+<l>*         cv_affine_trans_image (ObjectSelected, ImageAligned, HomMat2D, 'bilinear', 'false')</l>
+<l>*     catch (Exception)</l>
+<l>*         cv_gray_opening_rect (ObjectSelected, ImageAligned, 25, 25)</l>
+<l>*         cv_subtract (ImageAligned,ImageT,  ImageSub, 'f32')</l>
+<l>*         ImageAligned:=ObjectSelected</l>
+<l>*     endtry</l>
+<l>*     cv_gray_closing_rect (ImageSub, imageOpen, 13, 13)</l>
+<l>*     cv_subtract (imageOpen,ImageSub, ImageSub2, 'f32')</l>
+<c>    </c>
+<l>*     cv_in_range (ImageSub2, BinimageOut, 10, 9999999)</l>
+<l>*     cv_bin_to_region (BinimageOut, Region, 1)</l>
+<l>*     cv_intersection (Region, MaskRegion, RegionIntersection)</l>
+<l>*     connection (RegionIntersection, ConnectedRegions)</l>
+<l>*     select_shape (ConnectedRegions, SelectedRegions, 'outer_radius', 'and', 50, 10000)</l>
+<l>*     union1 (SelectedRegions, RegionUnion)</l>
+<l>* cv_bin_to_region belongs to the cv_region module this runtime's package does not carry;</l>
+<l>* a native threshold on the label image yields the same region (class id >= 1).</l>
+<l>    threshold (ObjectSelected, RegionUnion, 1, 65535)</l>
+<c></c>
+<c>    </c>
+<l>    set_dict_object(RegionUnion,RegionDict, clase+'scratch')</l>
+<c></c>
+<l>return ()</l>
+</body>
+<docu id="blob">
+<parameters>
+<parameter id="DictRef"/>
+<parameter id="ImageAligned"/>
+<parameter id="ImageT"/>
+<parameter id="MaskRegion"/>
+<parameter id="ObjectSelected"/>
+<parameter id="RegionDict"/>
+<parameter id="RegionUnion"/>
+<parameter id="clase"/>
+</parameters>
+</docu>
+</procedure>
+<procedure name="Get_Rgion">
+<interface>
+<oo>
+<par name="binImage" base_type="iconic" dimension="0"/>
+</oo>
+<ic>
+<par name="DictHandle" base_type="ctrl" dimension="0"/>
+</ic>
+</interface>
+<body>
+<l>    get_dict_tuple (DictHandle, 'NumDetections', NumDetections)</l>
+<l>    if (NumDetections &gt; 0)</l>
+<l>*         get_dict_tuple (DictHandle, 'ClassIDs', ClassIDs)</l>
+<l>*         get_dict_tuple (DictHandle, 'Confidences', Confidences)</l>
+<l>        get_dict_object (binImage, DictHandle, 'ClassLabelImage')</l>
+<l>*         get_dict_object (BOX, DictHandle, 'BoundingBoxes')</l>
+<l>    else</l>
+<c>        </c>
+<l>    endif   </l>
+<l>return ()</l>
+</body>
+<docu id="Get_Rgion">
+<parameters>
+<parameter id="DictHandle"/>
+<parameter id="binImage"/>
+</parameters>
+</docu>
+</procedure>
+</hdevelop>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>* mirror_image: geometry, size, domain, multichannel and object tuple</l>
+<l>gen_image_const (Image, 'byte', 6, 5)</l>
+<l>Rows := []</l>
+<l>Cols := []</l>
+<l>Vals := []</l>
+<l>for r := 0 to 4 by 1</l>
+<l>    for c := 0 to 5 by 1</l>
+<l>        Rows := [Rows, r]</l>
+<l>        Cols := [Cols, c]</l>
+<l>        Vals := [Vals, 10 * r + c]</l>
+<l>    endfor</l>
+<l>endfor</l>
+<l>set_grayval (Image, Rows, Cols, Vals)</l>
+<l>mirror_image (Image, MCol, 'column')</l>
+<l>get_image_size (MCol, WCol, HCol)</l>
+<l>get_grayval (MCol, [0,0,1,4], [0,1,2,5], GCol)</l>
+<l>mirror_image (Image, MRow, 'row')</l>
+<l>get_image_size (MRow, WRow, HRow)</l>
+<l>get_grayval (MRow, [0,0,1,4], [0,1,2,5], GRow)</l>
+<l>mirror_image (Image, MDia, 'diagonal')</l>
+<l>get_image_size (MDia, WDia, HDia)</l>
+<l>get_grayval (MDia, [0,1,2,4], [0,1,2,4], GDia)</l>
+<l>mirror_image (Image, MMain, 'main')</l>
+<l>get_image_size (MMain, WMain, HMain)</l>
+<l>get_grayval (MMain, [0,1,2,4], [0,1,2,4], GMain)</l>
+<l>mirror_image (Image, ImgInPlace, 'column')</l>
+<l>mirror_image (ImgInPlace, ImgInPlace, 'row')</l>
+<l>get_grayval (ImgInPlace, [0,0,1,4], [0,1,2,5], GInPlace)</l>
+<l>* multichannel: one object, three channels</l>
+<l>gen_image_proto (Image, C1, 10)</l>
+<l>gen_image_proto (Image, C2, 20)</l>
+<l>gen_image_proto (Image, C3, 30)</l>
+<l>compose3 (C1, C2, C3, RGB)</l>
+<l>mirror_image (RGB, RGBM, 'column')</l>
+<l>count_channels (RGBM, NChOut)</l>
+<l>decompose3 (RGBM, RCh, GCh, BCh)</l>
+<l>get_grayval (RCh, [0,1], [0,3], GR)</l>
+<l>get_grayval (GCh, [0,1], [0,3], GG)</l>
+<l>get_grayval (BCh, [0,1], [0,3], GB)</l>
+<l>* object tuple: three images in, three images out</l>
+<l>concat_obj (Image, C1, Arr)</l>
+<l>concat_obj (Arr, C2, Arr)</l>
+<l>mirror_image (Arr, ArrM, 'column')</l>
+<l>count_obj (ArrM, NArrM)</l>
+<l>get_image_size (ArrM, ArrW, ArrH)</l>
+<l>get_image_type (ArrM, ArrT)</l>
+<l>select_obj (ArrM, ArrSel, 1)</l>
+<l>get_grayval (ArrSel, [0,0], [0,1], GArr)</l>
+<l>* non rectangular domain: mirrored with the image</l>
+<l>gen_image_const (Big, 'byte', 12, 20)</l>
+<l>gen_rectangle1 (Rect, 2, 3, 5, 9)</l>
+<l>reduce_domain (Big, Rect, BigRed)</l>
+<l>mirror_image (BigRed, BigRedC, 'column')</l>
+<l>get_region_runs (BigRedC, RowC, CBC, CEC)</l>
+<l>mirror_image (BigRed, BigRedR, 'row')</l>
+<l>get_region_runs (BigRedR, RowR, CBR, CER)</l>
+<l>mirror_image (BigRed, BigRedD, 'diagonal')</l>
+<l>get_region_runs (BigRedD, RowD, CBD, CED)</l>
+<l>get_image_size (BigRedD, WBigRedD, HBigRedD)</l>
+<l>* mode names are case sensitive</l>
+<l>CaseErr := 0</l>
+<l>try</l>
+<l>    mirror_image (Image, MErr, 'Column')</l>
+<l>catch (Exception)</l>
+<l>    CaseErr := Exception[0]</l>
+<l>endtry</l>
+</body>
+</procedure>
+</hdevelop>

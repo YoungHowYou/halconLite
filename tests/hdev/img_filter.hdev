@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l></l>
+<l>* img_filter -- smallest_rectangle1, sub_image and mean_image, every expected</l>
+<l>* value measured on bin/hrun.exe first.</l>
+<l>gen_rectangle1 (R1, 10, 20, 30, 40)</l>
+<l>gen_rectangle1 (R2, 5, 5, 8, 9)</l>
+<l>concat_obj (R1, R2, Rs)</l>
+<l>smallest_rectangle1 (Rs, MR1, MC1, MR2, MC2)</l>
+<l></l>
+<l>* sub_image is (Image1 - Image2) * Mult + Add, rounded half up and clamped</l>
+<l>gen_image_const (N1, 'byte', 2, 2)</l>
+<l>gen_image_const (N2, 'byte', 2, 2)</l>
+<l>set_grayval (N1, [0,0,1,1], [0,1,0,1], [5,200,11,21])</l>
+<l>set_grayval (N2, [0,0,1,1], [0,1,0,1], [10,10,10,10])</l>
+<l>sub_image (N1, N2, S1, 1, 0)</l>
+<l>get_grayval (S1, [0,0,1,1], [0,1,0,1], VS1)</l>
+<l>sub_image (N1, N2, S2, 1.5, 0.4)</l>
+<l>get_grayval (S2, [0,0,1,1], [0,1,0,1], VS2)</l>
+<l>sub_image (N1, N2, S3, -1, 0)</l>
+<l>get_grayval (S3, [0,0,1,1], [0,1,0,1], VS3)</l>
+<l></l>
+<l>* mean_image reflects the border (no repeated edge), it does not pad with 0</l>
+<l>gen_image_const (M, 'byte', 5, 5)</l>
+<l>set_grayval (M, [0,0,0,0,0,1,1,1,1,1,2,2,2,2,2,3,3,3,3,3,4,4,4,4,4], [0,1,2,3,4,0,1,2,3,4,0,1,2,3,4,0,1,2,3,4,0,1,2,3,4], [100,0,0,0,0,100,0,0,0,0,100,0,0,0,0,100,0,0,0,0,100,0,0,0,0])</l>
+<l>mean_image (M, MM, 3, 3)</l>
+<l>get_grayval (MM, [0,0,0,2,2], [0,1,2,2,0], VM)</l>
+<l>gen_image_const (F, 'byte', 5, 5)</l>
+<l>set_grayval (F, [2], [2], [100])</l>
+<l>mean_image (F, FM, 3, 3)</l>
+<l>get_grayval (FM, [2,0,1], [2,0,1], VF)</l>
+<l></l>
+<l>* the mask sizes are real and round half up: 0.5 and 0.6 behave like 1,</l>
+<l>* 2.7 like 3, and 0.4 answers #1301 (measure_lcd_cells passes 0.5)</l>
+<l>gen_image_const (M2, 'byte', 5, 5)</l>
+<l>set_grayval (M2, [0,0,0,0,0,1,1,1,1,1,2,2,2,2,2,3,3,3,3,3,4,4,4,4,4], [0,1,2,3,4,0,1,2,3,4,0,1,2,3,4,0,1,2,3,4,0,1,2,3,4], [100,0,0,0,0,100,0,0,0,0,100,0,0,0,0,100,0,0,0,0,100,0,0,0,0])</l>
+<l>mean_image (M2, MA, 0.5, 3)</l>
+<l>get_grayval (MA, [2,0,2], [0,0,1], VA)</l>
+<l>mean_image (M2, MB, 2.7, 3)</l>
+<l>get_grayval (MB, [2,0,2], [0,0,1], VB)</l>
+<l>mean_image (M2, ME, 3.0, 1)</l>
+<l>get_grayval (ME, [2,0,2], [0,0,1], VE)</l>
+</body>
+</procedure>
+</hdevelop>

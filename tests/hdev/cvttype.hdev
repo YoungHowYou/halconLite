@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+* The example corpus writes read_image (Img, 'zeiss1') -- a bare name, no
+* directory, no extension -- and the shipped engine resolves it through
+* get_system ('image_dir'): the HALCONIMAGES entries, then
+* HALCONROOT\examples\images, then the current directory. Every value below
+* was measured with bin/hrun.exe.
+<l>read_image (zeiss, 'zeiss1')</l>
+<l>get_image_size (zeiss, w_zeiss, h_zeiss)</l>
+
+* an explicit extension is not substituted, but it is looked up in the same
+* directories
+<l>read_image (zeiss2, 'zeiss1.png')</l>
+<l>get_image_size (zeiss2, w_png, h_png)</l>
+
+* two more bare names that only the corpus directory provides
+<l>read_image (clip, 'clip')</l>
+<l>get_image_size (clip, w_clip, h_clip)</l>
+<l>read_image (particle, 'particle')</l>
+<l>get_image_size (particle, w_particle, h_particle)</l>
+
+* a name nothing resolves is still #5200
+<l>dev_clear_window ()</l>
+<l>get_system ('image_dir', image_dirs)</l>
+<l>convert_image_type (zeiss, IInt4, 'int4')</l>
+<l>get_image_type (IInt4, TypI4)</l>
+<l>get_grayval (IInt4, [0,10,20,30], [0,10,20,30], VInt4)</l>
+<l>convert_image_type (zeiss, IReal, 'real')</l>
+<l>get_image_type (IReal, TypReal)</l>
+<l>get_grayval (IReal, [0,10,20,30], [0,10,20,30], VReal)</l>
+<l>convert_image_type (zeiss, IUint2, 'uint2')</l>
+<l>get_grayval (IUint2, [0,10,20,30], [0,10,20,30], VUint2)</l>
+<l>convert_image_type (zeiss, IInt1, 'int1')</l>
+<l>get_grayval (IInt1, [0,10,20,30], [0,10,20,30], VInt1)</l>
+<l>get_image_size (IInt4, CvtW, CvtH)</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

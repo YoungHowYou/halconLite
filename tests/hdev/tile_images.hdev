@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>* tile_images: gray tiles, three channel tiles, mixed sizes, vertical order</l>
+<l>gen_image_const (G1, 'byte', 4, 3)</l>
+<l>gen_image_const (G2, 'byte', 4, 3)</l>
+<l>gen_image_proto (G1, G1, 10)</l>
+<l>gen_image_proto (G2, G2, 20)</l>
+<l>concat_obj (G1, G2, GrayT)</l>
+<l>tile_images (GrayT, GrayTile, 2, 'horizontal')</l>
+<l>get_image_size (GrayTile, GW, GH)</l>
+<l>count_channels (GrayTile, GCh)</l>
+<l>get_grayval (GrayTile, [0,0], [0,4], GV)</l>
+<l>* three channel tiles keep their colour: every channel comes from its own plane</l>
+<l>gen_image_const (C1, 'byte', 4, 3)</l>
+<l>gen_image_const (C2, 'byte', 4, 3)</l>
+<l>gen_image_const (C3, 'byte', 4, 3)</l>
+<l>gen_image_proto (C1, C1, 10)</l>
+<l>gen_image_proto (C2, C2, 20)</l>
+<l>gen_image_proto (C3, C3, 30)</l>
+<l>compose3 (C1, C2, C3, RGB)</l>
+<l>concat_obj (RGB, RGB, RGBT)</l>
+<l>concat_obj (RGBT, RGB, RGBT)</l>
+<l>tile_images (RGBT, RGBTile, 3, 'horizontal')</l>
+<l>get_image_size (RGBTile, CW, CH)</l>
+<l>count_channels (RGBTile, CCh)</l>
+<l>decompose3 (RGBTile, TR, TG, TB)</l>
+<l>get_grayval (TR, [0,0,0], [0,4,8], TVR)</l>
+<l>get_grayval (TG, [0,0,0], [0,4,8], TVG)</l>
+<l>get_grayval (TB, [0,0,0], [0,4,8], TVB)</l>
+<l>* mixed tile sizes: the canvas is the largest tile, gaps stay 0</l>
+<l>gen_image_const (S1, 'byte', 4, 2)</l>
+<l>gen_image_const (S2, 'byte', 6, 5)</l>
+<l>gen_image_proto (S1, S1, 50)</l>
+<l>gen_image_proto (S2, S2, 60)</l>
+<l>concat_obj (S1, S2, SizesT)</l>
+<l>tile_images (SizesT, SizeTile, 2, 'horizontal')</l>
+<l>get_image_size (SizeTile, SW, SH)</l>
+<l>get_grayval (SizeTile, [0,0,0,3,4], [0,5,6,7,11], SV)</l>
+<l>get_grayval (SizeTile, [1,1], [0,5], SV2)</l>
+<l>* vertical order fills column major</l>
+<l>concat_obj (G1, G2, VT)</l>
+<l>concat_obj (VT, G1, VT)</l>
+<l>tile_images (VT, VTile, 2, 'vertical')</l>
+<l>get_image_size (VTile, VW, VH)</l>
+<l>get_grayval (VTile, [0,0], [0,4], VV1)</l>
+<l>get_grayval (VTile, [3,3,5], [0,4,7], VV2)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>hom_mat2d_identity (HM)</l>
+<l>hom_mat2d_rotate (HM, 0.5, 0, 0, HR)</l>
+<l>hom_mat2d_scale (HR, 2, 3, 0, 0, S1)</l>
+<l>hom_mat2d_scale_local (HR, 2, 3, S2)</l>
+<l>hom_mat2d_translate_local (HR, 1, 2, T2)</l>
+<l>hom_mat2d_rotate_local (HR, 0.3, T3)</l>
+<l>hom_mat2d_invert (HR, HI)</l>
+<l>hom_mat2d_compose (HR, T2, C1)</l>
+<l>hom_mat2d_transpose (HR, TR)</l>
+<l>hom_mat2d_determinant (HR, DET)</l>
+<l>hom_mat2d_scale (HR, 2, 3, 1, 2, S3)</l>
+</body>
+</procedure>
+</hdevelop>

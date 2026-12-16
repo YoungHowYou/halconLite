@@ -1,0 +1,37 @@
+本目录 = 唯一测试场地（2026-11-24 定版）
+========================================
+
+启动 HDevelop
+-------------
+双击或用 启动HDevelop.cmd（唯一受支持方式）：
+- HALCONROOT = 官方安装（场地自建根会触发 Qt5WebEngineCoreMVTec 空指针闪退，
+  现象 = "Abnormal program termination: received signal 22"，已实锤与内容无关——
+  官方根的完整镜像(含 junction)在别的路径同样崩，只有官方路径本身正常，原因未明）
+- PATH 指向本目录 → hdevelop 加载我方 lite* 运行时 + 桥接 dll
+- 帮助库门校验：HDevelop 读到本目录 help\operators_en_US.num（2389 行，
+  与 HGVGet_NumSysOp 一致）；缺这个文件会报 21011 "错误的帮助文件版本"。
+  新增扩展算子后必须重跑 python tools/gen_help_num.py（流程坑，已记录）。
+
+目录要点
+--------
+- literun.exe          我方 hrun（命令行验收用它）
+- lite*.dll + halcon*.dll(桥)   我方运行时（改源码重建后从
+  build/vs2019-x64/out/bin/Release 重新拷贝）
+- help\                官方 5 件套 + 2389 行 .num（gen_help_num.py 产物）
+- doc\ examples\ ...   junction → 官方安装（为排查崩溃建，非必需）
+- ac_*.hdev            扩展算子验收脚本（与官方+扩展包逐值对照基线）
+- muparser/opencv/openvino dll   扩展算子依赖
+
+使用约定
+--------
+1. 命令行验收一律 ./literun.exe，不依赖外部 PATH。
+2. 官方参考侧（对比真值）：set HALCONEXTENSIONS=C:\...\Halcon_SoftwarePackage
+   后用官方 hrun；注意扩展包自身 help 过期会让部分新算子官方侧 invalid line。
+3. 算子调用用平铺参数（a : b : c 冒号分段语法引擎不支持，会静默跳过）。
+4. 数值验收以 get_grayval 逐点读为准（原生 min_max_gray 读 uint2/1 宽图有已知 bug）。
+
+验收基线（2026-11-23/24，本目录实测）
+--------------------------------------
+- ac_ext_sample / ac_cv_a / ac_cv_pending_gauss / gauss 组：与官方+扩展包逐值一致
+- ac_math：一致（Lrss/Rss 在 1e-29 双精度噪声级）
+- HDevelop 可启动（启动HDevelop.cmd），算子树/帮助树加载正常

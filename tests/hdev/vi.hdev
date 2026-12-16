@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/vi.txt', 'output', fh)</l>
+<l>get_param_info ('gen_rectangle1', 'Row1', 'values', V)</l>
+<l>fwrite_string (fh, 'num=' + (|V|$'d'))</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

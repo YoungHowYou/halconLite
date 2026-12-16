@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* P5 dictionary keys -- forms the shipped engine REJECTS (kept for the record).</c>
+<c>* Every line was measured by running it alone through the shipped bin/hrun.exe, so this</c>
+<c>* file is not part of run_tests: it documents the error each form has to raise.</c>
+<c>* 21063  D['a'] := 9            -- a write key must follow a '.'</c>
+<c>* 21012  key and value lengths differ (['x','y'] := [9,8,7])</c>
+<c>* 21012  an intermediate dynamic key names more than one entry</c>
+<c>* 21012  D.['zz'] on a missing entry (the text names get_dict_tuple)</c>
+<c>* 21012  D.[1.5] -- a real key is not a string or an integer</c>
+<c>* 1302   set_dict_tuple (D, 1.5, v) -- the operator rejects a real key itself</c>
+<l>create_dict (D)</l>
+<l>set_dict_tuple (D, 'a', 1)</l>
+<l>D['a'] := 9</l>
+<l>MP := ['x', 'y']</l>
+<l>D.[MP] := [9, 8, 7]</l>
+<l>K := 'zz'</l>
+<l>V := D.[K]</l>
+<l>W := D.[1.5]</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

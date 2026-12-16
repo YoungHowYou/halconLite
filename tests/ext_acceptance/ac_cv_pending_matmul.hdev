@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>set_check ('~give_error')</l>
+<l>read_image (Image, 'printer_chip/printer_chip_01')</l>
+<l>crop_part (Image, Part, 0, 0, 200, 150)</l>
+<l>convert_image_type (Part, U2a, 'uint2')</l>
+<l>gen_image_const (U2c, 'uint2', 150, 200)</l>
+<l>set_grayval (U2c, [10,10,10,11,11,11], [10,11,12,10,11,12], [1,2,3,4,5,6])</l>
+<l>cv_mat_mul (U2a, U2c, MM, 1.0, 0.0, 'none')</l>
+<l>get_grayval (MM, [10,10,10,11,11,11], [10,11,12,10,11,12], MMr)</l>
+</body>
+</procedure>
+</hdevelop>

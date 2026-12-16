@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>* fill_up (HRLFillUp @0x2c4df60) and intensity, both measured against</l>
+<l>* bin/hrun.exe.  Note get_region_runs answers the *end* column, so an area is</l>
+<l>* sum (End - Begin + 1).</l>
+<l>gen_rectangle1 (Outer, 10, 10, 40, 40)</l>
+<l>gen_rectangle1 (Inner, 20, 20, 30, 30)</l>
+<l>difference (Outer, Inner, Frame)</l>
+<l>fill_up (Frame, Filled)</l>
+<l>get_region_runs (Frame, R1, C1, E1)</l>
+<l>A1 := sum(E1 - C1 + 1)</l>
+<l>get_region_runs (Filled, R2, C2, E2)</l>
+<l>A2 := sum(E2 - C2 + 1)</l>
+<l>gen_rectangle1 (H1, 13, 13, 15, 15)</l>
+<l>gen_rectangle1 (H2, 35, 35, 37, 37)</l>
+<l>difference (Frame, H1, T1)</l>
+<l>difference (T1, H2, T2)</l>
+<l>fill_up (T2, F2)</l>
+<l>get_region_runs (F2, R3, C3, E3)</l>
+<l>A3 := sum(E3 - C3 + 1)</l>
+<l>gen_rectangle1 (Big, 0, 0, 60, 60)</l>
+<l>gen_rectangle1 (Notch, 0, 10, 5, 20)</l>
+<l>difference (Big, Notch, Open1)</l>
+<l>fill_up (Open1, F3)</l>
+<l>get_region_runs (F3, R4, C4, E4)</l>
+<l>A4 := sum(E4 - C4 + 1)</l>
+<l>gen_image_const (Im, 'byte', 10, 10)</l>
+<l>set_grayval (Im, [0,0,1,1], [0,1,0,1], [10,20,30,40])</l>
+<l>gen_rectangle1 (RG, 0, 0, 1, 1)</l>
+<l>intensity (RG, Im, M1, D1)</l>
+<l>gen_rectangle1 (RG2, 0, 0, 3, 3)</l>
+<l>intensity (RG2, Im, M2, D2)</l>
+<l>gen_rectangle1 (RG3, 5, 5, 6, 6)</l>
+<l>intensity (RG3, Im, M3, D3)</l>
+<l>intensity (Im, Im, M4, D4)</l>
+<l>gen_rectangle1 (Out, 20, 20, 21, 21)</l>
+<l>intensity (Out, Im, M5, D5)</l>
+<l>binary_threshold (Im, BRd, 'max_separability', 'dark', TRd)</l>
+<l>get_region_runs (BRd, R5, C5, E5)</l>
+<l>BAd := sum(E5 - C5 + 1)</l>
+<l>binary_threshold (Im, BRl, 'max_separability', 'light', TRl)</l>
+<l>get_region_runs (BRl, R6, C6, E6)</l>
+<l>BAl := sum(E6 - C6 + 1)</l>
+<l>gen_region_runs (SL, [1,2,3,3], [1,1,1,2], [1,1,1,3])</l>
+<l>shape_trans (SL, SCv, 'convex')</l>
+<l>get_region_runs (SCv, SR1, SC1, SE1)</l>
+<l>shape_trans (SL, SRc, 'rectangle1')</l>
+<l>get_region_runs (SRc, SR2, SC2, SE2)</l>
+<l>gen_region_runs (SU, [0,1], [0,0], [0,2])</l>
+<l>shape_trans (SU, SCv2, 'convex')</l>
+<l>get_region_runs (SCv2, SR3, SC3, SE3)</l></body>
+</procedure>
+</hdevelop>

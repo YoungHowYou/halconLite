@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_image_const (Image, 'byte', 6, 5)</l>
+<l>Rows := []</l>
+<l>Cols := []</l>
+<l>Vals := []</l>
+<l>for r := 0 to 4 by 1</l>
+<l>    for c := 0 to 5 by 1</l>
+<l>        Rows := [Rows, r]</l>
+<l>        Cols := [Cols, c]</l>
+<l>        Vals := [Vals, 10 * r + c]</l>
+<l>    endfor</l>
+<l>endfor</l>
+<l>set_grayval (Image, Rows, Cols, Vals)</l>
+<l>hom_mat2d_identity (HM)</l>
+<l>affine_trans_image (Image, A1, HM, 'nearest_neighbor', 'false')</l>
+<l>get_image_size (A1, W1, H1)</l>
+<l>get_grayval (A1, [0,1,2], [0,1,2], GA1)</l>
+<l>hom_mat2d_translate (HM, 1, 2, HT)</l>
+<l>affine_trans_image (Image, A2, HT, 'nearest_neighbor', 'false')</l>
+<l>get_grayval (A2, [1,2,3], [2,3,4], GA2)</l>
+<l>hom_mat2d_rotate (HM, 0.3, 0, 0, HR)</l>
+<l>affine_trans_image (Image, A4, HR, 'nearest_neighbor', 'false')</l>
+<l>get_grayval (A4, [2,3], [2,3], GA4)</l>
+<l>affine_trans_image (Image, A6, HR, 'bilinear', 'false')</l>
+<l>get_grayval (A6, [2,3], [2,3], GA6)</l>
+<l>hom_mat2d_scale (HM, 2, 2, 0, 0, HS)</l>
+<l>affine_trans_image (Image, A7, HS, 'nearest_neighbor', 'false')</l>
+<l>get_grayval (A7, [0,1,2,3], [0,1,2,3], GA7)</l>
+<l>hom_mat2d_translate (HM, 0, 0.5, TH)</l>
+<l>affine_trans_image (Image, A8, TH, 'nearest_neighbor', 'false')</l>
+<l>get_grayval (A8, [0,0,0], [0,1,2], GA8)</l>
+<l>affine_trans_image (Image, A9, TH, 'bilinear', 'false')</l>
+<l>get_grayval (A9, [0,0,0], [0,1,2], GA9)</l>
+<l>hom_mat2d_translate (HM, 0.5, 0, TV)</l>
+<l>affine_trans_image (Image, AA, TV, 'nearest_neighbor', 'false')</l>
+<l>get_grayval (AA, [0,1,2], [0,0,0], GAA)</l>
+</body>
+</procedure>
+</hdevelop>

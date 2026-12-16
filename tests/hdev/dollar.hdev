@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>* P5 dollar formatting -- every shape the example corpus uses. The expected</c>
+<c>* values were measured by running this same script through the shipped</c>
+<c>* bin/hrun.exe; see tools/hdev_diff.py.</c>
+<l>d00 := 5$'02'</l>
+<l>d01 := 5.678$'.2'</l>
+<l>d02 := 5$'5.2'</l>
+<l>d03 := 5$'02d'</l>
+<l>d04 := -5$'4d'</l>
+<l>d05 := 5$'05d'</l>
+<l>d06 := 5.678$'.2f'</l>
+<l>d07 := 5$'6.2f'</l>
+<l>d08 := 5.678$'g'</l>
+<l>d09 := 255$'02x'</l>
+<l>d10 := 'abc'$'5s'</l>
+<l>d11 := 'abc'$'-5s'</l>
+<l>d12 := 5$'+4.0f'</l>
+<l>d13 := 5$' .1f'</l>
+<l>d14 := 'abc'$'5'</l>
+<l>d15 := 1234.5$'e'</l>
+<l>d16 := [1,22,333]$'04d'</l>
+<l>d17 := 0.5$'.1f'</l>
+<l>d18 := 7$'i'</l>
+<l>d19 := 3.14159$'8.3f'</l>
+<l>d20 := -2.5$'.0f'</l>
+<l>e00 := 5.0$'.2'</l>
+<l>e01 := 5.0$'5.2'</l>
+<l>e02 := 5$'.2'</l>
+<l>e03 := 'abcdef'$'.2'</l>
+<l>e04 := 5.0$'02'</l>
+<l>e05 := 100.0$'02'</l>
+<l>e06 := 1.0$'g'</l>
+<l>e11 := 5.678$'6.2'</l>
+<l>e12 := 0.000123$'.2'</l>
+<l>e13 := 123456789$'.2'</l>
+<l>e14 := [1.5,2.5]$'.1'</l>
+<l>e15 := 5.0$'5'</l>
+<l>e16 := 5.678$'f'</l>
+<l>e17 := 5.678$'6f'</l>
+<l>e19 := 5.678$'.2e'</l>
+<l>p00 := 1 + 2$'02d'</l>
+<l>p01 := (1 + 2)$'02d'</l>
+<l>p02 := [1,2,3]$'02d' + '|'</l>
+<l>p03 := 'v=' + 7$'02d'</l>
+<l>p05 := max([4,5])$'03d'</l>
+<l>p06 := |[1,2,3]|$'02d'</l>
+<l>p07 := 3.5$'.1f' + 1</l>
+<l>f00 := 5$'e'</l>
+<l>f01 := 5$'.2f'</l>
+<l>f02 := 5$'g'</l>
+<l>f04 := 255$'X'</l>
+<l>f05 := 8$'o'</l>
+<l>f06 := 7$'u'</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

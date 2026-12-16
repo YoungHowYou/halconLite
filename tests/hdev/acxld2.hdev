@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_contour_polygon_xld (T1, [0, 0, 5], [0, 10, 5])</l>
+<l>area_center_xld (T1, A1, R1, C1, O1)</l>
+<l>gen_contour_polygon_xld (T2, [0, 0, 3, 3], [0, 9, 9, 0])</l>
+<l>area_center_xld (T2, A2, R2, C2, O2)</l>
+<l>gen_contour_polygon_xld (T3, [1, 1, 2, 2], [1, 8, 8, 1])</l>
+<l>area_center_xld (T3, A3, R3, C3, O3)</l>
+<l>gen_contour_polygon_xld (S1, [0, 0, 10, 10, 0], [0, 10, 10, 0, 0])</l>
+<l>gen_contour_polygon_xld (S2, [20, 20, 40, 40, 20], [20, 60, 60, 20, 20])</l>
+<l>concat_obj (S1, S2, Both)</l>
+<l>area_center_xld (Both, A4, R4, C4, O4)</l>
+<l>gen_contour_polygon_xld (W1, [0, 0, 4, 4, 2], [0, 8, 8, 4, 4])</l>
+<l>area_center_xld (W1, A5, R5, C5, O5)</l>
+</body>
+</procedure>
+</hdevelop>

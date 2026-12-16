@@ -1,0 +1,33 @@
+# Which operator errors let the shipped HDevelop run continue
+# measured by tools/probe_silent_failure.py against bin/hrun.exe
+# error                        context  continued  code   caught
+file_not_found                 stmt     false      5200   false
+file_not_found                 in_try   true       None   true
+dict_missing_key               stmt     true       None   false
+dict_missing_key               in_try   true       None   false
+dict_bad_key_type              stmt     true       None   false
+dict_bad_key_type              in_try   true       None   false
+dict_multi_key                 stmt     true       None   false
+dict_multi_key                 in_try   true       None   false
+dict_unknown_genparam          stmt     false      1302   false
+dict_unknown_genparam          in_try   true       None   true
+dict_set_bad_key               stmt     false      1302   false
+dict_set_bad_key               in_try   true       None   true
+count_obj_on_tuple             stmt     true       None   false
+count_obj_on_tuple             in_try   true       None   false
+count_obj_deleted              stmt     false      4051   false
+count_obj_deleted              in_try   true       None   true
+select_shape_bad_feature       stmt     false      3101   false
+select_shape_bad_feature       in_try   true       None   true
+tuple_index_out_of_range       stmt     false      1301   false
+tuple_index_out_of_range       in_try   true       None   true
+tuple_index_negative           stmt     false      1301   false
+tuple_index_negative           in_try   true       None   true
+dict_expr_missing_key          stmt     false      21012  false
+dict_expr_missing_key          in_try   true       None   true
+arithmetic_string_fail         stmt     true       None   false
+arithmetic_string_fail         in_try   true       None   false
+wrong_par_count                stmt     true       None   false
+wrong_par_count                in_try   true       None   false
+window_missing                 stmt     false      1201   false
+window_missing                 in_try   true       None   true

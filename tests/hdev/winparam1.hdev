@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/wh.txt', 'output', fh)</l>
+<l>open_window (0, 0, 256, 256, 0, 'visible', '', W)</l>
+<l>get_window_param (W, 'event_handling_on', V1)</l>
+<l>fwrite_string (fh, 'get before num=' + (|V1|$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>tuple_type (V1, T1)</l>
+<l>if (|V1| &gt; 0)</l>
+<l>  fwrite_string (fh, '  type=' + (T1[0]$'d') + ' val=' + (V1[0]$'s'))</l>
+<l>  fnew_line (fh)</l>
+<l>endif</l>
+<l>set_window_param (W, 'event_handling_on', 'true')</l>
+<l>get_window_param (W, 'event_handling_on', V2)</l>
+<l>fwrite_string (fh, 'get after true num=' + (|V2|$'d') + ' v=' + (V2[0]$'s'))</l>
+<l>fnew_line (fh)</l>
+<l>set_window_param (W, 'event_handling_on', 'false')</l>
+<l>get_window_param (W, 'event_handling_on', V3)</l>
+<l>fwrite_string (fh, 'get after false num=' + (|V3|$'d') + ' v=' + (V3[0]$'s'))</l>
+<l>fnew_line (fh)</l>
+<l>close_window (W)</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+* The built in functions an expression may call. Every name here was accepted
+* by the shipped bin/hrun.exe; a name it rejects would make this engine keep a
+* line the shipped one drops.
+<l>T := ['a', 'b', 'c', 'b']</l>
+<l>S := 'a'</l>
+<l>SN := '1.5'</l>
+<l>a_find := find(T, 'b')</l>
+<l>b_find_none := find(T, 'zz')</l>
+<l>c_find_str := find(S, 'a')</l>
+<l>d_find_sub := tuple_find([1, 2, 3, 2, 3], [2, 3])</l>
+<l>e_find_first := tuple_find_first([1, 2, 3, 2, 3], 2)</l>
+<l>f_find_last := tuple_find_last([1, 2, 3, 2, 3], 2)</l>
+<l>g_ord := ord(S)</l>
+<l>h_chr := chr(65)</l>
+<l>i_sort := sort([3, 1, 2])</l>
+<l>j_ceil := ceil(1.2)</l>
+<l>k_floor := floor(1.8)</l>
+<l>l_asin := asin(0.5)</l>
+<l>m_acos := acos(0.5)</l>
+<l>n_atan2 := atan2(1, 1)</l>
+<l>o_log10 := log10(100)</l>
+<l>p_type_i := type(1)</l>
+<l>q_type_s := type(S)</l>
+<l>r_type_elem := type_elem(1.5)</l>
+<l>s_is_number := is_number(1)</l>
+<l>t_is_string := is_string(S)</l>
+<l>u_is_int := is_int(1)</l>
+<l>v_is_real := is_real(1.0)</l>
+<l>w_is_handle := is_handle(1)</l>
+<l>x_min2 := min2(1, 2)</l>
+<l>y_max2 := max2(1, 2)</l>
+<l>z_strlen := strlen('abc')</l>
+<l>za_abs := abs(-3)</l>
+<l>zb_number := number('12')</l>
+<l>try</l>
+<l>    zc_real := real(SN)</l>
+<l>catch (x_real)</l>
+<l>    real_fail := x_real</l>
+<l>endtry</l>
+</body>
+<docu id="main"><parameters/></docu>
+</procedure>
+</hdevelop>

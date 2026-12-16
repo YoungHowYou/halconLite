@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/ch1.txt', 'output', fh)</l>
+<l>get_operator_info ('threshold', 'chapter', C)</l>
+<l>fwrite_string (fh, 'threshold chapter num=' + (|C|$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>for i := 0 to |C|-1 by 1</l>
+<l>  fwrite_string (fh, '  [' + (i$'d') + ']=' + C[i])</l>
+<l>  fnew_line (fh)</l>
+<l>endfor</l>
+<l>get_operator_info ('disp_line', 'chapter', C2)</l>
+<l>fwrite_string (fh, 'disp_line chapter num=' + (|C2|$'d') + ' v=' + (C2[0]$'s'))</l>
+<l>fnew_line (fh)</l>
+<l>get_chapter_info ('Segmentation', 'name', N)</l>
+<l>fwrite_string (fh, 'chapter_info name num=' + (|N|$'d') + ' v=' + (N[0]$'s'))</l>
+<l>fnew_line (fh)</l>
+<l>get_chapter_info ('Segmentation', 'operators', O)</l>
+<l>fwrite_string (fh, 'chapter_info operators num=' + (|O|$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>for i := 0 to |O|-1 by 1</l>
+<l>  if (i &lt; 4)</l>
+<l>    fwrite_string (fh, '  op[' + (i$'d') + ']=' + O[i])</l>
+<l>    fnew_line (fh)</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

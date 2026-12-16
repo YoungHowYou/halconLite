@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/vdiff.txt', 'output', fh)</l>
+<l>get_param_info ('union_cotangential_contours_xld', 'FitLength', 'values', V)</l>
+<l>tuple_type (V, TV)</l>
+<l>fwrite_string (fh, 'num=' + (|V|$'d') + ' tt=' + (TV[0]$'d') + ' ::')</l>
+<l>for k := 0 to |V|-1 by 1</l>
+<l>  tuple_type (V[k], Tk)</l>
+<l>  if (Tk == 4)</l>
+<l>    fwrite_string (fh, ' s:' + V[k])</l>
+<l>  elseif (Tk == 2)</l>
+<l>    fwrite_string (fh, ' r:' + (V[k]$'f'))</l>
+<l>  else</l>
+<l>    fwrite_string (fh, ' i:' + (V[k]$'d'))</l>
+<l>  endif</l>
+<l>endfor</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<c>=== std_* on a real image ===</c>
+<l>read_image (Image, 'printer_chip/printer_chip_01')</l>
+<l>crop_part (Image, Part, 10, 20, 60, 40)</l>
+<l>convert_image_type (Part, Real, 'real')</l>
+<l>std_sort (Real, SortedA, 0)</l>
+<l>std_nth_element (Real, 777, NE)</l>
+<l>std_lower_bound (SortedA, 15.5, LB)</l>
+<l>get_grayval (SortedA, 0, 0, SA00)</l>
+<l>get_grayval (SortedA, 39, 59, SAend)</l>
+<c>=== eigen_ldlt / eigen_llt: A = 4x4 SPD, b = 4x2 ===</c>
+<l>gen_image_const (A, 'real', 4, 4)</l>
+<l>set_grayval (A, [0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3], [0,1,2,3,0,1,2,3,0,1,2,3,0,1,2,3], [10,2,3,1, 2,12,1,4, 3,1,11,2, 1,4,2,9])</l>
+<l>gen_image_const (B, 'real', 2, 4)</l>
+<l>set_grayval (B, [0,0,1,1,2,2,3,3], [0,1,0,1,0,1,0,1], [1,2, 3,4, 5,6, 7,8])</l>
+<l>eigen_ldlt (A, B, Xldlt)</l>
+<l>eigen_llt (A, B, Xllt)</l>
+<l>get_grayval (Xldlt, 0, 0, X00)</l>
+<l>get_grayval (Xldlt, 3, 1, X31)</l>
+<l>get_grayval (Xllt, 1, 0, Xl10)</l>
+<c>=== arma_interp1: y = x^2 sampled at 0..9, probe inside/outside ===</c>
+<l>gen_image_const (Xg, 'real', 10, 1)</l>
+<l>set_grayval (Xg, [0,0,0,0,0,0,0,0,0,0], [0,1,2,3,4,5,6,7,8,9], [0,1,2,3,4,5,6,7,8,9])</l>
+<l>gen_image_const (Yg, 'real', 10, 1)</l>
+<l>set_grayval (Yg, [0,0,0,0,0,0,0,0,0,0], [0,1,2,3,4,5,6,7,8,9], [0,1,4,9,16,25,36,49,64,81])</l>
+<l>gen_image_const (XIg, 'real', 7, 1)</l>
+<l>set_grayval (XIg, [0,0,0,0,0,0,0], [0,1,2,3,4,5,6], [0.5, 2.5, 8.5, -1, 10, 4.0, 4.5])</l>
+<l>arma_interp1 (Xg, Yg, XIg, YIlin, 'linear')</l>
+<l>arma_interp1 (Xg, Yg, XIg, YInear, 'nearest')</l>
+<l>arma_interp1 (Xg, Yg, XIg, YIext, '*linear')</l>
+<l>get_grayval (YIlin, [0,0,0,0,0,0,0], [0,1,2,3,4,5,6], LIN)</l>
+<l>get_grayval (YInear, [0,0,0,0,0,0,0], [0,1,2,3,4,5,6], NEAR)</l>
+<l>get_grayval (YIext, [0,0,0,0,0,0,0], [0,1,2,3,4,5,6], EXT)</l>
+<c>=== cv_lm: y = a*exp(b*x)+c on noiseless data ===</c>
+<l>XD := [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0]</l>
+<l>YD := [3*exp(2*0.1)+1, 3*exp(2*0.2)+1, 3*exp(2*0.3)+1, 3*exp(2*0.4)+1, 3*exp(2*0.5)+1, 3*exp(2*0.6)+1, 3*exp(2*0.7)+1, 3*exp(2*0.8)+1, 3*exp(2*0.9)+1, 3*exp(2*1.0)+1]</l>
+<l>cv_lm_create (['a*exp(b*x)+c'], ['a','b','c'], ['x'], LmH)</l>
+<l>cv_lm_fit (LmH, XD, YD, [], [1,1,1], 200, 0, Lp, Lrss, Lit, Lst, Lmsg)</l>
+<l>cv_fit_clear (LmH)</l>
+<c>=== cv_lm 2D (M=2, K=2 flattened): du = a*u+b*v, dv = c*u-v ===</c>
+<l>UF := [0,0,1,1,2,2,3,3]</l>
+<l>VF := [0,1,0,1,0,1,0,1]</l>
+<l>XF2 := [0,0, 0,1, 1,0, 1,1, 2,0, 2,1, 3,0, 3,1]</l>
+<l>YF2 := [0,0, 1,-1, 1,1, 2,0, 2,2, 3,-1, 3,3, 4,2]</l>
+<l>cv_lm_create (['a*u+b*v','c*u-v'], ['a','b','c'], ['u','v'], LmH2)</l>
+<l>cv_lm_fit (LmH2, XF2, YF2, [], [1,1,1], 200, 0, Lp2, Lrss2, Lit2, Lst2, Lmsg2)</l>
+<l>cv_fit_clear (LmH2)</l>
+<c>=== cv_linear: y = a*x + b ===</c>
+<l>XL := [0,1,2,3,4,5,6,7,8,9]</l>
+<l>YL := [5,7,9,11,13,15,17,19,21,23]</l>
+<l>cv_linear_create ('a*x+b', ['a','b'], ['x'], LinH)</l>
+<l>cv_linear_fit (LinH, XL, YL, [], 1e-10, C, Rss, Rank, Ok, Msg)</l>
+<l>cv_fit_clear (LinH)</l>
+<c>=== cv_linear 2D: z = p*u + q*v + r ===</c>
+<l>UL := [0,1,0,1,2]</l>
+<l>VL := [0,0,1,1,2]</l>
+<l>ZL := [1, 3, 5, 7, 9]</l>
+<l>cv_linear_create ('p*u+q*v+r', ['p','q','r'], ['u','v'], LinH2)</l>
+<l>cv_linear_fit (LinH2, UL, VL, ZL, 1e-10, C2, Rss2, Rank2, Ok2, Msg2)</l>
+<l>cv_fit_clear (LinH2)</l>
+</body>
+</procedure>
+</hdevelop>

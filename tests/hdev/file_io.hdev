@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>* The file operators, all of them measured against bin/hrun.exe first.</l>
+<l>* Keywords and error codes are the ones IOOpenFile @0xDD3300 and</l>
+<l>* IOFWriteString @0xDD40C0 answer (docs/decomp/halcon.dll).</l>
+<l>* The script deletes its probe file, so nothing is left in tests/hdev.</l>
+<l>P := 'hl_file_io_probe.txt'</l>
+<l>file_exists (P, e0)</l>
+<l>open_file (P, 'output', F)</l>
+<l>fwrite_string (F, 'aa bb' + chr(10) + 'cc')</l>
+<l>close_file (F)</l>
+<l>file_exists (P, e1)</l>
+<l>open_file (P, 'input', G)</l>
+<l>fread_line (G, L1, B1)</l>
+<l>fread_string (G, L2, B2)</l>
+<l>fread_line (G, L3, B3)</l>
+<l>close_file (G)</l>
+<l>open_file (P, 'input_binary', H)</l>
+<l>try</l>
+<l>fread_line (H, X1, Y1)</l>
+<l>catch (Eh)</l>
+<l>mh := 'ERR'</l>
+<l>endtry</l>
+<l>close_file (H)</l>
+<l>open_file (P, 'append', K)</l>
+<l>try</l>
+<l>fwrite_string (K, chr(10) + 'dd')</l>
+<l>catch (Ek)</l>
+<l>mk2 := 'ERR'</l>
+<l>endtry</l>
+<l>close_file (K)</l>
+<l>open_file (P, 'output_binary', Q)</l>
+<l>try</l>
+<l>fwrite_string (Q, 'zz')</l>
+<l>catch (Eq)</l>
+<l>mq := 'ERR'</l>
+<l>endtry</l>
+<l>close_file (Q)</l>
+<l>delete_file (P)</l>
+<l>file_exists (P, e2)</l>
+<l>try</l>
+<l>delete_file (P)</l>
+<l>catch (Ed)</l>
+<l>md := 'ERR'</l>
+<l>endtry</l>
+<l>try</l>
+<l>open_file ('hl_no_such_dir_zz/x.txt', 'output', R)</l>
+<l>catch (Eo)</l>
+<l>mo := 'ERR'</l>
+<l>endtry</l>
+<l>try</l>
+<l>open_file (P, 'bogus', S)</l>
+<l>catch (Eb)</l>
+<l>mb := 'ERR'</l>
+<l>endtry</l>
+</body>
+</procedure>
+</hdevelop>

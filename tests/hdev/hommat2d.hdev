@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>vector_angle_to_rigid (10, 20, 0.3, 50, 60, 1.1, H1)</l>
+<l>vector_angle_to_rigid (0, 0, 0, 0, 0, 0, H2)</l>
+<l>vector_angle_to_rigid (100, 200, -0.7, -5, 7, 2.4, H3)</l>
+<l>vector_angle_to_rigid (1, 2, 1.5707963267948966, 3, 4, 1.5707963267948966, H4)</l>
+<l>vector_to_rigid ([10,30], [20,40], [50,70], [60,80], R2)</l>
+<l>vector_to_rigid ([1,2,3,4], [1,4,9,16], [11,12,13,14], [21,24,29,36], R3)</l>
+<l>affine_trans_point_2d (H1, 10, 20, Qx1, Qy1)</l>
+<l>affine_trans_point_2d (R3, 1, 1, Qx2, Qy2)</l>
+</body>
+</procedure>
+</hdevelop>

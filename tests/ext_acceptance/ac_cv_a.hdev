@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>set_check ('~give_error')</l>
+<l>read_image (Image, 'printer_chip/printer_chip_01')</l>
+<l>crop_part (Image, Part, 0, 0, 200, 150)</l>
+<l>convert_image_type (Part, Real, 'real')</l>
+<l>cv_threshold (Part, BW, 128, 255, 'binary', TUsed)</l>
+<l>cv_threshold_triangle (Part, BWT, TTri)</l>
+<l>cv_add (Part, Part, Add, -1)</l>
+<l>cv_add_masked (Part, Part, BW, AddM, -1)</l>
+<l>cv_subtract (Part, Part, Sub, -1)</l>
+<l>cv_multiply (Real, Real, Mul, 1.0, -1)</l>
+<l>cv_divide (Real, Real, Div, 1.0, -1)</l>
+<l>cv_add_weighted (Part, Part, AW, 0.7, 0.3, 10)</l>
+<l>cv_in_range (Part, IR, 50, 150)</l>
+<l>cv_median_blur (Part, Med, 5)</l>
+<l>cv_blur (Part, Blur, 5, 5, -1, -1, 'default')</l>
+<l>gen_image_const (K, 'real', 3, 3)</l>
+<l>set_grayval (K, [0,0,0,1,1,1,2,2,2], [0,1,2,0,1,2,0,1,2], [0,-1,0,-1,4,-1,0,-1,0])</l>
+<l>convert_image_type (K, K, 'real')</l>
+<l>cv_filter2d (Part, K, F2d, 'same', -1, -1, 0, 'default')</l>
+<l>cv_sobel (Part, Sob, 1, 0, 3, 'same', 1, 0, 'default')</l>
+<l>cv_magnitude (Sob, Sob, Mag)</l>
+<l>cv_morphology_ex (Part, Mor, 'open', 'rect', 5, 5, 1)</l>
+<l>cv_gray_erosion_rect (Part, EroR, 5, 5)</l>
+<l>cv_gray_dilation_circle (Part, DilC, 7)</l>
+<l>cv_gray_opening_rect (Part, OpenR, 5, 5)</l>
+<l>cv_gray_closing_circle (Part, CloseC, 7)</l>
+<l>min_max_gray (BW, BW, 0, BWMn, BWMx, BWR)</l>
+<l>min_max_gray (BWT, BWT, 0, BWTMn, BWTMx, BWTR)</l>
+<l>get_grayval (Add, 20, 30, A1)</l>
+<l>get_grayval (AddM, 20, 30, A2)</l>
+<l>get_grayval (Sub, 20, 30, A3)</l>
+<l>get_grayval (Mul, 20, 30, A4)</l>
+<l>get_grayval (Div, 20, 30, A5)</l>
+<l>get_grayval (AW, 20, 30, A6)</l>
+<l>get_grayval (IR, 20, 30, A7)</l>
+<l>get_grayval (Med, 20, 30, A8)</l>
+<l>get_grayval (Blur, 20, 30, A9)</l>
+<l>get_grayval (F2d, 20, 30, A10)</l>
+<l>get_grayval (Sob, 20, 30, A12)</l>
+<l>get_grayval (Mag, 20, 30, A13)</l>
+<l>get_grayval (Mor, 20, 30, A14)</l>
+<l>get_grayval (EroR, 20, 30, A15)</l>
+<l>get_grayval (DilC, 20, 30, A16)</l>
+<l>get_grayval (OpenR, 20, 30, A17)</l>
+<l>get_grayval (CloseC, 20, 30, A18)</l>
+<l>SRes := [TUsed,TTri,BWMn,BWMx,A1,A2,A3,A4,A5,A6,A7,A8,A9,A10,A12,A13,A14,A15,A16,A17,A18]</l>
+</body>
+</procedure>
+</hdevelop>

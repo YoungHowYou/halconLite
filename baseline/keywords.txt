@@ -1,0 +1,2314 @@
+# operator keyword table from T_get_keywords (halconc.dll)
+# operator	keyword|keyword|...
+union_cotangential_contours_xld	combine XLD contours|process XLD contours
+polar_trans_contour_xld_inv	inverse polar transformation of XLD contour
+polar_trans_contour_xld	inverse polar transformation of XLD contour|polar transformation of XLD contour
+gen_nurbs_interp	create control data of NURBS curve
+gen_contour_nurbs_xld	create XLD contour of NURBS curve
+union2_closed_polygons_xld	combine XLD contours|process XLD contours
+union2_closed_contours_xld	combine XLD contours|process XLD contours
+symm_difference_closed_polygons_xld	difference of XLD contours|process XLD contours
+symm_difference_closed_contours_xld	difference of XLD contours|process XLD contours
+difference_closed_polygons_xld	difference of XLD contours|process XLD contours|difference of XLD polygons
+difference_closed_contours_xld	difference of XLD contours|process XLD contours
+intersection_closed_polygons_xld	intersection of XLD polygons|process XLD contours
+intersection_closed_contours_xld	intersection of XLD contours|process XLD contours
+union_cocircular_contours_xld	combine XLD contours|process XLD contours
+crop_contours_xld	crop XLD contour
+gen_cross_contour_xld	create XLD contour of cross
+sort_contours_xld	sort XLD contours|sort contours|sort contour to position
+merge_cont_line_scan_xld	combine XLD contours|use line scan camera for contour processing
+read_polygon_xld_arc_info	read XLD polygons|ARC/INFO file
+write_polygon_xld_arc_info	write XLD polygons|ARC/INFO file
+read_contour_xld_arc_info	read XLD contours|ARC/INFO file
+write_contour_xld_arc_info	write XLD contours|ARC/INFO file
+read_world_file	read geo coding|ARC/INFO world file|read CAD file
+gen_parallel_contour_xld	parallel of XLD contour
+gen_rectangle2_contour_xld	create XLD contour of rectangle|create XLD contours|perform fitting of XLD contours
+dist_rectangle2_contour_points_xld	distance of XLD contour to rectangle
+fit_rectangle2_contour_xld	fit XLD contours to rectangles|perform fitting of XLD contours
+segment_contour_attrib_xld	segment XLD contour|process XLD contours
+segment_contours_xld	segment XLD contour|process XLD contours
+fit_circle_contour_xld	fit XLD contours to circles|perform fitting of XLD contours
+fit_line_contour_xld	fit XLD contours to lines|perform fitting of XLD contours
+dist_ellipse_contour_points_xld	distance of XLD contour to ellipse|process XLD contours|convert and access XLD contours
+dist_ellipse_contour_xld	distance of XLD contour to ellipse
+fit_ellipse_contour_xld	fit XLD contours to ellipses|perform fitting of XLD contours
+gen_circle_contour_xld	create XLD contour of circle
+gen_ellipse_contour_xld	create XLD contour of ellipse|create XLD contours|perform fitting of XLD contours
+add_noise_white_contour_xld	add noise to XLD contour
+combine_roads_xld	combine XLD polygons and XLD parallels
+max_parallels_xld	combine XLD parallels
+mod_parallels_xld	extract XLD parallels
+info_parallels_xld	XLD parallels gray-value features
+get_parallels_xld	XLD parallel lines
+gen_parallels_xld	create XLD parallels
+get_lines_xld	XLD polygon lines
+get_polygon_xld	XLD polygon points and lines
+gen_polygons_xld	create XLD polygons|process XLD contours
+split_contours_xld	split XLD contour|process XLD contours
+projective_trans_contour_xld	2D projective transformation of XLD contour
+affine_trans_polygon_xld	2D affine transformation of polygon
+affine_trans_contour_xld	2D affine transformation of XLD contour
+close_contours_xld	close XLD contour
+clip_end_points_contours_xld	clip end points of XLD contour
+clip_contours_xld	clip XLD contour
+local_max_contours_xld	select XLD contours with local gray-value maximum
+union_straight_contours_histo_xld	
+union_straight_contours_xld	combine XLD contours|process XLD contours
+union_collinear_contours_ext_xld	combine XLD contours|process XLD contours
+union_collinear_contours_xld	combine XLD contours|process XLD contours
+union_adjacent_contours_xld	combine XLD contours|process XLD contours
+select_contours_xld	select XLD contours|process XLD contours
+get_regress_params_xld	XLD contour regression parameters
+regress_contours_xld	regression parameters of XLD contour
+get_contour_angle_xld	tangent orientation of XLD contour
+smooth_contours_xld	smooth XLD contour
+contour_point_num_xld	count points of XLD contour
+query_contour_global_attribs_xld	available XLD contour attributes|determine contour attributes for edge extraction (subpixel-precise)
+get_contour_global_attrib_xld	XLD contour attributes|convert and access XLD contours|determine contour attributes for edge extraction (subpixel-precise)|process XLD contours
+query_contour_attribs_xld	available XLD contour attributes|determine contour attributes for edge extraction (subpixel-precise)
+get_contour_attrib_xld	XLD contour attributes|convert and access XLD contours|determine contour attributes for edge extraction (subpixel-precise)
+get_contour_xld	XLD contour points|convert and access XLD contours
+gen_contour_region_xld	create XLD contour of region|create XLD contours|transform results of blob analysis into 3D (world) coordinates|transform results of 1D measuring into 3D (world) coordinates
+gen_contour_polygon_rounded_xld	create XLD contour of polygon rounded|create XLD contours|model creation (training)
+gen_contour_polygon_xld	create XLD contour of polygon|create XLD contours|perform fitting of XLD contours|visualize results of 1D measuring
+gen_contours_skeleton_xld	create XLD contour of skeleton|create XLD contours
+disp_xld	display XLD contour
+wiener_filter_ni	restore motion blurred image|restore defocused image
+wiener_filter	restore motion blurred image|restore defocused image
+gen_psf_motion	create impulse response of motion blur
+simulate_motion	create motion blurred image
+gen_psf_defocus	create impulse response of defocusing
+simulate_defocus	create defocused image
+deserialize_variation_model	serialization|deserialize data
+serialize_variation_model	serialization|deserialize data|serialize data
+read_variation_model	read variation model
+write_variation_model	write variation model
+get_thresh_images_variation_model	variation model threshold images|prepare variation model
+get_variation_model	variation model images|check variation model quality|clear training data of variation model
+compare_ext_variation_model	compare image with variation model
+compare_variation_model	compare image with variation model
+prepare_direct_variation_model	prepare variation model
+prepare_variation_model	prepare variation model
+train_variation_model	train variation model|prepare variation model
+clear_all_variation_models	
+clear_variation_model	destroy variation model
+clear_train_data_variation_model	clear training data of variation model
+create_variation_model	create variation model
+tuple_union	union set of two tuples
+tuple_intersection	intersection of two tuples
+tuple_difference	difference of two tuples
+tuple_symmdiff	symmetric difference of two tuples
+tuple_is_string_elem	get tuple type
+tuple_is_real_elem	get tuple type
+tuple_is_int_elem	get tuple type
+tuple_type_elem	tuple type
+tuple_is_mixed	get tuple type
+tuple_is_string	get tuple type
+tuple_is_real	get tuple type
+tuple_is_int	get tuple type
+tuple_type	tuple type
+tuple_histo_range	histogram of tuple
+tuple_regexp_select	select substring with regular expression
+tuple_regexp_test	match substring with regular expression
+tuple_regexp_replace	replace substring with regular expression
+tuple_regexp_match	substring with regular expression
+tuple_rand	create tuple|random numbers
+tuple_length	length of tuple
+tuple_sgn	sign of tuple elements
+tuple_max2	elementwise maximum of tuples
+tuple_min2	elementwise minimum of tuples
+tuple_max	elementwise maximum of tuples|maximum tuple element
+tuple_min	elementwise minimum of tuples|minimum tuple element
+tuple_cumul	cumulative sums of tuple elements
+tuple_select_rank	select tuple elements
+tuple_median	median of tuple elements
+tuple_sum	sum of tuple elements
+tuple_mean	mean of tuple elements
+tuple_deviation	deviation of tuple elements
+tuple_uniq	select tuple elements
+tuple_find_last	return index of the last occurrence of a tuple
+tuple_find_first	return index of the first occurrence of a tuple
+tuple_find	return index of the last occurrence of a tuple|return index of the first occurrence of a tuple|find tuple elements
+tuple_sort_index	sort tuple
+tuple_sort	sort tuple
+tuple_inverse	inverse tuple
+tuple_concat	concatenate tuples
+tuple_select_range	select tuple elements
+tuple_last_n	select tuple elements
+tuple_first_n	select tuple elements
+tuple_insert	select tuple elements
+tuple_replace	select tuple elements
+tuple_remove	remove tuple elements|select tuple elements
+tuple_select_mask	select tuple elements
+tuple_select	select tuple elements
+tuple_str_bit_select	select tuple elements
+tuple_gen_sequence	create tuple
+tuple_gen_const	create tuple
+tuple_environment	environment variables|operating system
+tuple_split	tuple split|split string
+tuple_substr	select substring
+tuple_str_last_n	select substring
+tuple_str_first_n	select substring
+tuple_strrchr	search character in string
+tuple_strchr	search character in string
+tuple_strrstr	search substring
+tuple_strstr	search substring
+tuple_strlen	string length
+tuple_less_equal_elem	tuple is less or equal|tuple elements are less or equal
+tuple_less_elem	tuple is less|tuple elements are less
+tuple_greater_equal_elem	tuple is greater or equal|tuple elements are greater or equal
+tuple_greater_elem	tuple is greater|tuple elements are greater
+tuple_not_equal_elem	tuples are not equal
+tuple_equal_elem	tuples are equal
+tuple_less_equal	tuple is less or equal|tuple elements are less or equal
+tuple_less	tuple is less or equal|tuple elements are less or equal|tuple is less|tuple elements are less
+tuple_greater_equal	tuple is greater or equal|tuple elements are greater or equal
+tuple_greater	tuple is greater or equal|tuple elements are greater or equal|tuple is greater|tuple elements are greater
+tuple_not_equal	tuples are not equal
+tuple_equal	tuples are equal
+tuple_not	tuples are not equal|elementwise NOT of tuples
+tuple_xor	elementwise XOR of tuples
+tuple_or	elementwise OR of tuples|convert tuple elements
+tuple_and	elementwise AND of tuples
+tuple_bnot	bitwise NOT tuples
+tuple_bxor	bitwise XOR operation tuples
+tuple_bor	bitwise OR operation tuples
+tuple_band	bitwise AND operation tuples
+tuple_rsh	right shift tuple
+tuple_lsh	left shift tuple
+tuple_chrt	convert tuple elements
+tuple_ords	convert tuple elements
+tuple_chr	convert tuple elements
+tuple_ord	convert tuple elements
+tuple_string	convert tuple elements
+tuple_is_number	tuple elements are numbers
+tuple_number	convert tuple elements
+tuple_round	convert tuple elements
+tuple_int	intersection of two tuples|convert tuple elements
+tuple_real	convert tuple elements
+tuple_ldexp	ldexp function of tuples
+tuple_fmod	division remainder of tuple elements
+tuple_mod	division remainder of tuple elements
+tuple_ceil	ceiling of tuple elements
+tuple_floor	floor of tuple elements
+tuple_pow	power function of tuples
+tuple_log10	base 10 logarithm of tuple elements
+tuple_log	base 10 logarithm of tuple elements|natural logarithm of tuple elements|base 2 logarithm of tuple elements
+tuple_exp	exponential function of tuples|base 10 exponential function of tuples|base 2 exponential function of tuples
+tuple_tanh	hyperbolic tangent of tuple element
+tuple_cosh	hyperbolic cosine of tuple elements
+tuple_sinh	hyperbolic sine of tuple elements
+tuple_rad	convert degrees to radians
+tuple_deg	convert radians to degrees
+tuple_atan2	arctangent of tuple elements
+tuple_atan	arctangent of tuple elements|inverse hyperbolic tangent of tuple element
+tuple_acos	arccosine of tuple elements|inverse hyperbolic cosine of tuple elements
+tuple_asin	arcsine of tuple elements|inverse hyperbolic sine of tuple elements
+tuple_tan	hyperbolic tangent of tuple element|tangent of tuple element
+tuple_cos	hyperbolic cosine of tuple elements|cosine of tuple elements
+tuple_sin	hyperbolic sine of tuple elements|sine of tuple elements
+tuple_fabs	absolute value of tuple elements
+tuple_sqrt	square root of tuple elements
+tuple_abs	absolute value of tuple elements
+tuple_neg	negate tuple elements
+tuple_div	divide tuples
+tuple_mult	multiply tuples
+tuple_sub	select substring|subtract tuples
+tuple_add	add tuples
+deserialize_tuple	serialization|deserialize data
+serialize_tuple	serialization|deserialize data|serialize data
+write_tuple	write tuple
+read_tuple	read tuple
+pose_average	compute average of 3D poses
+quat_rotate_point_3d	rotate 3D point with quaternion
+quat_conjugate	conjugate quaternion|conjugate dual quaternion
+quat_normalize	normalize quaternion|normalize dual quaternion
+axis_angle_to_quat	create rotation quaternion
+quat_to_pose	convert quaternion into 3D pose|convert dual quaternion into 3D pose
+pose_invert	invert pose
+pose_compose	combine 3D poses
+quat_to_hom_mat3d	convert quaternion into 3D homogeneous matrix|convert dual quaternion into 3D homogeneous matrix
+pose_to_quat	convert 3D pose into quaternion
+quat_interpolate	interpolate quaternion|interpolate dual quaternions
+quat_compose	multiply quaternions|multiply dual quaternions
+deserialize_hom_mat3d	serialization|deserialize data
+serialize_hom_mat3d	serialization|deserialize data|serialize data
+deserialize_hom_mat2d	serialization|deserialize data
+serialize_hom_mat2d	serialization|deserialize data|serialize data
+deserialize_quat	serialization|serialize data
+serialize_quat	serialization|serialize data
+projective_trans_hom_point_3d	project 3D point|3D projective transformation of point
+projective_trans_point_3d	project 3D point|3D projective transformation of point
+affine_trans_point_3d	3D affine transformation of point
+vector_to_hom_mat3d	3D rigid transformation from point correspondences|3D similarity transformation from point correspondences|3D affine transformation from point correspondences|3D projective transformation from point correspondences
+hom_mat3d_determinant	determinant of 3D homogeneous matrix
+hom_mat3d_transpose	transpose 3D homogeneous matrix
+hom_mat3d_invert	invert 3D homogeneous matrix
+hom_mat3d_compose	multiply 3D homogeneous matrices
+hom_mat3d_rotate_local	rotate 3D homogeneous matrix around local axes
+hom_mat3d_rotate	rotate 3D homogeneous matrix around local axes|rotate 3D homogeneous matrix
+hom_mat3d_scale_local	scale 3D homogeneous matrix around local axes
+hom_mat3d_scale	scale 3D homogeneous matrix around local axes|scale 3D homogeneous matrix
+hom_mat3d_translate_local	translate 3D homogeneous matrix around local axes
+hom_mat3d_translate	translate 3D homogeneous matrix around local axes|translate 3D homogeneous matrix
+hom_mat3d_identity	create 3D homogeneous identity matrix
+hom_mat3d_project	project to 2D projective matrix|affine 3D matrix|convert 3D homogeneous matrix into 2D projective matrix
+bundle_adjust_mosaic	bundle adjust mosaic images
+proj_match_points_distortion_ransac_guided	2D projective matrix from RANSAC point matching|find matching model (point-based)
+proj_match_points_distortion_ransac	2D projective matrix from RANSAC point matching|find matching model (point-based)
+proj_match_points_ransac_guided	2D projective matrix from RANSAC point matching|find matching model (point-based)
+proj_match_points_ransac	2D projective matrix from RANSAC point matching|find matching model (point-based)
+vector_to_proj_hom_mat2d_distortion	2D projective transformation from point correspondences
+hom_vector_to_proj_hom_mat2d	homogeneous matrix|use given point correspondences|2D projective matrix from point correspondences
+vector_to_proj_hom_mat2d	2D projective transformation from point correspondences|homogeneous matrix|use given point correspondences|2D projective matrix from point correspondences
+hom_mat2d_to_affine_par	convert 2D homogeneous matrix into affine parameters
+vector_angle_to_rigid	2D rigid transformation from points and angle
+point_line_to_hom_mat2d	2D rigid transformation from point-to-line correspondences|2D similarity transformation from point-to-line correspondences|2D anisotropic similarity transformation from point-to-line correspondences|2D affine transformation from point-to-line correspondences
+vector_to_rigid	2D rigid transformation from point correspondences
+vector_to_similarity	2D similarity transformation from point correspondences
+vector_to_aniso	2D anisotropic similarity transformation from point correspondences
+vector_to_hom_mat2d	2D affine transformation from point correspondences
+projective_trans_pixel	2D projective transformation of pixel
+projective_trans_point_2d	project 2D point|2D projective transformation of point
+affine_trans_pixel	2D affine transformation of pixel
+affine_trans_point_2d	2D affine transformation of point
+hom_mat2d_determinant	determinant of 2D homogeneous matrix
+hom_mat2d_transpose	transpose 2D homogeneous matrix
+hom_mat2d_invert	invert 2D homogeneous matrix
+hom_mat2d_compose	multiply 2D homogeneous matrices
+hom_mat2d_reflect_local	reflect 2D homogeneous matrix across local axes
+hom_mat2d_reflect	reflect 2D homogeneous matrix across local axes|reflect 2D homogeneous matrix
+hom_mat2d_slant_local	slant 2D homogeneous matrix around local axes
+hom_mat2d_slant	slant 2D homogeneous matrix around local axes|slant 2D homogeneous matrix
+hom_mat2d_rotate_local	rotate 2D homogeneous matrix around local axes
+hom_mat2d_rotate	rotate 2D homogeneous matrix around local axes|rotate 2D homogeneous matrix
+hom_mat2d_scale_local	scale 2D homogeneous matrix around local axes
+hom_mat2d_scale	scale 2D homogeneous matrix around local axes|scale 2D homogeneous matrix
+hom_mat2d_translate_local	translate 2D homogeneous matrix around local axes
+hom_mat2d_translate	translate 2D homogeneous matrix around local axes|translate 2D homogeneous matrix
+hom_mat2d_identity	create 2D homogeneous identity matrix
+clear_all_scattered_data_interpolators	
+clear_scattered_data_interpolator	interpolate scattered data
+interpolate_scattered_data	interpolate scattered data
+create_scattered_data_interpolator	interpolate scattered data
+interpolate_scattered_data_points_to_image	interpolate scattered data
+interpolate_scattered_data_image	interpolate scattered data
+get_system_time	system time
+get_compute_device_param	parameters of compute device
+set_compute_device_param	set parameters of compute device
+release_all_compute_devices	release compute device
+release_compute_device	release compute device
+deactivate_all_compute_devices	deactivate compute device
+deactivate_compute_device	deactivate compute device
+activate_compute_device	deactivate compute device|activate compute device
+init_compute_device	initialize compute device
+open_compute_device	open compute device
+get_compute_device_info	information about compute device
+query_available_compute_devices	available compute devices
+clear_serial	clear serial interface buffer|serialization
+write_serial	write to serial interface|serialization
+read_serial	read from serial interface|serialization
+get_serial_param	serial interface parameters
+set_serial_param	set serial interface parameters
+close_all_serials	
+close_serial	close serial interface
+open_serial	open serial interface
+wait_seconds	wait
+system_call	execute system call
+set_system	set HALCON system parameters|speed up blob analysis|speed up color processing
+set_check	configure error handling mode|speed up blob analysis|speed up color processing
+reset_obj_db	reset HALCON database
+get_system	system time|HALCON system parameters
+get_check	error handling mode
+get_error_text	error message|error code
+count_seconds	measure processing time
+count_relation	number of HALCON database entries
+receive_image	read image from socket
+send_image	write image to socket
+receive_region	read region from socket
+send_region	write region to socket
+receive_xld	read XLD contour from socket
+send_xld	write XLD contour to socket
+receive_tuple	read tuple from socket
+send_tuple	write tuple to socket
+receive_data	read data from socket
+send_data	write data to socket
+get_socket_param	socket parameter
+set_socket_param	set socket parameter
+get_next_socket_data_type	socket data type
+get_socket_descriptor	socket descriptor
+close_all_sockets	
+close_socket	close socket
+socket_accept_connect	accept socket connection request
+open_socket_connect	open socket
+open_socket_accept	open socket
+get_extended_error_info	error message|error code
+get_modules	used HALCON modules
+binocular_distance_ms	reconstruct 3D information with stereo (binocular)
+binocular_disparity_ms	compute disparity of rectified image pair with correlation methods
+binocular_distance_mg	reconstruct 3D distance image with multigrid stereo|reconstruct 3D information with stereo (binocular)
+binocular_disparity_mg	disparity image with multigrid stereo
+reconst3d_from_fundamental_matrix	projective 3D point from fundamental matrix|reconstruct projective 3D information with binocular stereo
+gen_binocular_proj_rectification	mapping to rectify stereo images
+vector_to_fundamental_matrix_distortion	fundamental matrix from point correspondences
+rel_pose_to_fundamental_matrix	fundamental matrix from relative camera pose
+essential_to_fundamental_matrix	transform essential matrix into fundamental matrix
+vector_to_rel_pose	relative camera pose from point correspondences
+vector_to_essential_matrix	essential matrix from point correspondences
+vector_to_fundamental_matrix	fundamental matrix from point correspondences
+match_fundamental_matrix_distortion_ransac	fundamental matrix from RANSAC point matching
+match_rel_pose_ransac	relative camera pose from RANSAC point matching
+match_essential_matrix_ransac	essential matrix from RANSAC point matching
+match_fundamental_matrix_ransac	fundamental matrix from RANSAC point matching
+binocular_distance	reconstruct 3D information with stereo (binocular)|reconstruct 3D distance image with multigrid stereo|reconstruct 3D distance image with correlation-based stereo
+binocular_disparity	compute disparity of rectified image pair with correlation methods|disparity image with multigrid stereo|disparity image with correlation-based stereo
+intersect_lines_of_sight	reconstruct 3D point from lines of sight|reconstruct 3D information with stereo (binocular)
+disparity_image_to_xyz	3D coordinates from binocular stereo disparity|reconstruct 3D information with stereo (binocular)
+disparity_to_point_3d	3D coordinates from binocular stereo disparity|reconstruct 3D information with stereo (binocular)
+disparity_to_distance	3D distance from binocular stereo disparity|reconstruct 3D information with stereo (binocular)
+distance_to_disparity	disparity from binocular stereo distance
+gen_binocular_rectification_map	mapping to rectify stereo images|calibrate binocular stereo camera system
+binocular_calibration	
+query_spy	available debugging modes|HALCON spy
+set_spy	set debugging mode|HALCON spy
+get_spy	debugging mode|HALCON spy
+read_sheet_of_light_model	read sheet-of-light model
+write_sheet_of_light_model	write sheet-of-light model
+deserialize_sheet_of_light_model	serialization|deserialize data
+serialize_sheet_of_light_model	serialization|deserialize data|serialize data
+create_sheet_of_light_calib_object	create calibration object for sheet-of-light calibration
+calibrate_sheet_of_light	calibrate sheet-of-light model
+get_sheet_of_light_result_object_model_3d	3D coordinates with sheet of light
+get_sheet_of_light_result	3D coordinates with sheet of light|disparity image with sheet of light
+apply_sheet_of_light_calibration	reconstruct 3D information with sheet of light
+set_profile_sheet_of_light	reconstruct 3D information with sheet of light
+measure_profile_sheet_of_light	reconstruct 3D information with sheet of light
+set_sheet_of_light_param	set sheet-of-light model parameter
+get_sheet_of_light_param	sheet-of-light model parameter
+query_sheet_of_light_params	available sheet-of-light model parameters
+reset_sheet_of_light_model	set sheet-of-light model parameter
+clear_all_sheet_of_light_models	
+clear_sheet_of_light_model	destroy sheet-of-light model
+create_sheet_of_light_model	create sheet-of-light model
+shade_height_field	shade height field|shade distance image
+estimate_al_am	estimate light|estimate albedo
+estimate_sl_al_zc	estimate light source slant|estimate surface albedo
+estimate_sl_al_lr	estimate light source slant|estimate surface albedo
+estimate_tilt_zc	estimate light source tilt
+estimate_tilt_lr	estimate light source tilt
+reconstruct_height_field_from_gradient	measure 3D distance image with photometric stereo
+photometric_stereo	measure 3D distance image with photometric stereo|photometric stereo (uncalibrated)
+sfs_pentland	reconstruct surface|measure 3D height field with photometric stereo
+sfs_orig_lr	reconstruct surface|measure 3D height field with photometric stereo
+sfs_mod_lr	reconstruct surface|measure 3D height field with photometric stereo
+receive_serialized_item	serialization
+send_serialized_item	serialization
+fwrite_serialized_item	serialization
+fread_serialized_item	serialization
+clear_all_serialized_items	
+clear_serialized_item	serialization
+get_serialized_item_ptr	serialization
+create_serialized_item_ptr	serialization
+fit_primitives_object_model_3d	fit 3D primitives to 3D object model
+segment_object_model_3d	segment 3D object model
+clear_all_text_results	
+clear_text_result	destroy result (manual text finder)|destroy result (automatic text reader)
+get_text_object	get text object (manual text finder)|get text object (automatic text reader)
+get_text_result	get text result (manual text finder)|get text result (automatic text reader)
+find_text	find text (manual text finder)|find text (automatic text reader)|segment image(s) for optical character recognition (OCR)
+get_text_model_param	get model parameters (manual text finder)|get model parameters (automatic text reader)
+set_text_model_param	set model parameters (manual text finder)|set model parameters (automatic text reader)
+clear_all_text_models	
+clear_text_model	destroy model (manual text finder)|destroy model (automatic text reader)
+create_text_model_reader	create model (manual text finder)|create model (automatic text reader)
+create_text_model	create model (manual text finder)|create model (automatic text reader)
+select_characters	extract characters from region
+segment_characters	extract character regions
+text_line_slant	character line slant
+text_line_orientation	character line orientation
+classify_image_class_lut	segment image with pixel classification (LUT)|classify colors|classify data
+classify_image_class_knn	classify colors|classify data
+add_samples_image_class_knn	add training sample (kNN)|train classifier (kNN)
+classify_image_class_gmm	segment image with pixel classification (GMM)|classify data
+add_samples_image_class_gmm	add training sample (GMM)|train classifier (GMM)
+classify_image_class_svm	segment image with pixel classification (SVM)|classify colors|classify data
+add_samples_image_class_svm	add training sample (SVM)|train classifier (SVM)
+classify_image_class_mlp	segment image with pixel classification (MLP)|classify colors|classify data
+add_samples_image_class_mlp	add training sample (MLP)|train classifier (MLP)
+learn_ndim_norm	train classifier (Euclidean)
+learn_ndim_box	train classifier (Hyperbox)
+class_ndim_box	segment image with pixel classification (Hyperbox)
+class_ndim_norm	segment image with pixel classification (Euclidean)|speed up color processing
+class_2dim_sup	segment image with 2D histogram|pixel classification|speed up color processing
+class_2dim_unsup	segment image with 2D histogram|pixel classification
+check_difference	compare image pixelwise
+char_threshold	segment image with threshold for characters
+label_to_region	segment label image
+nonmax_suppression_amp	thin pixel edges
+nonmax_suppression_dir	thin pixel edges|extract edges (pixel-precise)
+hysteresis_threshold	segment image with hysteresis threshold|extract edges (pixel-precise)
+binary_threshold	segment image with binary threshold
+local_threshold	segment image with local threshold
+var_threshold	segment image with standard deviation threshold
+dyn_threshold	segment image with local threshold
+threshold	segment image with threshold for characters|segment image with hysteresis threshold|extract edges (pixel-precise)|segment image with binary threshold|segment image with local threshold|segment image with standard deviation threshold|segment image with threshold|speed up blob analysis|segment image with subpixel threshold|create XLD contours|extract basins|segment image(s) for blob analysis|segment signed image with threshold|segment image with automatic threshold|segment image with fast threshold
+threshold_sub_pix	segment image with subpixel threshold|create XLD contours
+regiongrowing_n	segment image with regiongrowing
+regiongrowing	segment image with regiongrowing
+regiongrowing_mean	segment image with regiongrowing
+pouring	segment image by pouring water
+watersheds_threshold	extract basins|segment image(s) for blob analysis
+watersheds	extract basins|segment image(s) for blob analysis|extract watersheds
+zero_crossing	extract zero crossings|create XLD contours|extract edges or lines (subpixel-precise)|extract subpixel zero crossing|zero crossings of 1D function
+zero_crossing_sub_pix	extract subpixel zero crossing|create XLD contours|extract edges or lines (subpixel-precise)
+dual_threshold	segment signed image with threshold
+expand_line	expand region
+local_min	extract local minima (pixel-precise)|local minima of 1D function|local maxima of 1D function|extract local minima (subpixel-precise)
+lowlands	extract gray-value lowlands|center of gray-value lowlands
+lowlands_center	center of gray-value lowlands
+local_max	select XLD contours with local gray-value maximum|extract local maxima (pixel-precise)|extract local maxima (subpixel-precise)
+plateaus	extract gray-value plateaus|center of gray-value plateaus
+plateaus_center	center of gray-value plateaus
+histo_to_thresh	threshold from histogram|extract segmentation parameters for blob analysis|segment image(s) for blob analysis
+auto_threshold	segment image with automatic threshold
+bin_threshold	
+fast_threshold	segment image with fast threshold|segment image(s) for blob analysis|speed up blob analysis
+polar_trans_region_inv	inverse polar transformation of region|read circular print
+polar_trans_region	inverse polar transformation of region|read circular print|polar transformation of region
+merge_regions_line_scan	combine regions from line scan image
+partition_rectangle	partition region|read symbol
+partition_dynamic	partition region|process regions for blob analysis|read symbol
+region_to_label	create label image
+region_to_bin	create binary image
+union2	combine XLD contours|process XLD contours|combine regions|process regions for blob analysis
+union1	combine regions|process regions for blob analysis
+closest_point_transform	closest points of region
+distance_transform	distance transformation of region|clear XLD distance transform|pointwise distance of two contours|read XLD distance transform|deserialize XLD distance transform|serialize XLD distance transform|write XLD distance transform|set parameters for XLD distance transform|parameters from XLD distance transform|reference contour from XLD distance transform|create XLD distance Transform
+skeleton	create XLD contour of skeleton|create XLD contours|skeleton of region|extract edges (pixel-precise)|process regions for blob analysis|skeleton junctions|skeleton endpoints|split skeleton|process edges (pixel-precise)|gray-value skeleton
+projective_trans_region	2D projective transformation of region
+affine_trans_region	2D affine transformation of region
+mirror_region	mirror region
+zoom_region	zoom region (scale, resize)
+move_region	translate region
+junctions_skeleton	skeleton junctions|skeleton endpoints
+intersection	intersection of XLD polygons|process XLD contours|intersection of XLD contours|intersection of two tuples|intersection of regions|read composed symbols|process regions for blob analysis|intersection|XLD contour self intersects
+interjacent	partition image
+fill_up	fill holes in region|process regions for blob analysis
+fill_up_shape	fill holes in region
+expand_region	expand region
+clip_region_rel	clip region
+clip_region	clip region|process regions for blob analysis
+rank_region	smooth regions with rank filter|process regions for blob analysis
+connection	connected components|process edges (pixel-precise)|process regions for blob analysis|read composed symbols|segment 3D object model
+symm_difference	difference of XLD contours|process XLD contours|intersection of regions
+difference	difference of XLD contours|process XLD contours|difference of XLD polygons|difference of two tuples|compare image pixelwise|intersection of regions|difference of regions|process regions for blob analysis
+complement	complement of region
+background_seg	connected components of background|process edges (pixel-precise)
+hamming_change_region	transform region to obtain hamming distance
+remove_noise_region	remove noise from region
+shape_trans	transform shape of region|process regions for blob analysis|transform shape of XLD contour|process XLD contours
+expand_gray	fill gaps between regions|split overlapping regions
+expand_gray_ref	fill gaps between regions|split overlapping regions
+split_skeleton_lines	split skeleton|process edges (pixel-precise)
+split_skeleton_region	split skeleton
+gen_region_histo	create region from histogram
+eliminate_runs	eliminate runs from region
+surface_normals_object_model_3d	3D object model
+smooth_object_model_3d	3D object model
+triangulate_object_model_3d	3D object model
+clear_all_stereo_models	
+clear_stereo_model	destroy stereo model
+reconstruct_points_stereo	3D coordinates from multi-view stereo images|reconstruct 3D information with stereo (multi-view)
+reconstruct_surface_stereo	3D surface from stereo images|reconstruct 3D information with stereo (multi-view)
+get_stereo_model_object	intermediate iconic results of stereo reconstruction|stereo model parameters
+get_stereo_model_image_pairs	image pairs of stereo model
+set_stereo_model_image_pairs	set image pairs of stereo model
+get_stereo_model_param	stereo model parameters
+set_stereo_model_param	set stereo model parameters
+create_stereo_model	create stereo model
+get_message_queue_param	message queue parameters
+set_message_queue_param	set message queue parameters
+dequeue_message	receive a message from a message queue (inter-thread communication)
+enqueue_message	send a message to a message queue (inter-thread communication)
+clear_message_queue	clear message queue (inter-thread communication)
+create_message_queue	create a message queue (inter-thread communication)
+get_message_param	message parameters (inter-thread communication)
+set_message_param	set message parameters (inter-thread communication)
+get_message_obj	get an iconic object from a message (inter-thread communication)
+set_message_obj	write an iconic object into a message (inter-thread communication)
+get_message_tuple	get a control value from a message (inter-thread communication)
+set_message_tuple	write a control value into a message (inter-thread communication)
+clear_message	clear message queue (inter-thread communication)|clear message object (inter-thread communication)
+create_message	create a message queue (inter-thread communication)|create a message object (inter-thread communication)
+clear_all_conditions	
+clear_condition	destroy condition (multithreading)
+broadcast_condition	signal condition (multithreading)
+signal_condition	signal condition (multithreading)
+timed_wait_condition	wait for condition (multithreading)
+wait_condition	wait for condition (multithreading)
+create_condition	create condition (multithreading)
+clear_all_barriers	
+clear_barrier	create barrier (multithreading)
+wait_barrier	wait at barrier (multithreading)
+create_barrier	create barrier (multithreading)
+clear_all_events	
+clear_event	destroy event (multithreading)
+signal_event	signal event (multithreading)
+try_wait_event	wait for event (multithreading)
+wait_event	wait for event (multithreading)
+create_event	create event (multithreading)
+clear_all_mutexes	
+clear_mutex	destroy mutex (multithreading)
+unlock_mutex	unlock mutex (multithreading)
+try_lock_mutex	lock mutex (multithreading)
+lock_mutex	unlock mutex (multithreading)|lock mutex (multithreading)
+create_mutex	create mutex (multithreading)
+get_threading_attrib	multithreading attributes
+set_aop_info	set automatic operator parallelization data
+get_aop_info	automatic operator parallelization data
+query_aop_info	structure of automatic operator parallelization data
+optimize_aop	optimize automatic operator parallelization
+write_aop_knowledge	write automatic operator parallelization data
+read_aop_knowledge	read automatic operator parallelization data
+test_access	
+obj_diff	difference of iconic tuples
+set_grayval	set gray value
+paint_xld	paint XLD contour|set gray value|convert and access XLD contours
+paint_region	set gray value|paint region
+overpaint_region	set gray value|paint region
+gen_image_proto	create image
+paint_gray	set gray value
+overpaint_gray	set gray value
+integer_to_obj	
+obj_to_integer	
+copy_obj	copy iconic object|copy 3D object model
+concat_obj	concatenate iconic objects
+clear_obj	delete iconic object from HALCON database|destroy 3D object model
+copy_image	create image
+select_obj	select objects from object tuple|3D object model
+compare_obj	compare iconic objects
+test_subset_region	region contains region
+test_equal_region	regions are identical
+test_equal_obj	compare iconic objects
+count_obj	count iconic objects
+get_channel_info	
+get_obj_class	
+gen_image_interleaved	create multi-channel (multichannel) image
+gen_region_polygon_xld	create region from XLD polygon
+gen_region_contour_xld	XLD contour|create region from XLD contour
+gen_region_polygon_filled	create polygon region
+gen_region_polygon	create region from XLD polygon|create polygon region
+gen_region_points	create region from pixels
+gen_region_runs	create region from runs
+gen_rectangle2	create XLD contour of rectangle|create XLD contours|perform fitting of XLD contours|create rectangle region
+gen_rectangle1	create rectangle region
+gen_random_region	create random region
+gen_image3	create multi-channel (multichannel) image|access external images
+gen_image1	create image|access external images
+gen_image_const	create image|model creation (training)
+gen_ellipse_sector	create ellipse region
+gen_ellipse	create XLD contour of ellipse|create XLD contours|perform fitting of XLD contours|create ellipse region
+gen_circle_sector	create circle region
+gen_circle	create XLD contour of circle|create circle region
+gen_checker_region	create checkered region
+gen_grid_region	create region from lines|create region from pixels
+gen_random_regions	create random region
+gen_region_hline	create region from Hesse normal form
+gen_region_line	create line region
+gen_empty_obj	create empty iconic object|3D object model
+gen_empty_region	create empty region
+gen_image_gray_ramp	gray-value ramp|create image
+gen_image3_extern	create multi-channel (multichannel) image|access external images
+gen_image1_extern	create image|access external images
+gen_image1_rect	create image
+get_image_pointer1_rect	pointer to image
+get_image_pointer3	pointer to image
+get_image_pointer1	pointer to image|handling graphics windows
+get_image_type	image type|handling graphics windows
+get_image_size	image size|handling graphics windows
+get_image_time	image creation time
+get_grayval_interpolated	gray-value subpixel
+get_grayval	gray-value subpixel|gray value|gray value of XLD contour points
+get_region_thickness	width profile of region
+get_region_polygon	region contour polygon approximation
+get_region_points	region pixels
+get_region_contour	region contour pixels
+get_region_runs	runlength encoding data of region
+get_region_chain	region contour chain code
+get_region_convex	region convex hull
+do_ocv_simple	perform optical character verification (OCV)
+traind_ocv_proj	train optical character verification (OCV) tool
+deserialize_ocv	serialization|deserialize data
+serialize_ocv	serialization|deserialize data|serialize data
+read_ocv	read optical character verification (OCV) tool
+write_ocv	write optical character verification (OCV) tool
+close_all_ocvs	
+close_ocv	destroy optical character verification (OCV) tool
+create_ocv_proj	create optical character verification (OCV) tool
+do_ocr_word_knn	read symbol (kNN)
+deserialize_ocr_class_knn	serialization|deserialize data
+serialize_ocr_class_knn	serialization|deserialize data|serialize data
+read_ocr_class_knn	read OCR classifier (kNN)
+write_ocr_class_knn	write OCR classifier (kNN)
+clear_all_ocr_class_knn	
+clear_ocr_class_knn	destroy OCR classifier (kNN)
+create_ocr_class_knn	train optical character recognition (OCR) (kNN)
+trainf_ocr_class_knn	train optical character recognition (OCR) (kNN)
+get_features_ocr_class_knn	optical character recognition (OCR): features (kNN)
+get_params_ocr_class_knn	OCR classifier (kNN): parameters
+do_ocr_multi_class_knn	read symbol (kNN)
+do_ocr_single_class_knn	read symbol (kNN)
+select_feature_set_trainf_knn	select feature set for optical character recognition (OCR) automatically (kNN)
+select_feature_set_trainf_mlp_protected	select feature set for optical character recognition (OCR) automatically (MLP)
+select_feature_set_trainf_mlp	select feature set for optical character recognition (OCR) automatically (MLP)
+select_feature_set_trainf_svm_protected	select feature set for optical character recognition (OCR) automatically (SVM)
+select_feature_set_trainf_svm	select feature set for optical character recognition (OCR) automatically (SVM)
+clear_all_lexica	
+clear_lexicon	destroy lexicon
+suggest_lexicon	find similar word in lexicon|read symbol
+lookup_lexicon	check word in lexicon|read symbol
+inspect_lexicon	lexicon words|read symbol
+import_lexicon	read lexicon|read symbol
+create_lexicon	create lexicon|read symbol
+clear_all_ocr_class_svm	
+clear_ocr_class_svm	destroy OCR classifier (SVM)
+deserialize_ocr_class_svm	read OCR classifier (SVM)|read symbol (SVM)|re-use OCR classifier (SVM)
+serialize_ocr_class_svm	read OCR classifier (SVM)|read symbol (SVM)|re-use OCR classifier (SVM)|write OCR classifier (SVM)|train optical character recognition (OCR) (SVM)
+read_ocr_class_svm	read OCR classifier (SVM)|read symbol (SVM)|re-use OCR classifier (SVM)
+write_ocr_class_svm	write OCR classifier (SVM)|train optical character recognition (OCR) (SVM)|re-use OCR classifier (SVM)
+get_features_ocr_class_svm	optical character recognition (OCR): features (SVM)
+do_ocr_word_svm	read symbol (SVM)|read word (SVM)
+do_ocr_multi_class_svm	read symbol (SVM)
+do_ocr_single_class_svm	read symbol (SVM)|segment image(s) for optical character recognition (OCR)
+reduce_ocr_class_svm	approximate trained OCR classifier (SVM)|reduce OCR classifier (SVM)
+trainf_ocr_class_svm_protected	train optical character recognition (OCR) (SVM)
+trainf_ocr_class_svm	train optical character recognition (OCR) (SVM)
+get_prep_info_ocr_class_svm	train optical character recognition (OCR) (SVM)|OCR classifier: information content
+get_support_vector_num_ocr_class_svm	OCR classifier (SVM): number of support vectors
+get_support_vector_ocr_class_svm	OCR classifier (SVM): support vector
+get_params_ocr_class_svm	OCR classifier (SVM): parameters
+create_ocr_class_svm	train optical character recognition (OCR) (SVM)
+clear_all_ocr_class_mlp	
+clear_ocr_class_mlp	destroy OCR classifier (MLP)
+deserialize_ocr_class_mlp	read OCR classifier (MLP)|read symbol (MLP)|re-use OCR classifier (MLP)|serialization|serialize data
+serialize_ocr_class_mlp	read OCR classifier (MLP)|read symbol (MLP)|re-use OCR classifier (MLP)|serialization|serialize data
+read_ocr_class_mlp	read OCR classifier (MLP)|read symbol (MLP)|re-use OCR classifier (MLP)
+write_ocr_class_mlp	write OCR classifier (MLP)|train optical character recognition (OCR) (MLP)|re-use OCR classifier (MLP)
+get_features_ocr_class_mlp	optical character recognition (OCR): features (MLP)
+do_ocr_word_mlp	read symbol (MLP)|read word (MLP)
+do_ocr_multi_class_mlp	read symbol (MLP)
+do_ocr_single_class_mlp	read symbol (MLP)
+trainf_ocr_class_mlp_protected	train optical character recognition (OCR) (MLP)
+trainf_ocr_class_mlp	train optical character recognition (OCR) (MLP)
+get_prep_info_ocr_class_mlp	train optical character recognition (OCR) (MLP)|OCR classifier: information content
+get_rejection_params_ocr_class_mlp	rejection class parameters of OCR classifier (MLP)
+set_rejection_params_ocr_class_mlp	set rejection class parameters of OCR classifier (MLP)
+get_regularization_params_ocr_class_mlp	OCR classifier (MLP): parameters
+set_regularization_params_ocr_class_mlp	set parameters of OCR classifier (MLP)
+get_params_ocr_class_mlp	OCR classifier (MLP): parameters
+create_ocr_class_mlp	train optical character recognition (OCR) (MLP)
+serialize_ocr	serialization|deserialize data|serialize data|read OCR classifier (SVM)|read symbol (SVM)|re-use OCR classifier (SVM)|write OCR classifier (SVM)|train optical character recognition (OCR) (SVM)|read OCR classifier (MLP)|read symbol (MLP)|re-use OCR classifier (MLP)|write OCR classifier (Hyperbox)|re-use OCR classifier (Hyperbox)|read OCR classifier (Hyperbox)|read OCR classifier (CNN)|read symbol (CNN)|re-use OCR classifier (CNN)|write OCR classifier (CNN)
+deserialize_ocr	serialization|deserialize data|read OCR classifier (SVM)|read symbol (SVM)|re-use OCR classifier (SVM)|read OCR classifier (MLP)|read symbol (MLP)|re-use OCR classifier (MLP)|serialize data|read OCR classifier (Hyperbox)|re-use OCR classifier (Hyperbox)|read OCR classifier (CNN)|read symbol (CNN)|re-use OCR classifier (CNN)
+write_ocr	write OCR classifier (kNN)|write OCR classifier (SVM)|train optical character recognition (OCR) (SVM)|re-use OCR classifier (SVM)|write OCR classifier (MLP)|train optical character recognition (OCR) (MLP)|re-use OCR classifier (MLP)|write OCR classifier (Hyperbox)|re-use OCR classifier (Hyperbox)|write optical character recognition (OCR) training file
+read_ocr	read OCR classifier (kNN)|read OCR classifier (SVM)|read symbol (SVM)|re-use OCR classifier (SVM)|read OCR classifier (MLP)|read symbol (MLP)|re-use OCR classifier (MLP)|read OCR classifier (Hyperbox)|re-use OCR classifier (Hyperbox)|character names from optical character recognition (OCR) training file|read optical character recognition (OCR) training file|read OCR classifier (CNN)|read symbol (CNN)|re-use OCR classifier (CNN)
+do_ocr_single	read symbol (kNN)|read symbol (SVM)|segment image(s) for optical character recognition (OCR)|read symbol (MLP)|read symbol (Hyperbox)|read symbol (CNN)
+do_ocr_multi	read symbol (kNN)|read symbol (SVM)|read symbol (MLP)|read symbol (Hyperbox)|read symbol (CNN)
+info_ocr_class_box	OCR classifier (Hyperbox): parameters
+create_ocr_class_box	train optical character recognition (OCR) (Hyperbox)
+traind_ocr_class_box	train optical character recognition (OCR) (Hyperbox)
+trainf_ocr_class_box	train optical character recognition (OCR) (Hyperbox)
+protect_ocr_trainf	write optical character recognition (OCR) training file
+write_ocr_trainf	write optical character recognition (OCR) training file
+ocr_change_char	create character look-up table (LUT) for optical character recognition (OCR)
+close_ocr	destroy OCR classifier (Hyperbox)
+sort_region	sort regions|process regions for blob analysis
+close_all_ocrs	
+testd_ocr_class_box	test optical character recognition (OCR) confidence (Hyperbox)
+crop_domain_rel	set image size
+ocr_get_features	optical character recognition (OCR): features
+concat_ocr_trainf	concatenate optical character recognition (OCR) training files
+write_ocr_trainf_image	write optical character recognition (OCR) training file
+append_ocr_trainf	add characters to optical character recognition (OCR) training file
+read_ocr_trainf_names_protected	character names from optical character recognition (OCR) training file
+read_ocr_trainf_names	character names from optical character recognition (OCR) training file
+read_ocr_trainf_select	read optical character recognition (OCR) training file
+read_ocr_trainf	character names from optical character recognition (OCR) training file|read optical character recognition (OCR) training file
+pruning	prune skeleton
+boundary	boundary of region
+fitting	opening and closing operator
+gen_struct_elements	create structuring element
+transpose_region	reflect region about point|transpose region
+thinning_seq	thin region
+thinning_golay	thin region
+thinning	thin region
+thickening_seq	thicken region
+thickening_golay	thicken region
+thickening	thicken region
+hit_or_miss_seq	hit-or-miss operator
+hit_or_miss_golay	hit-or-miss operator
+hit_or_miss	hit-or-miss operator
+golay_elements	create structuring element
+morph_skiz	thin region
+morph_skeleton	skeleton of region
+morph_hat	bottom hat and top hat operator
+bottom_hat	bottom hat operator
+top_hat	top hat operator
+minkowski_sub2	Minkowski subtraction|erosion operator
+minkowski_sub1	Minkowski subtraction|erosion operator
+minkowski_add2	Minkowski addition|dilation operator
+minkowski_add1	Minkowski addition|dilation operator
+closing_rectangle1	closing operator|process regions for blob analysis|process region for blob analysis|read composed symbols
+closing_golay	closing operator
+closing_circle	closing operator|process regions for blob analysis|process region for blob analysis|read symbol
+closing	closing operator|process regions for blob analysis|process region for blob analysis|read composed symbols|read symbol|preprocess image(s) (filtering) for OCR
+opening_seg	opening operator
+opening_golay	opening operator
+opening_rectangle1	opening operator|process regions for blob analysis|process region for blob analysis
+opening_circle	opening operator|process edges (pixel-precise)|process regions for blob analysis|process region for blob analysis
+opening	opening operator|process regions for blob analysis|process region for blob analysis|process edges (pixel-precise)|preprocess image(s) (filtering) for OCR
+erosion_seq	erosion operator
+erosion_golay	erosion operator
+erosion_rectangle1	erosion operator
+erosion_circle	erosion operator
+erosion2	erosion operator
+erosion1	erosion operator
+dilation_seq	dilation operator
+dilation_golay	dilation operator
+dilation_rectangle1	dilation operator|create region|read symbol
+dilation_circle	dilation operator
+dilation2	dilation operator
+dilation1	dilation operator
+gray_bothat	bottom hat operator
+gray_tophat	top hat operator
+gray_closing	closing operator|preprocess image(s) (filtering) for OCR
+gray_opening	opening operator|preprocess image(s) (filtering) for OCR
+gray_dilation	dilation operator|preprocess image(s) (filtering) for OCR
+gray_erosion	erosion operator|preprocess image(s) (filtering) for OCR
+read_gray_se	read structuring element
+gen_disc_se	create structuring element
+get_metrology_object_model_contour	metrology object|2D metrology
+get_metrology_object_result_contour	metrology object|2D metrology
+align_metrology_model	metrology object|2D metrology
+add_metrology_object_generic	metrology object|2D metrology
+get_metrology_model_param	metrology object|2D metrology
+set_metrology_model_param	metrology object|2D metrology
+deserialize_metrology_model	metrology model|2D metrology|serialization|deserialize data
+serialize_metrology_model	metrology model|2D metrology|serialization|deserialize data|serialize data
+transform_metrology_object	
+write_metrology_model	metrology model|2D metrology
+read_metrology_model	metrology model|2D metrology
+copy_metrology_model	metrology model|2D metrology
+copy_metrology_object	
+get_metrology_object_num_instances	metrology object|2D metrology
+get_metrology_object_result	metrology object|2D metrology
+get_metrology_object_measures	metrology object|2D metrology
+apply_metrology_model	metrology model|2D metrology
+get_metrology_object_indices	metrology object|2D metrology
+reset_metrology_object_fuzzy_param	metrology object|2D metrology
+reset_metrology_object_param	metrology object|2D metrology
+get_metrology_object_fuzzy_param	metrology object|2D metrology
+get_metrology_object_param	metrology object|2D metrology
+set_metrology_object_fuzzy_param	metrology object|2D metrology
+set_metrology_object_param	metrology object|2D metrology
+add_metrology_object_rectangle2_measure	metrology object|2D metrology
+add_metrology_object_line_measure	metrology object|2D metrology
+add_metrology_object_ellipse_measure	metrology object|2D metrology
+add_metrology_object_circle_measure	metrology object|2D metrology
+clear_all_metrology_models	
+clear_metrology_model	metrology object
+clear_metrology_object	metrology object|2D metrology
+set_metrology_model_image_size	metrology model|set image size for metrology model|2D metrology
+create_metrology_model	metrology model|create metrology model|2D metrology
+serialize_measure	serialization|serialize data|deserialize data
+deserialize_measure	serialization|deserialize data
+write_measure	write measure object
+read_measure	read measure object
+measure_thresh	measure with gray-value threshold (1D measuring)
+close_all_measures	
+close_measure	destroy measure object
+measure_projection	gray-value profile
+reset_fuzzy_measure	reset fuzzy measure function
+set_fuzzy_measure_norm_pair	set normalized fuzzy measure function
+set_fuzzy_measure	reset fuzzy measure function|set normalized fuzzy measure function|set fuzzy measure function|measure (1D measuring)
+fuzzy_measure_pairing	measure edge pairs (fuzzy 1D measuring)|measure (1D measuring)
+fuzzy_measure_pairs	measure edge pairs (fuzzy 1D measuring)|measure (1D measuring)
+fuzzy_measure_pos	measure edge positions (fuzzy 1D measuring)|measure (1D measuring)
+measure_pairs	measure edge pairs (fuzzy 1D measuring)|measure (1D measuring)|measure edge pair positions (1D measuring)
+measure_pos	measure edge positions (fuzzy 1D measuring)|measure (1D measuring)|measure edge position (1D measuring)
+translate_measure	re-use measure object|create measure object for 1D measuring
+gen_measure_arc	create measure object for 1D measuring
+gen_measure_rectangle2	create measure object for 1D measuring
+deserialize_matrix	serialization|deserialize data
+serialize_matrix	serialization|deserialize data|serialize data
+read_matrix	read matrix
+write_matrix	write matrix
+orthogonal_decompose_matrix	decompose matrix
+decompose_matrix	decompose matrix
+svd_matrix	singular value decomposition of matrix
+generalized_eigenvalues_general_matrix	eigenvalues of matrix
+generalized_eigenvalues_symmetric_matrix	eigenvalues of matrix
+eigenvalues_general_matrix	eigenvalues of matrix
+eigenvalues_symmetric_matrix	eigenvalues of matrix
+solve_matrix	solve matrix equation
+determinant_matrix	determinant of matrix
+invert_matrix_mod	invert matrix
+invert_matrix	invert matrix
+transpose_matrix_mod	transpose matrix
+transpose_matrix	transpose matrix
+max_matrix	maximum of matrix
+min_matrix	minimum of matrix
+pow_matrix_mod	power function of matrix
+pow_matrix	power function of matrix
+pow_element_matrix_mod	power function of matrices
+pow_element_matrix	power function of matrices
+pow_scalar_element_matrix_mod	power function of matrix
+pow_scalar_element_matrix	power function of matrix
+sqrt_matrix_mod	square root of matrix elements
+sqrt_matrix	square root of matrix elements
+abs_matrix_mod	absolute values of matrix elements
+abs_matrix	absolute values of matrix elements
+norm_matrix	norm of matrix
+mean_matrix	mean of matrix
+sum_matrix	sum of matrix elements
+div_element_matrix_mod	divide matrices elementwise
+div_element_matrix	divide matrices elementwise
+mult_element_matrix_mod	multiply matrix elements
+mult_element_matrix	multiply matrix elements
+scale_matrix_mod	scale matrix
+scale_matrix	scale matrix
+sub_matrix_mod	subtract matrices
+sub_matrix	subtract matrices|set sub-matrix|sub-matrix
+add_matrix_mod	add matrices
+add_matrix	add matrices
+mult_matrix_mod	multiply matrices
+mult_matrix	multiply matrices
+get_size_matrix	size of matrix
+repeat_matrix	create matrix
+copy_matrix	copy matrix
+set_diagonal_matrix	set diagonal matrix elements
+get_diagonal_matrix	diagonal matrix elements
+set_sub_matrix	set sub-matrix
+get_sub_matrix	sub-matrix
+set_full_matrix	set matrix elements
+get_full_matrix	matrix elements
+set_value_matrix	set matrix elements
+get_value_matrix	matrix elements
+clear_all_matrices	
+clear_matrix	destroy matrix
+create_matrix	create matrix
+clear_all_sample_identifiers	
+clear_sample_identifier	
+deserialize_sample_identifier	
+read_sample_identifier	
+serialize_sample_identifier	
+write_sample_identifier	
+apply_sample_identifier	
+get_sample_identifier_param	
+set_sample_identifier_param	
+get_sample_identifier_object_info	
+set_sample_identifier_object_info	
+remove_sample_identifier_training_data	
+remove_sample_identifier_preparation_data	
+train_sample_identifier	
+add_sample_identifier_training_data	
+prepare_sample_identifier	
+add_sample_identifier_preparation_data	
+create_sample_identifier	
+deserialize_shape_model	read matching model (shape-based)|find 3D shape model|re-use 3D shape model|re-use matching model (shape-based)|serialization|deserialize data
+read_shape_model	read matching model (shape-based)|find 3D shape model|re-use 3D shape model|re-use matching model (shape-based)|read 3D matching model (shape-based)|re-use 3D matching model (shape-based)
+serialize_shape_model	read matching model (shape-based)|find 3D shape model|re-use 3D shape model|re-use matching model (shape-based)|write matching model (shape-based)|create (train) matching model (shape-based)|serialization|deserialize data|serialize data
+write_shape_model	write matching model (shape-based)|re-use 3D shape model|create (train) matching model (shape-based)|re-use matching model (shape-based)|write 3D matching model (shape-based)|re-use 3D matching model (shape-based)
+clear_all_shape_models	
+clear_shape_model	destroy matching model (shape-based)|destroy 3D shape model|destroy 3D matching model (shape-based)
+get_shape_model_contours	matching model contours (shape-based)|inspect matching model (shape-based)
+determine_shape_model_params	determine training parameters for matching (shape-based)
+get_shape_model_params	matching model parameters (shape-based)|inspect matching model (shape-based)|determine training parameters for matching (shape-based)
+get_shape_model_origin	get matching model origin (shape-based)|inspect matching model (shape-based)
+set_shape_model_origin	set matching model origin (shape-based)
+find_aniso_shape_models	find matching model (shape-based)
+find_scaled_shape_models	find matching model (shape-based)
+find_shape_models	find matching model (shape-based)
+find_aniso_shape_model	find matching model (shape-based)
+find_scaled_shape_model	find matching model (shape-based)
+find_shape_model	find matching model (shape-based)|find 3D shape model|inspect shape model (shape-based)|visualize results of 3D matching|find 3D matching model (shape-based)
+set_shape_model_metric	set matching model metric (shape-based)
+set_shape_model_param	set matching model parameters (shape-based)|set timeout for matching|model creation (training)
+create_aniso_shape_model_xld	create (train) matching model (shape-based)
+create_scaled_shape_model_xld	create (train) matching model (shape-based)
+create_shape_model_xld	create (train) matching model (shape-based)
+create_aniso_shape_model	create (train) matching model (shape-based)|determine training parameters for matching (shape-based)
+create_scaled_shape_model	create (train) matching model (shape-based)|determine training parameters for matching (shape-based)
+create_shape_model	create (train) matching model (shape-based)|create 3D shape model|determine training parameters for matching (shape-based)|inspect matching model (shape-based)|inspect shape model|create 3D matching model (shape-based)
+inspect_shape_model	matching model (shape-based)|inspect matching model (shape-based)|determine training parameters for matching (shape-based)|extract edges (pixel-precise)
+clear_all_descriptor_models	
+clear_descriptor_model	destroy matching model (descriptor-based)
+deserialize_descriptor_model	serialization|deserialize data
+serialize_descriptor_model	serialization|deserialize data|serialize data
+read_descriptor_model	read matching model (descriptor-based)|re-use matching model (descriptor-based)
+write_descriptor_model	write matching model (descriptor-based)|re-use matching model (descriptor-based)
+find_calib_descriptor_model	find matching model (descriptor-based)|3D alignment|RANSAC algorithm
+find_uncalib_descriptor_model	find matching model (descriptor-based)|RANSAC algorithm
+get_descriptor_model_points	matching model points (descriptor-based)|inspect matching model (descriptor-based)
+get_descriptor_model_params	get matching model parameters (descriptor-based)|inspect matching model (descriptor-based)
+create_calib_descriptor_model	create (train) matching model (descriptor-based)
+create_uncalib_descriptor_model	create (train) matching model (descriptor-based)
+get_descriptor_model_results	get matching model origin (descriptor-based)|inspect matching model (descriptor-based)
+get_descriptor_model_origin	get matching model origin (descriptor-based)|inspect matching model (descriptor-based)
+set_descriptor_model_origin	set matching model origin (descriptor-based)
+get_deformable_model_origin	inspect matching model (perspective deformable)|get matching model origin (perspective deformable)
+set_deformable_model_origin	set matching  model origin (perspective deformable)|set matching model origin (local deformable)
+set_deformable_model_param	create (train) matching model (perspective deformable)|create (train) matching model (local deformable)
+get_deformable_model_params	inspect matching model (perspective deformable)|inspect matching model (local deformable)|get matching model parameters (perspective deformable)|get matching model parameters (local deformable)
+get_deformable_model_contours	inspect matching model (perspective deformable)|matching model contours (perspective deformable)|inspect matching model (local deformable)|get matching model contours (local deformable)
+determine_deformable_model_params	determine training parameters for matching (perspective deformable)|determine training parameters for matching (local deformable)
+deserialize_deformable_model	serialization|deserialize data
+serialize_deformable_model	serialization|deserialize data|serialize data
+read_deformable_model	read matching model (perspective deformable)|read matching model (local deformable)|re-use matching model (perspective deformable)|re-use matching model (local deformable)
+write_deformable_model	write matching model (perspective deformable)|re-use matching model (perspective deformable)
+clear_all_deformable_models	
+clear_deformable_model	destroy matching model (perspective deformable)
+find_local_deformable_model	find matching model (perspective deformable)
+find_planar_calib_deformable_model	find matching model (perspective deformable)|3D alignment
+find_planar_uncalib_deformable_model	find matching model (perspective deformable)
+set_local_deformable_model_metric	create (train) matching model (perspective deformable)
+set_planar_calib_deformable_model_metric	create (train) matching model (perspective deformable)
+set_planar_uncalib_deformable_model_metric	create (train) matching model (perspective deformable)
+create_local_deformable_model_xld	create (train) matching model (perspective deformable)
+create_planar_calib_deformable_model_xld	create (train) matching model (perspective deformable)
+create_planar_uncalib_deformable_model_xld	create (train) matching model (perspective deformable)
+create_local_deformable_model	create (train) matching model (perspective deformable)
+create_planar_calib_deformable_model	create (train) matching model (perspective deformable)
+create_planar_uncalib_deformable_model	create (train) matching model (perspective deformable)
+clear_all_ncc_models	
+clear_ncc_model	destroy matching model (correlation-based)
+deserialize_ncc_model	serialization|serialize data
+serialize_ncc_model	serialization|serialize data
+read_ncc_model	read matching model (correlation-based)|re-use matching model (correlation-based)
+write_ncc_model	write matching model (correlation-based)|re-use matching model (correlation-based)
+determine_ncc_model_params	determine training parameters for matching (correlation-based)
+get_ncc_model_params	matching model parameters (correlation-based)|inspect matching model (correlation-based)
+get_ncc_model_origin	get matching model origin (correlation-based)|inspect matching model (correlation-based)
+set_ncc_model_origin	set matching model origin (correlation-based)
+find_ncc_model	find matching model (correlation-based)
+set_ncc_model_param	set matching model parameters (correlation-based)|set timeout for matching|model creation (training)
+create_ncc_model	create (train) matching model (correlation-based)
+get_found_component_model	
+find_component_model	
+clear_all_component_models	
+clear_component_model	
+get_component_model_tree	
+get_component_model_params	
+deserialize_component_model	
+serialize_component_model	
+read_component_model	
+write_component_model	
+create_component_model	
+create_trained_component_model	
+clear_all_training_components	
+clear_training_components	
+get_component_relations	
+get_training_components	
+modify_component_relations	
+deserialize_training_components	
+serialize_training_components	
+read_training_components	
+write_training_components	
+cluster_model_components	
+inspect_clustered_components	
+train_model_components	
+gen_initial_components	
+get_deformable_surface_matching_result	get 3D matching result (deformable surface-based)
+clear_deformable_surface_matching_result	destroy 3D matching result (deformable surface-based)
+clear_deformable_surface_model	destroy 3D matching model (deformable surface-based)
+deserialize_deformable_surface_model	serialization|deserialize data
+serialize_deformable_surface_model	serialization|deserialize data|serialize data
+read_deformable_surface_model	read 3D matching model (deformable surface-based)|re-use 3D matching model (deformable surface-based)
+write_deformable_surface_model	write 3D matching model (deformable surface-based)|re-use 3D matching model (deformable surface-based)
+refine_deformable_surface_model	refine 3D matching model (deformable surface-based)
+find_deformable_surface_model	find 3D matching model (deformable surface-based)
+get_deformable_surface_model_param	get 3D matching model parameters (deformable surface-based)|inspect 3D matching model (deformable surface-based)
+add_deformable_surface_model_reference_point	set deformable surface-based 3D matching model parameters
+add_deformable_surface_model_sample	add sample deformation to deformable surface model
+create_deformable_surface_model	create 3D matching model (deformable surface-based)
+get_surface_matching_result	get 3D matching result (surface-based)
+clear_all_surface_matching_results	
+clear_surface_matching_result	destroy 3D matching result (surface-based)
+clear_all_surface_models	
+clear_surface_model	destroy 3D matching model (surface-based)
+deserialize_surface_model	serialization|deserialize data
+serialize_surface_model	serialization|deserialize data|serialize data
+read_surface_model	read 3D matching model (surface-based)|re-use 3D matching model (surface-based)
+write_surface_model	write 3D matching model (surface-based)|re-use 3D matching model (surface-based)
+refine_surface_model_pose	refine 3D matching model pose (surface-based)
+find_surface_model	find 3D matching model (surface-based)
+get_surface_model_param	get 3D matching model parameters (surface-based)|inspect 3D matching model (surface-based)
+create_surface_model	create 3D matching model (surface-based)
+create_cam_pose_look_at_point	create camera pose for 3D matching
+convert_point_3d_spher_to_cart	transform 3D point from spherical coordinates into Cartesian coordinates
+convert_point_3d_cart_to_spher	transform 3D point from Cartesian coordinates into spherical coordinates
+clear_all_shape_model_3d	
+clear_shape_model_3d	destroy 3D matching model (shape-based)
+deserialize_shape_model_3d	serialization|deserialize data
+serialize_shape_model_3d	serialization|deserialize data|serialize data
+read_shape_model_3d	read 3D matching model (shape-based)|re-use 3D matching model (shape-based)
+write_shape_model_3d	write 3D matching model (shape-based)|re-use 3D matching model (shape-based)
+trans_pose_shape_model_3d	transform 3D object pose into 3D shape model coordinates
+project_shape_model_3d	transform 3D shape model into pixel coordinates|visualize results of 3D matching
+get_shape_model_3d_contours	get 3D matching model contours (shape-based)|inspect 3D matching model (shape-based)
+get_shape_model_3d_params	get 3D matching model parameters (shape-based)|inspect 3D matching model (shape-based)
+find_shape_model_3d	find 3D matching model (shape-based)
+create_shape_model_3d	create 3D matching model (shape-based)
+simplify_object_model_3d	3D object model|simplify 3D object model
+distance_object_model_3d	compute distances between 3D object model points and 3D object model
+union_object_model_3d	union of 3D object models
+set_object_model_3d_attrib_mod	3D object model
+set_object_model_3d_attrib	3D object model
+gen_empty_object_model_3d	3D object model
+sample_object_model_3d	sample 3D object model
+register_object_model_3d_global	register 3D object models
+register_object_model_3d_pair	register 3D object models|find 3D matching model (surface-based)
+gen_object_model_3d_from_points	3D object model
+gen_box_object_model_3d	3D object model
+gen_plane_object_model_3d	3D object model
+gen_sphere_object_model_3d_center	3D object model
+gen_sphere_object_model_3d	3D object model
+gen_cylinder_object_model_3d	3D object model
+smallest_bounding_box_object_model_3d	3D object model
+smallest_sphere_object_model_3d	3D object model
+intersect_plane_object_model_3d	intersection of 3D object model with plane
+convex_hull_object_model_3d	3D object model
+select_object_model_3d	3D object model
+area_object_model_3d	3D object model
+max_diameter_object_model_3d	3D object model
+moments_object_model_3d	3D object model
+volume_object_model_3d_relative_to_plane	volume of a 3D object model
+reduce_object_model_3d_by_view	reduce points of a 3D object model by view
+connection_object_model_3d	segment 3D object model
+select_points_object_model_3d	segment 3D object model
+get_disp_object_model_3d_info	3D object model
+render_object_model_3d	render 3D object model
+disp_object_model_3d	3D object model|display 3D object model
+copy_object_model_3d	copy 3D object model
+prepare_object_model_3d	prepare 3D object model
+object_model_3d_to_xyz	3D coordinates from 3D object model
+xyz_to_object_model_3d	create 3D object model from 3D coordinates
+get_object_model_3d_params	3D object model parameters|inspect 3D object model
+project_object_model_3d	transform 3D object model into pixel coordinates|visualize results
+rigid_trans_object_model_3d	3D object model
+projective_trans_object_model_3d	3D object model
+affine_trans_object_model_3d	3D affine transformation of 3D object model
+clear_all_object_model_3d	
+clear_object_model_3d	destroy 3D object model
+serialize_object_model_3d	3D object model|serialization|serialize data|deserialize data
+deserialize_object_model_3d	3D object model|serialization|deserialize data
+write_object_model_3d	write 3D object model
+read_object_model_3d	read 3D object model
+read_kalman	read Kalman filter
+update_kalman	read file|update file
+filter_kalman	estimate system state with Kalman filter
+query_operator_info	available operator information slots|available procedure information slots
+query_param_info	available parameter information slots
+get_operator_name	select operators|select procedures
+get_param_types	parameter types
+get_param_num	parameter number
+get_param_names	parameter names
+get_operator_info	operator information
+get_param_info	parameter information
+search_operator	select operators|select procedures
+get_keywords	index keywords
+get_chapter_info	chapters|operators of chapter|procedures of chapter
+channels_to_image	create multi-channel (multichannel) image
+image_to_channels	image channels
+compose7	create multi-channel (multichannel) image|compose channels for color processing|image channels
+compose6	create multi-channel (multichannel) image|image channels
+compose5	create multi-channel (multichannel) image|image channels
+compose4	create multi-channel (multichannel) image|image channels
+compose3	create multi-channel (multichannel) image|compose channels for color processing|image channels|decompose channels for color processing
+compose2	create multi-channel (multichannel) image|compose channels for color processing|image channels|decompose channels for color processing
+decompose7	image channels
+decompose6	image channels
+decompose5	image channels
+decompose4	image channels
+decompose3	image channels|decompose channels for color processing
+decompose2	image channels|decompose channels for color processing
+count_channels	count image channels
+append_channel	append channel to image|compose channels for color processing
+access_channel	image channel|decompose channels for color processing
+tile_images_offset	tile images
+tile_images	tile images
+tile_channels	tile images
+crop_domain	set image size
+crop_rectangle1	set image size
+crop_part	set image size
+change_format	set image size
+change_domain	create region of interest
+add_channels	create region of interest
+rectangle1_domain	create region of interest
+reduce_domain	create region of interest
+full_domain	remove region of interest
+get_domain	region of interest
+hough_circles	compute Hough transform for circles
+hough_circle_trans	extract circles with Hough transform
+hough_lines_dir	extract lines with Hough transform|Hesse normal form
+hough_line_trans_dir	compute Hough image for lines|Hesse normal form
+hough_lines	extract lines with Hough transform|Hesse normal form
+hough_line_trans	compute Hough image for lines|Hesse normal form
+select_matching_lines	matching lines for region|Hesse normal form
+find_rectification_grid	create rectification grid
+create_rectification_grid	create rectification grid
+connect_grid_points	connect points of rectification grid
+gen_grid_rectification_map	mapping for grid rectification
+gen_arbitrary_distortion_map	mapping to rectify arbitrary distortion
+get_window_background_image	background image of HALCON window
+set_drawing_object_callback	set callback function for drawing object
+detach_background_from_window	detach background image from HALCON window
+attach_background_to_window	attach background image to HALCON window
+detach_drawing_object_from_window	detach drawing object from HALCON window
+attach_drawing_object_to_window	attach drawing object to HALCON window
+update_window_pose	modify 3D display pose|interactive display
+unproject_coordinates	image coordinates for 3D display
+get_os_window_handle	window handle of operating system
+set_window_dc	set device context of graphics window
+new_extern_window	create graphics window|open graphics window
+slide_image	interactive display
+set_window_type	set window type
+set_window_extents	set window position|set window size
+get_window_attr	window parameters
+set_window_attr	set window parameters
+query_window_type	available window types
+open_window	open graphics window
+open_textwindow	open text window
+move_rectangle	move part of graphics window
+get_window_type	window type
+get_window_pointer3	pointer to window data
+get_window_extents	window size|window position
+dump_window_image	write window content
+dump_window	write window content
+copy_rectangle	copy graphics rectangle|copy part of graphics window
+close_window	close graphics window
+clear_window	clear graphics window
+clear_rectangle	clear graphics window
+write_string	display text in window|displaying|write string to text file
+set_tshape	set text cursor shape
+set_tposition	set text cursor position|displaying
+read_string	read string from text window|create measure object for 1D measuring|train optical character recognition (OCR)|read string from text file
+read_char	read character from text window|read character from text file
+new_line	set text cursor position|create line feed in text file
+get_tshape	text cursor shape
+get_tposition	text position|text display
+get_font_extents	get font extents
+get_string_extents	string size
+query_font	available fonts
+query_tshape	available text cursor shapes
+set_font	set font|displaying
+get_font	get font extents|font
+get_display_scene_3d_info	information on displayed object models in 3D scene
+set_scene_3d_to_world_pose	set pose for 3D scene in world coordinates
+set_scene_3d_param	set parameters for 3D scene
+set_scene_3d_light_param	set parameters for light source in 3D scene
+set_scene_3d_instance_pose	set Pose for object instance in 3D scene
+set_scene_3d_instance_param	set parameters for object instance in 3D scene
+set_scene_3d_camera_pose	set camera pose in 3D scene
+render_scene_3d	render 3D scene
+remove_scene_3d_light	remove light source from 3D scene
+remove_scene_3d_instance	remove object instance from 3D scene
+remove_scene_3d_camera	remove camera from 3D scene
+display_scene_3d	information on displayed object models in 3D scene|display 3D scene
+add_scene_3d_light	add light source to 3D scene
+add_scene_3d_instance	add instance of 3D object model to 3D scene
+add_scene_3d_camera	add camera to 3D scene
+clear_scene_3d	destroy 3D scene
+create_scene_3d	create 3D scene
+get_window_param	window parameters
+set_window_param	set window parameters
+set_shape	set matching model origin (shape-based)|set matching model metric (shape-based)|set matching model parameters (shape-based)|set timeout for matching|model creation (training)|set region display shape
+set_rgb	set color|RGB color space
+set_pixel	set gray value
+set_part_style	set interpolation mode for gray-value output|displaying
+set_part	set interpolation mode for gray-value output|displaying|set displayed image part|handling graphics windows
+set_paint	set gray-value display mode|displaying
+set_line_width	set line width|displaying
+set_line_style	set line style
+set_line_approx	set approximation error for contour display
+set_insert	set display mode
+set_hsi	set color|HSI color space
+set_gray	set gray value|set gray values for region output
+set_draw	set callback function for drawing object|set region display mode|displaying|handling graphics windows|set parameters for drawing object|set drawing object XLD
+set_comprise	set output mode for gray values
+set_colored	set multiple colors|displaying
+set_color	set multiple colors|displaying|set color
+get_shape	matching model contours (shape-based)|inspect matching model (shape-based)|matching model parameters (shape-based)|determine training parameters for matching (shape-based)|get matching model origin (shape-based)|get 3D matching model contours (shape-based)|inspect 3D matching model (shape-based)|get 3D matching model parameters (shape-based)|region display mode|determine training parameters for matching|inspect shape model|model creation (training)
+get_rgb	current color
+get_pixel	current color look-up table (LUT)
+get_part_style	interpolation mode for gray values
+get_part	interpolation mode for gray values|displayed image part
+get_paint	gray-value display mode
+get_line_width	line width
+get_line_style	line style
+get_line_approx	approximate error of contour display
+get_insert	display mode
+get_hsi	HSI coding of current color
+get_draw	draw mode for regions|handling graphics windows|iconic object|parameters of drawing object
+get_comprise	output mode for gray values
+query_shape	available region display modes
+query_paint	available display modes
+query_line_width	available line widths
+query_insert	available graphic modes
+query_gray	displayable gray values
+query_colored	available multiple colors
+query_all_colors	available color names
+query_color	available multiple colors|available color names
+get_icon	icon for region output
+set_icon	set icon for region output
+disp_region	display region
+disp_rectangle2	display rectangle
+disp_rectangle1	display rectangle
+disp_polygon	display polygon
+disp_line	display line
+disp_cross	display cross
+disp_image	display gray-value image
+disp_channel	display image
+disp_color	display color image
+disp_ellipse	display ellipse
+disp_distribution	display distribution
+disp_circle	display circle
+disp_arrow	display arrow
+disp_arc	display circular arc
+disp_obj	3D object model|display 3D object model|display image|display region|display XLD contour
+set_mshape	set mouse pointer shape
+get_mshape	mouse pointer shape
+query_mshape	available mouse pointer shapes
+get_mposition_sub_pix	subpixel mouse position|mouse interaction
+get_mposition	subpixel mouse position|mouse interaction|mouse position
+get_mbutton_sub_pix	subpixel mouse position|mouse interaction|wait for mouse click
+get_mbutton	subpixel mouse position|mouse interaction|wait for mouse click|mouse position
+write_lut	write look-up table (LUT) of graphics window
+disp_lut	display look-up table (LUT) of graphics window
+query_lut	get available look-up-tables (LUTs) of graphics window
+get_lut_style	look-up table (LUT) parameters of graphics window
+set_lut_style	set look-up table (LUT) parameters of graphics window
+get_lut	look-up table (LUT) parameters of graphics window|look-up table (LUT) of graphics window
+set_lut	set look-up table (LUT) parameters of graphics window|set look-up table (LUT) of graphics window|displaying
+get_fix	
+set_fix	
+get_fixed_lut	
+set_fixed_lut	
+create_drawing_object_text	create text as drawing object
+get_drawing_object_iconic	iconic object
+clear_drawing_object	destroy drawing object
+set_drawing_object_params	set parameters for drawing object
+get_drawing_object_params	parameters of drawing object
+set_drawing_object_xld	set drawing object XLD
+create_drawing_object_xld	create XLD as drawing object
+create_drawing_object_circle_sector	create circle sector as drawing object
+create_drawing_object_ellipse_sector	create ellipse sector as drawing object
+create_drawing_object_line	create line as drawing object
+create_drawing_object_circle	create circle sector as drawing object|create circle as drawing object
+create_drawing_object_ellipse	create ellipse sector as drawing object|create ellipse as drawing object
+create_drawing_object_rectangle2	create rectangle as drawing object
+create_drawing_object_rectangle1	create paraxial rectangle as drawing object
+drag_region3	drag region interactively
+drag_region2	drag region interactively
+drag_region1	drag region interactively
+draw_nurbs_interp_mod	modify nurbs curve
+draw_nurbs_interp	modify nurbs curve|draw NURBS curve
+draw_nurbs_mod	modify nurbs curve
+draw_nurbs	modify nurbs curve|draw NURBS curve
+draw_xld_mod	modify contour|create XLD contours|draw region
+draw_xld	modify contour|create XLD contours|draw region|draw XLD contour
+draw_rectangle2_mod	draw rectangle
+draw_rectangle2	draw rectangle
+draw_rectangle1_mod	modify rectangle
+draw_rectangle1	modify rectangle|draw rectangle
+draw_point_mod	modify point
+draw_point	modify point|draw point
+draw_line_mod	modify line
+draw_line	modify line|draw line
+draw_ellipse_mod	modify ellipse
+draw_ellipse	modify ellipse|draw ellipse
+draw_circle_mod	modify circle|draw region
+draw_circle	modify circle|draw region|draw circle|mouse interaction
+draw_region	draw region
+draw_polygon	draw polygon row
+projection_pl	project 2D points on 2D line
+get_points_ellipse	2D point on ellipse
+intersection_ll	
+intersection_contours_xld	intersection
+intersection_circle_contour_xld	intersection
+intersection_circles	intersection
+intersection_line_contour_xld	intersection
+intersection_line_circle	intersection
+intersection_lines	intersection
+intersection_segment_contour_xld	intersection
+intersection_segment_circle	intersection
+intersection_segment_line	intersection
+intersection_segments	intersection
+clear_distance_transform_xld	clear XLD distance transform
+apply_distance_transform_xld	pointwise distance of two contours
+read_distance_transform_xld	read XLD distance transform
+deserialize_distance_transform_xld	deserialize XLD distance transform
+serialize_distance_transform_xld	deserialize XLD distance transform|serialize XLD distance transform
+write_distance_transform_xld	write XLD distance transform
+set_distance_transform_xld_param	set parameters for XLD distance transform
+get_distance_transform_xld_param	parameters from XLD distance transform
+get_distance_transform_xld_contour	reference contour from XLD distance transform
+create_distance_transform_xld	create XLD distance Transform
+distance_contours_xld	pointwise distance between contours
+distance_cc_min	distance minimum XLD contours
+distance_cc	distance minimum XLD contours|distance XLD contours
+distance_sc	distance 2D line segment XLD contour
+distance_lc	distance XLD contour 2D line
+distance_pc	distance 2D point XLD contour
+distance_sr	distance 2D line segment region
+distance_lr	distance 2D line region
+distance_pr	distance 2D point region
+angle_lx	angle between 2D line and row axis
+angle_ll	angle between 2D lines
+distance_sl	distance 2D line segment 2D line
+distance_ss	distance 2D line segments
+distance_ps	distance 2D point 2D line segment
+distance_pl	distance 2D points 2D line
+distance_pp	distance 2D points
+compose_funct_1d	compose 1D functions
+invert_funct_1d	invert 1D function|calculate inverse
+derivate_funct_1d	derivatives of 1D function
+local_min_max_funct_1d	local minima of 1D function|local maxima of 1D function
+zero_crossings_funct_1d	zero crossings of 1D function
+scale_y_funct_1d	multiply values of 1D function|add values of 1D function
+negate_funct_1d	negate values of 1D function
+abs_funct_1d	absolute value of 1D function
+get_y_value_funct_1d	interpolate value of 1D function
+get_pair_funct_1d	value of 1D function
+num_points_funct_1d	control point number of 1D function
+y_range_funct_1d	maximum value of 1D function|minimum value of 1D function
+x_range_funct_1d	maximum value of 1D function|minimum value of 1D function
+funct_1d_to_pairs	values of 1D function
+sample_funct_1d	sample 1D function
+transform_funct_1d	transform 1D function
+match_funct_1d_trans	match 1D functions
+distance_funct_1d	
+smooth_funct_1d_gauss	smooth 1D function|Gaussian function
+integrate_funct_1d	integral of 1D function
+read_funct_1d	read 1D function
+write_funct_1d	write 1D function
+create_funct_1d_array	create 1D function
+create_funct_1d_pairs	create 1D function
+smooth_funct_1d_mean	smooth 1D function
+texture_laws	Laws filter
+deviation_image	gray-value deviation
+entropy_image	gray-value entropy
+isotropic_diffusion	smooth image with isotropic diffusion|smooth image with anisotropic diffusion
+anisotropic_diffusion	smooth image with anisotropic diffusion
+smooth_image	smooth image with Shen filter|smooth image with Deriche filter|smooth image with Gauss filter|preprocess image(s) (filtering) for blob analysis
+sigma_image	smooth image with sigma filter
+midrange_image	smooth image with midrange filter
+trimmed_mean	smooth image with rank filter
+median_separate	smooth image with median filter
+median_rect	smooth image with median filter|preprocess image(s) (filtering) for blob analysis
+median_image	smooth image with median filter|preprocess image(s) (filtering) for blob analysis
+median_weighted	smooth image with median filter
+rank_rect	smooth image with rank filter|preprocess image(s) (filtering) for blob analysis
+rank_image	smooth image with rank filter|preprocess image(s) (filtering) for blob analysis
+dual_rank	dual rank filter
+mean_image	smooth image with mean filter|preprocess image(s) (filtering) for blob analysis|segment image(s) for blob analysis
+info_smooth	smoothing filter information
+binomial_filter	binomial filter|preprocess image(s) (filtering) for blob analysis|smooth image with binomial filter
+gauss_image	Gauss filter functions
+gauss_filter	Gauss filter functions|preprocess image(s) (filtering) for blob analysis|smooth image with Gauss filter|Gaussian filter|create Fast Fourier Transform (FFT) filter
+eliminate_min_max	smooth image with mean filter
+fill_interlace	interpolate image fields|preprocess image(s) (filtering) for blob analysis
+rank_n	smooth image with rank filter|preprocess image(s) (filtering) for blob analysis
+mean_n	smooth image with mean filter averaging
+eliminate_sp	smooth image with mean filter|salt and pepper noise
+mean_sp	smooth image with mean filter|salt and pepper noise
+points_sojka	extract corners|Sojka operator
+dots_image	enhance dots|preprocess image(s) (filtering) for OCR
+local_min_sub_pix	extract local minima (subpixel-precise)
+local_max_sub_pix	extract local maxima (subpixel-precise)
+saddle_points_sub_pix	extract saddle points (subpixel-precise)
+critical_points_sub_pix	extract local maxima (subpixel-precise)|extract local minima (subpixel-precise)|extract saddle points (subpixel-precise)
+points_harris	extract points|Harris operator|train matching model (point-based)
+points_harris_binomial	extract points|Harris operator
+points_lepetit	extract points|Lepetit operator
+points_foerstner	extract points|Foerstner operator|train matching model (point-based)
+estimate_noise	estimate image noise
+noise_distribution_mean	determine noise distribution
+add_noise_white	add noise to XLD contour|add white noise
+add_noise_distribution	add noise distribution
+gauss_distribution	create Gaussian noise distribution
+sp_distribution	display distribution|create salt-and-pepper noise
+deviation_n	calculate standard deviation
+inpainting_texture	propagate texture
+inpainting_ct	coherence transport
+inpainting_mcf	smooth level lines
+inpainting_ced	coherence enhancing diffusion
+inpainting_aniso	anisotropic diffusion
+harmonic_interpolation	harmonic interpolation
+expand_domain_gray	expand image domain
+topographic_sketch	topographic sketch
+linear_trans_color	affine transformation|multi-channel (multichannel) image|transform color space|principal component analysis (PCA) transformation
+gen_principal_comp_trans	transformation matrix|principal component analysis|multi-channel (multichannel) image|principal component analysis (PCA) matrix of image
+principal_comp	transformation matrix|principal component analysis|multi-channel (multichannel) image|principal component analysis (PCA) matrix of image|principal components
+fuzzy_entropy	fuzzy entropy
+fuzzy_perimeter	fuzzy perimeter
+gray_closing_shape	closing operator|preprocess image(s) (filtering) for OCR
+gray_opening_shape	opening operator|preprocess image(s) (filtering) for OCR
+gray_erosion_shape	erosion operator|preprocess image(s) (filtering) for OCR
+gray_dilation_shape	dilation operator|preprocess image(s) (filtering) for OCR
+gray_range_rect	gray-value range|preprocess image(s) (filtering) for OCR|prepare variation model
+gray_closing_rect	closing operator
+gray_opening_rect	opening operator
+gray_erosion_rect	erosion operator
+gray_dilation_rect	dilation operator
+gray_skeleton	gray-value skeleton
+lut_trans	transform image with look-up table (LUT)|radiometrically calibrate image
+convol_image	general filter mask
+convert_image_type	convert image type
+real_to_vector_field	vector field image
+vector_field_to_real	vector field image
+real_to_complex	complex image
+complex_to_real	complex image
+region_to_mean	create label image
+gray_inside	path to image border
+symmetry	gray-value symmetry
+select_grayvalues_from_channels	select gray values from channels
+depth_from_focus	reconstruct 3D distance with focus images|depth from focus
+scene_flow_calib	scene flow
+scene_flow_uncalib	scene flow
+unwarp_image_vector_field	unwarp image|vector field
+derivate_vector_field	vector field
+vector_field_length	vector length|vector field
+optical_flow_mg	optical flow
+exhaustive_match_mg	
+create_template_rot	create (train) matching model (gray-value-based)
+create_template	create (train) matching model (gray-value-based)
+serialize_template	serialization|deserialize data
+deserialize_template	serialization|deserialize data
+write_template	write matching model (gray-value-based)|re-use matching model (gray-value-based)
+read_template	read matching model (gray-value-based)|re-use matching model (gray-value-based)
+clear_all_templates	
+clear_template	destroy matching model (gray-value-based)
+set_offset_template	set matching model origin (gray-value-based)
+set_reference_template	set matching model reference (gray-value-based)
+adapt_template	adapt matching model (gray-value-based)
+fast_match_mg	find matching model (gray-value-based)
+best_match_pre_mg	find matching model (gray-value-based)
+best_match_mg	find matching model (gray-value-based)
+fast_match	find matching model (gray-value-based)
+best_match_rot_mg	find matching model (gray-value-based)
+best_match_rot	find matching model (gray-value-based)
+best_match	find matching model (gray-value-based)
+exhaustive_match	
+corner_response	enhance corners
+gen_gauss_pyramid	image pyramid
+monotony	monotony of gray values
+bandpass_image	extract lines|create XLD contours
+lines_color	extract color lines|create XLD contours|extract edges or lines (subpixel-precise)|process image (channels) for color processing
+lines_gauss	extract lines|create XLD contours|extract edges or lines (subpixel-precise)
+lines_facet	extract lines|create XLD contours|extract edges or lines (subpixel-precise)
+gen_filter_mask	create filter
+gen_mean_filter	create mean filter in frequency domain
+gen_gauss_filter	Gaussian filter|create Fast Fourier Transform (FFT) filter
+gen_derivative_filter	derivative filter|create Fast Fourier Transform (FFT) filter
+gen_std_bandpass	bandpass filter|create Fast Fourier Transform (FFT) filter
+gen_sin_bandpass	bandpass filter|create Fast Fourier Transform (FFT) filter
+gen_bandfilter	band filter|create Fast Fourier Transform (FFT) filter
+gen_bandpass	bandpass filter|create Fast Fourier Transform (FFT) filter
+gen_lowpass	lowpass filter|create Fast Fourier Transform (FFT) filter
+gen_highpass	highpass filter|create Fast Fourier Transform (FFT) filter
+power_ln	power spectrum of complex image
+power_real	power spectrum of complex image
+power_byte	power spectrum of complex image
+phase_deg	phase of complex image
+phase_rad	phase of complex image
+energy_gabor	energy  of  two-channel  channel  image|Gabor filter
+convol_gabor	convolve Fast Fourier Transform (FFT) image|Gabor filter
+gen_gabor	Gabor filter|create Fast Fourier Transform (FFT) filter
+phase_correlation_fft	correlate Fast Fourier Transform (FFT) images
+correlation_fft	correlate Fast Fourier Transform (FFT) images
+convol_fft	convolve Fast Fourier Transform (FFT) image
+deserialize_fft_optimization_data	read Fast Fourier Transform (FFT) optimization data
+serialize_fft_optimization_data	read Fast Fourier Transform (FFT) optimization data|write Fast Fourier Transform (FFT) optimization data
+read_fft_optimization_data	read Fast Fourier Transform (FFT) optimization data
+write_fft_optimization_data	write Fast Fourier Transform (FFT) optimization data
+optimize_rft_speed	optimize real-valued FFT
+optimize_fft_speed	optimize Fast Fourier Transform (FFT)
+rft_generic	real-valued Fast Fourier Transform (FFT)
+fft_image_inv	inverse Fast Fourier Transform (FFT)
+fft_image	inverse Fast Fourier Transform (FFT)|Fast Fourier Transform (FFT)
+fft_generic	Fast Fourier Transform (FFT)
+shock_filter	shock filter
+mean_curvature_flow	mean curvature flow|smooth image
+coherence_enhancing_diff	coherence enhancing diffusion
+equ_histo_image	linewise image histogram|enhance image|enhance contrast
+illuminate	illuminate image|enhance contrast
+emphasize	enhance contrast
+scale_image_max	scale gray values
+robinson_dir	Robinson filter|filter image for edge extraction (pixel-precise)
+robinson_amp	Robinson filter|filter image for edge extraction (pixel-precise)
+kirsch_dir	Kirsch filter|filter image for edge extraction (pixel-precise)
+kirsch_amp	Kirsch filter|filter image for edge extraction (pixel-precise)
+frei_dir	Frei filter
+frei_amp	Frei filter|filter image for edge extraction (pixel-precise)
+prewitt_dir	Prewitt filter|filter image for edge extraction (pixel-precise)
+prewitt_amp	Prewitt filter|filter image for edge extraction (pixel-precise)
+sobel_amp	Sobel filter|create XLD contours|filter image for edge extraction (pixel-precise)|prepare variation model
+sobel_dir	Sobel filter|filter image for edge extraction (pixel-precise)
+roberts	filter image for edge extraction (pixel-precise)|Roberts filter
+laplace	calculate Laplace operator|Laplace-of-Gaussian|filter image for edge extraction (pixel-precise)
+highpass_image	highpass filter
+info_edges	estimate edge filter width
+edges_color_sub_pix	extract color edges|Deriche filter|Shen filter|canny filter|create XLD contours|extract edges or lines (subpixel-precise)
+edges_color	extract color edges|Deriche filter|Shen filter|canny filter|create XLD contours|extract edges or lines (subpixel-precise)|filter image for edge extraction (pixel-precise)|process image (channels) for color processing
+edges_sub_pix	Deriche filter|Lanser filter|Shen filter|canny filter|create XLD contours|extract edges or lines (subpixel-precise)
+edges_image	filter image for edge extraction (pixel-precise)|Deriche filter|Lanser filter|Shen filter|canny filter|create XLD contours|extract edges (pixel-precise)|prepare variation model
+derivate_gauss	Gaussian derivatives|extract edges or lines (subpixel-precise)|filter image for edge extraction (pixel-precise)
+laplace_of_gauss	Laplace-of-Gaussian|filter image for edge extraction (pixel-precise)
+diff_of_gauss	extract edges or lines (subpixel-precise)|filter image for edge extraction (pixel-precise)
+close_edges_length	close edge gaps|process edges (pixel-precise)
+close_edges	close edge gaps|process edges (pixel-precise)
+detect_edge_segments	detect linear edge segments
+clear_all_color_trans_luts	
+clear_color_trans_lut	destroy color transformation look-up table (LUT)
+apply_color_trans_lut	transform color space|color transformation look-up table (LUT)
+create_color_trans_lut	create color transformation look-up table (LUT)
+cfa_to_rgb	RGB image
+rgb1_to_gray	transform color into gray-value image
+rgb3_to_gray	transform color into gray-value image
+trans_from_rgb	transform color space
+trans_to_rgb	transform color space
+bit_mask	bitwise AND image with mask
+bit_slice	bit extraction
+bit_rshift	right shift image
+bit_lshift	left shift image
+bit_not	bitwise complement image
+bit_xor	bitwise XOR operation images
+bit_or	bitwise OR operation images
+bit_and	bitwise AND operation images
+gamma_image	gamma correction of image
+pow_image	power function of image
+exp_image	exponential function of image
+log_image	logarithm of image
+atan2_image	arctangent of two images
+atan_image	arctangent of image
+acos_image	arccosine of image
+asin_image	arcsine of image
+tan_image	arctangent of image|tangent of image
+cos_image	arccosine of image|cosine of image
+sin_image	arcsine of image|sine of image
+abs_diff_image	subtract images
+sqrt_image	square root of image
+sub_image	subtract images
+scale_image	scale gray values
+div_image	divide images
+mult_image	multiply images
+add_image	add images
+abs_image	absolute value of image
+min_image	minimum images|pixelwise minimum of images
+max_image	maximum images|pixelwise maximum of images
+invert_image	invert image|preprocess image(s) bar code
+adjust_mosaic_images	correct color of mosaic image
+gen_cube_map_mosaic	create spherical mosaic image
+gen_spherical_mosaic	create spherical mosaic image
+gen_bundle_adjusted_mosaic	bundle adjust mosaic|create mosaic image
+gen_projective_mosaic	create mosaic image|find matching model (point-based)
+projective_trans_image_size	find matching model (point-based)|2D projective transformation of image
+projective_trans_image	find matching model (point-based)|2D projective transformation of image
+affine_trans_image_size	2D affine transformation of image
+affine_trans_image	2D affine transformation of image
+zoom_image_factor	zoom image (scale, resize)|extract edges or lines (subpixel-precise)
+zoom_image_size	zoom image (scale, resize)
+mirror_image	mirror image
+rotate_image	rotate image
+polar_trans_image_inv	transform image from polar coordinates|inverse polar image transformation
+polar_trans_image_ext	transform image into polar coordinates|read circular print|polar image transformation
+polar_trans_image	transform image from polar coordinates|inverse polar image transformation|transform image into polar coordinates|read circular print|polar image transformation
+vector_field_to_hom_mat2d	2D affine transformation from displacement vector field
+deserialize_xld	serialization|deserialize data
+serialize_xld	serialization|deserialize data|serialize data
+read_polygon_xld_dxf	read XLD polygons|DXF file
+write_polygon_xld_dxf	write XLD polygons|DXF format
+read_contour_xld_dxf	read XLD contours|DXF file
+write_contour_xld_dxf	write XLD contours|DXF format
+copy_file	copy file
+set_current_dir	set the current working directory
+get_current_dir	current working directory
+remove_dir	delete file
+make_dir	delete file
+list_files	list files in directory
+delete_file	delete file
+file_exists	check file existence
+read_object	read 3D object model|read iconic object
+write_object	write 3D object model|write iconic object
+deserialize_object	3D object model|serialization|deserialize data
+serialize_object	3D object model|serialization|serialize data|deserialize data
+deserialize_image	serialization|deserialize data
+serialize_image	serialization|deserialize data|serialize data
+deserialize_region	serialization|deserialize data
+serialize_region	serialization|deserialize data|serialize data
+write_region	write region
+write_image	write images|write metadata of image files
+read_sequence	read images sequence
+read_region	read image|read region
+read_image	read image|read metadata from image files
+open_file	open text file
+fwrite_string	write string to text file
+fread_line	read line from text file
+fread_string	read string from text file
+fread_char	read character from text file
+fnew_line	create line feed in text file
+close_file	close text file
+close_all_files	
+test_closed_xld	test whether XLD is closed
+get_grayval_contour_xld	gray value of XLD contour points
+moments_any_points_xld	moments of XLD contour|process XLD contours|convert and access XLD contours
+eccentricity_points_xld	eccentricity of XLD contour|process XLD contours|convert and access XLD contours
+elliptic_axis_points_xld	ellipse orientation and radius of XLD contour|process XLD contours|convert and access XLD contours
+orientation_points_xld	orientation of XLD contour|process XLD contours|convert and access XLD contours
+moments_points_xld	moments of XLD contour|process XLD contours|convert and access XLD contours
+area_center_points_xld	area of XLD contour|center of XLD contour|process XLD contours|convert and access XLD contours
+test_self_intersection_xld	XLD contour self intersects
+select_xld_point	select XLD contours|process XLD contours
+test_xld_point	XLD contour contains point
+select_shape_xld	select XLD contours|process XLD contours
+orientation_xld	orientation of XLD contour|extract features of XLD contours
+eccentricity_xld	eccentricity of XLD contour|extract features of XLD contours
+compactness_xld	compactness of XLD contour|extract features of XLD contours
+diameter_xld	maximum diameter of XLD contour|extract features of XLD contours
+convexity_xld	convexity of XLD contour|extract features of XLD contours
+circularity_xld	circularity of XLD contour
+elliptic_axis_xld	ellipse orientation and radius of XLD contour
+smallest_rectangle2_xld	smallest surrounding rectangle of XLD contour|extract features of XLD contours
+smallest_rectangle1_xld	smallest surrounding rectangle of XLD contour|extract features of XLD contours
+smallest_circle_xld	smallest surrounding circle of XLD contour|extract features of XLD contours
+shape_trans_xld	transform shape of XLD contour|process XLD contours
+length_xld	length of XLD contour
+moments_any_xld	moments of XLD contour|process XLD contours|convert and access XLD contours
+moments_xld	moments of XLD contour|extract features of XLD contours
+area_center_xld	area of XLD contour|center of XLD contour|extract features of XLD contours
+moments_region_central_invar	moments of region
+moments_region_central	moments of region
+moments_region_3rd_invar	moments of region
+moments_region_3rd	moments of region
+smallest_rectangle2	smallest surrounding rectangle of XLD contour|extract features of XLD contours|smallest surrounding rectangle of region|extract features for blob analysis
+smallest_rectangle1	smallest surrounding rectangle of XLD contour|extract features of XLD contours|smallest surrounding rectangle of region|extract features for blob analysis
+smallest_circle	smallest surrounding circle of XLD contour|extract features of XLD contours|smallest surrounding circle of region
+select_shape_proto	select regions
+region_features	select regions
+select_shape	select XLD contours|process XLD contours|select regions
+runlength_features	runlength encoding data of region
+find_neighbors	select regions
+moments_region_2nd_rel_invar	moments of region
+moments_region_2nd_invar	moments of region
+moments_region_2nd	moments of region
+distance_rr_min	distance regions|distance minimum regions
+distance_rr_min_dil	distance minimum regions
+diameter_region	maximum diameter of region|extract features for blob analysis
+test_region_point	region contains pixel
+get_region_index	select regions
+select_region_point	select regions
+select_shape_std	select regions
+hamming_distance_norm	hamming distance of region
+hamming_distance	hamming distance of region
+eccentricity	eccentricity of XLD contour|process XLD contours|convert and access XLD contours|extract features of XLD contours|eccentricity of region|extract features for blob analysis
+euler_number	Euler number of region
+orientation_region	orientation of region
+elliptic_axis	ellipse orientation and radius of XLD contour|process XLD contours|convert and access XLD contours|ellipse orientation and radius of region|extract features for blob analysis
+select_region_spatial	select regions
+spatial_relation	select regions
+convexity	convexity of XLD contour|extract features of XLD contours|convexity of region
+contlength	contour length of region
+connect_and_holes	count connected components and holes of region
+rectangularity	rectangularity of region|rectangularity of XLD contour|extract features of XLD contours
+compactness	compactness of XLD contour|extract features of XLD contours|compactness of region|extract features for blob analysis
+circularity	circularity of XLD contour|circularity of region
+area_holes	area of holes in a region
+area_center	area of XLD contour|center of XLD contour|process XLD contours|convert and access XLD contours|extract features of XLD contours|compute area of region|compute center of region|extract features for blob analysis|high-accuracy blob analysis
+runlength_distribution	runlength encoding data of region
+roundness	roundness of region
+inner_rectangle1	inner rectangle of region|extract features for blob analysis
+inner_circle	inner circle of region|extract features for blob analysis
+select_lines_longest	
+partition_lines	
+select_lines	
+line_position	
+line_orientation	character line orientation
+approx_chain_simple	
+approx_chain	
+fit_surface_first_order	fit curved gray-value surface
+fit_surface_second_order	fit curved gray-value surface
+gen_image_surface_second_order	curved gray-value surface|create image
+gen_image_surface_first_order	curved gray-value surface|create image
+shape_histo_point	gray-value feature histogram
+shape_histo_all	gray-value feature histogram
+gray_features	select regions|process regions for blob analysis|process region for blob analysis
+select_gray	select gray values from channels|select regions|process regions for blob analysis|process region for blob analysis
+min_max_gray	gray-value range
+intensity	gray-value mean|gray-value deviation|extract features for blob analysis|extract segmentation parameters for blob analysis
+gray_histo_range	gray-value histogram|extract features for blob analysis|extract segmentation parameters for blob analysis
+histo_2dim	gray-value histogram|train colors
+gray_histo_abs	gray-value histogram|extract features for blob analysis|extract segmentation parameters for blob analysis
+gray_histo	gray-value histogram|extract features for blob analysis|extract segmentation parameters for blob analysis|segment image(s) for blob analysis
+entropy_gray	gray-value entropy|gray-value anisotropy|extract features for blob analysis
+cooc_feature_matrix	gray-value energy|gray-value correlative|gray-value homogenity|gray-value contrast
+cooc_feature_image	cooccurrence matrix|gray-value energy|gray-value correlative|gray-value homogenity|gray-value contrast
+gen_cooc_matrix	cooccurrence matrix
+moments_gray_plane	fit gray-value plane
+plane_deviation	deviation from gray-value ramp
+elliptic_axis_gray	ellipse orientation and radius of region
+area_center_gray	compute area of region|compute center of region|extract features for blob analysis|high-accuracy blob analysis
+gray_projections	gray-value projection
+get_data_code_2d_objects	data code result objects|inspect data code(s)|read data code(s)
+get_data_code_2d_results	data code results alphanumeric|check print quality of data code|inspect data code(s)|read data code(s)|train model of 2D data code
+find_data_code_2d	read data code(s)|train model of 2D data code
+set_data_code_2d_param	set data code model parameters|optimize model of data code|train model of 2D data code
+get_data_code_2d_param	data code model parameters|optimize model of data code
+query_data_code_2d_params	available data code parameters|optimize model of data code
+deserialize_data_code_2d_model	read data code model|re-use data code model|serialization|serialize data
+serialize_data_code_2d_model	read data code model|re-use data code model|serialization|serialize data
+read_data_code_2d_model	read data code model|re-use data code model
+write_data_code_2d_model	write data code model|re-use data code model
+clear_all_data_code_2d_models	
+clear_data_code_2d_model	destroy data code model
+create_data_code_2d_model	create data code model
+deserialize_class_train_data	serialization|deserialize data
+serialize_class_train_data	serialization|deserialize data|serialize data
+read_class_train_data	read training data for classification
+write_class_train_data	write training data for classification
+select_sub_feature_class_train_data	select subfeature
+set_feature_lengths_class_train_data	group subfeatures
+get_class_train_data_gmm	training sample (GMM)
+add_class_train_data_gmm	add training sample (GMM)
+get_class_train_data_mlp	training sample (MLP)
+add_class_train_data_mlp	add training sample (MLP)
+get_class_train_data_knn	training sample (kNN)
+add_class_train_data_knn	add training sample (kNN)
+get_class_train_data_svm	training sample (SVM)
+add_class_train_data_svm	add training sample (SVM)
+get_sample_num_class_train_data	training sample number
+get_sample_class_train_data	training sample number
+clear_all_class_train_data	
+clear_class_train_data	destroy handle for training data
+add_sample_class_train_data	add training sample (kNN)|add training sample (SVM)|add training sample (MLP)|add training sample (GMM)
+create_class_train_data	create handle for training data
+select_feature_set_mlp	select features for classification (MLP) automatically|create classifier (MLP)
+select_feature_set_svm	select features for classification (SVM) automatically|create classifier (SVM)
+select_feature_set_gmm	select features for classification (GMM) automatically|create classifier (GMM)
+select_feature_set_knn	select features for classification (kNN) automatically|create classifier (kNN)
+clear_all_class_knn	
+clear_class_knn	destroy classifier (kNN)
+get_sample_num_class_knn	training sample number (kNN)
+get_sample_class_knn	training sample (kNN)
+deserialize_class_knn	serialization|deserialize data
+serialize_class_knn	serialization|deserialize data|serialize data
+read_class_knn	read classifier (kNN)
+write_class_knn	write classifier (kNN)
+get_params_class_knn	classification parameters (kNN)
+set_params_class_knn	set classification parameters (kNN)
+classify_class_knn	classify data (kNN)
+train_class_knn	train classifier (kNN)
+add_sample_class_knn	add training sample (kNN)|train classifier (kNN)
+create_class_knn	create classifier (kNN)
+clear_all_class_lut	
+clear_class_lut	destroy classification look-up table (LUT)
+create_class_lut_knn	create look-up table (LUT) from classifier
+create_class_lut_gmm	create look-up table (LUT) from classifier
+create_class_lut_svm	create look-up table (LUT) from classifier
+create_class_lut_mlp	create look-up table (LUT) from classifier
+clear_all_class_gmm	
+clear_class_gmm	destroy classifier (GMM)
+clear_samples_class_gmm	destroy training data (GMM)|train classifier (GMM)
+deserialize_class_gmm	serialization|deserialize data
+serialize_class_gmm	serialization|deserialize data|serialize data
+read_class_gmm	read classifier (GMM)|re-use classifier (GMM)
+write_class_gmm	write classifier (GMM)|re-use classifier (GMM)
+read_samples_class_gmm	read training data (GMM)|re-use classifier training samples (GMM)
+write_samples_class_gmm	write training data (GMM)|re-use classifier training samples (GMM)
+classify_class_gmm	classify data (GMM)
+evaluate_class_gmm	evaluate class (GMM)
+train_class_gmm	train classifier (GMM)|train colors
+get_prep_info_class_gmm	information content (GMM)|feature vectors (GMM)|re-use classifier (GMM)
+get_sample_num_class_gmm	training sample number (GMM)|train classifier (GMM)
+get_sample_class_gmm	training sample (GMM)|train classifier (GMM)
+add_sample_class_gmm	add training sample (GMM)|train classifier (GMM)
+get_params_class_gmm	classification parameters (GMM)|re-use classifier (GMM)
+create_class_gmm	create classifier (GMM)
+clear_all_class_svm	
+clear_class_svm	destroy classifier (SVM)
+clear_samples_class_svm	destroy training data (SVM)|train classifier (SVM)
+deserialize_class_svm	serialization|deserialize data
+serialize_class_svm	serialization|deserialize data|serialize data
+read_class_svm	read classifier (SVM)|re-use classifier
+write_class_svm	write classifier (SVM)|re-use classifier (SVM)
+read_samples_class_svm	read training data (SVM)|re-use classifier training samples (SVM)
+write_samples_class_svm	write training data (SVM)|re-use classifier training samples (SVM)
+evaluate_class_svm	classify data (SVM)
+classify_class_svm	classify data (SVM)
+reduce_class_svm	approximate trained classifier (SVM)|reduced support vector machine (SVM)|train classifier (SVM)
+train_class_svm	train classifier (SVM)|train colors
+get_prep_info_class_svm	information content (SVM)|feature vectors (SVM)|re-use classifier (SVM)
+get_support_vector_num_class_svm	number of support vectors
+get_support_vector_class_svm	support vector trained (SVM)
+get_sample_num_class_svm	training sample number (SVM)|train classifier (SVM)
+get_sample_class_svm	training sample (SVM)|train classifier (SVM)
+add_sample_class_svm	add training sample (SVM)|train classifier (SVM)
+get_params_class_svm	classification parameters (SVM)|re-use classifier (SVM)
+create_class_svm	create classifier (SVM)
+clear_all_class_mlp	
+clear_class_mlp	destroy classifier (MLP)
+clear_samples_class_mlp	destroy training data (MLP)|train classifier (MLP)
+deserialize_class_mlp	read classifier (MLP)|re-use classifier (MLP)|serialization|deserialize data
+serialize_class_mlp	read classifier (MLP)|re-use classifier (MLP)|serialization|deserialize data|serialize data
+read_class_mlp	read classifier (MLP)|re-use classifier (MLP)
+write_class_mlp	write classifier (MLP)|re-use classifier (MLP)
+read_samples_class_mlp	read training data (MLP)|re-use classifier training samples
+write_samples_class_mlp	write training data (MLP)|re-use classifier training samples (MLP)
+classify_class_mlp	classify data (MLP)
+evaluate_class_mlp	evaluate feature vector (MLP)
+train_class_mlp	train classifier (MLP)|train colors
+get_prep_info_class_mlp	information content (MLP)|feature vectors (MLP)|re-use classifier (SVM)
+get_sample_num_class_mlp	sample number trained (MLP)
+get_sample_class_mlp	training sample (MLP)|train classifier (MLP)
+get_rejection_params_class_mlp	rejection class parameters of an MLP
+set_rejection_params_class_mlp	set rejection class parameters of an MLP
+add_sample_class_mlp	add training sample (MLP)|train classifier (MLP)
+get_regularization_params_class_mlp	classification parameters (MLP)
+set_regularization_params_class_mlp	set classification parameters (MLP)
+get_params_class_mlp	classification parameters (MLP)|re-use classifier (MLP)
+create_class_mlp	create classifier (MLP)
+deserialize_class_box	serialization|deserialize data
+serialize_class_box	serialization|deserialize data|serialize data
+write_class_box	write classifier (Hyperbox)|re-use classifier (Hyperbox)
+set_class_box_param	set system parameters (Hyperbox)|set classification parameters (Hyperbox)
+read_sampset	read training data set (Hyperbox)|re-use classifier training samples (Hyperbox)
+read_class_box	read classifier (Hyperbox)|re-use classifier (Hyperbox)
+learn_sampset_box	train classifier (Hyperbox)
+learn_class_box	train classifier (Hyperbox)
+get_class_box_param	classification parameters (Hyperbox)|re-use classifier (Hyperbox)
+clear_sampset	destroy data set (Hyperbox)
+close_class_box	destroy classifier (Hyperbox)
+create_class_box	create classifier (Hyperbox)
+descript_class_box	
+test_sampset_box	classify data (Hyperbox)
+enquire_reject_class_box	classify data (Hyperbox)
+enquire_class_box	classify data (Hyperbox)
+close_all_class_box	
+convert_map_type	convert map type
+vector_to_pose	3D pose from point correspondences
+proj_hom_mat2d_to_pose	convert 2D projective matrix into 3D pose
+radial_distortion_self_calibration	self-calibrate lens distortion
+cam_par_to_cam_mat	convert internal camera parameters into camera matrix
+cam_mat_to_cam_par	convert camera matrix into internal camera parameters
+stationary_camera_self_calibration	self-calibrate projective camera parameters
+get_rectangle_pose	3D pose of rectangle|3D pose estimation|3D alignment
+get_circle_pose	3D pose of circle|3D pose estimation|3D alignment
+radiometric_self_calibration	radiometric calibration
+map_image	transform image by mapping|rectify image(s)
+gen_radial_distortion_map	mapping to change lens distortion|rectification
+gen_image_to_world_plane_map	mapping from image coordinates to 3D coordinates
+image_to_world_plane	mapping from image coordinates to 3D coordinates|rectify image(s)|transform image into 3D coordinates
+contour_to_world_plane_xld	transform XLD contour into 3D coordinates|transform results into 3D
+image_points_to_world_plane	transform pixel coordinates into 3D coordinates
+set_origin_pose	translate 3D pose
+hand_eye_calibration	calibrate hand-eye system parameters
+get_pose_type	3D pose type
+convert_pose_type	convert 3D pose type
+create_pose	create 3D pose
+change_radial_distortion_contours_xld	change lens distortion of XLD contours|rectify XLD contour|transform results into 3D
+change_radial_distortion_points	change lens distortion of pixel coordinates|rectify pixel coordinates
+change_radial_distortion_image	lens distortion of image|rectify image(s)
+change_radial_distortion_cam_par	lens distortion of camera parameters|rectification
+gen_caltab	create calibration plate
+create_caltab	create calibration plate
+caltab_points	read calibration plate points
+get_line_of_sight	line of sight
+project_hom_point_hom_mat3d	project 3D point
+project_point_hom_mat3d	project 3D point
+project_3d_point	transform 3D point into pixel coordinates (projection)
+cam_par_pose_to_hom_mat3d	convert internal camera parameters and 3D pose into 3D homogeneous matrix
+hom_mat3d_to_pose	convert 3D homogeneous matrix into 3D pose
+pose_to_hom_mat3d	convert internal camera parameters and 3D pose into 3D homogeneous matrix|convert 3D pose into 3D homogeneous matrix
+deserialize_cam_par	serialization|deserialize data
+serialize_cam_par	serialization|deserialize data|serialize data
+deserialize_pose	serialization|deserialize data
+serialize_pose	serialization|deserialize data|serialize data
+read_pose	read 3D pose
+write_pose	write 3D pose
+read_cam_par	read internal camera parameters
+write_cam_par	write internal camera parameters
+sim_caltab	create image with calibration plate
+disp_caltab	display calibration plate
+camera_calibration	
+find_marks_and_pose	find calibration plate marks and 3D pose
+find_caltab	find calibration plate
+clear_all_camera_setup_models	
+clear_camera_setup_model	destroy camera setup model
+serialize_camera_setup_model	serialization|serialize data|deserialize data
+deserialize_camera_setup_model	serialization|deserialize data
+write_camera_setup_model	write camera setup model
+read_camera_setup_model	read camera setup model
+get_camera_setup_param	parameters of camera setup model
+set_camera_setup_param	set parameters of camera setup model|set 3D coordinate system of camera setup model
+set_camera_setup_cam_param	set parameters of camera setup model
+create_camera_setup_model	create camera setup model
+clear_all_calib_data	
+clear_calib_data	destroy camera calibration data model
+deserialize_calib_data	serialization|deserialize data
+serialize_calib_data	serialization|deserialize data|serialize data
+read_calib_data	read camera calibration data model
+write_calib_data	write camera calibration data model
+calibrate_hand_eye	hand-eye calibration
+calibrate_cameras	calibrate camera parameters|calibrate internal camera parameters|calibrate external camera parameters|camera model (3D)|pinhole camera|telecentric camera|hypercentric camera|perspective projection|parallel projection|focal length|division model of lens distortion|polynomial model of lens distortion|camera scale factor|image center point|internal camera parameters|external camera parameters|3D pose estimation|calibrate multiple cameras|check success of camera calibration
+remove_calib_data	remove data from calibration data model|remove observation from calibration data model
+set_calib_data	set camera calibration parameters|set observation pose of camera calibration data model|set observed points for camera calibration|set calibration object for camera calibration|set initial camera parameters for camera calibration
+find_calib_object	find calibration object
+remove_calib_data_observ	remove observation from calibration data model
+get_calib_data_observ_contours	observation contours of camera calibration data model
+get_calib_data_observ_pose	observation pose of camera calibration data model
+set_calib_data_observ_pose	set observation pose of camera calibration data model
+get_calib_data_observ_points	observed points of camera calibration
+set_calib_data_observ_points	set observed points for camera calibration
+query_calib_data_observ_indices	observation indices of camera calibration data model
+get_calib_data	observation contours of camera calibration data model|observation pose of camera calibration data model|observed points of camera calibration|camera calibration parameters|calibrated internal camera parameters|calibrated external camera parameters|calibrated camera setup model|camera calibration results|check success of camera calibration
+set_calib_data_calib_object	set calibration object for camera calibration
+set_calib_data_cam_param	set initial camera parameters for camera calibration
+create_calib_data	create camera calibration data model
+get_bead_inspection_param	parameters of bead inspection model
+set_bead_inspection_param	set parameters for bead inspection model
+apply_bead_inspection_model	apply bead inspection model
+clear_bead_inspection_model	destroy bead inspection model
+create_bead_inspection_model	create bead inspection model
+deserialize_bar_code_model	serialization|deserialize data
+serialize_bar_code_model	serialization|deserialize data|serialize data
+read_bar_code_model	read bar code model
+write_bar_code_model	write bar code model
+get_bar_code_object	bar code result object|read bar code|inspect bar code results
+get_bar_code_result	bar code result alphanumeric|inspect bar code results|read bar code|check print quality of bar code
+decode_bar_code_rectangle2	read bar code|train bar code model
+find_bar_code	read bar code|train bar code model
+query_bar_code_params	bar code model parameters|optimize bar code model
+get_bar_code_param_specific	bar code model parameters|optimize bar code model
+get_bar_code_param	bar code model parameters|optimize bar code model
+set_bar_code_param_specific	set bar code model parameters|adjust bar code model|create bar code model|set timeout for bar code reader
+set_bar_code_param	set bar code model parameters|adjust bar code model|create bar code model|set timeout for bar code reader
+clear_all_bar_code_models	
+clear_bar_code_model	destroy bar code model
+create_bar_code_model	create bar code model
+close_bg_esti	destroy background estimator
+give_bg_esti	estimated background image
+update_bg_esti	change background image
+run_bg_esti	estimate background image|extract foreground region
+get_bg_esti_params	background estimator parameters
+set_bg_esti_params	set background estimator parameters
+create_bg_esti	create background estimator
+close_all_bg_esti	
+control_io_channel	perform action on I/O channels
+write_io_channel	write data to I/O channels
+read_io_channel	read parameters for I/O channel
+set_io_channel_param	set parameters for I/O channel
+get_io_channel_param	parameters of I/O channels
+close_io_channel	close I/O channel
+open_io_channel	open I/O channel
+query_io_device	information on channels of I/O device
+control_io_device	perform action on I/O device
+set_io_device_param	set parameters for I/O device
+get_io_device_param	parameters of I/O device
+close_io_device	close I/O device
+open_io_device	open I/O device
+control_io_interface	perform action on I/O interface
+query_io_interface	information on I/O interface
+get_framegrabber_param	image acquisition parameters
+set_framegrabber_param	set parameters for image acquisition
+get_framegrabber_callback	callback function for image acquisition device
+set_framegrabber_callback	set callback function for image acquisition device
+grab_data_async	acquire image and preprocessed data|real-time image acquisition
+grab_data	acquire image and preprocessed data|real-time image acquisition|acquire image(s)|acquire preprocessed data
+grab_image_async	acquire image(s)|real-time image acquisition
+grab_image_start	acquire image(s)|real-time image acquisition
+grab_image	acquire image(s)|real-time image acquisition
+info_framegrabber	open image acquisition device
+close_all_framegrabbers	
+close_framegrabber	close image acquisition device
+open_framegrabber	open image acquisition device
+get_framegrabber_lut	image acquisition look-up table (LUT)
+set_framegrabber_lut	set image acquisition look-up table (LUT)
+add_scene_3d_label	add text label to 3D scene
+remove_scene_3d_label	remove text label from 3D scene
+set_scene_3d_label_param	set parameters for text label in 3D scene
+add_texture_inspection_model_image	texture inspection|texture inspection model
+apply_texture_inspection_model	texture inspection|texture inspection model
+bilateral_filter	smooth image with bilateral filter
+clear_ocr_class_cnn	destroy OCR classifier (CNN)
+clear_texture_inspection_model	texture inspection|texture inspection model
+clear_texture_inspection_result	texture inspection|texture inspection result
+convert_coordinates_image_to_window	
+convert_coordinates_window_to_image	
+create_texture_inspection_model	texture inspection|texture inspection model
+deserialize_dual_quat	serialization|serialize data
+deserialize_ocr_class_cnn	read OCR classifier (CNN)|read symbol (CNN)|re-use OCR classifier (CNN)
+deserialize_texture_inspection_model	serialization|serialize data|texture inspection|texture inspection model
+disp_text	display text in window|displaying
+do_ocr_multi_class_cnn	read symbol (CNN)
+do_ocr_single_class_cnn	read symbol (CNN)
+do_ocr_word_cnn	read symbol (CNN)
+dual_quat_compose	multiply dual quaternions
+dual_quat_conjugate	conjugate dual quaternion
+dual_quat_interpolate	interpolate dual quaternions
+dual_quat_normalize	normalize dual quaternion
+dual_quat_to_hom_mat3d	convert dual quaternion into 3D homogeneous matrix
+dual_quat_to_pose	convert dual quaternion into 3D pose
+dual_quat_to_screw	compute screw parameters from a dual quaternion
+dual_quat_trans_line_3d	transform 3d line with dual quaternion
+edges_object_model_3d	3D object model|find edges in a 3D object model
+find_ncc_models	find matching model (correlation-based)
+find_surface_model_image	find 3D matching model (surface-based)
+flush_buffer	
+get_ncc_model_region	inspect matching model (correlation-based)
+get_params_ocr_class_cnn	OCR classifier (CNN): parameters
+get_rgba	current color
+get_stereo_model_object_model_3d	stereo model parameters
+get_texture_inspection_model_image	texture inspection|texture inspection model
+get_texture_inspection_model_param	texture inspection|texture inspection model parameters
+get_texture_inspection_result_object	texture inspection|texture inspection result
+guided_filter	smooth image with guided filter
+interleave_channels	create an interleaved image from a multi-channel image
+pose_to_dual_quat	convert 3D pose into dual quaternion
+query_params_ocr_class_cnn	read OCR classifier (CNN)|read symbol (CNN)|re-use OCR classifier (CNN)
+read_ocr_class_cnn	read OCR classifier (CNN)|read symbol (CNN)|re-use OCR classifier (CNN)
+read_texture_inspection_model	texture inspection|texture inspection model
+refine_surface_model_pose_image	refine 3D matching model pose (surface-based)
+remove_texture_inspection_model_image	texture inspection|texture inspection model
+screw_to_dual_quat	create dual quaternion from screw parameters
+segment_image_mser	segment image(s) for blob analysis
+send_mouse_double_click_event	
+send_mouse_down_event	
+send_mouse_drag_event	
+send_mouse_up_event	
+serialize_dual_quat	serialization|serialize data
+serialize_ocr_class_cnn	read OCR classifier (CNN)|read symbol (CNN)|re-use OCR classifier (CNN)|write OCR classifier (CNN)
+serialize_texture_inspection_model	serialization|serialize data|texture inspection|texture inspection model
+set_content_update_callback	
+set_rgba	set color|RGB color space
+set_surface_model_param	set 3D matching model parameters (surface-based)
+set_texture_inspection_model_param	texture inspection|texture inspection model parameters
+train_texture_inspection_model	texture inspection|texture inspection model
+write_texture_inspection_model	texture inspection|texture inspection model
+uncalibrated_photometric_stereo	photometric stereo (uncalibrated)
+apply_dl_classifier	apply classifier (deep learning)
+clear_dl_classifier	clear classifier (deep learning)|clear classifier result (deep learning)|clear classifier training result (deep learning)
+clear_dl_classifier_result	clear classifier result (deep learning)
+clear_dl_classifier_train_result	clear classifier training result (deep learning)
+clear_structured_light_model	clear structured light model
+create_structured_light_model	create structured light model
+decode_structured_light_pattern	pattern images for structured light setup
+deserialize_dl_classifier	serialization|deserialize data
+deserialize_structured_light_model	serialization|serialize data
+distance_cc_min_points	distance minimum XLD contours
+fuse_object_model_3d	3D object model|fuse 3D object models
+gen_structured_light_pattern	pattern images for structured light setup
+get_dl_classifier_param	get classifier parameters (deep learning)
+get_dl_classifier_result	get classifier result (deep learning)
+get_dl_classifier_train_result	get classifier training result (deep learning)
+get_structured_light_model_param	parameters of a structured light model
+get_structured_light_object	iconic results of a structured light model
+height_width_ratio	smallest surrounding rectangle of region|extract features for blob analysis|smallest surrounding rectangle of XLD contour|extract features of XLD contours
+height_width_ratio_xld	smallest surrounding rectangle of XLD contour|extract features of XLD contours
+insert_obj	insert iconic object
+read_dl_classifier	read classifier (deep learning)
+read_structured_light_model	read structured light model
+remove_obj	remove iconic object|3D object model
+replace_obj	replace iconic object
+serialize_dl_classifier	serialization|deserialize data|serialize data
+serialize_structured_light_model	serialization|serialize data
+set_dl_classifier_param	set classification parameters (deep learning)
+set_operator_timeout	
+set_structured_light_model_param	parameters of a structured light model
+train_dl_classifier_batch	train classifier (deep learning)
+write_dl_classifier	write classifier (deep learning)
+write_structured_light_model	write structured light model
+clear_handle	clear the content of a handle
+deserialize_handle	serialization|deserialize data
+handle_to_integer	
+integer_to_handle	
+serialize_handle	serialization|deserialize data|serialize data
+tuple_is_handle	get tuple type
+tuple_is_handle_elem	get tuple type
+tuple_is_serializable	
+tuple_is_serializable_elem	
+tuple_is_valid_handle	
+tuple_sem_type	semantic type of a tuple
+tuple_sem_type_elem	semantic type of a tuple
+apply_dl_model	apply model (deep learning)
+clear_dl_model	clear a model (deep learning)
+copy_dict	copy a dictionary
+create_dict	create a dictionary
+create_dl_model_detection	create object detection model (deep learning)
+deserialize_dl_model	serialization|deserialize data
+get_current_hthread_id	return the HALCON thread ID of the current thread
+get_dict_object	dictionary entry with an object as value
+get_dict_param	dictionary parameters or information about a dictionary
+get_dict_tuple	dictionary entry with a tuple as value
+get_dl_model_param	get model parameters (deep learning)
+get_handle_object	object associated with a key from a handle
+get_handle_param	information about a handle
+get_handle_tuple	tuple associated with a key from a handle
+get_system_info	HALCON system parameters
+interrupt_operator	
+read_dict	read a dictionary
+read_dl_model	read in a model (deep learning)
+read_message	read message
+remove_dict_key	remove dictionary key
+send_key_press_event	
+send_key_release_event	
+serialize_dl_model	serialization|deserialize data|serialize data
+set_dict_object	dictionary entry with an object as value
+set_dict_tuple	set a dictionary entry with a tuple as value|change values of a tuple in a dictionary
+set_dl_model_param	set model parameters (deep learning)
+train_dl_model_batch	train model (deep learning)
+write_dict	write a dictionary
+write_dl_model	write a model (deep learning)
+write_message	write message
+area_intersection_rectangle2	intersection
+get_contour_style	handling graphics windows|contour display
+get_shape_model_clutter	matching model parameters (shape-based)|model creation (training)
+set_contour_style	handling graphics windows|contour display
+set_shape_model_clutter	set matching model parameters (shape-based)|model creation (training)
+find_box_3d	find boxes in 3D data
+fread_bytes	
+fwrite_bytes	
+gen_dl_model_heatmap	Infer the sample and generate a heatmap (deep learning)
+read_image_metadata	read metadata from image files
+rectangularity_xld	rectangularity of XLD contour|extract features of XLD contours
+remove_object_model_3d_attrib	3D object model
+remove_object_model_3d_attrib_mod	3D object model
+train_dl_model_anomaly_dataset	train anomaly model (deep learning)
+watersheds_marker	extract basins|segment image(s) for blob analysis
+write_image_metadata	write metadata of image files
+tuple_acosh	inverse hyperbolic cosine of tuple elements
+tuple_asinh	inverse hyperbolic sine of tuple elements
+tuple_atanh	inverse hyperbolic tangent of tuple element
+tuple_cbrt	cube root of tuple elements
+tuple_erf	error function of tuple element
+tuple_erfc	error function of tuple element
+tuple_exp10	base 10 exponential function of tuples
+tuple_exp2	base 2 exponential function of tuples
+tuple_hypot	hypotenuse of tuple elements
+tuple_lgamma	gamma function of tuple element
+tuple_log2	base 2 logarithm of tuple elements
+tuple_tgamma	gamma function of tuple element
+adapt_shape_model_high_noise	read matching model (shape-based)|find 3D shape model|re-use 3D shape model|re-use matching model (shape-based)
+add_dl_pruning_batch	
+apply_deep_ocr	
+create_deep_ocr	
+create_dl_pruning	
+crop_rectangle2	set image size
+gen_dl_pruned_model	
+get_deep_ocr_param	get model parameters (deep learning)
+get_dl_device_param	
+get_dl_pruning_param	
+query_available_dl_devices	
+read_deep_ocr	
+set_deep_ocr_param	
+set_dl_pruning_param	
+write_deep_ocr	
+optimize_dl_model_for_inference	
+set_dl_device_param	
+create_dl_layer_activation	
+create_dl_layer_batch_normalization	
+create_dl_layer_class_id_conversion	
+create_dl_layer_concat	
+create_dl_layer_convolution	
+create_dl_layer_dense	
+create_dl_layer_depth_max	
+create_dl_layer_dropout	
+create_dl_layer_elementwise	
+create_dl_layer_input	
+create_dl_layer_loss_cross_entropy	
+create_dl_layer_loss_ctc	
+create_dl_layer_loss_distance	
+create_dl_layer_loss_focal	
+create_dl_layer_loss_huber	
+create_dl_layer_lrn	
+create_dl_layer_pooling	
+create_dl_layer_reshape	
+create_dl_layer_softmax	
+create_dl_layer_transposed_convolution	
+create_dl_layer_zoom_factor	
+create_dl_layer_zoom_size	
+create_dl_layer_zoom_to_layer_size	
+create_dl_model	create object detection model (deep learning)
+create_generic_shape_model	find matching model (shape-based)
+find_generic_shape_model	find matching model (shape-based)
+get_dl_layer_param	
+get_dl_model_layer	
+get_dl_model_layer_activations	
+get_dl_model_layer_gradients	
+get_dl_model_layer_param	
+get_dl_model_layer_weights	
+get_generic_shape_model_param	find matching model (shape-based)
+get_generic_shape_model_result	find matching model (shape-based)
+get_generic_shape_model_result_object	find matching model (shape-based)
+load_dl_model_weights	
+set_dl_model_layer_param	
+set_dl_model_layer_weights	
+set_generic_shape_model_object	find matching model (shape-based)
+set_generic_shape_model_param	find matching model (shape-based)
+train_generic_shape_model	find matching model (shape-based)
+dict_to_json	convert dictionary into JSON string
+distance_point_line	distance of 3D point from 3D line
+distance_point_pluecker_line	distance of 3D point from 3D line
+get_generic_shape_model_object	find matching model (shape-based)
+json_to_dict	convert JSON string to dictionary
+pluecker_line_to_point_direction	convert a line in PlÃ¼cker coordinates into a line given by a point and a direction
+pluecker_line_to_points	convert a line in PlÃ¼cker coordinates into a line given by two points
+point_direction_to_pluecker_line	convert a line given by a point and a direction into PlÃ¼cker coordinates
+point_pluecker_line_to_hom_mat3d	3D rigid transformation from point-to-line correspondences
+points_to_pluecker_line	convert a line given by two points into PlÃ¼cker coordinates
+set_dict_tuple_at	change values of a tuple in a dictionary
+create_dl_layer_permutation	
+dual_quat_trans_point_3d	transform 3d point with dual quaternion
+equ_histo_image_rect	linewise image histogram|enhance image|enhance contrast
+get_measure_param	get measure object parameters
+mean_image_shape	smooth image with mean filter|preprocess image(s) (filtering) for blob analysis|segment image(s) for blob analysis
+tuple_join	tuple join
+compare_memory_block	Memory block
+create_dl_layer_depth_to_space	
+create_dl_layer_identity	
+create_memory_block_extern	Memory block
+create_memory_block_extern_copy	Memory block
+decrypt_serialized_item	serialization
+encrypt_serialized_item	serialization
+get_memory_block_ptr	Memory block
+image_to_memory_block	Memory block
+memory_block_to_image	Memory block
+read_encrypted_item	Encrypted item
+read_memory_block	Memory block
+tuple_constant	
+tuple_is_nan_elem	get tuple type
+write_encrypted_item	Encrypted item
+write_memory_block	Memory block
+add_image_border	
+apply_deep_counting_model	
+create_deep_counting_model	
+create_dl_layer_matmul	
+get_deep_counting_model_param	
+prepare_deep_counting_model	
+read_deep_counting_model	
+set_deep_counting_model_param	
+write_deep_counting_model	
+create_dl_layer_reduce	
+reconstruct_surface_structured_light	pattern images for structured light setup
+intersection_region_contour_xld	
+tuple_repeat	concatenate tuples
+tuple_repeat_elem	
+tuple_str_replace	
+apply_deep_matching_3d	
+fit_dl_out_of_distribution	
+get_deep_matching_3d_param	
+read_deep_matching_3d	
+set_deep_matching_3d_param	
+test_region_points	region contains pixel
+tuple_str_distance	compute distances between strings|compare strings
+write_deep_matching_3d	

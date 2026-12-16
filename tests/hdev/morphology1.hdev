@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_rectangle1 (RS, 0, 0, 2, 2)</l>
+<l>gen_rectangle1 (RA, 0, 0, 0, 2)</l>
+<l>gen_rectangle1 (RL, 3, 0, 3, 0)</l>
+<l>gen_rectangle1 (R, 10, 10, 14, 16)</l>
+<l>dilation1 (R, RS, D1)</l>
+<l>erosion1 (R, RS, E1)</l>
+<l>dilation1 (R, RA, D2)</l>
+<l>erosion1 (R, RA, E2)</l>
+<l>dilation1 (R, RL, D3)</l>
+<l>erosion1 (R, RL, E3)</l>
+<l>dilation2 (R, RS, D4, 0, 0, 1)</l>
+<l>dilation2 (R, RS, D5, 2, 2, 1)</l>
+<l>erosion2 (R, RS, E4, 0, 0, 1)</l>
+<l>erosion2 (R, RS, E5, 2, 2, 1)</l>
+<l>erosion2 (R, RA, E6, 0, 0, 1)</l>
+<l>dilation2 (R, RA, D6, 1, 1, 1)</l>
+<l>opening1 (R, RS, O1)</l>
+<l>closing1 (R, RS, C1)</l>
+<l>opening1 (R, RA, O2)</l>
+<l>closing1 (R, RA, C2)</l>
+<l>get_region_runs (D1, r1, c1s, c1e)</l>
+<l>get_region_runs (E1, r2, c2s, c2e)</l>
+<l>get_region_runs (D2, r3, c3s, c3e)</l>
+<l>get_region_runs (E2, r4, c4s, c4e)</l>
+<l>get_region_runs (D3, r5, c5s, c5e)</l>
+<l>get_region_runs (E3, r6, c6s, c6e)</l>
+<l>get_region_runs (D4, r7, c7s, c7e)</l>
+<l>get_region_runs (D5, r8, c8s, c8e)</l>
+<l>get_region_runs (E4, r9, c9s, c9e)</l>
+<l>get_region_runs (E5, r10, c10s, c10e)</l>
+<l>get_region_runs (E6, r11, c11s, c11e)</l>
+<l>get_region_runs (D6, r12, c12s, c12e)</l>
+<l>get_region_runs (O1, r13, c13s, c13e)</l>
+<l>get_region_runs (C1, r14, c14s, c14e)</l>
+<l>get_region_runs (O2, r15, c15s, c15e)</l>
+<l>get_region_runs (C2, r16, c16s, c16e)</l>
+</body>
+</procedure>
+</hdevelop>

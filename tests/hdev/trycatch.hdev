@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface>
+</interface>
+<body>
+<l>t := [5, 6, 7]</l>
+<l>try</l>
+<l>    bad := t[9]</l>
+<l>catch (Exception)</l>
+<l>    ecode := Exception[0]</l>
+<l>    esub := Exception[1]</l>
+<l>    etext := Exception[2]</l>
+<l>    eline := Exception[4]</l>
+<l>    eop := Exception[5]</l>
+<l>    eone := Exception[6]</l>
+<l>    eproc := Exception[7]</l>
+<l>endtry</l>
+<l>tuple_length (Exception, elen)</l>
+<l>try</l>
+<l>    throw ('boom')</l>
+<l>catch (E1)</l>
+<l>    msg := E1</l>
+<l>endtry</l>
+<l>try</l>
+<l>    throw (1234)</l>
+<l>catch (E2)</l>
+<l>    num := E2</l>
+<l>endtry</l>
+<l>try</l>
+<l>    throw (['a', 'b'])</l>
+<l>catch (E3)</l>
+<l>    lst := E3</l>
+<l>endtry</l>
+<l>try</l>
+<l>    try</l>
+<l>        throw ('inner')</l>
+<l>    catch (I1)</l>
+<l>        iv := I1</l>
+<l>    endtry</l>
+<l>catch (O1)</l>
+<l>    ov := O1</l>
+<l>endtry</l>
+<l>for k := 1 to 3 by 1</l>
+<l>    try</l>
+<l>        continue</l>
+<l>    catch (LoopExc)</l>
+<l>        lv := 1</l>
+<l>    endtry</l>
+<l>endfor</l>
+<l>kend := k</l>
+<l>try</l>
+<l>    okval := 42</l>
+<l>catch (NotTaken)</l>
+<l>    nt := 1</l>
+<l>endtry</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

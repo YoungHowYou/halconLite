@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+* Element wise comparisons, the bit operators as infix, hex literals, a format
+* spec taken from a variable and assignment at several indices.  All measured
+* on the shipped bin/hrun.exe.
+<l>T := [1, 2, 3]</l>
+<l>a_eq := T [==] 2</l>
+<l>b_ge := T [&gt;=] 2</l>
+<l>c_lt := T [&lt;] 3</l>
+<l>d_ne := T [!=] 2</l>
+<l>e_pairs := T [==] [1, 9, 3]</l>
+<l>f_scalar := 5 [==] 5</l>
+<l>g_band := 7 band 3</l>
+<l>h_bor := 7 bor 8</l>
+<l>i_bxor := 7 bxor 3</l>
+<l>j_prec := 1 band 2 + 3</l>
+<l>k_prec := 1 band 3 == 1</l>
+<l>l_bnot := bnot(7)</l>
+<l>m_hex := 0x10</l>
+<l>n_hex := 0x8336</l>
+<l>Fmt := '04d'</l>
+<l>o_fmt := 42$Fmt</l>
+<l>FS := '.2f'</l>
+<l>p_fmt := 3.14159$FS</l>
+<l>Q := [1, 2, 3, 4, 5]</l>
+<l>Q[1, 3] := 9</l>
+<l>q_multi := Q</l>
+<l>R := [1, 2, 3, 4, 5]</l>
+<l>R[0, 1] := [9, 8]</l>
+<l>r_pair := R</l>
+<l>S := [1, 2, 3, 4, 5]</l>
+<l>S[2.0] := 7</l>
+<l>s_realidx := S</l>
+<l>try</l>
+<l>    V := [1, 2, 3]</l>
+<l>    V[1.5] := 9</l>
+<l>catch (x_badidx)</l>
+<l>    badidx := x_badidx</l>
+<l>endtry</l>
+<l>W := [1, 2, 3, 4, 5]</l>
+<l>try</l>
+<l>    W[0, 1] := [9, 8, 7]</l>
+<l>catch (x_count)</l>
+<l>    count_fail := x_count</l>
+<l>endtry</l>
+<l>X := [1, 2, 3]</l>
+<l>X[5] := 4</l>
+<l>x_pad := X</l>
+</body>
+<docu id="main"><parameters/></docu>
+</procedure>
+</hdevelop>

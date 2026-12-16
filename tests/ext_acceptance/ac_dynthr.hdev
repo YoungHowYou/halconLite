@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_image_const (A, 'byte', 100, 80)</l>
+<l>gen_image_const (B, 'byte', 100, 80)</l>
+<l>gen_rectangle1 (R, 10, 20, 30, 50)</l>
+<l>reduce_domain (A, R, Ar)</l>
+<l>dyn_threshold (Ar, B, D, 5, 'light')</l>
+<l>area_center (D, AD, RD, CD)</l>
+</body>
+</procedure>
+</hdevelop>

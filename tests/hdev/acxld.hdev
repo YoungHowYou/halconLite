@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>gen_contour_polygon_xld (P1, [0, 0, 10, 10, 0], [0, 10, 10, 0, 0])</l>
+<l>area_center_xld (P1, A1, R1, C1, O1)</l>
+<l>gen_contour_polygon_xld (P2, [0, 10, 10, 0, 0], [0, 0, 10, 10, 0])</l>
+<l>area_center_xld (P2, A2, R2, C2, O2)</l>
+<l>gen_contour_polygon_xld (P3, [0, 0, 10], [0, 10, 10])</l>
+<l>area_center_xld (P3, A3, R3, C3, O3)</l>
+<l>gen_contour_polygon_xld (P4, [5], [7])</l>
+<l>area_center_xld (P4, A4, R4, C4, O4)</l>
+<l>gen_contour_polygon_xld (P5, [5, 8], [7, 9])</l>
+<l>area_center_xld (P5, A5, R5, C5, O5)</l>
+<l>gen_contour_polygon_xld (P6, [10, 10, 40, 40, 10], [20, 60, 60, 20, 20])</l>
+<l>area_center_xld (P6, A6, R6, C6, O6)</l>
+<l>gen_contour_polygon_xld (P7, [10, 40, 40, 10, 10], [20, 20, 60, 60, 20])</l>
+<l>area_center_xld (P7, A7, R7, C7, O7)</l>
+<l>gen_circle (Cg, 30, 30, 5)</l>
+<l>gen_contour_region_xld (Cg, Cgc, 'center')</l>
+<l>area_center_xld (Cgc, A8, R8, C8, O8)</l>
+<l>gen_contour_region_xld (Cg, Cgb, 'border')</l>
+<l>area_center_xld (Cgb, A9, R9, C9, O9)</l>
+</body>
+</procedure>
+</hdevelop>

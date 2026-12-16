@@ -1,0 +1,1010 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/vd.txt', 'output', fh)</l>
+<l>get_operator_info ('union_cotangential_contours_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('union_cotangential_contours_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'union_cotangential_contours_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('polar_trans_contour_xld_inv', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('polar_trans_contour_xld_inv', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'polar_trans_contour_xld_inv|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('polar_trans_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('polar_trans_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'polar_trans_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('gen_nurbs_interp', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('gen_nurbs_interp', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'gen_nurbs_interp|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('gen_contour_nurbs_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('gen_contour_nurbs_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'gen_contour_nurbs_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('union2_closed_polygons_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('union2_closed_polygons_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'union2_closed_polygons_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('union2_closed_contours_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('union2_closed_contours_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'union2_closed_contours_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('symm_difference_closed_polygons_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('symm_difference_closed_polygons_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'symm_difference_closed_polygons_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('symm_difference_closed_contours_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('symm_difference_closed_contours_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'symm_difference_closed_contours_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('difference_closed_polygons_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('difference_closed_polygons_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'difference_closed_polygons_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('difference_closed_contours_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('difference_closed_contours_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'difference_closed_contours_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('intersection_closed_polygons_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('intersection_closed_polygons_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'intersection_closed_polygons_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('intersection_closed_contours_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('intersection_closed_contours_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'intersection_closed_contours_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('union_cocircular_contours_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('union_cocircular_contours_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'union_cocircular_contours_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('crop_contours_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('crop_contours_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'crop_contours_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('gen_cross_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('gen_cross_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'gen_cross_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('sort_contours_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('sort_contours_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'sort_contours_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('merge_cont_line_scan_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('merge_cont_line_scan_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'merge_cont_line_scan_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('read_polygon_xld_arc_info', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('read_polygon_xld_arc_info', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'read_polygon_xld_arc_info|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('write_polygon_xld_arc_info', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('write_polygon_xld_arc_info', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'write_polygon_xld_arc_info|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('read_contour_xld_arc_info', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('read_contour_xld_arc_info', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'read_contour_xld_arc_info|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('write_contour_xld_arc_info', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('write_contour_xld_arc_info', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'write_contour_xld_arc_info|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('read_world_file', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('read_world_file', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'read_world_file|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('gen_parallel_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('gen_parallel_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'gen_parallel_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('gen_rectangle2_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('gen_rectangle2_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'gen_rectangle2_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('dist_rectangle2_contour_points_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('dist_rectangle2_contour_points_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'dist_rectangle2_contour_points_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('fit_rectangle2_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('fit_rectangle2_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'fit_rectangle2_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('segment_contour_attrib_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('segment_contour_attrib_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'segment_contour_attrib_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('segment_contours_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('segment_contours_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'segment_contours_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('fit_circle_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('fit_circle_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'fit_circle_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('fit_line_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('fit_line_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'fit_line_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('dist_ellipse_contour_points_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('dist_ellipse_contour_points_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'dist_ellipse_contour_points_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('dist_ellipse_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('dist_ellipse_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'dist_ellipse_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('fit_ellipse_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('fit_ellipse_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'fit_ellipse_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('gen_circle_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('gen_circle_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'gen_circle_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('gen_ellipse_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('gen_ellipse_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'gen_ellipse_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('add_noise_white_contour_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('add_noise_white_contour_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'add_noise_white_contour_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('combine_roads_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('combine_roads_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'combine_roads_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('max_parallels_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('max_parallels_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'max_parallels_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>get_operator_info ('mod_parallels_xld', 'parameter', PP)</l>
+<l>for pi := 0 to |PP|-1 by 1</l>
+<l>  for ii := 0 to 1 by 1</l>
+<l>    if (ii == 0)</l>
+<l>      IN := 'values'</l>
+<l>    else</l>
+<l>      IN := 'value_list'</l>
+<l>    endif</l>
+<l>    get_param_info ('mod_parallels_xld', PP[pi], IN, V)</l>
+<l>    if (|V| &gt; 0)</l>
+<l>      fwrite_string (fh, 'mod_parallels_xld|' + PP[pi] + '|' + IN + '|')</l>
+<l>      for k := 0 to |V|-1 by 1</l>
+<l>        tuple_type (V[k], Tk)</l>
+<l>        if (Tk == 4)</l>
+<l>          fwrite_string (fh, 's:' + V[k] + ';')</l>
+<l>        elseif (Tk == 2)</l>
+<l>          fwrite_string (fh, 'r:' + (V[k]$'f') + ';')</l>
+<l>        else</l>
+<l>          fwrite_string (fh, 'i:' + (V[k]$'d') + ';')</l>
+<l>        endif</l>
+<l>      endfor</l>
+<l>      fnew_line (fh)</l>
+<l>    endif</l>
+<l>  endfor</l>
+<l>endfor</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

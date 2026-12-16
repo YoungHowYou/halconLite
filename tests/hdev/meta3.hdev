@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.3.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>open_file ('C:/Users/haoyu.yang/AppData/Local/Temp/meta2.txt', 'output', fh)</l>
+<l>OpName := 'disp_line'</l>
+<l>get_operator_info (OpName, 'parameter', All)</l>
+<l>fwrite_string (fh, 'parameter num=' + (|All|$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>for i := 0 to |All|-1 by 1</l>
+<l>    fwrite_string (fh, '  [' + (i$'d') + ']=' + All[i])</l>
+<l>    fnew_line (fh)</l>
+<l>endfor</l>
+<l>get_param_names (OpName, In, Out)</l>
+<l>fwrite_string (fh, 'in num=' + (|In|$'d') + ' out num=' + (|Out|$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>P := 'Row1'</l>
+<l>get_param_info (OpName, P, 'default_type', DT)</l>
+<l>fwrite_string (fh, P + ' default_type=' + DT)</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info (OpName, P, 'modified', MO)</l>
+<l>fwrite_string (fh, P + ' modified=' + (MO$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>get_param_info (OpName, P, 'default_value', DV)</l>
+<l>fwrite_string (fh, P + ' dvnum=' + (|DV|$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>get_operator_info (OpName, 'warning', W)</l>
+<l>fwrite_string (fh, 'warning num=' + (|W|$'d'))</l>
+<l>fnew_line (fh)</l>
+<l>close_file (fh)</l>
+</body>
+</procedure>
+</hdevelop>

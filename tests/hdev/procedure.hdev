@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="add_two">
+<interface>
+<ic><par name="a" base_type="ctrl" dimension="0"/><par name="b" base_type="ctrl" dimension="0"/></ic><oc><par name="s" base_type="ctrl" dimension="0"/></oc>
+</interface>
+<body>
+<l>s := a + b</l>
+</body>
+<docu id="add_two">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="scale">
+<interface>
+<oc><par name="s" base_type="ctrl" dimension="0"/></oc><ic><par name="a" base_type="ctrl" dimension="0"/><par name="f" base_type="ctrl" dimension="0"/></ic>
+</interface>
+<body>
+<l>s := a * f</l>
+</body>
+<docu id="scale">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="area_of">
+<interface>
+<io><par name="reg" base_type="iconic" dimension="0"/></io><oc><par name="a" base_type="ctrl" dimension="0"/></oc>
+</interface>
+<body>
+<l>area_center (reg, a, rr, rc)</l>
+</body>
+<docu id="area_of">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="duplicate">
+<interface>
+<io><par name="in" base_type="iconic" dimension="0"/></io><oo><par name="out" base_type="iconic" dimension="0"/></oo><oc><par name="n" base_type="ctrl" dimension="0"/></oc>
+</interface>
+<body>
+<l>copy_obj (in, out, 1, 1)</l>
+<l>count_obj (out, n)</l>
+</body>
+<docu id="duplicate">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="fac">
+<interface>
+<ic><par name="n" base_type="ctrl" dimension="0"/></ic><oc><par name="f" base_type="ctrl" dimension="0"/></oc>
+</interface>
+<body>
+<l>if (n &lt;= 1)</l>
+<l>f := 1</l>
+<l>else</l>
+<l>m := n - 1</l>
+<l>fac (m, g)</l>
+<l>f := n * g</l>
+<l>endif</l>
+</body>
+<docu id="fac">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="maybe_set">
+<interface>
+<ic><par name="a" base_type="ctrl" dimension="0"/></ic><oc><par name="s" base_type="ctrl" dimension="0"/></oc>
+</interface>
+<body>
+<l>t := a + 1</l>
+</body>
+<docu id="maybe_set">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="early_out">
+<interface>
+<ic><par name="a" base_type="ctrl" dimension="0"/></ic><oc><par name="s" base_type="ctrl" dimension="0"/></oc>
+</interface>
+<body>
+<l>s := 0</l>
+<l>if (a &gt; 0)</l>
+<l>s := a</l>
+<l>return ()</l>
+<l>endif</l>
+<l>s := -1</l>
+</body>
+<docu id="early_out">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="local_shadow">
+<interface>
+<ic><par name="a" base_type="ctrl" dimension="0"/></ic><oc><par name="s" base_type="ctrl" dimension="0"/></oc>
+</interface>
+<body>
+<l>shadow := 222</l>
+<l>s := a + shadow</l>
+</body>
+<docu id="local_shadow">
+<parameters/>
+</docu>
+</procedure>
+<procedure name="main">
+<interface>
+</interface>
+<body>
+<l>add_two (3, 4, sum1)</l>
+<l>scale (5, 2.5, prod)</l>
+<l>gen_rectangle1 (rect, 0, 0, 3, 7)</l>
+<l>area_of (rect, area1)</l>
+<l>duplicate (rect, dup, cnt)</l>
+<l>fac (5, f5)</l>
+<l>kept := 42</l>
+<l>maybe_set (7, kept)</l>
+<l>early_out (5, e1)</l>
+<l>early_out (-5, e2)</l>
+<l>shadow := 111</l>
+<l>local_shadow (1, shadowed)</l>
+<l>after := shadow</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>

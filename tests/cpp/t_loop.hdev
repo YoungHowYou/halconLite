@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hdevelop file_version="1.2" halcon_version="24.11.1.0">
+<procedure name="main">
+<interface/>
+<body>
+<l>create_dict (O)</l>
+<l>N1 := 0</l>
+<l>for i1 := 1 to 0 by 1</l>
+<l>N1 := N1 + 1</l>
+<l>endfor</l>
+<l>set_dict_tuple (O, 'to_zero', N1)</l>
+<l>N2 := 0</l>
+<l>for i2 := 1 to -1 by 1</l>
+<l>N2 := N2 + 1</l>
+<l>endfor</l>
+<l>set_dict_tuple (O, 'to_minus', N2)</l>
+<l>T := []</l>
+<l>if (T != 0)</l>
+<l>set_dict_tuple (O, 'empty_ne_0', 1)</l>
+<l>else</l>
+<l>set_dict_tuple (O, 'empty_ne_0', 0)</l>
+<l>endif</l>
+<l>write_dict (O, './t_loop.json', 'file_type', 'json')</l>
+</body>
+<docu id="main">
+<parameters/>
+</docu>
+</procedure>
+</hdevelop>
